@@ -8123,3 +8123,3230 @@ $ text 60 | text 60 | state | bag | shot
   .reclamation/emu/otter/shots/otter-1798018975046.png
 [IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
 
+### 2026-12-23T09:44:21Z took 0.49s
+$ look | state | bag
+> look
+  IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move
+        0         1         2     
+        01234567890123456789012345
+     3 +.....N...################+
+     4 +........#################+
+     5 +##.......################+
+     6 +.#......#################+
+     7 +N#.......################+
+     8 +##......#################+
+     9 +..........#######P#######+
+    10 +.##.......###N.##........+
+    11 +.##.......#######........+
+    12 +.............@...........+
+    13 +..................##.##..+
+    14 +#D.....N..........##.##..+
+    15 +.........................+
+    16 +...........D.............+
+    17 +#########################+
+    18 +++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+> state
+  frame 600806  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 6960
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 86  hp 304/304     WATERFALL (HM07), ICE_BEAM, SURF (HM03), WHIRLPOOL (HM09)
+    AMPHAROS     lv 87  hp 298/298     THUNDERBOLT, FLASH (HM05), LIGHT_SCREEN, THUNDER_WAVE
+    TYPHLOSION   lv 87  hp 277/277     FLAMETHROWER, EARTHQUAKE, QUICK_ATTACK, CUT (HM01)
+    NOCTOWL      lv 85  hp 309/309     PSYCHIC, HYPNOSIS, FLY (HM02), AERIAL_ACE
+    SNORLAX      lv 69  hp 335/335     BODY_SLAM, HYPER_BEAM, SHADOW_BALL, REST
+    SUDOWOODO    lv 85  hp 258/258     ROCK_SLIDE, STRENGTH (HM04), LOW_KICK, ROCK_SMASH (HM06)
+> bag
+  ITEMS: REVIVE x1, FULL_HEAL x4
+  KEY ITEMS: BERRY_POUCH x1, TM_CASE x1, BICYCLE x1, CLEAR_BELL x1, RAINBOW_WING x1
+  POKE BALLS: -
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM05 x1, HM06 x1, HM07 x1, HM08 x1, HM09 x1, TM26 x1
+  BERRIES: ORAN_BERRY x3
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
+
+### 2026-12-23T09:44:26Z took 0.85s
+$ goto 17 10 | walk up 1 | press A | text 60 | shot
+> goto 17 10
+  at (17,10)
+> walk up 1
+  at (17,10), moved 0 of 1 (blocked or turned)
+> press A
+  frame=601007
+> text 60
+  "DEBUG booted up the PC."
+  "Which PC should be accessed?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> shot
+  .reclamation/emu/otter/shots/otter-1798019066594.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T09:44:30Z took 1.17s
+$ press A | text 60 | shot
+> press A
+  frame=601247
+> text 60
+  "Accessed Someone’s PC."
+  "POKéMON Storage System opened."
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> shot
+  .reclamation/emu/otter/shots/otter-1798019070281.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T09:44:33Z took 0.59s
+$ press DOWN | press DOWN | press A | frames 180 | shot
+> press DOWN
+  frame=602185
+> press DOWN
+  frame=602201
+> press A
+  frame=602217
+> frames 180
+  frame=602397
+> shot
+  .reclamation/emu/otter/shots/otter-1798019073794.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:44:39Z took 0.70s
+$ press UP | frames 20 | press RIGHT | frames 90 | shot | press RIGHT | frames 90 | shot
+> press UP
+  frame=602415
+> frames 20
+  frame=602435
+> press RIGHT
+  frame=602451
+> frames 90
+  frame=602541
+> shot
+  .reclamation/emu/otter/shots/otter-1798019079506.png
+> press RIGHT
+  frame=602559
+> frames 90
+  frame=602649
+> shot
+  .reclamation/emu/otter/shots/otter-1798019079623.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:44:44Z took 0.94s
+$ press LEFT | frames 90 | press LEFT | frames 90 | press DOWN | frames 30 | shot | press RIGHT | frames 30 | shot | press RIGHT | frames 30 | shot | press RIGHT | frames 30 | shot | press RIGHT | frames 30 | shot | press RIGHT | frames 30 | shot
+> press LEFT
+  frame=602667
+> frames 90
+  frame=602757
+> press LEFT
+  frame=602773
+> frames 90
+  frame=602863
+> press DOWN
+  frame=602879
+> frames 30
+  frame=602909
+> shot
+  .reclamation/emu/otter/shots/otter-1798019083857.png
+> press RIGHT
+  frame=602927
+> frames 30
+  frame=602957
+> shot
+  .reclamation/emu/otter/shots/otter-1798019083914.png
+> press RIGHT
+  frame=602975
+> frames 30
+  frame=603005
+> shot
+  .reclamation/emu/otter/shots/otter-1798019083963.png
+> press RIGHT
+  frame=603023
+> frames 30
+  frame=603053
+> shot
+  .reclamation/emu/otter/shots/otter-1798019084010.png
+> press RIGHT
+  frame=603071
+> frames 30
+  frame=603101
+> shot
+  .reclamation/emu/otter/shots/otter-1798019084057.png
+> press RIGHT
+  frame=603119
+> frames 30
+  frame=603149
+> shot
+  .reclamation/emu/otter/shots/otter-1798019084106.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:44:50Z took 0.81s
+$ press LEFT | frames 90 | press LEFT | frames 90 | press LEFT | frames 90 | press LEFT | frames 90 | shot
+> press LEFT
+  frame=603167
+> frames 90
+  frame=603257
+> press LEFT
+  frame=603273
+> frames 90
+  frame=603363
+> press LEFT
+  frame=603379
+> frames 90
+  frame=603469
+> press LEFT
+  frame=603485
+> frames 90
+  frame=603575
+> shot
+  .reclamation/emu/otter/shots/otter-1798019090506.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:44:55Z took 0.72s
+$ press DOWN | frames 30 | shot | press RIGHT | frames 30 | shot | press RIGHT | frames 30 | shot | press RIGHT | frames 30 | shot | press RIGHT | frames 30 | shot | press RIGHT | frames 30 | shot
+> press DOWN
+  frame=603593
+> frames 30
+  frame=603623
+> shot
+  .reclamation/emu/otter/shots/otter-1798019095028.png
+> press RIGHT
+  frame=603641
+> frames 30
+  frame=603671
+> shot
+  .reclamation/emu/otter/shots/otter-1798019095084.png
+> press RIGHT
+  frame=603689
+> frames 30
+  frame=603719
+> shot
+  .reclamation/emu/otter/shots/otter-1798019095137.png
+> press RIGHT
+  frame=603737
+> frames 30
+  frame=603767
+> shot
+  .reclamation/emu/otter/shots/otter-1798019095208.png
+> press RIGHT
+  frame=603785
+> frames 30
+  frame=603815
+> shot
+  .reclamation/emu/otter/shots/otter-1798019095263.png
+> press RIGHT
+  frame=603833
+> frames 30
+  frame=603863
+> shot
+  .reclamation/emu/otter/shots/otter-1798019095319.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:45:32Z took 0.49s
+$ press B | frames 40 | press B | frames 90 | shot
+> press B
+  frame=603881
+> frames 40
+  frame=603921
+> press B
+  frame=603937
+> frames 90
+  frame=604027
+> shot
+  .reclamation/emu/otter/shots/otter-1798019132583.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T09:45:35Z took 0.48s
+$ press B | frames 40 | press B | frames 40 | press B | frames 60 | press START | frames 30 | shot
+> press B
+  frame=604045
+> frames 40
+  frame=604085
+> press B
+  frame=604101
+> frames 40
+  frame=604141
+> press B
+  frame=604157
+> frames 60
+  frame=604217
+> press START
+  frame=604233
+> frames 30
+  frame=604263
+> shot
+  .reclamation/emu/otter/shots/otter-1798019135472.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T09:45:38Z took 0.44s
+$ press UP | press A | frames 90 | shot
+> press UP
+  frame=604281
+> press A
+  frame=604297
+> frames 90
+  frame=604387
+> shot
+  .reclamation/emu/otter/shots/otter-1798019138302.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:45:42Z took 0.58s
+$ press DOWN | press DOWN | press DOWN | press DOWN | press A | frames 40 | press A | frames 120 | shot | press RIGHT | frames 90 | shot
+> press DOWN
+  frame=604405
+> press DOWN
+  frame=604421
+> press DOWN
+  frame=604437
+> press DOWN
+  frame=604453
+> press A
+  frame=604469
+> frames 40
+  frame=604509
+> press A
+  frame=604525
+> frames 120
+  frame=604645
+> shot
+  .reclamation/emu/otter/shots/otter-1798019142046.png
+> press RIGHT
+  frame=604663
+> frames 90
+  frame=604753
+> shot
+  .reclamation/emu/otter/shots/otter-1798019142122.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:45:50Z took 1.19s
+$ press B | frames 90 | press B | frames 90 | press B | frames 60 | goto 11 15 | walk down 2 | frames 60 | look
+> press B
+  frame=604771
+> frames 90
+  frame=604861
+> press B
+  frame=604877
+> frames 90
+  frame=604967
+> press B
+  frame=604983
+> frames 60
+  frame=605043
+> goto 11 15
+  at (11,15)
+> walk down 2
+  went through a warp to IndigoPlateau_Exterior (11,6)
+> frames 60
+  frame=605510
+> look
+  IndigoPlateau_Exterior (11,7) facing DOWN; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1 ++++++++++++++++++++++++++
+     0 +########################+
+     1 +########################+
+     2 +########################+
+     3 +########################+
+     4 +########################+
+     5 +########################+
+     6 +######.####D####.#######+
+     7 +######.##..@..##.#######+
+     8 +#######.........########+
+     9 +#######.........########+
+    10 +####..#.#.....#.#..#####+
+    11 +####..#.........#..#####+
+    12 +######.#.......#.#######+
+    13 +######..##...##..#######+
+    14 +##########...###########+
+    15 +##########...###########+
+    16 +##########...###########+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: (11,6)->INDIGO_PLATEAU_POKEMON_CENTER_1F
+  connections: down->ROUTE23
+[IndigoPlateau_Exterior (11,7) facing DOWN; free to move]
+
+### 2026-12-23T09:45:52Z took 0.57s
+$ press START | frames 30 | press A | frames 90 | press DOWN | press DOWN | press DOWN | press A | frames 40 | shot
+> press START
+  frame=605526
+> frames 30
+  frame=605556
+> press A
+  frame=605572
+> frames 90
+  frame=605662
+> press DOWN
+  frame=605678
+> press DOWN
+  frame=605694
+> press DOWN
+  frame=605710
+> press A
+  frame=605726
+> frames 40
+  frame=605766
+> shot
+  .reclamation/emu/otter/shots/otter-1798019152322.png
+[IndigoPlateau_Exterior (11,7) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:45:56Z took 0.58s
+$ press DOWN | press A | frames 120 | shot
+> press DOWN
+  frame=605784
+> press A
+  frame=605800
+> frames 120
+  frame=605920
+> shot
+  .reclamation/emu/otter/shots/otter-1798019156149.png
+[IndigoPlateau_Exterior (11,7) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:46:01Z took 0.49s
+$ press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press DOWN | press DOWN | frames 20 | shot
+> press RIGHT
+  frame=605938
+> press RIGHT
+  frame=605954
+> press RIGHT
+  frame=605970
+> press RIGHT
+  frame=605986
+> press RIGHT
+  frame=606002
+> press RIGHT
+  frame=606018
+> press RIGHT
+  frame=606034
+> press RIGHT
+  frame=606050
+> press DOWN
+  frame=606066
+> press DOWN
+  frame=606082
+> frames 20
+  frame=606102
+> shot
+  .reclamation/emu/otter/shots/otter-1798019161266.png
+[IndigoPlateau_Exterior (11,7) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:46:03Z took 0.40s
+$ press DOWN | frames 20 | shot
+> press DOWN
+  frame=606120
+> frames 20
+  frame=606140
+> shot
+  .reclamation/emu/otter/shots/otter-1798019163964.png
+[IndigoPlateau_Exterior (11,7) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:46:07Z took 0.37s
+$ press UP | press RIGHT | press RIGHT | frames 20 | shot
+> press UP
+  frame=606158
+> press RIGHT
+  frame=606174
+> press RIGHT
+  frame=606190
+> frames 20
+  frame=606210
+> shot
+  .reclamation/emu/otter/shots/otter-1798019167209.png
+[IndigoPlateau_Exterior (11,7) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:46:10Z took 0.46s
+$ press LEFT | press DOWN | frames 20 | shot
+> press LEFT
+  frame=606228
+> press DOWN
+  frame=606244
+> frames 20
+  frame=606264
+> shot
+  .reclamation/emu/otter/shots/otter-1798019170499.png
+[IndigoPlateau_Exterior (11,7) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:46:13Z took 0.82s
+$ press A | frames 400 | text 30 | look | map
+> press A
+  frame=606282
+> frames 400
+  frame=606682
+> text 30
+  "Do what with this PKMN?"
+  -> free to move
+> look
+  CeladonCity (48,12) facing DOWN; free to move
+             4         5         6
+       456789012345678901234567890
+     3 ......................####+
+     4 ####..##############..####+
+     5 ####..##############..####+
+     6 ..................##..####+
+     7 ..................##..####+
+     8 #################.##..####+
+     9 #################.##..####+
+    10 #################.######## 
+    11 ##############D##.######## 
+    12 ..............@...........+
+    13 ..........................+
+    14 ..N.N.....................+
+    15 ..............N...........+
+    16 ..................######## 
+    17 #######...........######## 
+    18 #######...################ 
+    19 #######...################ 
+    20 #####D#...##########.S#### 
+    21 D####.#...##########..#### 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (48, 15) ROCKET_M
+    (38, 14) FAT_MAN
+    (36, 14) POLIWRATH
+    (11, 18) LITTLE_GIRL
+    (18, 22) WOMAN_2
+    (30, 24) OLD_MAN_1
+    (26, 19) OLD_MAN_2
+    (38, 31) ROCKET_M
+    (9, 30) OLD_MAN_1
+    (52, 22) CUT_TREE
+    (40, 35) CUT_TREE
+    (25, 10) BOY
+    (5, 3) ITEM_BALL
+    (47, 24) SCIENTIST
+  doors/warps: (34,21)->CELADON_CITY_GAME_CORNER; (11,14)->CELADON_CITY_DEPARTMENT_STORE_1F; (15,14)->CELADON_CITY_DEPARTMENT_STORE_1F; (30,11)->CELADON_CITY_CONDOMINIUMS_1F; (48,11)->CELADON_CITY_POKEMON_CENTER_1F; (39,20)->CELADON_CITY_GAME_CORNER_PRIZE_ROOM; (11,30)->CELADON_CITY_GYM; (37,29)->CELADON_CITY_RESTAURANT; (41,29)->CELADON_CITY_HOUSE1; (49,29)->CELADON_CITY_HOTEL; (30,4)->CELADON_CITY_CONDOMINIUMS_1F
+  signs/hidden: (45,23) (38,23) (33,23) (22,18) (26,11) (33,16) (18,14) (16,31) (55,20)
+  connections: left->ROUTE16; right->ROUTE7
+> map
+  CeladonCity (48,12) facing DOWN; free to move
+        0         1         2         3         4         5         6
+        0123456789012345678901234567890123456789012345678901234567890
+    -1 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+     0 +############################################################+
+     1 +############################################################+
+     2 +####....................................................####+
+     3 +####.N..................................................####+
+     4 +####.....................####.D.######..##############..####+
+     5 +#########.........####################..##############..####+
+     6 +#########################..#######..................##..####+
+     7 +#########################..#######..................##..####+
+     8 +#########################..########################.##..####+
+     9 +#########################..########################.##..####+
+    10  #########################N.########################.######## 
+    11  #########################.S###D#################D##.######## 
+    12  ####.....#########..............................@...........+
+    13  ####.....#########..........................................+
+    14  ####.....##D###D##S.................N.N.....................+
+    15  ####............................................N...........+
+    16  ####.............................S..................######## 
+    17  ####...................##################...........######## 
+    18  ####.......N..........S##################...################ 
+    19  ####........###........#..N...###########...################ 
+    20  ####........###........#......#########D#...##########.S#### 
+    21  ####...................#~~~~~~####D####.#...##########..#### 
+    22 +..................N....#~~~~~~#.....................N...#### 
+    23 +.......................#~~~~~~###S####S##...#S########..#### 
+    24 +..............................N................N....##..#### 
+    25  ########............................................##..#### 
+    26  ########........####............######################..#### 
+    27  ########################........######################..#### 
+    28  ########################........######################..#### 
+    29  ########################........#####D###D#######D####..#### 
+    30 +####.....N#D#.......####................................####+
+    31 +####............S...####..............N.................####+
+    32 +####................####................................####+
+    33 +####vvvvvv..vvvvvvvv####................................####+
+    34 +####................####################.##########.....####+
+    35 +####....................################N##########.....####+
+    36 +####......................................##..........######+
+    37 +####......................................##################+
+    38 +############################################################+
+    39 +############################################################+
+    40 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (48, 15) ROCKET_M
+    (38, 14) FAT_MAN
+    (36, 14) POLIWRATH
+    (11, 18) LITTLE_GIRL
+    (18, 22) WOMAN_2
+    (30, 24) OLD_MAN_1
+    (26, 19) OLD_MAN_2
+    (38, 31) ROCKET_M
+    (9, 30) OLD_MAN_1
+    (52, 22) CUT_TREE
+    (40, 35) CUT_TREE
+    (25, 10) BOY
+    (5, 3) ITEM_BALL
+    (47, 24) SCIENTIST
+  doors/warps: (34,21)->CELADON_CITY_GAME_CORNER; (11,14)->CELADON_CITY_DEPARTMENT_STORE_1F; (15,14)->CELADON_CITY_DEPARTMENT_STORE_1F; (30,11)->CELADON_CITY_CONDOMINIUMS_1F; (48,11)->CELADON_CITY_POKEMON_CENTER_1F; (39,20)->CELADON_CITY_GAME_CORNER_PRIZE_ROOM; (11,30)->CELADON_CITY_GYM; (37,29)->CELADON_CITY_RESTAURANT; (41,29)->CELADON_CITY_HOUSE1; (49,29)->CELADON_CITY_HOTEL; (30,4)->CELADON_CITY_CONDOMINIUMS_1F
+  signs/hidden: (45,23) (38,23) (33,23) (22,18) (26,11) (33,16) (18,14) (16,31) (55,20)
+  connections: left->ROUTE16; right->ROUTE7
+[CeladonCity (48,12) facing DOWN; free to move]
+
+### 2026-12-23T09:46:15Z took 0.31s
+$ travel 0 14 | walk left 2 | frames 60 | map
+> travel 0 14
+  no way found from (48, 12) to (0,14): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[CeladonCity (48,12) facing DOWN; free to move]
+
+### 2026-12-23T09:46:18Z took 1.33s
+$ travel 0 22 | walk left 3 | frames 60 | map
+> travel 0 22
+  at (0,22)
+> walk left 3
+  went through a warp to Route16 (47,12)
+> frames 60
+  frame=607297
+> map
+  Route16 (47,12) facing LEFT; free to move
+        0         1         2         3         4        
+        0123456789012345678901234567890123456789012345678
+    -1 +++++++++++++++++++++++++++++++++++++++++++++++++ 
+     0 +~~############################################## 
+     1 +~~############################################## 
+     2 +~~############################################## 
+     3 +~.#######.....################################## 
+     4 +~############################################### 
+     5 +~#.......#D###.......######...N..,,,,,,,,,###### 
+     6 +~#..................D######D.....,,,,,,,,,###### 
+     7 +~#...................######......,,,,,,,,,###### 
+     8 +~#...................######...............###### 
+     9 +~#...................######...............###### 
+    10 +~#############################............###### 
+    11 +~#...................######..####S#######N###### 
+    12 +~#......N...N...N....######...###..............@+
+    13 +~#..................D#....#D...N................+
+    14 +~#....N...N...N......######...###...............+
+    15 +~#.............################################# 
+    16 +~#.............################################# 
+    17 +~#....S........################################# 
+    18 +~#.............################################# 
+    19 +~#.............################################# 
+    20 ++ +++++++++++++         ++++++++++++++++++++++++ 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (16, 12) BIKER TRAINER sight 1
+    (14, 14) BIKER TRAINER sight 1
+    (12, 12) BIKER TRAINER sight 1
+    (8, 12) BIKER TRAINER sight 1
+    (10, 14) BIKER TRAINER sight 1
+    (6, 14) BIKER TRAINER sight 1
+    (41, 11) CUT_TREE
+    (30, 5) BEAUTY TRAINER sight 1
+    (57, 20) MAN TRAINER sight 1
+    (31, 13) SNORLAX
+  doors/warps: (10,5)->ROUTE16_HOUSE; (20,6)->ROUTE16_NORTH_ENTRANCE_1F; (27,6)->ROUTE16_NORTH_ENTRANCE_1F; (20,13)->ROUTE16_NORTH_ENTRANCE_1F; (27,13)->ROUTE16_NORTH_ENTRANCE_1F
+  signs/hidden: (6,17) (33,11) (31,13)
+  connections: down->ROUTE17; right->CELADON_CITY
+[Route16 (47,12) facing LEFT; free to move]
+
+### 2026-12-23T09:46:22Z took 0.47s
+$ press START | frames 30 | press A | frames 90 | shot
+> press START
+  frame=607313
+> frames 30
+  frame=607343
+> press A
+  frame=607359
+> frames 90
+  frame=607449
+> shot
+  .reclamation/emu/otter/shots/otter-1798019182092.png
+[Route16 (47,12) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:46:25Z took 0.74s
+$ press DOWN | press DOWN | press DOWN | press A | frames 40 | press DOWN | press A | frames 120 | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press UP | frames 20 | shot
+> press DOWN
+  frame=607467
+> press DOWN
+  frame=607483
+> press DOWN
+  frame=607499
+> press A
+  frame=607515
+> frames 40
+  frame=607555
+> press DOWN
+  frame=607571
+> press A
+  frame=607587
+> frames 120
+  frame=607707
+> press RIGHT
+  frame=607723
+> press RIGHT
+  frame=607739
+> press RIGHT
+  frame=607755
+> press RIGHT
+  frame=607771
+> press RIGHT
+  frame=607787
+> press RIGHT
+  frame=607803
+> press RIGHT
+  frame=607819
+> press RIGHT
+  frame=607835
+> press RIGHT
+  frame=607851
+> press UP
+  frame=607867
+> frames 20
+  frame=607887
+> shot
+  .reclamation/emu/otter/shots/otter-1798019185714.png
+[Route16 (47,12) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:46:28Z took 0.34s
+$ press LEFT | press DOWN | frames 20 | shot
+> press LEFT
+  frame=607905
+> press DOWN
+  frame=607921
+> frames 20
+  frame=607941
+> shot
+  .reclamation/emu/otter/shots/otter-1798019188660.png
+[Route16 (47,12) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:46:31Z took 0.70s
+$ press A | frames 400 | text 30 | look
+> press A
+  frame=607959
+> frames 400
+  frame=608359
+> text 30
+  "Do what with this PKMN?"
+  -> free to move
+> look
+  LavenderTown (6,6) facing DOWN; free to move
+        0         1         2
+        012345678901234567890
+    -1 +        +++++        
+     0  ########.....########
+     1  ########.....########
+     2  #########....########
+     3  #########....########
+     4  #########...S########
+     5  #...##D##....########
+     6  #.....@......#####D##
+     7  #.........N..........
+     8  #....................
+     9 +........#####........
+    10 +........#####......N.
+    11 +.......S##D##..S.....
+    12  #...........N........
+    13  #.................###
+    14  #..##########.....###
+    15  #..##########.....##D
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (19, 10) LITTLE_GIRL
+    (12, 12) WORKER_M
+    (10, 7) BOY
+  doors/warps: (18,6)->POKEMON_TOWER_1F; (6,5)->LAVENDER_TOWN_POKEMON_CENTER_1F; (10,11)->LAVENDER_TOWN_VOLUNTEER_POKEMON_HOUSE; (5,16)->LAVENDER_TOWN_HOUSE1; (10,16)->LAVENDER_TOWN_HOUSE2; (20,15)->LAVENDER_TOWN_MART
+  signs/hidden: (12,4) (15,11) (21,7) (7,11)
+  connections: up->ROUTE10; down->ROUTE12; left->ROUTE8
+[LavenderTown (6,6) facing DOWN; free to move]
+
+### 2026-12-23T09:46:33Z took 0.63s
+$ travel 9 18 | map
+> travel 9 18
+  at (9,18)
+> map
+  LavenderTown (9,18) facing RIGHT; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1 +        +++++           +
+     0  ########.....###########+
+     1  ########.....###########+
+     2  #########....###########+
+     3  #########....###########+
+     4  #########...S###########+
+     5  #...##D##....###########+
+     6  #............#####D#####+
+     7  #.........N..........S##+
+     8  #.....................##+
+     9 +........#####.........##+
+    10 +........#####......N..##+
+    11 +.......S##D##..S......##+
+    12  #...........N.........##+
+    13  #.................######+
+    14  #..##########.....######+
+    15  #..##########.....##D###+
+    16  #..##D####D##.........##+
+    17  #.....................##+
+    18  #........@............##+
+    19  ###########..###########+
+    20 +           ++           +
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (19, 10) LITTLE_GIRL
+    (12, 12) WORKER_M
+    (10, 7) BOY
+  doors/warps: (18,6)->POKEMON_TOWER_1F; (6,5)->LAVENDER_TOWN_POKEMON_CENTER_1F; (10,11)->LAVENDER_TOWN_VOLUNTEER_POKEMON_HOUSE; (5,16)->LAVENDER_TOWN_HOUSE1; (10,16)->LAVENDER_TOWN_HOUSE2; (20,15)->LAVENDER_TOWN_MART
+  signs/hidden: (12,4) (15,11) (21,7) (7,11)
+  connections: up->ROUTE10; down->ROUTE12; left->ROUTE8
+[LavenderTown (9,18) facing RIGHT; free to move]
+
+### 2026-12-23T09:46:35Z took 0.41s
+$ goto 11 19 | walk down 3 | frames 60 | map
+> goto 11 19
+  at (11,19)
+> walk down 3
+  went through a warp to Route12 (11,0)
+> frames 60
+  frame=608726
+> map
+  Route12 (11,0) facing DOWN; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1 +           ++           +
+     0 +###########@.###########+
+     1 +###########..###########+
+     2 +###########..###########+
+     3 +###########..###########+
+     4 +###########..###########+
+     5 +#######~~~~..~~~~##~~~~~+
+     6 +#######~~~~..~~~~##~~~~~+
+     7 +#######~~~~..~~~##~~~~~~+
+     8 +#######~~~~..~~~##~~~~~~+
+     9 +#######~~~~..~~~~####~~~+
+    10 +#######.........~######~+
+    11 +#######.........~~~~~##~+
+    12 +#######..~~~~...~~~~~##~+
+    13 +#######..~~~~....S..~##~+
+    14 +#######..~~~~.......~##~+
+    15 +#######..~~~~.D.~~~~~##~+
+    16 +#######..~~~.###.~~~~##~+
+    17 +#######..~#########~~##~+
+    18 +#######~~~#########~##~~+
+    19 +###########~#####~####~~+
+    20 +###########~#####~####~~+
+    21 +#######~~~~~##D##~~~##~~+
+    22 +#########~~~~...~~~~~##~+
+    23 +#########~~~~...~~~~~##~+
+    24 +#########~~~~...~~~~~##~+
+    25 +#########~~~~...~~~~~##~+
+    26 +#########...........~~##+
+    27 +#########...........~~##+
+    28 +#########~~~~~~~~~..~##~+
+    29 +########~~~~~~~~~~..~##~+
+    30 +########~~~~~~~~~~..~##~+
+    31 +########..~~~.......~##~+
+    32 +########..~~~....N..~##~+
+    33 +########..~~~..~~~~~~##~+
+    34 +########..~~~..~~~~~~~##+
+    35 +########..~~~..~~~..~~##+
+    36 +########.......~~~N.~~##+
+    37 +########.......~~~..~~##+
+    38 +########..~~~~~~~~..~##~+
+    39 +########..~~~~~~~~..~##~+
+    40 +########.N~~~~~~~~~~~~##+
+    41 +########..~~~~~~~~~~~~##+
+    42 +########............~~##+
+    43 +########............~~##+
+    44 +########..~~..~~~~~~~~##+
+    45 +########..~~..~~~~~~~~##+
+    46 +########..~~..~~~~~~~##~+
+    47 +########~~~~....N.~~~##~+
+    48 +########~~~~......~~~##~+
+    49 +########~~~~~~~~....~##~+
+    50 +########~~~~~~~~....~##~+
+    51 +########~~~~~~~~..~~~##~+
+    52 +########~~~~~~~~..~~##~~+
+    53 +########......~~..~~##~~+
+    54 +########......~~..~~~##~+
+    55 +########..~~..~~....~##~+
+    56 +########..~~..~~....~~##+
+    57 +########..~~..~~..S.~~##+
+    58 +########..~~........~~##+
+    59 +########..~~.N......~~##+
+    60  ########..~~~~~~~~~~~##~+
+    61  ########..~~~~~~~~~~~##~+
+    62  ########..~~~~~~~~~~~##~+
+    63  ########...........N~##~+
+    64  ########...........N~##~+
+    65  ########~~~~~~..~~~~~##~+
+    66  ########~~~~~~..~~~~~~##+
+    67  ########~~~~~~..~~~~~~##+
+    68  ########~~~~~~..~~~~##~~+
+    69 +.......#######.S~~~~##~~+
+    70 +..............N.~~~##~~~+
+    71 +.......#######..~~~##~~~+
+    72  ########~~~~~~..~~~##~~~+
+    73  ########~~~~~~..~~~##~~~+
+    74  ########~~~~~~..~~~~##~~+
+    75  ########~~~~~~..~~~~##~~+
+    76  ########~~~~~~..~~~~~##~+
+    77  ########~~~~~~..~~~~~##~+
+    78  ########~~~~~~..~~~~~~##+
+    79  ########~~~~~~......~~##+
+    80 +########~~~~~~......~~##+
+    81 +########~~~~~~~~~~..~~##+
+    82 +########~~~~~~~~~~..~##~+
+    83 +########~~~~~~~~~~..~##~+
+    84 +########............~##~+
+    85 +########...#####....~##~+
+    86 +########...#D###....~~##+
+    87 +########............~~##+
+    88 +########..##########~~##+
+    89 +########..~~~~~~~~~~~~##+
+    90 +########..~~~~~~~~~~~##~+
+    91 +########..~~~~~~~~~~~##~+
+    92 +########.....N....~~##~~+
+    93 +########..........~~##~~+
+    94 +########~~~~~~..~~~~##~~+
+    95 +########~~~~~~..~~~~##~~+
+    96 +########~~~~~~..~~~##~~~+
+    97 +########~~~~~~..~~~##~~~+
+    98 +############~~..~~~~##~~+
+    99 +########..N#~~..~~~~##~~+
+   100 +########...N....~~~~##~~+
+   101 +########.N#.....~~~~##~~+
+   102 +##########..~~......~~##+
+   103 +########....~~......~~##+
+   104 +########........~~~~~~##+
+   105 +########........~~~~~~##+
+   106 +########~~~~~~......~~##+
+   107 +########~~~~~~......~~##+
+   108 +########~~~~~~~~~~N.~~##+
+   109 +########~~~~~~~~~~..~~##+
+   110 +##############......~~##+
+   111 +########....N.......~~##+
+   112 +########,,,,##~~..~~~~##+
+   113 +########,,,,##~~..~~~~##+
+   114 +########,,,,##~~..~~~##~+
+   115 +########,,,,##~~..~~~##~+
+   116 +########,S,,##....~~~##~+
+   117 +########,,,,##....~~~##~+
+   118 +########,,,,##..~~~~##~~+
+   119 +##############..~~~~##~~+
+   120                ++++++  +++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (17, 32) FISHER TRAINER sight 1
+    (9, 40) FISHER TRAINER sight 1
+    (16, 47) FISHER TRAINER sight 4
+    (13, 59) FISHER TRAINER sight 1
+    (14, 70) SNORLAX
+    (13, 92) ROCKER TRAINER sight 1
+    (10, 99) CAMPER TRAINER sight 1
+    (18, 108) FISHER TRAINER sight 1
+    (11, 100) CUT_TREE
+    (18, 36) ITEM_BALL
+    (9, 101) ITEM_BALL
+    (19, 64) BEAUTY TRAINER sight 0
+    (19, 63) MAN TRAINER sight 0
+    (12, 111) CUT_TREE
+  doors/warps: (12,86)->ROUTE12_FISHING_HOUSE; (14,15)->ROUTE12_NORTH_ENTRANCE_1F; (14,21)->ROUTE12_NORTH_ENTRANCE_1F
+  signs/hidden: (17,13) (15,69) (18,57) (14,70) (9,116)
+  connections: up->LAVENDER_TOWN; down->ROUTE13; left->ROUTE11
+[Route12 (11,0) facing DOWN; free to move]
+
+### 2026-12-23T09:46:52Z took 0.60s
+$ press START | frames 30 | press A | frames 90 | press A | frames 40 | press DOWN | press A | frames 120 | shot
+> press START
+  frame=608742
+> frames 30
+  frame=608772
+> press A
+  frame=608788
+> frames 90
+  frame=608878
+> press A
+  frame=608894
+> frames 40
+  frame=608934
+> press DOWN
+  frame=608950
+> press A
+  frame=608966
+> frames 120
+  frame=609086
+> shot
+  .reclamation/emu/otter/shots/otter-1798019212670.png
+[Route12 (11,0) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:46:55Z took 0.43s
+$ press A | frames 40 | press B | frames 40 | shot
+> press A
+  frame=609104
+> frames 40
+  frame=609144
+> press B
+  frame=609160
+> frames 40
+  frame=609200
+> shot
+  .reclamation/emu/otter/shots/otter-1798019215836.png
+[Route12 (11,0) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T09:46:58Z took 0.48s
+$ press A | frames 90 | press DOWN | press DOWN | press DOWN | press A | frames 40 | shot
+> press A
+  frame=609218
+> frames 90
+  frame=609308
+> press DOWN
+  frame=609324
+> press DOWN
+  frame=609340
+> press DOWN
+  frame=609356
+> press A
+  frame=609372
+> frames 40
+  frame=609412
+> shot
+  .reclamation/emu/otter/shots/otter-1798019218709.png
+[Route12 (11,0) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T09:47:02Z took 0.41s
+$ press B | frames 60 | press B | frames 60 | look | shot
+> press B
+  frame=609430
+> frames 60
+  frame=609490
+> press B
+  frame=609506
+> frames 60
+  frame=609566
+> look
+  Route12 (11,0) facing DOWN; script or conversation running (use text)
+        0         1         2    
+        0123456789012345678901234
+    -1 +           ++           +
+     0 +###########@.###########+
+     1 +###########..###########+
+     2 +###########..###########+
+     3 +###########..###########+
+     4 +###########..###########+
+     5 +#######~~~~..~~~~##~~~~~+
+     6 +#######~~~~..~~~~##~~~~~+
+     7 +#######~~~~..~~~##~~~~~~+
+     8 +#######~~~~..~~~##~~~~~~+
+     9 +#######~~~~..~~~~####~~~+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (17, 32) FISHER TRAINER sight 1
+    (9, 40) FISHER TRAINER sight 1
+    (16, 47) FISHER TRAINER sight 4
+    (13, 59) FISHER TRAINER sight 1
+    (14, 70) SNORLAX
+    (13, 92) ROCKER TRAINER sight 1
+    (10, 99) CAMPER TRAINER sight 1
+    (18, 108) FISHER TRAINER sight 1
+    (11, 100) CUT_TREE
+    (18, 36) ITEM_BALL
+    (9, 101) ITEM_BALL
+    (19, 64) BEAUTY TRAINER sight 0
+    (19, 63) MAN TRAINER sight 0
+    (12, 111) CUT_TREE
+  doors/warps: (12,86)->ROUTE12_FISHING_HOUSE; (14,15)->ROUTE12_NORTH_ENTRANCE_1F; (14,21)->ROUTE12_NORTH_ENTRANCE_1F
+  signs/hidden: (17,13) (15,69) (18,57) (14,70) (9,116)
+  connections: up->LAVENDER_TOWN; down->ROUTE13; left->ROUTE11
+  text: EXIT
+> shot
+  .reclamation/emu/otter/shots/otter-1798019222583.png
+[Route12 (11,0) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T09:47:05Z took 0.43s
+$ press UP | press UP | press UP | press UP | press A | frames 90 | shot
+> press UP
+  frame=609584
+> press UP
+  frame=609600
+> press UP
+  frame=609616
+> press UP
+  frame=609632
+> press A
+  frame=609648
+> frames 90
+  frame=609738
+> shot
+  .reclamation/emu/otter/shots/otter-1798019225299.png
+[Route12 (11,0) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:47:08Z took 0.57s
+$ press B | frames 90 | press DOWN | press A | frames 90 | shot
+> press B
+  frame=609756
+> frames 90
+  frame=609846
+> press DOWN
+  frame=609862
+> press A
+  frame=609878
+> frames 90
+  frame=609968
+> shot
+  .reclamation/emu/otter/shots/otter-1798019228768.png
+[Route12 (11,0) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:47:11Z took 0.38s
+$ press DOWN | press DOWN | press DOWN | press A | frames 40 | shot
+> press DOWN
+  frame=609986
+> press DOWN
+  frame=610002
+> press DOWN
+  frame=610018
+> press A
+  frame=610034
+> frames 40
+  frame=610074
+> shot
+  .reclamation/emu/otter/shots/otter-1798019231646.png
+[Route12 (11,0) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:47:15Z took 0.71s
+$ press DOWN | press A | frames 120 | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press UP | press UP | frames 30 | shot
+> press DOWN
+  frame=610092
+> press A
+  frame=610108
+> frames 120
+  frame=610228
+> press LEFT
+  frame=610244
+> press LEFT
+  frame=610260
+> press LEFT
+  frame=610276
+> press LEFT
+  frame=610292
+> press LEFT
+  frame=610308
+> press LEFT
+  frame=610324
+> press LEFT
+  frame=610340
+> press LEFT
+  frame=610356
+> press LEFT
+  frame=610372
+> press LEFT
+  frame=610388
+> press LEFT
+  frame=610404
+> press LEFT
+  frame=610420
+> press LEFT
+  frame=610436
+> press LEFT
+  frame=610452
+> press LEFT
+  frame=610468
+> press LEFT
+  frame=610484
+> press LEFT
+  frame=610500
+> press UP
+  frame=610516
+> press UP
+  frame=610532
+> frames 30
+  frame=610562
+> shot
+  .reclamation/emu/otter/shots/otter-1798019235548.png
+[Route12 (11,0) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:47:18Z took 0.39s
+$ press RIGHT | press UP | frames 20 | shot
+> press RIGHT
+  frame=610580
+> press UP
+  frame=610596
+> frames 20
+  frame=610616
+> shot
+  .reclamation/emu/otter/shots/otter-1798019238308.png
+[Route12 (11,0) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:47:20Z took 0.40s
+$ press UP | frames 20 | shot
+> press UP
+  frame=610634
+> frames 20
+  frame=610654
+> shot
+  .reclamation/emu/otter/shots/otter-1798019240962.png
+[Route12 (11,0) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:47:24Z took 1.01s
+$ press A | frames 400 | text 30 | goto 11 6 | walk up 1 | frames 60 | look
+> press A
+  frame=610672
+> frames 400
+  frame=611072
+> text 30
+  "Do what with this PKMN?"
+  -> free to move
+> goto 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> walk up 1
+  at (11,15), moved 1 of 1
+> frames 60
+  frame=611387
+> look
+  IndigoPlateau_PokemonCenter_1F (11,15) facing UP; free to move
+        0         1         2     
+        01234567890123456789012345
+     6 +.#......#################+
+     7 +N#.......################+
+     8 +##......#################+
+     9 +..........#######P#######+
+    10 +.##.......###N.##........+
+    11 +.##.......#######........+
+    12 +.........................+
+    13 +..................##.##..+
+    14 +#D.....N..........##.##..+
+    15 +...........@.............+
+    16 +...........D.............+
+    17 +#########################+
+    18 +++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+[IndigoPlateau_PokemonCenter_1F (11,15) facing UP; free to move]
+
+### 2026-12-23T09:47:27Z took 1.10s
+$ goto 2 7 | walk left 1 | press A | text 60 | shot
+> goto 2 7
+  at (2,7)
+> walk left 1
+  at (2,7), moved 0 of 1 (blocked or turned)
+> press A
+  frame=611756
+> text 60
+  "Hi, there! May I help you?"
+  -> a menu or scene opened (look at a shot)
+> shot
+  .reclamation/emu/otter/shots/otter-1798019247605.png
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:47:33Z took 2.81s
+$ press B | frames 60 | text 60 | buy REVIVE 2 | buy FULL_RESTORE 1 | bag
+> press B
+  frame=611994
+> frames 60
+  frame=612054
+> text 60
+  "¥600"
+  "Is there anything else I can do?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> buy REVIVE 2
+  bought REVIVE x2: spent 3000, money now 3960
+> buy FULL_RESTORE 1
+  bought FULL_RESTORE x1: spent 3000, money now 960
+> bag
+  ITEMS: REVIVE x3, FULL_HEAL x4, FULL_RESTORE x1
+  KEY ITEMS: BERRY_POUCH x1, TM_CASE x1, BICYCLE x1, CLEAR_BELL x1, RAINBOW_WING x1
+  POKE BALLS: -
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM05 x1, HM06 x1, HM07 x1, HM08 x1, HM09 x1, TM26 x1
+  BERRIES: ORAN_BERRY x3
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; free to move]
+
+### 2026-12-23T09:47:38Z took 2.20s
+$ lead SNORLAX | save | goto 4 2 | walk up 1 | frames 120 | look
+> lead SNORLAX
+  party now: SNORLAX, AMPHAROS, TYPHLOSION, NOCTOWL, GYARADOS, SUDOWOODO
+> save
+  saved
+> goto 4 2
+  stopped at (4, 2): a script or conversation started (use text): DEBUG! You’ve beaten all eight LEADERS of the MASTERS LEAGUE! / KANTO’s ELITE FOUR will see you now, at their full strength. / LANCE went to the DRAGON’S DEN in BLACKTHORN to train. He’ll fly back bef
+> walk up 1
+  at (4,2), moved 0 of 1 (blocked or turned)
+> frames 120
+  frame=617457
+> look
+  IndigoPlateau_PokemonCenter_1F (4,2) facing RIGHT; script or conversation running (use text)
+        0         1        
+        0123456789012345678
+    -1 ++++++++++++++++++++
+     0 +###################
+     1 +####D##############
+     2 +..#.@.#..##########
+     3 +.....N...##########
+     4 +........###########
+     5 +##.......##########
+     6 +.#......###########
+     7 +N#.......##########
+     8 +##......###########
+     9 +..........#######P#
+    10 +.##.......###N.##..
+    11 +.##.......#######..
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+  text: DEBUG! You’ve beaten all eight LEADERS of the MASTERS LEAGUE! / KANTO’s ELITE FOUR will see you now, at their full strength. / LANCE went to the DRAGON’S DEN in BLACKTHORN to train. He’ll fly back before you reach his room.
+[IndigoPlateau_PokemonCenter_1F (4,2) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T09:47:40Z took 1.03s
+$ text 60 | goto 4 2 | walk up 1 | frames 200 | text 60 | look
+> text 60
+  "DEBUG! You’ve beaten all eight LEADERS of the MASTERS LEAGUE! / KANTO’s ELITE FOUR will see you now, at their full strength. / LANCE went to the DRAGON’S DEN in BLACKTHORN to train. He’ll fly back before you reach his room."
+  "Welcome back, DEBUG. Which ELITE FOUR will you face?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> goto 4 2
+  cannot walk now: script or conversation running (use text) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[IndigoPlateau_PokemonCenter_1F (4,2) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T09:47:42Z took 0.62s
+$ press A | text 60 | shot
+> press A
+  frame=618407
+> text 60
+  "The JOHTO ELITE FOUR are waiting. They have trained hard since you beat them. Good luck!"
+  -> free to move
+> shot
+  .reclamation/emu/otter/shots/otter-1798019262580.png
+[IndigoPlateau_PokemonCenter_1F (4,2) facing RIGHT; free to move]
+
+### 2026-12-23T09:47:47Z took 0.37s
+$ walk down 1 | press A | text 60 | look
+> walk down 1
+  at (4,3), moved 1 of 1
+> press A
+  frame=618834
+> text 60
+  -> free to move
+> look
+  IndigoPlateau_PokemonCenter_1F (4,3) facing DOWN; free to move
+        0         1        
+        0123456789012345678
+    -1 ++++++++++++++++++++
+     0 +###################
+     1 +####D##############
+     2 +..#...#..##########
+     3 +....@N...##########
+     4 +........###########
+     5 +##.......##########
+     6 +.#......###########
+     7 +N#.......##########
+     8 +##......###########
+     9 +..........#######P#
+    10 +.##.......###N.##..
+    11 +.##.......#######..
+    12 +...................
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+[IndigoPlateau_PokemonCenter_1F (4,3) facing DOWN; free to move]
+
+### 2026-12-23T09:47:49Z took 1.18s
+$ walk right 1 | press A | text 60 | shot
+> walk right 1
+  at (4,3), moved 0 of 1 (blocked or turned)
+> press A
+  frame=618930
+> text 60
+  "DEBUG! You’ve beaten all eight LEADERS of the MASTERS LEAGUE! / KANTO’s ELITE FOUR will see you now, at their full strength. / LANCE went to the DRAGON’S DEN in BLACKTHORN to train. He’ll fly back before you reach his room."
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> shot
+  .reclamation/emu/otter/shots/otter-1798019269592.png
+[IndigoPlateau_PokemonCenter_1F (4,3) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T09:47:52Z took 0.58s
+$ press A | text 60 | shot
+> press A
+  frame=619748
+> text 60
+  "Welcome back, DEBUG. Which ELITE FOUR will you face?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> shot
+  .reclamation/emu/otter/shots/otter-1798019272352.png
+[IndigoPlateau_PokemonCenter_1F (4,3) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T09:47:55Z took 0.53s
+$ press DOWN | press A | text 60 | look
+> press DOWN
+  frame=619938
+> press A
+  frame=619954
+> text 60
+  "The KANTO ELITE FOUR are waiting. Good luck!"
+  -> free to move
+> look
+  IndigoPlateau_PokemonCenter_1F (4,3) facing RIGHT; free to move
+        0         1        
+        0123456789012345678
+    -1 ++++++++++++++++++++
+     0 +###################
+     1 +####D##############
+     2 +..#...#..##########
+     3 +....@N...##########
+     4 +........###########
+     5 +##.......##########
+     6 +.#......###########
+     7 +N#.......##########
+     8 +##......###########
+     9 +..........#######P#
+    10 +.##.......###N.##..
+    11 +.##.......#######..
+    12 +...................
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+[IndigoPlateau_PokemonCenter_1F (4,3) facing RIGHT; free to move]
+
+### 2026-12-23T09:47:57Z took 0.53s
+$ goto 4 2 | walk up 1 | frames 200 | text 60 | look
+> goto 4 2
+  at (4,2)
+> walk up 1
+  at (4,1), moved 1 of 1
+> frames 200
+  frame=620420
+> text 60
+  -> free to move
+> look
+  PokemonLeague_LoreleisRoom (6,7) facing UP; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +#############+
+     3 +#.#.......#.#+
+     4 +#...........#+
+     5 +#.#...N...#.#+
+     6 +#.#.......#.#+
+     7 +#.....@.....#+
+     8 +#.#.......#.#+
+     9 +#.#.......#.#+
+    10 +#...........#+
+    11 +#############+
+    12 +#############+
+    13 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 5) LORELEI
+  doors/warps: 
+[PokemonLeague_LoreleisRoom (6,7) facing UP; free to move]
+
+### 2026-12-23T09:48:00Z took 2.22s
+$ goto 6 6 | press A | text 60 | wait battle-menu 1500 | b
+> goto 6 6
+  at (6,6)
+> press A
+  frame=620453
+> text 60
+  "LORELEI: Welcome back, DEBUG. All eight LEADERS. I’m impressed. / When you came here before, I fought the way the LEAGUE asks us to. / That was ice you could skate on. This is ice that swallows ships. / I hope you’ve dressed warmly!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 622549
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv69 hp 335/335 
+    foe: WALREIN lv82 HP bar 48/48 
+      move 1: BODY_SLAM NORMAL pp 15 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 2: HYPER_BEAM NORMAL pp 5 power 150 accuracy 90  A severely damaging attack that makes the user rest on the next turn.
+      move 3: SHADOW_BALL GHOST pp 15 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 4: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+    party 1: SNORLAX lv69 335/335 
+    party 2: AMPHAROS lv87 298/298 
+    party 3: TYPHLOSION lv87 277/277 
+    party 4: NOCTOWL lv85 309/309 
+    party 5: GYARADOS lv86 304/304 
+    party 6: SUDOWOODO lv85 258/258 
+    last text: What will SNORLAX do?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:48:04Z took 2.04s
+$ switch AMPHAROS | b
+> switch AMPHAROS
+  WALREIN♀
+  SNORLAX, that’s enough! Come back!
+  Go! AMPHAROS!
+  AMPHAROS♂
+  Foe WALREIN used HAIL!
+  It started to hail!
+  Hail continues to fall.
+  AMPHAROS is pelted by HAIL!
+  What will AMPHAROS do?
+  -> menu; out now: AMPHAROS 280/298
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv87 hp 280/298 
+    foe: WALREIN lv82 HP bar 48/48 
+      move 1: THUNDERBOLT ELECTR pp 15 power 95 accuracy 100  A strong electrical attack that may also leave the foe paralyzed.
+      move 2: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+      move 3: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 4: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+    party 1: SNORLAX lv69 335/335 
+    party 2: AMPHAROS lv87 280/298 
+    party 3: TYPHLOSION lv87 277/277 
+    party 4: NOCTOWL lv85 309/309 
+    party 5: GYARADOS lv86 304/304 
+    party 6: SUDOWOODO lv85 258/258 
+    last text: What will AMPHAROS do?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:48:07Z took 1.88s
+$ auto 1
+> auto 1
+  AMPHAROS used THUNDERBOLT!
+  A critical hit!
+  It’s super effective!
+  Foe WALREIN fainted! /
+  SNORLAX gained 1686 EXP. Points! /
+  AMPHAROS gained 1686 EXP. Points! /
+  ELITE FOUR LORELEI is about to use PILOSWINE. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:48:10Z took 2.04s
+$ switch GYARADOS | b
+> switch GYARADOS
+  WALREIN♀
+  AMPHAROS, good! Come back!
+  Go! GYARADOS!
+  GYARADOS♀
+  ELITE FOUR LORELEI sent out PILOSWINE!
+  PILOSWINE♀
+  GYARADOS’s INTIMIDATE cuts Foe PILOSWINE’s ATTACK!
+  Hail continues to fall.
+  GYARADOS is pelted by HAIL!
+  What will GYARADOS do?
+  -> menu; out now: GYARADOS 285/304
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv86 hp 285/304 
+    foe: PILOSWINE lv82 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: SNORLAX lv69 335/335 
+    party 2: AMPHAROS lv87 280/298 
+    party 3: TYPHLOSION lv87 277/277 
+    party 4: NOCTOWL lv85 309/309 
+    party 5: GYARADOS lv86 285/304 
+    party 6: SUDOWOODO lv85 258/258 
+    last text: What will GYARADOS do?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:48:15Z took 3.13s
+$ auto 3
+> auto 3
+  GYARADOS used SURF!
+  It’s super effective!
+  Foe PILOSWINE used ICE BEAM!
+  Hail continues to fall.
+  GYARADOS is pelted by HAIL!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 210/304 , foe: PILOSWINE lv82 HP bar 16/48 
+  GYARADOS used SURF!
+  It’s super effective!
+  Foe PILOSWINE fainted! /
+  GYARADOS gained 2811 EXP. Points! /
+  ELITE FOUR LORELEI is about to use REGICE. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:48:25Z took 6.08s
+$ switch TYPHLOSION | auto 1
+> switch TYPHLOSION
+  PILOSWINE♀
+  GYARADOS, good! Come back!
+  Go! TYPHLOSION!
+  TYPHLOSION♂
+  ELITE FOUR LORELEI sent out REGICE!
+  REGICE
+  Hail continues to fall.
+  TYPHLOSION is pelted by HAIL!
+  What will TYPHLOSION do?
+  -> menu; out now: TYPHLOSION 260/277
+> auto 1
+  TYPHLOSION used FLAMETHROWER!
+  It’s super effective!
+  Foe REGICE used THUNDER WAVE!
+  TYPHLOSION is paralyzed! It may be unable to move!
+  The hail stopped.
+  What will TYPHLOSION do?
+  -> menu; you TYPHLOSION 260/277 PAR, foe: REGICE lv85 HP bar 26/48 
+  Foe REGICE used THUNDERBOLT!
+  TYPHLOSION is paralyzed! It can’t move!
+  What will TYPHLOSION do?
+  -> menu; you TYPHLOSION 194/277 PAR, foe: REGICE lv85 HP bar 26/48 
+  Foe REGICE used THUNDERBOLT!
+  A critical hit!
+  TYPHLOSION used FLAMETHROWER!
+  It’s super effective!
+  Foe REGICE fainted! /
+  TYPHLOSION gained 3933 EXP. Points! /
+  ELITE FOUR LORELEI is about to use LAPRAS. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:48:30Z took 3.96s
+$ switch AMPHAROS | auto 1
+> switch AMPHAROS
+  REGICE
+  TYPHLOSION, good! Come back!
+  Go! AMPHAROS!
+  AMPHAROS♂
+  ELITE FOUR LORELEI sent out LAPRAS!
+  LAPRAS♀
+  What will AMPHAROS do?
+  -> menu; out now: AMPHAROS 280/298
+> auto 1
+  AMPHAROS used THUNDERBOLT!
+  It’s super effective!
+  Foe LAPRAS used ICE BEAM!
+  What will AMPHAROS do?
+  -> menu; you AMPHAROS 203/298 , foe: LAPRAS lv84 HP bar 16/48 
+  AMPHAROS used THUNDERBOLT!
+  It’s super effective!
+  Foe LAPRAS fainted! /
+  AMPHAROS gained 3942 EXP. Points! /
+  ELITE FOUR LORELEI is about to use JYNX. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:48:36Z took 4.09s
+$ switch SNORLAX | auto 3
+> switch SNORLAX
+  LAPRAS♀
+  AMPHAROS, good! Come back!
+  Go! SNORLAX!
+  SNORLAX♂
+  ELITE FOUR LORELEI sent out JYNX!
+  JYNX♀
+  What will SNORLAX do?
+  -> menu; out now: SNORLAX 335/335
+> auto 3
+  Foe JYNX used CALM MIND!
+  Foe JYNX’s SP. ATK rose!
+  Foe JYNX’s SP. DEF rose!
+  SNORLAX used SHADOW BALL!
+  It’s super effective!
+  Foe JYNX’s SP. DEF fell!
+  What will SNORLAX do?
+  -> menu; you SNORLAX 335/335 , foe: JYNX lv83 HP bar 15/48 
+  Foe JYNX used LOVELY KISS!
+  Foe JYNX’s attack missed!
+  SNORLAX used SHADOW BALL!
+  It’s super effective!
+  Foe JYNX fainted! /
+  SNORLAX gained 2436 EXP. Points! /
+  ELITE FOUR LORELEI is about to use ARTICUNO. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:48:42Z took 4.82s
+$ switch AMPHAROS | auto 1
+> switch AMPHAROS
+  JYNX♀
+  SNORLAX, good! Come back!
+  Go! AMPHAROS!
+  AMPHAROS♂
+  ELITE FOUR LORELEI sent out ARTICUNO!
+  ARTICUNO
+  -> menu; out now: AMPHAROS 203/298
+> auto 1
+  Foe ARTICUNO used ICE BEAM!
+  AMPHAROS used THUNDERBOLT!
+  It’s super effective!
+  What will AMPHAROS do?
+  -> menu; you AMPHAROS 104/298 , foe: ARTICUNO lv86 HP bar 17/48 
+  Foe ARTICUNO used ICE BEAM!
+  AMPHAROS used THUNDERBOLT!
+  It’s super effective!
+  Foe ARTICUNO fainted! /
+  AMPHAROS gained 3961 EXP. Points! /
+  Player defeated ELITE FOUR LORELEI! /
+  It’s… melting…
+  DEBUG got ¥8600 for winning! /
+  -> battle over; a script is running (use text): It’s… melting…
+[PokemonLeague_LoreleisRoom (6,6) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T09:48:44Z took 0.82s
+$ text 60 | look | state
+> text 60
+  "It’s… melting…"
+  "LORELEI: ARTICUNO and I will feel this one for a while. / Go on ahead. BRUNO has been punching the walls since morning."
+  -> free to move
+> look
+  PokemonLeague_LoreleisRoom (6,6) facing UP; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +######D######+
+     3 +#.#.......#.#+
+     4 +#...........#+
+     5 +#.#...N...#.#+
+     6 +#.#...@...#.#+
+     7 +#...........#+
+     8 +#.#.......#.#+
+     9 +#.#.......#.#+
+    10 +#...........#+
+    11 +#############+
+    12 +#############+
+    13 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 5) LORELEI
+  doors/warps: (6,2)->POKEMON_LEAGUE_BRUNOS_ROOM
+> state
+  frame 646659  overworld
+  map PokemonLeague_LoreleisRoom (1.75)  x 6 y 6  money 9560
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    SNORLAX      lv 69  hp 335/335     BODY_SLAM, HYPER_BEAM, SHADOW_BALL, REST
+    AMPHAROS     lv 87  hp 15/298      THUNDERBOLT, FLASH (HM05), LIGHT_SCREEN, THUNDER_WAVE
+    TYPHLOSION   lv 87  hp 74/277      FLAMETHROWER, EARTHQUAKE, QUICK_ATTACK, CUT (HM01)
+    NOCTOWL      lv 85  hp 309/309     PSYCHIC, HYPNOSIS, FLY (HM02), AERIAL_ACE
+    GYARADOS     lv 86  hp 210/304     WATERFALL (HM07), ICE_BEAM, SURF (HM03), WHIRLPOOL (HM09)
+    SUDOWOODO    lv 85  hp 258/258     ROCK_SLIDE, STRENGTH (HM04), LOW_KICK, ROCK_SMASH (HM06)
+[PokemonLeague_LoreleisRoom (6,6) facing UP; free to move]
+
+### 2026-12-23T09:48:49Z took 1.32s
+$ lead NOCTOWL | goto 6 2 | frames 200 | text 60 | look
+> lead NOCTOWL
+  party now: NOCTOWL, AMPHAROS, TYPHLOSION, SNORLAX, GYARADOS, SUDOWOODO
+> goto 6 2
+  went through (walking UP): now in PokemonLeague_BrunosRoom (6,9)
+> frames 200
+  frame=647750
+> text 60
+  -> free to move
+> look
+  PokemonLeague_BrunosRoom (6,7) facing UP; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +#############+
+     3 +#.#.......#.#+
+     4 +#...........#+
+     5 +#.#...N...#.#+
+     6 +#.#.......#.#+
+     7 +#.....@.....#+
+     8 +#.#.......#.#+
+     9 +#.#.......#.#+
+    10 +#...........#+
+    11 +#############+
+    12 +#############+
+    13 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 5) BRUNO
+  doors/warps: 
+[PokemonLeague_BrunosRoom (6,7) facing UP; free to move]
+
+### 2026-12-23T09:48:52Z took 2.29s
+$ goto 6 6 | press A | text 60 | wait battle-menu 1500 | b
+> goto 6 6
+  at (6,6)
+> press A
+  frame=647783
+> text 60
+  "BRUNO: DEBUG! I felt your footsteps through the floor! / You’ll find no legend beside me. I have no use for one. / My fists, my POKéMON, and every day we have trained. That is all I bring. It is enough! / Hoo hah!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 649899
+> b
+  TRAINER battle; battle
+    you: NOCTOWL lv85 hp 309/309 
+    foe: STEELIX lv83 HP bar 48/48 
+      move 1: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 2: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 3: FLY (HM02) FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+      move 4: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+    party 1: NOCTOWL lv85 309/309 
+    party 2: AMPHAROS lv87 15/298 
+    party 3: TYPHLOSION lv87 74/277 PAR
+    party 4: SNORLAX lv69 335/335 
+    party 5: GYARADOS lv86 210/304 
+    party 6: SUDOWOODO lv85 258/258 
+    last text: What will NOCTOWL do?
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:48:58Z took 4.36s
+$ switch GYARADOS | auto 3
+> switch GYARADOS
+  STEELIX♂
+  NOCTOWL, that’s enough! Come back!
+  Go! GYARADOS!
+  GYARADOS♀
+  GYARADOS’s INTIMIDATE cuts Foe STEELIX’s ATTACK!
+  Foe STEELIX used ROCK SLIDE!
+  It’s super effective!
+  -> menu; out now: GYARADOS 152/304
+> auto 3
+  GYARADOS used SURF!
+  It’s super effective!
+  Foe STEELIX used ROCK SLIDE!
+  It’s super effective!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 88/304 , foe: STEELIX lv83 HP bar 12/48 
+  GYARADOS used SURF!
+  It’s super effective!
+  Foe STEELIX fainted! /
+  NOCTOWL gained 1743 EXP. Points! /
+  GYARADOS gained 1743 EXP. Points! /
+  ELITE FOUR BRUNO is about to use HERACROSS. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:49:02Z took 2.59s
+$ switch NOCTOWL | auto 4
+> switch NOCTOWL
+  STEELIX♂
+  GYARADOS, good! Come back!
+  Go! NOCTOWL!
+  NOCTOWL♂
+  ELITE FOUR BRUNO sent out HERACROSS!
+  HERACROSS♂
+  What will NOCTOWL do?
+  -> menu; out now: NOCTOWL 309/309
+> auto 4
+  Foe HERACROSS used ROCK SLIDE!
+  Foe HERACROSS’s attack missed!
+  NOCTOWL used AERIAL ACE!
+  A critical hit!
+  It’s super effective!
+  Foe HERACROSS fainted! /
+  NOCTOWL gained 3685 EXP. Points! /
+  ELITE FOUR BRUNO is about to use POLIWRATH. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:49:08Z took 4.98s
+$ auto 1
+> auto 1
+  ELITE FOUR BRUNO is about to use POLIWRATH. / Will DEBUG change POKéMON?
+  ELITE FOUR BRUNO is about to use POLIWRATH. / Will DEBUG change POKéMON?
+  ELITE FOUR BRUNO sent out POLIWRATH!
+  POLIWRATH♂
+  What will NOCTOWL do?
+  Foe POLIWRATH used BRICK BREAK!
+  NOCTOWL used PSYCHIC!
+  It’s super effective!
+  What will NOCTOWL do?
+  -> menu; you NOCTOWL 218/309 , foe: POLIWRATH lv84 HP bar 29/48 
+  Foe POLIWRATH used BRICK BREAK!
+  NOCTOWL used PSYCHIC!
+  It’s super effective!
+  What will NOCTOWL do?
+  -> menu; you NOCTOWL 116/309 , foe: POLIWRATH lv84 HP bar 10/48 
+  ELITE FOUR BRUNO used FULL RESTORE!
+  Foe POLIWRATH’s FULL RESTORE restored health!
+  NOCTOWL used PSYCHIC!
+  It’s super effective!
+  What will NOCTOWL do?
+  -> menu; you NOCTOWL 116/309 , foe: POLIWRATH lv84 HP bar 28/48 
+  Foe POLIWRATH used BRICK BREAK!
+  NOCTOWL used PSYCHIC!
+  It’s super effective!
+  What will NOCTOWL do?
+  -> menu; you NOCTOWL 19/309 , foe: POLIWRATH lv84 HP bar 8/48 
+  -> stopped: NOCTOWL is at 19/309 (at or below 25%)
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:49:14Z took 1.49s
+$ switch SNORLAX | b
+> switch SNORLAX
+  POLIWRATH♂
+  NOCTOWL, that’s enough! Come back!
+  Go for it, SNORLAX!
+  SNORLAX♂
+  Foe POLIWRATH used SURF!
+  -> menu; out now: SNORLAX 271/335
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv69 hp 271/335 
+    foe: POLIWRATH lv84 HP bar 8/48 
+      move 1: BODY_SLAM NORMAL pp 15 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 2: HYPER_BEAM NORMAL pp 5 power 150 accuracy 90  A severely damaging attack that makes the user rest on the next turn.
+      move 3: SHADOW_BALL GHOST pp 13 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 4: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+    party 1: NOCTOWL lv85 19/309 
+    party 2: AMPHAROS lv87 15/298 
+    party 3: TYPHLOSION lv87 74/277 PAR
+    party 4: SNORLAX lv69 271/335 
+    party 5: GYARADOS lv86 88/304 
+    party 6: SUDOWOODO lv85 258/258 
+    last text: What will SNORLAX do?
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:49:17Z took 2.05s
+$ auto 1
+> auto 1
+  Foe POLIWRATH used BRICK BREAK!
+  It’s super effective!
+  SNORLAX used BODY SLAM!
+  Foe POLIWRATH fainted! /
+  NOCTOWL gained 1665 EXP. Points! /
+  SNORLAX gained 1665 EXP. Points! /
+  ELITE FOUR BRUNO is about to use MEDICHAM. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:49:19Z took 0.63s
+$ auto 3
+> auto 3
+  ELITE FOUR BRUNO is about to use MEDICHAM. / Will DEBUG change POKéMON?
+  ELITE FOUR BRUNO is about to use MEDICHAM. / Will DEBUG change POKéMON?
+  ELITE FOUR BRUNO sent out MEDICHAM!
+  MEDICHAM♂
+  -> stopped: SNORLAX is at 54/335 (at or below 25%)
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:49:21Z took 0.30s
+$ b
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv69 hp 54/335 
+    foe: MEDICHAM lv84 HP bar 48/48 
+      move 1: BODY_SLAM NORMAL pp 14 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 2: HYPER_BEAM NORMAL pp 5 power 150 accuracy 90  A severely damaging attack that makes the user rest on the next turn.
+      move 3: SHADOW_BALL GHOST pp 13 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 4: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+    party 1: NOCTOWL lv85 19/309 
+    party 2: AMPHAROS lv87 15/298 
+    party 3: TYPHLOSION lv87 74/277 PAR
+    party 4: SNORLAX lv69 54/335 
+    party 5: GYARADOS lv86 88/304 
+    party 6: SUDOWOODO lv85 258/258 
+    last text: What will SNORLAX do?
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:49:27Z took 1.69s
+$ switch GYARADOS | b
+> switch GYARADOS
+  MEDICHAM♂
+  SNORLAX, that’s enough! Come back!
+  Go! GYARADOS!
+  GYARADOS♀
+  GYARADOS’s INTIMIDATE cuts Foe MEDICHAM’s ATTACK!
+  Foe MEDICHAM used PSYCHIC!
+  What will GYARADOS do?
+  -> menu; out now: GYARADOS 24/304
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv86 hp 24/304 
+    foe: MEDICHAM lv84 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: SURF (HM03) WATER pp 11 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: NOCTOWL lv85 19/309 
+    party 2: AMPHAROS lv87 15/298 
+    party 3: TYPHLOSION lv87 74/277 PAR
+    party 4: SNORLAX lv69 54/335 
+    party 5: GYARADOS lv86 24/304 
+    party 6: SUDOWOODO lv85 258/258 
+    last text: What will GYARADOS do?
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:49:29Z took 0.36s
+$ auto 3
+> auto 3
+  -> stopped: GYARADOS is at 24/304 (at or below 25%)
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:49:31Z took 1.38s
+$ fight 3
+> fight 3
+  GYARADOS used SURF!
+  Foe MEDICHAM used SHADOW BALL!
+  GYARADOS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:49:36Z took 1.83s
+$ switch SUDOWOODO | fight 2
+> switch SUDOWOODO
+  MEDICHAM♂
+  Do it! SUDOWOODO!
+  SUDOWOODO♂
+  What will SUDOWOODO do?
+  -> menu; out now: SUDOWOODO 258/258
+> fight 2
+  Foe MEDICHAM used BULK UP!
+  Foe MEDICHAM’s ATTACK rose!
+  Foe MEDICHAM’s DEFENSE rose!
+  SUDOWOODO used STRENGTH!
+  -> menu; you SUDOWOODO 258/258 , foe: MEDICHAM lv84 HP bar 22/48 
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:49:38Z took 1.37s
+$ fight 2 | b
+> fight 2
+  Foe MEDICHAM used BRICK BREAK!
+  It’s super effective!
+  SUDOWOODO used STRENGTH!
+  -> menu; you SUDOWOODO 84/258 , foe: MEDICHAM lv84 HP bar 12/48 
+> b
+  TRAINER battle; battle
+    you: SUDOWOODO lv85 hp 84/258 
+    foe: MEDICHAM lv84 HP bar 12/48 
+      move 1: ROCK_SLIDE ROCK pp 10 power 75 accuracy 90  Large boulders are hurled at the foe. It may make the foe flinch.
+      move 2: STRENGTH (HM04) NORMAL pp 13 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: LOW_KICK FIGHT pp 20 power - accuracy 100  A low, tripping kick that inflicts more damage on heavier foes.
+      move 4: ROCK_SMASH (HM06) FIGHT pp 15 power 20 accuracy 100  An attack that may also cut DEFENSE. It can also smash cracked boulders.
+    party 1: NOCTOWL lv85 19/309 
+    party 2: AMPHAROS lv87 15/298 
+    party 3: TYPHLOSION lv87 74/277 PAR
+    party 4: SNORLAX lv69 54/335 
+    party 5: GYARADOS lv86 0/304 FNT
+    party 6: SUDOWOODO lv85 84/258 
+    last text: What will SUDOWOODO do?
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:49:41Z took 1.22s
+$ fight 2
+> fight 2
+  Foe MEDICHAM used BRICK BREAK!
+  It’s super effective!
+  SUDOWOODO fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:49:45Z took 2.06s
+$ switch TYPHLOSION | fight 1
+> switch TYPHLOSION
+  MEDICHAM♂
+  Go for it, TYPHLOSION!
+  TYPHLOSION♂
+  -> menu; out now: TYPHLOSION 74/277
+> fight 1
+  Foe MEDICHAM used SHADOW BALL!
+  TYPHLOSION fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:49:52Z took 2.05s
+$ switch SNORLAX | use FULL_RESTORE SNORLAX | b
+> switch SNORLAX
+  MEDICHAM♂
+  Go for it, SNORLAX!
+  SNORLAX♂
+  What will SNORLAX do?
+  -> menu; out now: SNORLAX 54/335
+> use FULL_RESTORE SNORLAX
+  chose party member 1: SNORLAX lv69
+  Foe MEDICHAM used PSYCHIC!
+  -> menu
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv69 hp 272/335 
+    foe: MEDICHAM lv84 HP bar 12/48 
+      move 1: BODY_SLAM NORMAL pp 14 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 2: HYPER_BEAM NORMAL pp 5 power 150 accuracy 90  A severely damaging attack that makes the user rest on the next turn.
+      move 3: SHADOW_BALL GHOST pp 13 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 4: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+    party 1: NOCTOWL lv85 19/309 
+    party 2: AMPHAROS lv87 15/298 
+    party 3: TYPHLOSION lv87 0/277 FNT
+    party 4: SNORLAX lv69 272/335 
+    party 5: GYARADOS lv86 0/304 FNT
+    party 6: SUDOWOODO lv85 0/258 FNT
+    last text: What will SNORLAX do?
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:49:55Z took 1.87s
+$ fight 3
+> fight 3
+  Foe MEDICHAM used BRICK BREAK!
+  It’s super effective!
+  SNORLAX fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:50:03Z took 1.80s
+$ switch AMPHAROS | fight 1
+> switch AMPHAROS
+  MEDICHAM♂
+  Go for it, AMPHAROS!
+  AMPHAROS♂
+  -> menu; out now: AMPHAROS 15/298
+> fight 1
+  Foe MEDICHAM used BRICK BREAK!
+  AMPHAROS fainted! /
+  AMPHAROS’s STATIC paralyzed Foe MEDICHAM! It may be unable to move!
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:50:09Z took 2.40s
+$ switch NOCTOWL | fight 4 | b
+> switch NOCTOWL
+  MEDICHAM♂
+  Go for it, NOCTOWL!
+  NOCTOWL♂
+  -> menu; out now: NOCTOWL 19/309
+> fight 4
+  NOCTOWL used AERIAL ACE!
+  It’s super effective!
+  Foe MEDICHAM fainted! /
+  NOCTOWL gained 2754 EXP. Points! /
+  NOCTOWL♂
+  NOCTOWL grew to LV. 86! /
+  ELITE FOUR BRUNO sent out HITMONLEE!
+  HITMONLEE♂
+  -> menu; you NOCTOWL 22/312 , foe: HITMONLEE lv86 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: NOCTOWL lv86 hp 22/312 
+    foe: HITMONLEE lv86 HP bar 48/48 
+      move 1: PSYCHIC PSYCHC pp 6 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 2: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 3: FLY (HM02) FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+      move 4: AERIAL_ACE FLYING pp 18 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+    party 1: NOCTOWL lv86 22/312 
+    party 2: AMPHAROS lv87 0/298 FNT
+    party 3: TYPHLOSION lv87 0/277 FNT
+    party 4: SNORLAX lv69 0/335 FNT
+    party 5: GYARADOS lv86 0/304 FNT
+    party 6: SUDOWOODO lv85 0/258 FNT
+    last text: What will NOCTOWL do?
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:50:14Z took 2.06s
+$ use REVIVE GYARADOS | b
+> use REVIVE GYARADOS
+  chose party member 6: GYARADOS lv86
+  Foe HITMONLEE used ROCK SLIDE!
+  It’s super effective!
+  NOCTOWL fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: NOCTOWL lv86 hp 0/312 
+    foe: HITMONLEE lv86 HP bar 48/48 
+      move 1: PSYCHIC PSYCHC pp 6 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 2: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 3: FLY (HM02) FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+      move 4: AERIAL_ACE FLYING pp 18 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+    party 1: NOCTOWL lv86 0/312 FNT
+    party 2: SNORLAX lv69 0/335 FNT
+    party 3: SUDOWOODO lv85 0/258 FNT
+    party 4: AMPHAROS lv87 0/298 FNT
+    party 5: TYPHLOSION lv87 0/277 FNT
+    party 6: GYARADOS lv86 152/304 
+    last text: 
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:50:16Z took 1.19s
+$ switch GYARADOS | b
+> switch GYARADOS
+  HITMONLEE♂
+  Go! GYARADOS!
+  GYARADOS♀
+  GYARADOS’s INTIMIDATE cuts Foe HITMONLEE’s ATTACK!
+  -> menu; out now: GYARADOS 152/304
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv86 hp 152/304 
+    foe: HITMONLEE lv86 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: SURF (HM03) WATER pp 10 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: NOCTOWL lv86 0/312 FNT
+    party 2: AMPHAROS lv87 0/298 FNT
+    party 3: TYPHLOSION lv87 0/277 FNT
+    party 4: SNORLAX lv69 0/335 FNT
+    party 5: GYARADOS lv86 152/304 
+    party 6: SUDOWOODO lv85 0/258 FNT
+    last text: What will GYARADOS do?
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:50:18Z took 1.44s
+$ fight 3
+> fight 3
+  GYARADOS used SURF!
+  Foe HITMONLEE used BULK UP!
+  Foe HITMONLEE’s ATTACK rose!
+  Foe HITMONLEE’s DEFENSE rose!
+  -> menu; you GYARADOS 152/304 , foe: HITMONLEE lv86 HP bar 36/48 
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:50:26Z took 4.02s
+$ fight 3 | fight 3 | b
+> fight 3
+  GYARADOS used SURF!
+  Foe HITMONLEE used BULK UP!
+  Foe HITMONLEE’s ATTACK rose!
+  Foe HITMONLEE’s DEFENSE rose!
+  -> menu; you GYARADOS 152/304 , foe: HITMONLEE lv86 HP bar 22/48 
+> fight 3
+  GYARADOS used SURF!
+  Foe HITMONLEE used ROCK SLIDE!
+  It’s super effective!
+  GYARADOS fainted! /
+  DEBUG is out of usable POKéMON! / Player lost against ELITE FOUR BRUNO!
+  DEBUG paid ¥9560 as the prize money… / … … … … / DEBUG whited out!
+  -> battle over; a script is running (use text): DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
+> b
+  not in a battle
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T09:50:38Z took 1.55s
+$ text 60 | state
+> text 60
+  "DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /"
+  "First, you should restore your POKéMON to full health."
+  "Your POKéMON have been healed to perfect health. / If your POKéMON’s energy, HP, is down, please come see us. / If you’re planning to go far in the field, you should buy some POTIONS at the POKéMON MART. / We hope you excel!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> state
+  frame 685123  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    NOCTOWL      lv 86  hp 312/312     PSYCHIC, HYPNOSIS, FLY (HM02), AERIAL_ACE
+    AMPHAROS     lv 87  hp 298/298     THUNDERBOLT, FLASH (HM05), LIGHT_SCREEN, THUNDER_WAVE
+    TYPHLOSION   lv 87  hp 277/277     FLAMETHROWER, EARTHQUAKE, QUICK_ATTACK, CUT (HM01)
+    SNORLAX      lv 69  hp 335/335     BODY_SLAM, HYPER_BEAM, SHADOW_BALL, REST
+    GYARADOS     lv 86  hp 304/304     WATERFALL (HM07), ICE_BEAM, SURF (HM03), WHIRLPOOL (HM09)
+    SUDOWOODO    lv 85  hp 258/258     ROCK_SLIDE, STRENGTH (HM04), LOW_KICK, ROCK_SMASH (HM06)
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T09:50:43Z took 3.32s
+$ press A | text 60 | lead AMPHAROS | save | goto 4 3 | walk right 1 | press A | text 60 | shot
+> press A
+  frame=685139
+> text 60
+  "Your POKéMON have been healed to perfect health. / If your POKéMON’s energy, HP, is down, please come see us. / If you’re planning to go far in the field, you should buy some POTIONS at the POKéMON MART. / We hope you excel!"
+  -> free to move
+> lead AMPHAROS
+  party now: AMPHAROS, NOCTOWL, TYPHLOSION, SNORLAX, GYARADOS, SUDOWOODO
+> save
+  saved
+> goto 4 3
+  at (4,3)
+> walk right 1
+  at (4,3), moved 0 of 1 (blocked or turned)
+> press A
+  frame=687318
+> text 60
+  "DEBUG! You’ve beaten all eight LEADERS of the MASTERS LEAGUE! / KANTO’s ELITE FOUR will see you now, at their full strength. / LANCE went to the DRAGON’S DEN in BLACKTHORN to train. He’ll fly back before you reach his room."
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> shot
+  .reclamation/emu/otter/shots/otter-1798019443274.png
+[IndigoPlateau_PokemonCenter_1F (4,3) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T09:50:48Z took 3.89s
+$ press A | text 60 | press DOWN | press A | text 60 | goto 4 2 | walk up 1 | frames 200 | text 60 | goto 6 6 | press A | text 60 | wait battle-menu 1500 | b
+> press A
+  frame=688136
+> text 60
+  "Welcome back, DEBUG. Which ELITE FOUR will you face?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press DOWN
+  frame=688324
+> press A
+  frame=688340
+> text 60
+  "The KANTO ELITE FOUR are waiting. Good luck!"
+  -> free to move
+> goto 4 2
+  at (4,2)
+> walk up 1
+  at (4,1), moved 1 of 1
+> frames 200
+  frame=688806
+> text 60
+  -> free to move
+> goto 6 6
+  at (6,6)
+> press A
+  frame=688839
+> text 60
+  "LORELEI: Welcome back, DEBUG. All eight LEADERS. I’m impressed. / When you came here before, I fought the way the LEAGUE asks us to. / That was ice you could skate on. This is ice that swallows ships. / I hope you’ve dressed warmly!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 690949
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv87 hp 298/298 
+    foe: WALREIN lv82 HP bar 48/48 
+      move 1: THUNDERBOLT ELECTR pp 15 power 95 accuracy 100  A strong electrical attack that may also leave the foe paralyzed.
+      move 2: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+      move 3: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 4: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+    party 1: AMPHAROS lv87 298/298 
+    party 2: NOCTOWL lv86 312/312 
+    party 3: TYPHLOSION lv87 277/277 
+    party 4: SNORLAX lv69 335/335 
+    party 5: GYARADOS lv86 304/304 
+    party 6: SUDOWOODO lv85 258/258 
+    last text: What will AMPHAROS do?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:50:51Z took 1.77s
+$ auto 1
+> auto 1
+  AMPHAROS used THUNDERBOLT!
+  A critical hit!
+  It’s super effective!
+  Foe WALREIN fainted! /
+  AMPHAROS gained 3373 EXP. Points! /
+  ELITE FOUR LORELEI is about to use PILOSWINE. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:50:56Z took 3.69s
+$ switch GYARADOS | auto 3
+> switch GYARADOS
+  WALREIN♀
+  AMPHAROS, good! Come back!
+  Go! GYARADOS!
+  GYARADOS♀
+  ELITE FOUR LORELEI sent out PILOSWINE!
+  PILOSWINE♀
+  GYARADOS’s INTIMIDATE cuts Foe PILOSWINE’s ATTACK!
+  -> menu; out now: GYARADOS 304/304
+> auto 3
+  GYARADOS used SURF!
+  A critical hit!
+  It’s super effective!
+  Foe PILOSWINE fainted! /
+  GYARADOS gained 2811 EXP. Points! /
+  GYARADOS♀
+  GYARADOS grew to LV. 87! /
+  ELITE FOUR LORELEI is about to use REGICE. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:51:04Z took 4.20s
+$ switch TYPHLOSION | auto 1
+> switch TYPHLOSION
+  PILOSWINE♀
+  GYARADOS, good! Come back!
+  Go! TYPHLOSION!
+  TYPHLOSION♂
+  ELITE FOUR LORELEI sent out REGICE!
+  REGICE
+  -> menu; out now: TYPHLOSION 277/277
+> auto 1
+  TYPHLOSION used FLAMETHROWER!
+  It’s super effective!
+  Foe REGICE used THUNDER WAVE!
+  TYPHLOSION is paralyzed! It may be unable to move!
+  What will TYPHLOSION do?
+  -> menu; you TYPHLOSION 277/277 PAR, foe: REGICE lv85 HP bar 22/48 
+  Foe REGICE used THUNDERBOLT!
+  TYPHLOSION used FLAMETHROWER!
+  It’s super effective!
+  Foe REGICE fainted! /
+  TYPHLOSION gained 3933 EXP. Points! /
+  ELITE FOUR LORELEI is about to use LAPRAS. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:51:09Z took 4.15s
+$ switch AMPHAROS | auto 1
+> switch AMPHAROS
+  REGICE
+  TYPHLOSION, good! Come back!
+  Go! AMPHAROS!
+  AMPHAROS♂
+  ELITE FOUR LORELEI sent out LAPRAS!
+  LAPRAS♀
+  -> menu; out now: AMPHAROS 298/298
+> auto 1
+  AMPHAROS used THUNDERBOLT!
+  It’s super effective!
+  Foe LAPRAS is paralyzed! It may be unable to move!
+  Foe LAPRAS used ICE BEAM!
+  -> menu; you AMPHAROS 214/298 , foe: LAPRAS lv84 HP bar 17/48 PAR
+  AMPHAROS used THUNDERBOLT!
+  It’s super effective!
+  Foe LAPRAS fainted! /
+  AMPHAROS gained 3942 EXP. Points! /
+  ELITE FOUR LORELEI is about to use JYNX. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:51:16Z took 5.76s
+$ switch SNORLAX | auto 3
+> switch SNORLAX
+  LAPRAS♀
+  AMPHAROS, good! Come back!
+  Go! SNORLAX!
+  SNORLAX♂
+  ELITE FOUR LORELEI sent out JYNX!
+  JYNX♀
+  What will SNORLAX do?
+  -> menu; out now: SNORLAX 335/335
+> auto 3
+  Foe JYNX used CALM MIND!
+  Foe JYNX’s SP. ATK rose!
+  Foe JYNX’s SP. DEF rose!
+  SNORLAX used SHADOW BALL!
+  It’s super effective!
+  Foe JYNX’s SP. DEF fell!
+  What will SNORLAX do?
+  -> menu; you SNORLAX 335/335 , foe: JYNX lv83 HP bar 14/48 
+  Foe JYNX used LOVELY KISS!
+  SNORLAX fell asleep!
+  SNORLAX is fast asleep.
+  -> menu; you SNORLAX 335/335 SLP, foe: JYNX lv83 HP bar 14/48 
+  Foe JYNX used PSYCHIC!
+  A critical hit!
+  SNORLAX woke up!
+  SNORLAX used SHADOW BALL!
+  It’s super effective!
+  Foe JYNX fainted! /
+  SNORLAX gained 2436 EXP. Points! /
+  SNORLAX♂
+  SNORLAX grew to LV. 70! /
+  ELITE FOUR LORELEI is about to use ARTICUNO. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:51:21Z took 3.09s
+$ switch SUDOWOODO | fight 1 | b | state
+> switch SUDOWOODO
+  JYNX♀
+  SNORLAX, good! Come back!
+  Go! SUDOWOODO!
+  SUDOWOODO♂
+  ELITE FOUR LORELEI sent out ARTICUNO!
+  ARTICUNO
+  What will SUDOWOODO do?
+  -> menu; out now: SUDOWOODO 258/258
+> fight 1
+  Foe ARTICUNO used ICE BEAM!
+  SUDOWOODO used ROCK SLIDE!
+  It’s super effective!
+  Foe ARTICUNO fainted! /
+  SUDOWOODO gained 3961 EXP. Points! /
+  Player defeated ELITE FOUR LORELEI! /
+  It’s… melting…
+  DEBUG got ¥8600 for winning! /
+  -> battle over; a script is running (use text): It’s… melting…
+> b
+  not in a battle
+> state
+  frame 711889  overworld
+  map PokemonLeague_LoreleisRoom (1.75)  x 6 y 6  money 8600
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    AMPHAROS     lv 87  hp 214/298     THUNDERBOLT, FLASH (HM05), LIGHT_SCREEN, THUNDER_WAVE
+    NOCTOWL      lv 86  hp 312/312     PSYCHIC, HYPNOSIS, FLY (HM02), AERIAL_ACE
+    TYPHLOSION   lv 87  hp 207/277     FLAMETHROWER, EARTHQUAKE, QUICK_ATTACK, CUT (HM01)
+    SNORLAX      lv 70  hp 58/340      BODY_SLAM, HYPER_BEAM, SHADOW_BALL, REST
+    GYARADOS     lv 87  hp 307/307     WATERFALL (HM07), ICE_BEAM, SURF (HM03), WHIRLPOOL (HM09)
+    SUDOWOODO    lv 85  hp 117/258     ROCK_SLIDE, STRENGTH (HM04), LOW_KICK, ROCK_SMASH (HM06)
+[PokemonLeague_LoreleisRoom (6,6) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T09:51:29Z took 3.70s
+$ text 60 | lead GYARADOS | goto 6 2 | frames 200 | text 60 | goto 6 6 | press A | text 60 | wait battle-menu 1500 | b
+> text 60
+  "It’s… melting…"
+  "LORELEI: ARTICUNO and I will feel this one for a while. / Go on ahead. BRUNO has been punching the walls since morning."
+  -> free to move
+> lead GYARADOS
+  party now: GYARADOS, NOCTOWL, TYPHLOSION, SNORLAX, AMPHAROS, SUDOWOODO
+> goto 6 2
+  went through (walking UP): now in PokemonLeague_BrunosRoom (6,9)
+> frames 200
+  frame=713524
+> text 60
+  -> free to move
+> goto 6 6
+  at (6,6)
+> press A
+  frame=713557
+> text 60
+  "BRUNO: DEBUG! I felt your footsteps through the floor! / You’ll find no legend beside me. I have no use for one. / My fists, my POKéMON, and every day we have trained. That is all I bring. It is enough! / Hoo hah!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> wait battle-menu 1500
+  error: no battle-menu within 1500 frames
+  (that failed: the rest of this call is skipped)
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:51:31Z took 0.29s
+$ text 60 | b | shot
+> text 60
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv87 hp 307/307 
+    foe: STEELIX lv83 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: SURF (HM03) WATER pp 14 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: GYARADOS lv87 307/307 
+    party 2: NOCTOWL lv86 312/312 
+    party 3: TYPHLOSION lv87 207/277 PAR
+    party 4: SNORLAX lv70 58/340 
+    party 5: AMPHAROS lv87 214/298 
+    party 6: SUDOWOODO lv85 117/258 
+    last text: GYARADOS’s INTIMIDATE cuts Foe STEELIX’s ATTACK!
+> shot
+  .reclamation/emu/otter/shots/otter-1798019491300.png
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:51:35Z took 2.56s
+$ auto 3
+> auto 3
+  GYARADOS’s INTIMIDATE cuts Foe STEELIX’s ATTACK!
+  GYARADOS used SURF!
+  It’s super effective!
+  Foe STEELIX used ROCK SLIDE!
+  It’s super effective!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 245/307 , foe: STEELIX lv83 HP bar 13/48 
+  GYARADOS used SURF!
+  It’s super effective!
+  Foe STEELIX fainted! /
+  GYARADOS gained 3486 EXP. Points! /
+  ELITE FOUR BRUNO is about to use HERACROSS. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:51:41Z took 5.39s
+$ switch NOCTOWL | auto 4
+> switch NOCTOWL
+  STEELIX♂
+  GYARADOS, good! Come back!
+  Go! NOCTOWL!
+  NOCTOWL♂
+  ELITE FOUR BRUNO sent out HERACROSS!
+  HERACROSS♂
+  What will NOCTOWL do?
+  -> menu; out now: NOCTOWL 312/312
+> auto 4
+  Foe HERACROSS used BULK UP!
+  Foe HERACROSS’s ATTACK rose!
+  Foe HERACROSS’s DEFENSE rose!
+  NOCTOWL used AERIAL ACE!
+  It’s super effective!
+  What will NOCTOWL do?
+  -> menu; you NOCTOWL 312/312 , foe: HERACROSS lv86 HP bar 27/48 
+  Foe HERACROSS used ROCK SLIDE!
+  It’s super effective!
+  NOCTOWL used AERIAL ACE!
+  It’s super effective!
+  What will NOCTOWL do?
+  -> menu; you NOCTOWL 79/312 , foe: HERACROSS lv86 HP bar 7/48 
+  ELITE FOUR BRUNO used FULL RESTORE!
+  Foe HERACROSS’s FULL RESTORE restored health!
+  NOCTOWL used AERIAL ACE!
+  It’s super effective!
+  What will NOCTOWL do?
+  -> menu; you NOCTOWL 79/312 , foe: HERACROSS lv86 HP bar 25/48 
+  Foe HERACROSS used MEGAHORN!
+  It’s not very effective…
+  NOCTOWL fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:51:46Z took 2.61s
+$ switch TYPHLOSION | auto 1
+> switch TYPHLOSION
+  HERACROSS♂
+  Do it! TYPHLOSION!
+  TYPHLOSION♂
+  -> menu; out now: TYPHLOSION 207/277
+> auto 1
+  Foe HERACROSS used ROCK SLIDE!
+  It’s super effective!
+  TYPHLOSION used FLAMETHROWER!
+  It’s super effective!
+  Foe HERACROSS fainted! /
+  TYPHLOSION gained 3685 EXP. Points! /
+  ELITE FOUR BRUNO is about to use HITMONLEE. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:51:52Z took 4.17s
+$ switch AMPHAROS | auto 1
+> switch AMPHAROS
+  HERACROSS♂
+  TYPHLOSION, good! Come back!
+  Go! AMPHAROS!
+  AMPHAROS♂
+  ELITE FOUR BRUNO sent out HITMONLEE!
+  HITMONLEE♂
+  -> menu; out now: AMPHAROS 214/298
+> auto 1
+  Foe HITMONLEE used BULK UP!
+  Foe HITMONLEE’s ATTACK rose!
+  Foe HITMONLEE’s DEFENSE rose!
+  AMPHAROS used THUNDERBOLT!
+  What will AMPHAROS do?
+  -> menu; you AMPHAROS 214/298 , foe: HITMONLEE lv86 HP bar 22/48 
+  Foe HITMONLEE used HI JUMP KICK!
+  AMPHAROS used THUNDERBOLT!
+  Foe HITMONLEE fainted! /
+  AMPHAROS gained 2560 EXP. Points! /
+  AMPHAROS♂
+  AMPHAROS grew to LV. 88! /
+  ELITE FOUR BRUNO is about to use POLIWRATH. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:51:54Z took 0.64s
+$ auto 1
+> auto 1
+  ELITE FOUR BRUNO is about to use POLIWRATH. / Will DEBUG change POKéMON?
+  ELITE FOUR BRUNO is about to use POLIWRATH. / Will DEBUG change POKéMON?
+  ELITE FOUR BRUNO sent out POLIWRATH!
+  POLIWRATH♂
+  -> stopped: AMPHAROS is at 20/302 (at or below 25%)
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:52:01Z took 0.29s
+$ b
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv88 hp 20/302 
+    foe: POLIWRATH lv84 HP bar 48/48 
+      move 1: THUNDERBOLT ELECTR pp 10 power 95 accuracy 100  A strong electrical attack that may also leave the foe paralyzed.
+      move 2: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+      move 3: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 4: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+    party 1: GYARADOS lv87 245/307 
+    party 2: NOCTOWL lv86 0/312 FNT
+    party 3: TYPHLOSION lv87 26/277 PAR
+    party 4: SNORLAX lv70 58/340 
+    party 5: AMPHAROS lv88 20/302 
+    party 6: SUDOWOODO lv85 117/258 
+    last text: What will AMPHAROS do?
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:52:14Z took 1.75s
+$ switch GYARADOS | b
+> switch GYARADOS
+  POLIWRATH♂
+  AMPHAROS, that’s enough! Come back!
+  Go! GYARADOS!
+  GYARADOS♀
+  GYARADOS’s INTIMIDATE cuts Foe POLIWRATH’s ATTACK!
+  Foe POLIWRATH used ICE BEAM!
+  -> menu; out now: GYARADOS 209/307
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv87 hp 209/307 
+    foe: POLIWRATH lv84 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: SURF (HM03) WATER pp 12 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: GYARADOS lv87 209/307 
+    party 2: NOCTOWL lv86 0/312 FNT
+    party 3: TYPHLOSION lv87 26/277 PAR
+    party 4: SNORLAX lv70 58/340 
+    party 5: AMPHAROS lv88 20/302 
+    party 6: SUDOWOODO lv85 117/258 
+    last text: What will GYARADOS do?
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:52:18Z took 2.14s
+$ use REVIVE NOCTOWL | b
+> use REVIVE NOCTOWL
+  chose party member 3: NOCTOWL lv86
+  Foe POLIWRATH used BULK UP!
+  Foe POLIWRATH’s ATTACK rose!
+  Foe POLIWRATH’s DEFENSE rose!
+  -> menu
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv87 hp 209/307 
+    foe: POLIWRATH lv84 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: SURF (HM03) WATER pp 12 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: GYARADOS lv87 209/307 
+    party 2: NOCTOWL lv86 156/312 
+    party 3: TYPHLOSION lv87 26/277 PAR
+    party 4: SNORLAX lv70 58/340 
+    party 5: AMPHAROS lv88 20/302 
+    party 6: SUDOWOODO lv85 117/258 
+    last text: What will GYARADOS do?
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:52:24Z took 2.39s
+$ fight 3 | fight 3 | b
+> fight 3
+  GYARADOS used SURF!
+  Foe POLIWRATH’s WATER ABSORB made SURF useless!
+  Foe POLIWRATH used BULK UP!
+  Foe POLIWRATH’s ATTACK rose!
+  Foe POLIWRATH’s DEFENSE rose!
+  -> menu; you GYARADOS 209/307 , foe: POLIWRATH lv84 HP bar 48/48 
+> fight 3
+  GYARADOS used SURF!
+  Foe POLIWRATH’s WATER ABSORB made SURF useless!
+  Foe POLIWRATH used BRICK BREAK!
+  It’s not very effective…
+  -> menu; you GYARADOS 153/307 , foe: POLIWRATH lv84 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv87 hp 153/307 
+    foe: POLIWRATH lv84 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: SURF (HM03) WATER pp 10 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: GYARADOS lv87 153/307 
+    party 2: NOCTOWL lv86 156/312 
+    party 3: TYPHLOSION lv87 26/277 PAR
+    party 4: SNORLAX lv70 58/340 
+    party 5: AMPHAROS lv88 20/302 
+    party 6: SUDOWOODO lv85 117/258 
+    last text: What will GYARADOS do?
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:52:28Z took 1.57s
+$ fight 2 | b
+> fight 2
+  GYARADOS used ICE BEAM!
+  It’s not very effective…
+  Foe POLIWRATH used BULK UP!
+  Foe POLIWRATH’s ATTACK rose!
+  Foe POLIWRATH’s DEFENSE rose!
+  -> menu; you GYARADOS 153/307 , foe: POLIWRATH lv84 HP bar 44/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv87 hp 153/307 
+    foe: POLIWRATH lv84 HP bar 44/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 9 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: SURF (HM03) WATER pp 10 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: GYARADOS lv87 153/307 
+    party 2: NOCTOWL lv86 156/312 
+    party 3: TYPHLOSION lv87 26/277 PAR
+    party 4: SNORLAX lv70 58/340 
+    party 5: AMPHAROS lv88 20/302 
+    party 6: SUDOWOODO lv85 117/258 
+    last text: What will GYARADOS do?
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:52:38Z took 1.46s
+$ fight 2 | b
+> fight 2
+  GYARADOS used ICE BEAM!
+  A critical hit!
+  It’s not very effective…
+  Foe POLIWRATH used BRICK BREAK!
+  It’s not very effective…
+  -> menu; you GYARADOS 83/307 , foe: POLIWRATH lv84 HP bar 35/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv87 hp 83/307 
+    foe: POLIWRATH lv84 HP bar 35/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 8 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: SURF (HM03) WATER pp 10 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: GYARADOS lv87 83/307 
+    party 2: NOCTOWL lv86 156/312 
+    party 3: TYPHLOSION lv87 26/277 PAR
+    party 4: SNORLAX lv70 58/340 
+    party 5: AMPHAROS lv88 20/302 
+    party 6: SUDOWOODO lv85 117/258 
+    last text: What will GYARADOS do?
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:52:41Z took 1.70s
+$ fight 2 | b
+> fight 2
+  GYARADOS used ICE BEAM!
+  It’s not very effective…
+  Foe POLIWRATH used BRICK BREAK!
+  It’s not very effective…
+  -> menu; you GYARADOS 12/307 , foe: POLIWRATH lv84 HP bar 31/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv87 hp 12/307 
+    foe: POLIWRATH lv84 HP bar 31/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 7 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: SURF (HM03) WATER pp 10 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: GYARADOS lv87 12/307 
+    party 2: NOCTOWL lv86 156/312 
+    party 3: TYPHLOSION lv87 26/277 PAR
+    party 4: SNORLAX lv70 58/340 
+    party 5: AMPHAROS lv88 20/302 
+    party 6: SUDOWOODO lv85 117/258 
+    last text: What will GYARADOS do?
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:52:46Z took 1.76s
+$ fight 2 | b
+> fight 2
+  GYARADOS used ICE BEAM!
+  It’s not very effective…
+  Foe POLIWRATH used BRICK BREAK!
+  A critical hit!
+  It’s not very effective…
+  GYARADOS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: GYARADOS lv87 hp 0/307 
+    foe: POLIWRATH lv84 HP bar 27/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 6 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: SURF (HM03) WATER pp 10 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: GYARADOS lv87 0/307 FNT
+    party 2: AMPHAROS lv88 20/302 
+    party 3: NOCTOWL lv86 156/312 
+    party 4: SNORLAX lv70 58/340 
+    party 5: TYPHLOSION lv87 26/277 PAR
+    party 6: SUDOWOODO lv85 117/258 
+    last text: 
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:52:49Z took 1.54s
+$ switch NOCTOWL | fight 1 | b
+> switch NOCTOWL
+  POLIWRATH♂
+  Do it! NOCTOWL!
+  NOCTOWL♂
+  What will NOCTOWL do?
+  -> menu; out now: NOCTOWL 156/312
+> fight 1
+  Foe POLIWRATH used BRICK BREAK!
+  NOCTOWL fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: NOCTOWL lv86 hp 0/312 
+    foe: POLIWRATH lv84 HP bar 27/48 
+      move 1: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 2: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 3: FLY (HM02) FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+      move 4: AERIAL_ACE FLYING pp 17 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+    party 1: NOCTOWL lv86 0/312 FNT
+    party 2: AMPHAROS lv88 20/302 
+    party 3: GYARADOS lv87 0/307 FNT
+    party 4: SNORLAX lv70 58/340 
+    party 5: TYPHLOSION lv87 26/277 PAR
+    party 6: SUDOWOODO lv85 117/258 
+    last text: 
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:52:56Z took 1.38s
+$ switch AMPHAROS | fight 1 | b
+> switch AMPHAROS
+  POLIWRATH♂
+  Do it! AMPHAROS!
+  AMPHAROS♂
+  What will AMPHAROS do?
+  -> menu; out now: AMPHAROS 20/302
+> fight 1
+  Foe POLIWRATH used ICE BEAM!
+  AMPHAROS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: AMPHAROS lv88 hp 0/302 
+    foe: POLIWRATH lv84 HP bar 27/48 
+      move 1: THUNDERBOLT ELECTR pp 10 power 95 accuracy 100  A strong electrical attack that may also leave the foe paralyzed.
+      move 2: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+      move 3: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 4: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+    party 1: AMPHAROS lv88 0/302 FNT
+    party 2: NOCTOWL lv86 0/312 FNT
+    party 3: GYARADOS lv87 0/307 FNT
+    party 4: SNORLAX lv70 58/340 
+    party 5: TYPHLOSION lv87 26/277 PAR
+    party 6: SUDOWOODO lv85 117/258 
+    last text: 
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:53:00Z took 1.73s
+$ switch SUDOWOODO | fight 2 | b
+> switch SUDOWOODO
+  POLIWRATH♂
+  Do it! SUDOWOODO!
+  SUDOWOODO♂
+  -> menu; out now: SUDOWOODO 117/258
+> fight 2
+  Foe POLIWRATH used SURF!
+  It’s super effective!
+  SUDOWOODO fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: SUDOWOODO lv85 hp 0/258 
+    foe: POLIWRATH lv84 HP bar 27/48 
+      move 1: ROCK_SLIDE ROCK pp 8 power 75 accuracy 90  Large boulders are hurled at the foe. It may make the foe flinch.
+      move 2: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: LOW_KICK FIGHT pp 20 power - accuracy 100  A low, tripping kick that inflicts more damage on heavier foes.
+      move 4: ROCK_SMASH (HM06) FIGHT pp 15 power 20 accuracy 100  An attack that may also cut DEFENSE. It can also smash cracked boulders.
+    party 1: SUDOWOODO lv85 0/258 FNT
+    party 2: NOCTOWL lv86 0/312 FNT
+    party 3: GYARADOS lv87 0/307 FNT
+    party 4: SNORLAX lv70 58/340 
+    party 5: TYPHLOSION lv87 26/277 PAR
+    party 6: AMPHAROS lv88 0/302 FNT
+    last text: 
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:53:02Z took 1.61s
+$ switch SNORLAX | fight 2 | b
+> switch SNORLAX
+  POLIWRATH♂
+  Do it! SNORLAX!
+  SNORLAX♂
+  -> menu; out now: SNORLAX 58/340
+> fight 2
+  Foe POLIWRATH used BRICK BREAK!
+  It’s super effective!
+  SNORLAX fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: SNORLAX lv70 hp 0/340 
+    foe: POLIWRATH lv84 HP bar 27/48 
+      move 1: BODY_SLAM NORMAL pp 15 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 2: HYPER_BEAM NORMAL pp 5 power 150 accuracy 90  A severely damaging attack that makes the user rest on the next turn.
+      move 3: SHADOW_BALL GHOST pp 13 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 4: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+    party 1: SNORLAX lv70 0/340 FNT
+    party 2: NOCTOWL lv86 0/312 FNT
+    party 3: GYARADOS lv87 0/307 FNT
+    party 4: SUDOWOODO lv85 0/258 FNT
+    party 5: TYPHLOSION lv87 26/277 PAR
+    party 6: AMPHAROS lv88 0/302 FNT
+    last text: 
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:53:08Z took 4.21s
+$ switch TYPHLOSION | fight 3 | b | text 60 | state
+> switch TYPHLOSION
+  POLIWRATH♂
+  Do it! TYPHLOSION!
+  TYPHLOSION♂
+  -> menu; out now: TYPHLOSION 26/277
+> fight 3
+  TYPHLOSION used QUICK ATTACK!
+  Foe POLIWRATH used SURF!
+  It’s super effective!
+  TYPHLOSION fainted! /
+  DEBUG is out of usable POKéMON! / Player lost against ELITE FOUR BRUNO!
+  DEBUG paid ¥8600 as the prize money… / … … … … / DEBUG whited out!
+  -> battle over; a script is running (use text): DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
+> b
+  not in a battle
+> text 60
+  "DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /"
+  "First, you should restore your POKéMON to full health."
+  "Your POKéMON have been healed to perfect health. / If your POKéMON’s energy, HP, is down, please come see us. / If you’re planning to go far in the field, you should buy some POTIONS at the POKéMON MART. / We hope you excel!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> state
+  frame 748919  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 87  hp 307/307     WATERFALL (HM07), ICE_BEAM, SURF (HM03), WHIRLPOOL (HM09)
+    NOCTOWL      lv 86  hp 312/312     PSYCHIC, HYPNOSIS, FLY (HM02), AERIAL_ACE
+    TYPHLOSION   lv 87  hp 277/277     FLAMETHROWER, EARTHQUAKE, QUICK_ATTACK, CUT (HM01)
+    SNORLAX      lv 70  hp 340/340     BODY_SLAM, HYPER_BEAM, SHADOW_BALL, REST
+    AMPHAROS     lv 88  hp 302/302     THUNDERBOLT, FLASH (HM05), LIGHT_SCREEN, THUNDER_WAVE
+    SUDOWOODO    lv 85  hp 258/258     ROCK_SLIDE, STRENGTH (HM04), LOW_KICK, ROCK_SMASH (HM06)
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T09:53:25Z took 5.49s
+$ press A | text 60 | lead AMPHAROS | save | goto 4 3 | walk right 1 | press A | text 60 | press A | text 60 | press DOWN | press A | text 60 | goto 4 2 | walk up 1 | frames 200 | text 60 | goto 6 6 | press A | text 60 | wait battle-menu 1500 | b
+> press A
+  frame=748935
+> text 60
+  "Your POKéMON have been healed to perfect health. / If your POKéMON’s energy, HP, is down, please come see us. / If you’re planning to go far in the field, you should buy some POTIONS at the POKéMON MART. / We hope you excel!"
+  -> free to move
+> lead AMPHAROS
+  party now: AMPHAROS, NOCTOWL, TYPHLOSION, SNORLAX, GYARADOS, SUDOWOODO
+> save
+  saved
+> goto 4 3
+  at (4,3)
+> walk right 1
+  at (4,3), moved 0 of 1 (blocked or turned)
+> press A
+  frame=751210
+> text 60
+  "DEBUG! You’ve beaten all eight LEADERS of the MASTERS LEAGUE! / KANTO’s ELITE FOUR will see you now, at their full strength. / LANCE went to the DRAGON’S DEN in BLACKTHORN to train. He’ll fly back before you reach his room."
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> press A
+  frame=752026
+> text 60
+  "Welcome back, DEBUG. Which ELITE FOUR will you face?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press DOWN
+  frame=752214
+> press A
+  frame=752230
+> text 60
+  "The KANTO ELITE FOUR are waiting. Good luck!"
+  -> free to move
+> goto 4 2
+  at (4,2)
+> walk up 1
+  at (4,1), moved 1 of 1
+> frames 200
+  frame=752696
+> text 60
+  -> free to move
+> goto 6 6
+  at (6,6)
+> press A
+  frame=752729
+> text 60
+  "LORELEI: Welcome back, DEBUG. All eight LEADERS. I’m impressed. / When you came here before, I fought the way the LEAGUE asks us to. / That was ice you could skate on. This is ice that swallows ships. / I hope you’ve dressed warmly!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 754839
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv88 hp 302/302 
+    foe: WALREIN lv82 HP bar 48/48 
+      move 1: THUNDERBOLT ELECTR pp 15 power 95 accuracy 100  A strong electrical attack that may also leave the foe paralyzed.
+      move 2: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+      move 3: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 4: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+    party 1: AMPHAROS lv88 302/302 
+    party 2: NOCTOWL lv86 312/312 
+    party 3: TYPHLOSION lv87 277/277 
+    party 4: SNORLAX lv70 340/340 
+    party 5: GYARADOS lv87 307/307 
+    party 6: SUDOWOODO lv85 258/258 
+    last text: What will AMPHAROS do?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:53:37Z took 9.97s
+$ auto 1 | switch GYARADOS | auto 3
+> auto 1
+  AMPHAROS used THUNDERBOLT!
+  It’s super effective!
+  Foe WALREIN used HAIL!
+  It started to hail!
+  Hail continues to fall.
+  AMPHAROS is pelted by HAIL!
+  What will AMPHAROS do?
+  -> menu; you AMPHAROS 284/302 , foe: WALREIN lv82 HP bar 3/48 
+  ELITE FOUR LORELEI used FULL RESTORE!
+  Foe WALREIN’s FULL RESTORE restored health!
+  AMPHAROS used THUNDERBOLT!
+  It’s super effective!
+  Foe WALREIN is paralyzed! It may be unable to move!
+  Hail continues to fall.
+  AMPHAROS is pelted by HAIL!
+  What will AMPHAROS do?
+  -> menu; you AMPHAROS 266/302 , foe: WALREIN lv82 HP bar 5/48 PAR
+  AMPHAROS used THUNDERBOLT!
+  It’s super effective!
+  Foe WALREIN fainted! /
+  AMPHAROS gained 3373 EXP. Points! /
+  ELITE FOUR LORELEI is about to use PILOSWINE. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> switch GYARADOS
+  WALREIN♀
+  AMPHAROS, good! Come back!
+  Go! GYARADOS!
+  GYARADOS♀
+  ELITE FOUR LORELEI sent out PILOSWINE!
+  PILOSWINE♀
+  GYARADOS’s INTIMIDATE cuts Foe PILOSWINE’s ATTACK!
+  Hail continues to fall.
+  GYARADOS is pelted by HAIL!
+  What will GYARADOS do?
+  -> menu; out now: GYARADOS 288/307
+> auto 3
+  GYARADOS used SURF!
+  It’s super effective!
+  Foe PILOSWINE used ICE BEAM!
+  Hail continues to fall.
+  GYARADOS is pelted by HAIL!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 208/307 , foe: PILOSWINE lv82 HP bar 18/48 
+  GYARADOS used SURF!
+  It’s super effective!
+  Foe PILOSWINE fainted! /
+  GYARADOS gained 2811 EXP. Points! /
+  ELITE FOUR LORELEI is about to use REGICE. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:53:43Z took 5.01s
+$ switch TYPHLOSION | auto 1
+> switch TYPHLOSION
+  PILOSWINE♀
+  GYARADOS, good! Come back!
+  Go! TYPHLOSION!
+  TYPHLOSION♂
+  ELITE FOUR LORELEI sent out REGICE!
+  REGICE
+  The hail stopped.
+  What will TYPHLOSION do?
+  -> menu; out now: TYPHLOSION 277/277
+> auto 1
+  TYPHLOSION used FLAMETHROWER!
+  A critical hit!
+  It’s super effective!
+  Foe REGICE used THUNDER WAVE!
+  TYPHLOSION is paralyzed! It may be unable to move!
+  What will TYPHLOSION do?
+  -> menu; you TYPHLOSION 277/277 PAR, foe: REGICE lv85 HP bar 2/48 
+  Foe REGICE used EXPLOSION!
+  Foe REGICE fainted! /
+  TYPHLOSION gained 3933 EXP. Points! /
+  TYPHLOSION♂
+  TYPHLOSION grew to LV. 88! /
+  ELITE FOUR LORELEI is about to use LAPRAS. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:53:48Z took 3.13s
+$ switch AMPHAROS | auto 1
+> switch AMPHAROS
+  REGICE
+  TYPHLOSION, good! Come back!
+  Go! AMPHAROS!
+  AMPHAROS♂
+  ELITE FOUR LORELEI sent out LAPRAS!
+  LAPRAS♀
+  -> menu; out now: AMPHAROS 266/302
+> auto 1
+  AMPHAROS used THUNDERBOLT!
+  A critical hit!
+  It’s super effective!
+  Foe LAPRAS fainted! /
+  AMPHAROS gained 3942 EXP. Points! /
+  ELITE FOUR LORELEI is about to use JYNX. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:53:57Z took 6.85s
+$ switch SNORLAX | auto 3
+> switch SNORLAX
+  LAPRAS♀
+  AMPHAROS, good! Come back!
+  Go! SNORLAX!
+  SNORLAX♂
+  ELITE FOUR LORELEI sent out JYNX!
+  JYNX♀
+  What will SNORLAX do?
+  -> menu; out now: SNORLAX 340/340
+> auto 3
+  Foe JYNX used CALM MIND!
+  Foe JYNX’s SP. ATK rose!
+  Foe JYNX’s SP. DEF rose!
+  SNORLAX used SHADOW BALL!
+  It’s super effective!
+  Foe JYNX’s SP. DEF fell!
+  What will SNORLAX do?
+  -> menu; you SNORLAX 340/340 , foe: JYNX lv83 HP bar 9/48 
+  ELITE FOUR LORELEI used FULL RESTORE!
+  Foe JYNX’s FULL RESTORE restored health!
+  SNORLAX used SHADOW BALL!
+  It’s super effective!
+  What will SNORLAX do?
+  -> menu; you SNORLAX 340/340 , foe: JYNX lv83 HP bar 11/48 
+  Foe JYNX used LOVELY KISS!
+  SNORLAX fell asleep!
+  SNORLAX is fast asleep.
+  What will SNORLAX do?
+  -> menu; you SNORLAX 340/340 SLP, foe: JYNX lv83 HP bar 11/48 
+  Foe JYNX used PSYCHIC!
+  SNORLAX is fast asleep.
+  -> menu; you SNORLAX 200/340 SLP, foe: JYNX lv83 HP bar 11/48 
+  Foe JYNX used PSYCHIC!
+  SNORLAX is fast asleep.
+  What will SNORLAX do?
+  -> menu; you SNORLAX 64/340 SLP, foe: JYNX lv83 HP bar 11/48 
+  -> stopped: SNORLAX is at 64/340 (at or below 25%)
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:53:59Z took 1.12s
+$ fight 3 | b
+> fight 3
+  Foe JYNX used ICE PUNCH!
+  SNORLAX fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: SNORLAX lv70 hp 0/340 
+    foe: JYNX lv83 HP bar 11/48 
+      move 1: BODY_SLAM NORMAL pp 15 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 2: HYPER_BEAM NORMAL pp 5 power 150 accuracy 90  A severely damaging attack that makes the user rest on the next turn.
+      move 3: SHADOW_BALL GHOST pp 13 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 4: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+    party 1: SNORLAX lv70 0/340 FNT
+    party 2: NOCTOWL lv86 312/312 
+    party 3: GYARADOS lv87 208/307 
+    party 4: AMPHAROS lv88 266/302 
+    party 5: TYPHLOSION lv88 68/281 PAR
+    party 6: SUDOWOODO lv85 258/258 
+    last text: 
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:54:04Z took 2.46s
+$ switch SUDOWOODO | fight 1
+> switch SUDOWOODO
+  JYNX♀
+  Go for it, SUDOWOODO!
+  SUDOWOODO♂
+  -> menu; out now: SUDOWOODO 258/258
+> fight 1
+  Foe JYNX used PSYCHIC!
+  SUDOWOODO used ROCK SLIDE!
+  It’s super effective!
+  Foe JYNX fainted! /
+  SUDOWOODO gained 2436 EXP. Points! /
+  ELITE FOUR LORELEI is about to use ARTICUNO. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:54:07Z took 1.65s
+$ fight 1 | b
+> fight 1
+  Foe ARTICUNO used ICE BEAM!
+  SUDOWOODO fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: SUDOWOODO lv85 hp 0/258 
+    foe: ARTICUNO lv86 HP bar 48/48 
+      move 1: ROCK_SLIDE ROCK pp 9 power 75 accuracy 90  Large boulders are hurled at the foe. It may make the foe flinch.
+      move 2: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: LOW_KICK FIGHT pp 20 power - accuracy 100  A low, tripping kick that inflicts more damage on heavier foes.
+      move 4: ROCK_SMASH (HM06) FIGHT pp 15 power 20 accuracy 100  An attack that may also cut DEFENSE. It can also smash cracked boulders.
+    party 1: SUDOWOODO lv85 0/258 FNT
+    party 2: NOCTOWL lv86 312/312 
+    party 3: GYARADOS lv87 208/307 
+    party 4: AMPHAROS lv88 266/302 
+    party 5: TYPHLOSION lv88 68/281 PAR
+    party 6: SNORLAX lv70 0/340 FNT
+    last text: 
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
