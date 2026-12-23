@@ -1,5 +1,8 @@
 # PokemonTBD on the native engine
 
+**New here? Read [HANDOFF.md](../HANDOFF.md) first**: what this is, setting up, playing, what works and what
+comes next. This page is for changing the mod.
+
 The native game is the ROM hack itself: `tools/native.py` builds `game/`, has the engine fork
 (`gen1recomp/`, branch `pokemontbd` of LouiOuigie/gen1recomp) import that ROM through its symbol
 file, and loads the mod in `native/mod/`, which supplies what the ROM hack does in C. `recomp/`

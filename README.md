@@ -1,5 +1,8 @@
 # Pokémon Reclamation
 
+> **This is the branch `experiment/gen1recomp`: the game on another engine, shelved until after 1.0.
+> Read [HANDOFF.md](HANDOFF.md) first.** The rest of this page is main's, about the FireRed game.
+
 **Your FireRed adventure ends where this one begins.**
 
 Pokémon Reclamation is a hack of Pokémon FireRed that picks up where the original stops. Become Kanto's Champion, finish the Sevii Islands, win the Elite Four rematch and fill 80 Pokédex entries, and Professor Oak will have somewhere new to send you. A full Johto adventure follows: eight Gyms, a new League and a story about what you'd do to get your team back.

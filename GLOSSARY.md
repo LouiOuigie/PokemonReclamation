@@ -95,7 +95,7 @@ The experiment that plays PokemonTBD on Gen1Recomp's FireRed runtime instead of 
 _Avoid_: The port (nothing is decided), the recomp, the remake
 
 **Driver**:
-The native version's Scenario: a committed script in `recomp/drivers/` that plays a feature through on the native runtime and prints the facts it checked.
+The native version's Scenario: a committed script in `native/drivers/` that plays a feature through on the native runtime and prints the facts it checked.
 _Avoid_: Test, bot, macro
 
 **Scenario**:

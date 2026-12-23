@@ -26,7 +26,7 @@ SCENES = [
          notes='every door walked both ways'),
     dict(name='silver-cherrygrove', what="Silver's ambush at Cherrygrove with the stolen starter",
          driver='scene_silver_cherrygrove', start='scenario elmslab, advanced to the errand', status='partial',
-         notes='a win passes; a loss leaves the player stuck off the map in the lab, in the ROM hack too'),
+         notes='a win passes; a loss leaves the player stuck off the map in the lab, in the ROM hack too (fixed on main in e9fe15a8b, after this copy of game/)'),
     dict(name='gold-rival', what='Gold at Violet, the Lighthouse and Victory Road; Gold at the Plateau',
          driver='scene_gold', start='scenarios violetcity, route40 (trigger set by hand), victoryroad', status='passes',
          notes='all three teams at each place, a loss and retry, save and CONTINUE; the Victory Road cave itself is not walked'),

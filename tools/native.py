@@ -79,14 +79,13 @@ def build(quiet: bool = True) -> None:
         for base, _, files in os.walk(os.path.join(GAME, folder)):
             for name in files:
                 newest = max(newest, os.path.getmtime(os.path.join(base, name)))
-    constants()
-    if os.path.exists(ROM) and os.path.exists(SYM) and os.path.getmtime(ROM) >= newest:
-        return
-    started = time.time()
-    code = subprocess.call([os.path.join(ROOT, 'tools', 'reclamation.py'), 'build', '--quiet'])
-    if code != 0:
-        die('the ROM did not build (see the lines above)')
-    print(f'built the ROM in {time.time() - started:.0f} s')
+    if not (os.path.exists(ROM) and os.path.exists(SYM) and os.path.getmtime(ROM) >= newest):
+        started = time.time()
+        code = subprocess.call([os.path.join(ROOT, 'tools', 'reclamation.py'), 'build', '--quiet'])
+        if code != 0:
+            die('the ROM did not build (see the lines above)')
+        print(f'built the ROM in {time.time() - started:.0f} s')
+    constants()  # after the build, which writes some of the headers it reads (map_groups.h)
 
 
 def constants() -> None:
@@ -157,7 +156,7 @@ def launch_env(identity: str) -> dict[str, str]:
 def offscreen(env: dict[str, str], log: str) -> None:
     """Run LOVE without a visible window and without taking the keyboard, and wait for it."""
     if not LOVE_APP:
-        die('LOVE 11.5 not found: unpack love.app into .tbd/love/ (native/README.md)')
+        die('LOVE 11.5 not found: unpack love.app into .tbd/love/ (HANDOFF.md)')
     if os.path.exists(log):
         os.remove(log)  # `open` appends
     run_id = f'TBD_RUN={os.getpid()}-{time.time_ns()}'

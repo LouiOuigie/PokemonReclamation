@@ -51,9 +51,10 @@ checklist (`tools/native.py scenes`, 30 entries) can be played; 28 pass, 2 are p
 entry's note says what was shortened, set by hand or not tested.
 
 **Decided by the project owner on 2026-12-22: ship FireRed.** The FireRed ROM is the 2026-12-29
-release; this branch stays as the candidate for what comes after version 1.
+release; this branch stays as the candidate for what comes after version 1. The experiment is shelved until
+then. How to pick it up: `HANDOFF.md`. The case for switching after 1.0: issue #116.
 
-### Measured, same machine, same day, both sides already built once
+### Measured, same machine, same day, both sides already built once (`native/measure.sh`)
 
 | Task | ROM hack | Native |
 |---|---|---|
@@ -74,7 +75,8 @@ versions exist, every change to the hack's C is done twice.
 
 ### What blocks a switch
 
-1. **The iPhone.** The owner plays there. The engine has an iPhone app, but ours was never built or
+1. **The iPhone.** The owner plays there. Our importer is also switched on by environment variables
+   and reads the ROM's symbols during play, which a phone app cannot do yet (`HANDOFF.md`). The engine has an iPhone app, but ours was never built or
    run: it needs Xcode, which this Mac lacks, and the app is sideloaded. A ROM patch opens in any emulator.
 2. **Nobody has played it through.** The scenes are tested one by one, many from a scenario start,
    with most battles shortened. There is no start-to-finish run and no play test by a person beyond
