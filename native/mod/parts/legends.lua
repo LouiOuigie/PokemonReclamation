@@ -65,6 +65,8 @@ return function(mod, ctx)
   local KANTO_BADGE = { FLASH = 1, CUT = 2, FLY = 3, STRENGTH = 4, SURF = 5, ROCK_SMASH = 6, WATERFALL = 7 }
   local JOHTO_BADGE = { FLASH = 1, CUT = 2, STRENGTH = 3, SURF = 4, FLY = 5, ROCK_SMASH = 0, WATERFALL = 8 }
   local function hasBadgeFor(key)
+    -- HM09 has no Kanto badge: the GLACIERBADGE everywhere.
+    if key == "WHIRLPOOL" then return ctx.flag("FLAG_JOHTO_BADGE07_GET") end
     if not KANTO_BADGE[key] then return true end
     if not inJohto() then return ctx.flag("FLAG_BADGE0" .. KANTO_BADGE[key] .. "_GET") end
     if JOHTO_BADGE[key] == 0 then return true end
@@ -80,6 +82,7 @@ return function(mod, ctx)
 
   ctx.special("CheckBadgeForFieldMove", function(script)
     local move = get(script, "VAR_0x8004")
+    if move == C.moves.MOVE_WHIRLPOOL then return hasBadgeFor("WHIRLPOOL") and 1 or 0 end
     for key in pairs(KANTO_BADGE) do
       if move == C.moves["MOVE_" .. key] then return hasBadgeFor(key) and 1 or 0 end
     end
