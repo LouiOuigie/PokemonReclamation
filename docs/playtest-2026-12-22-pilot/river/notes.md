@@ -185,3 +185,14 @@ Surprises/lessons: Jynx kills Zapdos (use Blastoise on Jynx). Bruno drains Blast
 - Next if continuing: nothing required. Sevii Islands (Bill in Cinnabar) were never visited.
 
 (Supervisor: the game was saved where it stood and moved to a newer build of the game.)
+
+## Part 15
+202m: Outside home, OAK is talking to me: reading what he says is the clue.
+202-203m: Oak outside only said I'd go to "more exotic locales". Mom healed me, no goal. Lab Oak rates the Dex (124 seen, 15 owned); his tip is an aide with FLASH (I already have it: stale line).
+204m: HESITATED: no goal in game -> opened FAQ + getting-started (saw the 'Show me' answers too, they are plain text). FAQ: Sevii quest (Ruby+Sapphire for Celio), E4 again, then 80 species -> Johto. Going to Cinnabar for Bill (declined him in Part 8).
+204-206m: Bill found at Cinnabar Center; sailed to One Island (Celio, TRI-PASS, METEORITE; Bill mentions a fellow maniac). Took ferry to TWO ISLAND to deliver it. Harbor door was hard to find (walk onto the hut from the pier's middle).
+207m: Two Island Move Maniac (mushrooms) then the game-corner man: daughter LOSTELLE missing, bikers; 'go to THREE ISLAND'. Clear goal, liked it. He didn't take the Meteorite yet.
+209m: Three Island: biker gang threatening town; beating them. Zapdos Lv65 wins in one hit each (dull, no challenge).
+211m: Bikers gone; townsperson thanks me. Looking for Lostelle: walking west past a sign/stairs.
+212m: BOND BRIDGE sign west of town; maze of cliffs, wild battles, double battle with twins (won). Heading west for Lostelle (route choice is mine; the man only said Three Island).
+215m: Finally crossed BOND BRIDGE (approach maze cost ~3m, dead end with a rock; dull). MAX REPEL helped.

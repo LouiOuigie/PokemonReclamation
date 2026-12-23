@@ -231,6 +231,11 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
   - **The lighthouse was where it was most lost:** "I couldn't tell which one I was on after a ladder. A floor number or an arrival banner would fix that." Second player in a row to ask, after `fennel` in the Radio Tower.
   - It saw no hint of where to find a Pokemon that can learn Surf. There are some at hand (from the game's files): a house in Olivine gives the Good Rod, and Krabby bite there.
   - It suspected the HP bars of being drawn wrong. Checked in its picture: the bar shows a red sliver, as it should. `tansy/end-2/`.
+- **Mew again: `heath` gave up in the Mansion a second time, without opening the FAQ** (sixth part, 13 min, clock 127 -> 140; 7:34 on the game's clock in all; `5c9d96c64`). So the FAQ's directions are still untested; the next player is told to look them up.
+  - It liked the statues and the doors that change; the rest was dull: a small view of corridors that look alike, and wild battles.
+  - A statue answers only when faced from directly below, as in FireRed; from the side it is silent, and the player nearly wrote it off. It wanted a rumble or a line saying what opened.
+  - Two blind tries, about 25 min, no way down found. `heath/end-6/`.
+- 17:50 UTC: main's new FAQ list "where to go after each Johto badge" (`4112d47a0`) was put in front of all running players.
 - **To Ecruteak with the FAQ at hand: `hyssop` found the way, 13 min late, and stopped ten steps from its rival** (seventh part, 33 min, clock 163 -> 196; 8:56 on the game's clock since the Summons; `33b3d6085`). Pidgeotto 25, Bayleef 23, Geodude 22, Poliwag 9, Togepi 5. No losses; Sudowoodo fell to three Razor Leafs.
   - **"What next?" is the question the FAQ does not answer.** After Whitney nobody it met named a goal; it opened both player pages for that and found none. An "odd tree" in the table of HM moves was its only lead, until a woman in the flower shop asked about the tree. Before it, `tansy` and `bramble` found no next goal in Olivine after Jasmine. A list of the next step after each badge was suggested to the development session.
   - The best part: "three people each gave one piece, and the reward was visible on the map".

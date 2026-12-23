@@ -82,3 +82,12 @@ Known about this story: only the assignment text and Parts 1-4 above (Rocket too
 - 154-157 min: STOPPED, stuck on my own navigation (no crash): could see the boss door on the lowest floor but could not find the way to it between the low walls. FAQ covers passwords, not the route to the door. Not saved. Standing on the lowest floor south of the door, menus closed. Party Typhlosion 48, Ampharos 31, Gyarados 42, Krabby 30, Pidgeotto 26. No trainer losses this part (Ampharos fainted while catching Gyarados). Next: try the diamond tile at the top-right of the lowest floor, or go round the top from the upper-right corridor.
 
 (Supervisor: the game was saved where it stood and moved to a newer build of the game.)
+
+## Part 6
+Known about this story: only the assignment text and Parts 1-5 above (six badges, red Gyarados, Lance, Rocket hideout, both passwords SLOWPOKETAIL / RATICATE TAIL).
+- 158 min: taking over (45 min, so stop ~203). Goal: find the route to the boss door on the lowest floor.
+- 161 min: hesitation (~3 min of walls). OPENED faq.md: top-right diamond, along the top, down again. Worked at once. (Slip: ran two shell commands besides the play script to write/blank notes; using the editor now.)
+- 162 min: rival SILVER at the door (the man in the cape, i.e. Lance, told him he doesn't trust his Pokemon). Door opened. Next: boss.
+- 164 min: beat Rocket Executive (Weezing 40, Gyarados 42 -> Ampharos, Victreebel 40 -> Typhlosion, slept). Murkrow: password HAIL GIOVANNI (from FAQ + Murkrow). Next: locked door on the floor above.
+- 164-167 min: dull/confusing: the diamond tiles on B2/B3 lead into closed pockets; spent minutes hunting the way back to the corridor with the locked door. Wanted: a hint where the locked door is (or LANCE to lead).
+- 168-170 min: opened the password door; LANCE joined; beat the second executive (Arbok 40, Wobbuffet 40 took Typhlosion with it, Lickitung 42 -> red Gyarados Hydro Pump). LANCE: make the ELECTRODE faint to stop the radio machine. (Slip: more stray empty shell commands.)

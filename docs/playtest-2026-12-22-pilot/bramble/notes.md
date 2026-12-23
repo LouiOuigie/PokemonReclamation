@@ -44,3 +44,9 @@ Known story: ex-KANTO Champion, lost team to TEAM ROCKET, restarted in JOHTO, si
 - 107 min: healed at GOLDENROD CENTER and STOPPED (7 min before the time limit). Not saved. Not yet done: finding the real DIRECTOR / finishing the Rocket takeover.
 
 (Supervisor: the game was saved where it stood and moved to a newer build of the game.)
+
+## Part 4
+Known story: ex-KANTO Champion, restarted in JOHTO, seven badges; ROCKET holds GOLDENROD RADIO TOWER; fake DIRECTOR on 5F said the real one is in the UNDERGROUND WAREHOUSE (journal). I also know GSC generally (CARD KEY from director, then tower again, then CLAIR); hack may differ.
+- Start (108 min): in GOLDENROD CENTER, party healthy. Next: back to the WAREHOUSE to find the real DIRECTOR (clue: fake director's line in the journal).
+- 109-112 min: back in the WAREHOUSE. No new hint where the real DIRECTOR is; my idea comes from the fake director's line. Toggled SWITCH 3 once to read it, so set all three OFF, now turning ON 3-2-1 (worked last time). Switches: 3 west, 2 middle, 1 east.
+- 118 min: found the DIRECTOR in the B1F storeroom (route: tunnel, warehouse, lower-right warp panel room). Took ~9 min to find; nothing in game pointed the way. They gave KEYCARD: "open the shutters on 3F" at RADIO TOWER. Clear next goal. Heal, then tower (far north-west).

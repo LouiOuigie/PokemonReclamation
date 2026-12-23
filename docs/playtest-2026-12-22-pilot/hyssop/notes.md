@@ -97,3 +97,6 @@ Prior knowledge of this particular game's story: nothing specific. It looks like
 - 192m: BURNED TOWER (town sign) -> Morty and Eusine inside. My rival stands further in.
 - 195m: STOPPED as stuck in Burned Tower ground floor: walls/floor hard to tell apart, never reached the rival. Bayleef23 (47/64), Pidgeotto25, Geodude22, Poliwag9, Togepi5. SquirtBottle. No save, no reset.
 - Next idea: from the tower entrance, find the way up to the rival at the top of the room, then go back to the Ecruteak Gym.
+
+## Part 8
+- 196m: Start in Burned Tower 1F. Friend's hint: posts are walls, bricks are floor; rival in middle just below, gap in the posts. Stop at ~241m.
