@@ -98,10 +98,26 @@ One save on `6d1c11ca`, from a new game. Blind until Mt. Moon; from there with t
 | 2, blind | Out of ideas in Mt. Moon | Wartortle 19, Spearow 6 | 21 | 0 | `river/end-2/` |
 | 3, route-finder | Cascade Badge, Misty first try | Wartortle 22, Spearow 9 | 4 | 0 | `river/end-3/` |
 | 4 | Thunder Badge from Lt. Surge, second try | Wartortle 29, Kadabra 19, Diglett 19, Spearow 10 | 16 | 2 (Gary on the S.S. Anne; Surge), each won on the next try | `river/end-4/` |
+| 5 | Rainbow Badge from Erika, first try | Wartortle 33, Kadabra 25, Fearow 21, Diglett 20, Rattata 4, Pidgey 3 | 17 | 0 | `river/end-5/` |
 
 The three Mt. Moon map layouts are identical to stock FireRed.
 
 Stage 4 was cut off by the account's usage limit from 02:01 to 02:36 UTC and resumed from the same frame (`river/cut-4/`). From stage 5 the play tool is `tools/play.py` and `tools/reclamation.py` from `a12f8a3d`; the ROM and save are unchanged.
+
+---
+
+# Fourth wave, 2026-12-23 (running)
+
+Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12f8a3d`; `river` and `wren` stay on `6d1c11ca`, where their saves load.
+
+| Session | Start -> goal | Result so far |
+|---|---|---|
+| `juniper` | `icepath`, blind, same words as `sorrel` -> next new town | Out of ideas in Ice Path 1F after 13 min, 0 losses |
+| `aspen` | Summons, collector | Stopped after 2 min: the play tool chose Cyndaquil for it (`tool-faults/text-first-question/`). Replaced by `laurel` |
+
+- **Two of two blind players have stopped on Ice Path's first floor.** The supervisor's route-finder reached the B1F ladder from both players' last positions, so neither was trapped. A rough model of the floor needs about 12 slides from `juniper`'s spot.
+- Both wanted someone in Mahogany to say where to go next. `juniper` was also misled by "Are you off to see the GYARADOS rampage at the LAKE?", which is said there although this start has the lake done.
+- Elm offers to heal and does not: `game-faults/elm-does-not-heal/`, found by `laurel`.
 
 ---
 

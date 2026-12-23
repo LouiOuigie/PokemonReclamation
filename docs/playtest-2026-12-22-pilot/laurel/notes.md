@@ -6,4 +6,6 @@
 - Caught PIDGEY lv4 on Route 29; SPINARAK, CATERPIE on Route 30.
 - Mr. Pokemon -> Mystery Egg -> back to Elm (rival SILVER beaten in Cherrygrove). Elm: challenge gyms; nearest VIOLET CITY, north of Routes 30/31. Saved at Cherrygrove.
 - 8 min: party Pidgey9, Chikorita8 (Razor Leaf), Spinarak4, Metapod7, Zubat5, GEODUDE5 (Dark Cave off Route 31, caught vs Falkner's birds). Healed/saved at Violet.
-- Tool fault: `ball POKE_BALL` in Dark Cave twice stopped on the bag's USE prompt; `press A` finished it.
+- 9-10 min: cleared Sprout Tower (great XP; got HM05 Flash). Butterfree evolved at 10 (Confusion). Gym trainers beaten.
+- 12 min: LOSS #1 to FALKNER (Pidgey lv12 alone beat us; he uses Potions; Aerial Ace/Mud-slap/Gust). Plan: Geodude to 11 for Rock Throw (memory of FireRed), catch MAREEP (Falkner: "jolt of electricity"), buy potions.
+- Tool fault (`use POTION x` in battle does the same): `ball POKE_BALL` in Dark Cave twice stopped on the bag's USE prompt; `press A` finished it.

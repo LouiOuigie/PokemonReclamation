@@ -21794,3 +21794,1555 @@ $ travel 41 35 | press LEFT | press A | text 60 | frames 200 | travel 11 30 | lo
   (that failed: the rest of this call is skipped)
 [CeladonCity (48,12) facing DOWN; free to move]
 
+### 2026-12-23T02:57:57Z took 0.98s
+$ travel 40 34 | look
+> travel 40 34
+  at (40,34)
+> look
+  CeladonCity (40,34) facing DOWN; free to move
+           3         4         5    
+       67890123456789012345678901234
+    25 ..........................##.
+    26 ......######################.
+    27 ......######################.
+    28 ......######################.
+    29 ......#####D###D#######D####.
+    30 .............................
+    31 ............N................
+    32 .............................
+    33 .............................
+    34 ##############@##########....
+    35 ##############N##########....
+    36 ................##..........#
+    37 ................#############
+    38 #############################
+    39 #############################
+    40 +++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (48, 15) ROCKET_M
+    (38, 14) FAT_MAN
+    (36, 14) POLIWRATH
+    (11, 18) LITTLE_GIRL
+    (18, 22) WOMAN_2
+    (30, 24) OLD_MAN_1
+    (26, 19) OLD_MAN_2
+    (38, 31) ROCKET_M
+    (9, 30) OLD_MAN_1
+    (52, 22) CUT_TREE
+    (40, 35) CUT_TREE
+    (25, 10) BOY
+    (5, 3) ITEM_BALL
+    (47, 24) SCIENTIST
+  doors/warps: (34,21)->CELADON_CITY_GAME_CORNER; (11,14)->CELADON_CITY_DEPARTMENT_STORE_1F; (15,14)->CELADON_CITY_DEPARTMENT_STORE_1F; (30,11)->CELADON_CITY_CONDOMINIUMS_1F; (48,11)->CELADON_CITY_POKEMON_CENTER_1F; (39,20)->CELADON_CITY_GAME_CORNER_PRIZE_ROOM; (11,30)->CELADON_CITY_GYM; (37,29)->CELADON_CITY_RESTAURANT; (41,29)->CELADON_CITY_HOUSE1; (49,29)->CELADON_CITY_HOTEL; (30,4)->CELADON_CITY_CONDOMINIUMS_1F
+  signs/hidden: (45,23) (38,23) (33,23) (22,18) (26,11) (33,16) (18,14) (16,31) (55,20)
+  connections: left->ROUTE16; right->ROUTE7
+[CeladonCity (40,34) facing DOWN; free to move]
+
+### 2026-12-23T02:58:00Z took 1.69s
+$ press A | text 60 | frames 200 | travel 11 31 | look
+> press A
+  frame=1384075
+> text 60
+  "This tree looks like it can be CUT down! / Would you like to CUT it?"
+  "DIGLETT used CUT!"
+  -> free to move
+> frames 200
+  frame=1384795
+> travel 11 31
+  at (11,31)
+> look
+  CeladonCity (11,31) facing UP; free to move
+        0         1         2     
+        01234567890123456789012345
+    22 +..................N....#~~
+    23 +.......................#~~
+    24 +..........................
+    25  ########..................
+    26  ########........####......
+    27  ########################..
+    28  ########################..
+    29  ########################..
+    30 +####.....N#D#.......####..
+    31 +####.......@....S...####..
+    32 +####................####..
+    33 +####vvvvvv..vvvvvvvv####..
+    34 +####................######
+    35 +####....................##
+    36 +####......................
+    37 +####......................
+    38 +##########################
+    39 +##########################
+    40 +++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (48, 15) ROCKET_M
+    (38, 14) FAT_MAN
+    (36, 14) POLIWRATH
+    (11, 18) LITTLE_GIRL
+    (18, 22) WOMAN_2
+    (30, 24) OLD_MAN_1
+    (26, 19) OLD_MAN_2
+    (38, 31) ROCKET_M
+    (9, 30) OLD_MAN_1
+    (52, 22) CUT_TREE
+    (25, 10) BOY
+    (5, 3) ITEM_BALL
+    (47, 24) SCIENTIST
+  doors/warps: (34,21)->CELADON_CITY_GAME_CORNER; (11,14)->CELADON_CITY_DEPARTMENT_STORE_1F; (15,14)->CELADON_CITY_DEPARTMENT_STORE_1F; (30,11)->CELADON_CITY_CONDOMINIUMS_1F; (48,11)->CELADON_CITY_POKEMON_CENTER_1F; (39,20)->CELADON_CITY_GAME_CORNER_PRIZE_ROOM; (11,30)->CELADON_CITY_GYM; (37,29)->CELADON_CITY_RESTAURANT; (41,29)->CELADON_CITY_HOUSE1; (49,29)->CELADON_CITY_HOTEL; (30,4)->CELADON_CITY_CONDOMINIUMS_1F
+  signs/hidden: (45,23) (38,23) (33,23) (22,18) (26,11) (33,16) (18,14) (16,31) (55,20)
+  connections: left->ROUTE16; right->ROUTE7
+[CeladonCity (11,31) facing UP; free to move]
+
+### 2026-12-23T02:58:01Z took 0.54s
+$ travel 11 30 | map
+> travel 11 30
+  went through the door: now in CeladonCity_Gym (6,18)
+> map
+  CeladonCity_Gym (6,18) facing UP; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +######.######+
+     1 +#############+
+     2 +#...........#+
+     3 +#..#######..#+
+     4 +##.##NNN.#.##+
+     5 +#..N.....#..#+
+     6 +#.N#.....N..#+
+     7 +#..#....N#N.#+
+     8 +#..###N###..#+
+     9 +#..##...##..#+
+    10 +#........N.##+
+    11 +##.N........#+
+    12 +#...........#+
+    13 +#..##...##..#+
+    14 +#..##...##..#+
+    15 +#...........#+
+    16 +#...S...S...#+
+    17 +#...........#+
+    18 +#.....@.....#+
+    19 +#############+
+    20 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (3, 11) LASS TRAINER sight 3
+    (9, 10) BEAUTY TRAINER sight 3
+    (10, 7) PICNICKER TRAINER sight 2
+    (2, 6) BEAUTY TRAINER sight 4
+    (5, 4) BEAUTY TRAINER sight 3
+    (7, 4) LASS TRAINER sight 2
+    (6, 4) ERIKA
+    (8, 7) COOLTRAINER_F TRAINER sight 2
+    (6, 8) CUT_TREE
+    (3, 5) CUT_TREE
+    (9, 6) CUT_TREE
+  doors/warps: (6,18)->CELADON_CITY
+  signs/hidden: (4,16) (8,16)
+[CeladonCity_Gym (6,18) facing UP; free to move]
+
+### 2026-12-23T02:58:04Z took 0.33s
+$ travel 6 5 | look
+> travel 6 5
+  no way found from (6, 18) to (6,5): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[CeladonCity_Gym (6,18) facing UP; free to move]
+
+### 2026-12-23T02:58:07Z took 0.62s
+$ travel 6 9 | state | look
+> travel 6 9
+  stopped at (6, 11): a script or conversation started (use text): I should tell you about this GYM. / Only real ladies are allowed in here!
+> state
+  frame 1385539  overworld
+  map CeladonCity_Gym (10.16)  x 6 y 11  money 18218
+  badges: Kanto [1, 2, 3]  Johto none
+  party (6):
+    SPEAROW      lv 18  hp 42/42       PECK, GROWL, LEER, FURY_ATTACK
+    KADABRA      lv 22  hp 56/56       PSYBEAM, CONFUSION, DISABLE, FLASH (HM05)
+    WARTORTLE    lv 33  hp 89/89       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 20  hp 35/35       SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+> look
+  CeladonCity_Gym (6,11) facing UP; script or conversation running (use text)
+        0         1   
+        01234567890123
+     2 +#...........#+
+     3 +#..#######..#+
+     4 +##.##NNN.#.##+
+     5 +#..N.....#..#+
+     6 +#.N#.....N..#+
+     7 +#..#....N#N.#+
+     8 +#..###N###..#+
+     9 +#..##...##..#+
+    10 +#........N.##+
+    11 +##...N@.....#+
+    12 +#...........#+
+    13 +#..##...##..#+
+    14 +#..##...##..#+
+    15 +#...........#+
+    16 +#...S...S...#+
+    17 +#...........#+
+    18 +#.....D.....#+
+    19 +#############+
+    20 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 11) LASS TRAINER sight 3
+    (9, 10) BEAUTY TRAINER sight 3
+    (10, 7) PICNICKER TRAINER sight 2
+    (2, 6) BEAUTY TRAINER sight 4
+    (5, 4) BEAUTY TRAINER sight 3
+    (7, 4) LASS TRAINER sight 2
+    (6, 4) ERIKA
+    (8, 7) COOLTRAINER_F TRAINER sight 2
+    (6, 8) CUT_TREE
+    (3, 5) CUT_TREE
+    (9, 6) CUT_TREE
+  doors/warps: (6,18)->CELADON_CITY
+  signs/hidden: (4,16) (8,16)
+  text: I should tell you about this GYM. / Only real ladies are allowed in here!
+[CeladonCity_Gym (6,11) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T02:58:10Z took 1.74s
+$ press A | text 60 | wait battle-menu 1500 | b
+> press A
+  frame=1385555
+> text 60
+  "I should tell you about this GYM. / Only real ladies are allowed in here!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1386703
+> b
+  TRAINER battle; battle
+    you: SPEAROW lv18 hp 42/42 
+    foe: BELLSPROUT lv23 HP bar 48/48 
+      move 1: PECK FLYING pp 35 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: LEER NORMAL pp 30 power - accuracy 100  The foe is given an intimidating look that lowers its DEFENSE stat.
+      move 4: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+    party 1: SPEAROW lv18 42/42 
+    party 2: KADABRA lv22 56/56 
+    party 3: WARTORTLE lv33 89/89 
+    party 4: DIGLETT lv20 35/35 
+    party 5: RATTATA lv4 16/16 
+    party 6: PIDGEY lv3 15/15 
+    last text: What will SPEAROW do?
+[CeladonCity_Gym (6,11) facing UP; battle]
+
+### 2026-12-23T02:58:13Z took 1.95s
+$ auto 1 10 | b
+> auto 1 10
+  SPEAROW used PECK!
+  It’s super effective!
+  Foe BELLSPROUT used POISONPOWDER!
+  SPEAROW was poisoned!
+  SPEAROW is hurt by poison!
+  -> menu; you SPEAROW 37/42 PSN, foe: BELLSPROUT lv23 HP bar 23/48 
+  SPEAROW used PECK!
+  It’s super effective!
+  Foe BELLSPROUT fainted! /
+  SPEAROW gained 414 EXP. Points! /
+  LASS KAY is about to use WEEPINBELL. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: SPEAROW lv18 hp 37/42 PSN
+    foe: BELLSPROUT lv23 HP bar 0/48 
+      move 1: PECK FLYING pp 33 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: LEER NORMAL pp 30 power - accuracy 100  The foe is given an intimidating look that lowers its DEFENSE stat.
+      move 4: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+    party 1: SPEAROW lv18 37/42 PSN
+    party 2: KADABRA lv22 56/56 
+    party 3: WARTORTLE lv33 89/89 
+    party 4: DIGLETT lv20 35/35 
+    party 5: RATTATA lv4 16/16 
+    party 6: PIDGEY lv3 15/15 
+    last text: LASS KAY is about to use WEEPINBELL. / Will RIVER change POKéMON?
+[CeladonCity_Gym (6,11) facing UP; battle]
+
+### 2026-12-23T02:58:17Z took 2.76s
+$ auto 1 10 | text 30 | state
+> auto 1 10
+  LASS KAY is about to use WEEPINBELL. / Will RIVER change POKéMON?
+  LASS KAY is about to use WEEPINBELL. / Will RIVER change POKéMON?
+  LASS KAY sent out WEEPINBELL!
+  WEEPINBELL♀
+  SPEAROW is hurt by poison!
+  Foe WEEPINBELL used WRAP!
+  SPEAROW was WRAPPED by Foe WEEPINBELL!
+  SPEAROW used PECK!
+  It’s super effective!
+  SPEAROW is hurt by poison!
+  SPEAROW is hurt by WRAP!
+  -> menu; you SPEAROW 17/42 PSN, foe: WEEPINBELL lv23 HP bar 28/48 
+  Foe WEEPINBELL used WRAP!
+  SPEAROW used PECK!
+  It’s super effective!
+  SPEAROW is hurt by poison!
+  SPEAROW is hurt by WRAP!
+  -> menu; you SPEAROW 2/42 PSN, foe: WEEPINBELL lv23 HP bar 9/48 
+  -> stopped: SPEAROW is at 2/42 (at or below 10%)
+> text 30
+  -> a battle started (b shows it)
+> state
+  frame 1391425  not in the overworld (menu, battle or script screen)
+  map CeladonCity_Gym (10.16)  x 6 y 11  money 18218
+  badges: Kanto [1, 2, 3]  Johto none
+  party (6):
+    SPEAROW      lv 18  hp 2/42        PECK, GROWL, LEER, FURY_ATTACK
+    KADABRA      lv 22  hp 56/56       PSYBEAM, CONFUSION, DISABLE, FLASH (HM05)
+    WARTORTLE    lv 33  hp 89/89       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 20  hp 35/35       SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[CeladonCity_Gym (6,11) facing UP; battle]
+
+### 2026-12-23T02:58:19Z took 0.71s
+$ use SUPER_POTION SPEAROW | b
+> use SUPER_POTION SPEAROW
+  SUPER_POTION: no party screen opened (this item may not need a target; look at a shot)
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: SPEAROW lv18 hp 2/42 PSN
+    foe: WEEPINBELL lv23 HP bar 9/48 
+      move 1: PECK FLYING pp 31 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: LEER NORMAL pp 30 power - accuracy 100  The foe is given an intimidating look that lowers its DEFENSE stat.
+      move 4: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+    party 1: SPEAROW lv18 2/42 PSN
+    party 2: KADABRA lv22 56/56 
+    party 3: WARTORTLE lv33 89/89 
+    party 4: DIGLETT lv20 35/35 
+    party 5: RATTATA lv4 16/16 
+    party 6: PIDGEY lv3 15/15 
+    last text: What will SPEAROW do?
+[CeladonCity_Gym (6,11) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T02:58:20Z took 0.33s
+$ shot
+> shot
+  .reclamation/emu/river/shots/river-1797994700934.png
+[CeladonCity_Gym (6,11) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T02:58:23Z took 0.63s
+$ press A | frames 120 | shot
+> press A
+  frame=1391807
+> frames 120
+  frame=1391927
+> shot
+  .reclamation/emu/river/shots/river-1797994703803.png
+[CeladonCity_Gym (6,11) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T02:58:27Z took 1.16s
+$ press A | frames 200 | press A | frames 600 | b | state
+> press A
+  frame=1391945
+> frames 200
+  frame=1392145
+> press A
+  frame=1392161
+> frames 600
+  frame=1392761
+> b
+  TRAINER battle; battle
+    you: SPEAROW lv18 hp 30/42 PSN
+    foe: WEEPINBELL lv23 HP bar 9/48 
+      move 1: PECK FLYING pp 31 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: LEER NORMAL pp 30 power - accuracy 100  The foe is given an intimidating look that lowers its DEFENSE stat.
+      move 4: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+    party 1: SPEAROW lv18 30/42 PSN
+    party 2: KADABRA lv22 56/56 
+    party 3: WARTORTLE lv33 89/89 
+    party 4: DIGLETT lv20 35/35 
+    party 5: RATTATA lv4 16/16 
+    party 6: PIDGEY lv3 15/15 
+    last text: SPEAROW was freed from WRAP!
+> state
+  frame 1392761  not in the overworld (menu, battle or script screen)
+  map CeladonCity_Gym (10.16)  x 6 y 11  money 18218
+  badges: Kanto [1, 2, 3]  Johto none
+  party (6):
+    SPEAROW      lv 18  hp 30/42       PECK, GROWL, LEER, FURY_ATTACK
+    KADABRA      lv 22  hp 56/56       PSYBEAM, CONFUSION, DISABLE, FLASH (HM05)
+    WARTORTLE    lv 33  hp 89/89       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 20  hp 35/35       SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[CeladonCity_Gym (6,11) facing UP; battle]
+
+### 2026-12-23T02:58:30Z took 2.28s
+$ fight 1 | b | state
+> fight 1
+  Foe WEEPINBELL used WRAP!
+  A critical hit!
+  SPEAROW was WRAPPED by Foe WEEPINBELL!
+  SPEAROW used PECK!
+  It’s super effective!
+  Foe WEEPINBELL fainted! /
+  SPEAROW gained 744 EXP. Points! /
+  SPEAROW♀
+  SPEAROW grew to LV. 19! /
+  SPEAROW is trying to learn PURSUIT. /
+  But, SPEAROW can’t learn more than four moves. /
+  Delete a move to make room for PURSUIT?
+  -> a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it
+> b
+  TRAINER battle; battle
+    you: SPEAROW lv19 hp 15/44 PSN
+    foe: WEEPINBELL lv23 HP bar 0/48 
+      move 1: PECK FLYING pp 30 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: LEER NORMAL pp 30 power - accuracy 100  The foe is given an intimidating look that lowers its DEFENSE stat.
+      move 4: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+    party 1: SPEAROW lv19 15/44 PSN
+    party 2: KADABRA lv22 56/56 
+    party 3: WARTORTLE lv33 89/89 
+    party 4: DIGLETT lv20 35/35 
+    party 5: RATTATA lv4 16/16 
+    party 6: PIDGEY lv3 15/15 
+    last text: Delete a move to make room for PURSUIT?
+> state
+  frame 1394649  not in the overworld (menu, battle or script screen)
+  map CeladonCity_Gym (10.16)  x 6 y 11  money 18218
+  badges: Kanto [1, 2, 3]  Johto none
+  party (6):
+    SPEAROW      lv 19  hp 15/44       PECK, GROWL, LEER, FURY_ATTACK
+    KADABRA      lv 22  hp 56/56       PSYBEAM, CONFUSION, DISABLE, FLASH (HM05)
+    WARTORTLE    lv 33  hp 89/89       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 20  hp 35/35       SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[CeladonCity_Gym (6,11) facing UP; battle]
+
+### 2026-12-23T02:58:34Z took 1.70s
+$ learn LEER | text 60 | state
+> learn LEER
+  WEEPINBELL♀
+  1, 2, and… … … Poof! /
+  SPEAROW forgot LEER. /
+  And… /
+  SPEAROW learned PURSUIT! /
+  Player defeated LASS KAY! /
+  You’re too rough!
+  RIVER got ¥368 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> state
+  frame 1396353  overworld
+  map CeladonCity_Gym (10.16)  x 6 y 11  money 18586
+  badges: Kanto [1, 2, 3]  Johto none
+  party (6):
+    SPEAROW      lv 19  hp 15/44       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 22  hp 56/56       PSYBEAM, CONFUSION, DISABLE, FLASH (HM05)
+    WARTORTLE    lv 33  hp 89/89       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 20  hp 35/35       SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[CeladonCity_Gym (6,11) facing UP; free to move]
+
+### 2026-12-23T02:58:39Z took 1.82s
+$ use SUPER_POTION SPEAROW | travel 6 9 | press UP | press A | text 60 | frames 200 | look
+> use SUPER_POTION SPEAROW
+  chose party member 1: SPEAROW lv19
+  -> now SPEAROW 44/44
+> travel 6 9
+  stopped at (6, 10): a script or conversation started (use text): Oh, welcome. I was getting bored.
+> press UP
+  frame=1397750
+> press A
+  frame=1397766
+> text 60
+  "Oh, welcome. I was getting bored."
+  -> a menu or scene opened (look at a shot)
+> frames 200
+  frame=1398106
+> look
+  CeladonCity_Gym (6,10) facing UP; battle
+        0         1   
+        01234567890123
+     1 +#############+
+     2 +#...........#+
+     3 +#..#######..#+
+     4 +##.##NNN.#.##+
+     5 +#..N.....#..#+
+     6 +#.N#.....N..#+
+     7 +#..#....N#N.#+
+     8 +#..###N###..#+
+     9 +#..##...##..#+
+    10 +#.....@N...##+
+    11 +##...N......#+
+    12 +#...........#+
+    13 +#..##...##..#+
+    14 +#..##...##..#+
+    15 +#...........#+
+    16 +#...S...S...#+
+    17 +#...........#+
+    18 +#.....D.....#+
+    19 +#############+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 11) LASS TRAINER sight 3
+    (7, 10) BEAUTY TRAINER sight 3
+    (10, 7) PICNICKER TRAINER sight 2
+    (2, 6) BEAUTY TRAINER sight 4
+    (5, 4) BEAUTY TRAINER sight 3
+    (7, 4) LASS TRAINER sight 2
+    (6, 4) ERIKA
+    (8, 7) COOLTRAINER_F TRAINER sight 2
+    (6, 8) CUT_TREE
+    (3, 5) CUT_TREE
+    (9, 6) CUT_TREE
+  doors/warps: (6,18)->CELADON_CITY
+  signs/hidden: (4,16) (8,16)
+  text: Oh, welcome. I was getting bored.
+[CeladonCity_Gym (6,10) facing UP; battle]
+
+### 2026-12-23T02:58:41Z took 0.86s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 1398784
+> b
+  TRAINER battle; battle
+    you: SPEAROW lv19 hp 44/44 PSN
+    foe: ODDISH lv21 HP bar 48/48 
+      move 1: PECK FLYING pp 30 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: PURSUIT DARK pp 20 power 40 accuracy 100  An attack move that works especially well on a foe that is switching out.
+      move 4: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+    party 1: SPEAROW lv19 44/44 PSN
+    party 2: KADABRA lv22 56/56 
+    party 3: WARTORTLE lv33 89/89 
+    party 4: DIGLETT lv20 35/35 
+    party 5: RATTATA lv4 16/16 
+    party 6: PIDGEY lv3 15/15 
+    last text: What will SPEAROW do?
+[CeladonCity_Gym (6,10) facing UP; battle]
+
+### 2026-12-23T02:58:45Z took 2.99s
+$ auto 1 10 | b
+> auto 1 10
+  SPEAROW used PECK!
+  It’s super effective!
+  Foe ODDISH used SWEET SCENT!
+  SPEAROW’s evasiveness fell!
+  SPEAROW is hurt by poison!
+  -> menu; you SPEAROW 39/44 PSN, foe: ODDISH lv21 HP bar 24/48 
+  SPEAROW used PECK!
+  It’s super effective!
+  Foe ODDISH used SWEET SCENT!
+  SPEAROW’s evasiveness fell!
+  SPEAROW is hurt by poison!
+  -> menu; you SPEAROW 34/44 PSN, foe: ODDISH lv21 HP bar 1/48 
+  SPEAROW used PECK!
+  It’s super effective!
+  Foe ODDISH fainted! /
+  SPEAROW gained 351 EXP. Points! /
+  BEAUTY BRIDGET is about to use BELLSPROUT. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: SPEAROW lv19 hp 34/44 PSN
+    foe: ODDISH lv21 HP bar 0/48 
+      move 1: PECK FLYING pp 27 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: PURSUIT DARK pp 20 power 40 accuracy 100  An attack move that works especially well on a foe that is switching out.
+      move 4: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+    party 1: SPEAROW lv19 34/44 PSN
+    party 2: KADABRA lv22 56/56 
+    party 3: WARTORTLE lv33 89/89 
+    party 4: DIGLETT lv20 35/35 
+    party 5: RATTATA lv4 16/16 
+    party 6: PIDGEY lv3 15/15 
+    last text: BEAUTY BRIDGET is about to use BELLSPROUT. / Will RIVER change POKéMON?
+[CeladonCity_Gym (6,10) facing UP; battle]
+
+### 2026-12-23T02:58:49Z took 2.85s
+$ auto 1 10 | text 60 | state
+> auto 1 10
+  BEAUTY BRIDGET is about to use BELLSPROUT. / Will RIVER change POKéMON?
+  BEAUTY BRIDGET is about to use BELLSPROUT. / Will RIVER change POKéMON?
+  BEAUTY BRIDGET sent out BELLSPROUT!
+  BELLSPROUT♀
+  SPEAROW is hurt by poison!
+  SPEAROW used PECK!
+  It’s super effective!
+  Foe BELLSPROUT used WRAP!
+  SPEAROW was WRAPPED by Foe BELLSPROUT!
+  SPEAROW is hurt by poison!
+  SPEAROW is hurt by WRAP!
+  What will SPEAROW do?
+  -> menu; you SPEAROW 16/44 PSN, foe: BELLSPROUT lv21 HP bar 16/48 
+  SPEAROW used PECK!
+  It’s super effective!
+  Foe BELLSPROUT fainted! /
+  SPEAROW gained 378 EXP. Points! /
+  SPEAROW♀
+  SPEAROW grew to LV. 20! /
+  BEAUTY BRIDGET is about to use ODDISH. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 1404874  not in the overworld (menu, battle or script screen)
+  map CeladonCity_Gym (10.16)  x 6 y 10  money 18586
+  badges: Kanto [1, 2, 3]  Johto none
+  party (6):
+    SPEAROW      lv 20  hp 18/46       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 22  hp 56/56       PSYBEAM, CONFUSION, DISABLE, FLASH (HM05)
+    WARTORTLE    lv 33  hp 89/89       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 20  hp 35/35       SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[CeladonCity_Gym (6,10) facing UP; battle]
+
+### 2026-12-23T02:58:54Z took 3.06s
+$ switch KADABRA | auto 1 12 | frames 900 | text 60 | state
+> switch KADABRA
+  BELLSPROUT♀
+  SPEAROW, good! Come back!
+  Go! KADABRA!
+  KADABRA♀
+  BEAUTY BRIDGET sent out ODDISH!
+  ODDISH♀
+  What will KADABRA do?
+  -> menu; out now: KADABRA 56/56
+> auto 1 12
+  KADABRA used PSYBEAM!
+  It’s super effective!
+  Foe ODDISH fainted! /
+  KADABRA gained 351 EXP. Points! /
+  KADABRA♀
+  KADABRA grew to LV. 23! /
+  KADABRA is trying to learn REFLECT. /
+  But, KADABRA can’t learn more than four moves. /
+  Delete a move to make room for REFLECT?
+  -> a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it
+> frames 900
+  frame=1407930
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 1407930  not in the overworld (menu, battle or script screen)
+  map CeladonCity_Gym (10.16)  x 6 y 10  money 18586
+  badges: Kanto [1, 2, 3]  Johto none
+  party (6):
+    SPEAROW      lv 20  hp 18/46       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 23  hp 58/58       PSYBEAM, CONFUSION, DISABLE, FLASH (HM05)
+    WARTORTLE    lv 33  hp 89/89       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 20  hp 35/35       SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[CeladonCity_Gym (6,10) facing UP; battle]
+
+### 2026-12-23T02:58:57Z took 2.33s
+$ learn no | frames 1200 | text 60 | frames 600 | shot | state
+> learn no
+  KADABRA did not learn REFLECT. /
+  BEAUTY BRIDGET is about to use BELLSPROUT. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> frames 1200
+  frame=1409786
+> text 60
+  -> a battle started (b shows it)
+> frames 600
+  frame=1410386
+> shot
+  .reclamation/emu/river/shots/river-1797994737745.png
+> state
+  frame 1410388  not in the overworld (menu, battle or script screen)
+  map CeladonCity_Gym (10.16)  x 6 y 10  money 18586
+  badges: Kanto [1, 2, 3]  Johto none
+  party (6):
+    SPEAROW      lv 20  hp 18/46       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 23  hp 58/58       PSYBEAM, CONFUSION, DISABLE, FLASH (HM05)
+    WARTORTLE    lv 33  hp 89/89       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 20  hp 35/35       SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[CeladonCity_Gym (6,10) facing UP; battle]
+
+### 2026-12-23T02:59:00Z took 1.81s
+$ auto 1 12 | text 60 | state
+> auto 1 12
+  BEAUTY BRIDGET is about to use BELLSPROUT. / Will RIVER change POKéMON?
+  BEAUTY BRIDGET is about to use BELLSPROUT. / Will RIVER change POKéMON?
+  BEAUTY BRIDGET sent out BELLSPROUT!
+  BELLSPROUT♀
+  KADABRA used PSYBEAM!
+  It’s super effective!
+  Foe BELLSPROUT fainted! /
+  KADABRA gained 378 EXP. Points! /
+  Player defeated BEAUTY BRIDGET! /
+  My makeup!
+  RIVER got ¥1512 for winning! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 1411926  not in the overworld (menu, battle or script screen)
+  map CeladonCity_Gym (10.16)  x 6 y 10  money 20098
+  badges: Kanto [1, 2, 3]  Johto none
+  party (6):
+    SPEAROW      lv 20  hp 18/46       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 23  hp 58/58       PSYBEAM, CONFUSION, DISABLE, FLASH (HM05)
+    WARTORTLE    lv 33  hp 89/89       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 20  hp 35/35       SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[CeladonCity_Gym (6,10) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T02:59:02Z took 0.77s
+$ frames 300 | shot
+> frames 300
+  frame=1412226
+> shot
+  .reclamation/emu/river/shots/river-1797994742684.png
+[CeladonCity_Gym (6,10) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T02:59:06Z took 1.82s
+$ frames 1200 | text 60 | frames 600 | text 60 | state
+> frames 1200
+  frame=1413428
+> text 60
+  -> a battle started (b shows it)
+> frames 600
+  frame=1414028
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 1414028  not in the overworld (menu, battle or script screen)
+  map CeladonCity_Gym (10.16)  x 6 y 10  money 20098
+  badges: Kanto [1, 2, 3]  Johto none
+  party (6):
+    FEAROW       lv 20  hp 28/56       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 23  hp 58/58       PSYBEAM, CONFUSION, DISABLE, FLASH (HM05)
+    WARTORTLE    lv 33  hp 89/89       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 20  hp 35/35       SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[CeladonCity_Gym (6,10) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T02:59:08Z took 0.33s
+$ shot
+> shot
+  .reclamation/emu/river/shots/river-1797994748153.png
+[CeladonCity_Gym (6,10) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T02:59:12Z took 1.61s
+$ press A | frames 300 | text 60 | use SUPER_POTION FEAROW | look
+> press A
+  frame=1414046
+> frames 300
+  frame=1414346
+> text 60
+  -> free to move
+> use SUPER_POTION FEAROW
+  chose party member 1: FEAROW lv20
+  -> now FEAROW 56/56
+> look
+  CeladonCity_Gym (6,10) facing UP; free to move
+        0         1   
+        01234567890123
+     1 +#############+
+     2 +#...........#+
+     3 +#..#######..#+
+     4 +##.##NNN.#.##+
+     5 +#..N.....#..#+
+     6 +#.N#.....N..#+
+     7 +#..#....N#N.#+
+     8 +#..###N###..#+
+     9 +#..##...##..#+
+    10 +#.....@N...##+
+    11 +##...N......#+
+    12 +#...........#+
+    13 +#..##...##..#+
+    14 +#..##...##..#+
+    15 +#...........#+
+    16 +#...S...S...#+
+    17 +#...........#+
+    18 +#.....D.....#+
+    19 +#############+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 11) LASS TRAINER sight 3
+    (7, 10) BEAUTY TRAINER sight 3
+    (10, 7) PICNICKER TRAINER sight 2
+    (2, 6) BEAUTY TRAINER sight 4
+    (5, 4) BEAUTY TRAINER sight 3
+    (7, 4) LASS TRAINER sight 2
+    (6, 4) ERIKA
+    (8, 7) COOLTRAINER_F TRAINER sight 2
+    (6, 8) CUT_TREE
+    (3, 5) CUT_TREE
+    (9, 6) CUT_TREE
+  doors/warps: (6,18)->CELADON_CITY
+  signs/hidden: (4,16) (8,16)
+[CeladonCity_Gym (6,10) facing UP; free to move]
+
+### 2026-12-23T02:59:21Z took 6.59s
+$ travel 6 17 | walk down 2 | travel 40 36 | press UP | press A | text 60 | frames 200 | travel 48 11 | goto 7 4 | press UP | press A | text 60 | save | state
+> travel 6 17
+  at (6,17)
+> walk down 2
+  went through a warp to CeladonCity (11,30)
+> travel 40 36
+  at (40,36)
+> press UP
+  frame=1416203
+> press A
+  frame=1416219
+> text 60
+  "This tree looks like it can be CUT down! / Would you like to CUT it?"
+  "DIGLETT used CUT!"
+  -> free to move
+> frames 200
+  frame=1416939
+> travel 48 11
+  went through the door: now in CeladonCity_PokemonCenter_1F (7,8)
+> goto 7 4
+  at (7,4)
+> press UP
+  frame=1417598
+> press A
+  frame=1417614
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> save
+  saved
+> state
+  frame 1419986  overworld
+  map CeladonCity_PokemonCenter_1F (10.12)  x 7 y 4  money 20098
+  badges: Kanto [1, 2, 3]  Johto none
+  party (6):
+    FEAROW       lv 20  hp 56/56       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 23  hp 58/58       PSYBEAM, CONFUSION, DISABLE, FLASH (HM05)
+    WARTORTLE    lv 33  hp 89/89       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 20  hp 35/35       SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[CeladonCity_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T02:59:27Z took 3.69s
+$ goto 7 8 | walk down 1 | travel 40 34 | press DOWN | press A | text 60 | frames 200 | travel 11 30 | travel 6 9 | press UP | press A | text 60 | frames 200 | travel 6 5 | look
+> goto 7 8
+  went through (walking DOWN): now in CeladonCity (48,11)
+> walk down 1
+  at (48,12), moved 1 of 1
+> travel 40 34
+  at (40,34)
+> press DOWN
+  frame=1420648
+> press A
+  frame=1420664
+> text 60
+  "This tree looks like it can be CUT down! / Would you like to CUT it?"
+  "DIGLETT used CUT!"
+  -> free to move
+> frames 200
+  frame=1421384
+> travel 11 30
+  went through the door: now in CeladonCity_Gym (6,18)
+> travel 6 9
+  at (6,9)
+> press UP
+  frame=1421977
+> press A
+  frame=1421993
+> text 60
+  "This tree looks like it can be CUT down! / Would you like to CUT it?"
+  "DIGLETT used CUT!"
+  -> free to move
+> frames 200
+  frame=1422713
+> travel 6 5
+  stopped at (6, 7): a script or conversation started (use text): Welcome to CELADON GYM! / You’d better not underestimate the nice ladies here.
+> look
+  CeladonCity_Gym (6,7) facing UP; script or conversation running (use text)
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +######.######+
+     1 +#############+
+     2 +#...........#+
+     3 +#..#######..#+
+     4 +##.##NNN.#.##+
+     5 +#..N.....#..#+
+     6 +#.N#.....N..#+
+     7 +#..#..@N.#N.#+
+     8 +#..###.###..#+
+     9 +#..##...##..#+
+    10 +#........N.##+
+    11 +##.N........#+
+    12 +#...........#+
+    13 +#..##...##..#+
+    14 +#..##...##..#+
+    15 +#...........#+
+    16 +#...S...S...#+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (3, 11) LASS TRAINER sight 3
+    (9, 10) BEAUTY TRAINER sight 3
+    (10, 7) PICNICKER TRAINER sight 2
+    (2, 6) BEAUTY TRAINER sight 4
+    (5, 4) BEAUTY TRAINER sight 3
+    (7, 4) LASS TRAINER sight 2
+    (6, 4) ERIKA
+    (7, 7) COOLTRAINER_F TRAINER sight 2
+    (3, 5) CUT_TREE
+    (9, 6) CUT_TREE
+  doors/warps: (6,18)->CELADON_CITY
+  signs/hidden: (4,16) (8,16)
+  text: Welcome to CELADON GYM! / You’d better not underestimate the nice ladies here.
+[CeladonCity_Gym (6,7) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T02:59:32Z took 4.17s
+$ press A | text 60 | wait battle-menu 1500 | auto 1 12 | b
+> press A
+  frame=1422946
+> text 60
+  "Welcome to CELADON GYM! / You’d better not underestimate the nice ladies here."
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1424144
+> auto 1 12
+  FEAROW used PECK!
+  It’s super effective!
+  Foe BELLSPROUT used STUN SPORE!
+  FEAROW is paralyzed! It may be unable to move!
+  What will FEAROW do?
+  -> menu; you FEAROW 56/56 PAR, foe: BELLSPROUT lv22 HP bar 5/48 
+  COOLTRAINER MARY used SUPER POTION!
+  Foe BELLSPROUT’s SUPER POTION restored health!
+  FEAROW used PECK!
+  It’s super effective!
+  What will FEAROW do?
+  -> menu; you FEAROW 56/56 PAR, foe: BELLSPROUT lv22 HP bar 2/48 
+  Foe BELLSPROUT used WRAP!
+  FEAROW was WRAPPED by Foe BELLSPROUT!
+  FEAROW used PECK!
+  It’s super effective!
+  Foe BELLSPROUT fainted! /
+  FEAROW gained 396 EXP. Points! /
+  COOLTRAINER MARY is about to use ODDISH. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: FEAROW lv20 hp 52/56 PAR
+    foe: BELLSPROUT lv22 HP bar 0/48 
+      move 1: PECK FLYING pp 32 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: PURSUIT DARK pp 20 power 40 accuracy 100  An attack move that works especially well on a foe that is switching out.
+      move 4: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+    party 1: FEAROW lv20 52/56 PAR
+    party 2: KADABRA lv23 58/58 
+    party 3: WARTORTLE lv33 89/89 
+    party 4: DIGLETT lv20 35/35 
+    party 5: RATTATA lv4 16/16 
+    party 6: PIDGEY lv3 15/15 
+    last text: COOLTRAINER MARY is about to use ODDISH. / Will RIVER change POKéMON?
+[CeladonCity_Gym (6,7) facing UP; battle]
+
+### 2026-12-23T02:59:36Z took 2.63s
+$ auto 1 14 | text 60 | state
+> auto 1 14
+  COOLTRAINER MARY is about to use ODDISH. / Will RIVER change POKéMON?
+  COOLTRAINER MARY is about to use ODDISH. / Will RIVER change POKéMON?
+  COOLTRAINER MARY sent out ODDISH!
+  ODDISH♀
+  What will FEAROW do?
+  Foe ODDISH used SWEET SCENT!
+  FEAROW’s evasiveness fell!
+  FEAROW used PECK!
+  It’s super effective!
+  -> menu; you FEAROW 52/56 PAR, foe: ODDISH lv22 HP bar 19/48 
+  Foe ODDISH used ABSORB!
+  It’s not very effective…
+  FEAROW had its energy drained!
+  FEAROW used PECK!
+  It’s super effective!
+  Foe ODDISH fainted! /
+  FEAROW gained 367 EXP. Points! /
+  COOLTRAINER MARY is about to use WEEPINBELL. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 1430136  not in the overworld (menu, battle or script screen)
+  map CeladonCity_Gym (10.16)  x 6 y 7  money 20098
+  badges: Kanto [1, 2, 3]  Johto none
+  party (6):
+    FEAROW       lv 20  hp 48/56       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 23  hp 58/58       PSYBEAM, CONFUSION, DISABLE, FLASH (HM05)
+    WARTORTLE    lv 33  hp 89/89       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 20  hp 35/35       SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[CeladonCity_Gym (6,7) facing UP; battle]
+
+### 2026-12-23T02:59:40Z took 2.69s
+$ auto 1 14 | text 60 | state
+> auto 1 14
+  COOLTRAINER MARY is about to use WEEPINBELL. / Will RIVER change POKéMON?
+  COOLTRAINER MARY is about to use WEEPINBELL. / Will RIVER change POKéMON?
+  COOLTRAINER MARY sent out WEEPINBELL!
+  WEEPINBELL♀
+  What will FEAROW do?
+  Foe WEEPINBELL used GROWTH!
+  Foe WEEPINBELL’s SP. ATK rose!
+  FEAROW used PECK!
+  It’s super effective!
+  What will FEAROW do?
+  -> menu; you FEAROW 48/56 PAR, foe: WEEPINBELL lv22 HP bar 19/48 
+  Foe WEEPINBELL used VINE WHIP!
+  A critical hit!
+  It’s not very effective…
+  FEAROW used PECK!
+  It’s super effective!
+  Foe WEEPINBELL fainted! /
+  FEAROW gained 711 EXP. Points! /
+  FEAROW♀
+  FEAROW grew to LV. 21! /
+  COOLTRAINER MARY is about to use GLOOM. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 1433118  not in the overworld (menu, battle or script screen)
+  map CeladonCity_Gym (10.16)  x 6 y 7  money 20098
+  badges: Kanto [1, 2, 3]  Johto none
+  party (6):
+    FEAROW       lv 21  hp 25/59       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 23  hp 58/58       PSYBEAM, CONFUSION, DISABLE, FLASH (HM05)
+    WARTORTLE    lv 33  hp 89/89       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 20  hp 35/35       SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[CeladonCity_Gym (6,7) facing UP; battle]
+
+### 2026-12-23T02:59:43Z took 2.53s
+$ switch KADABRA | auto 1 14 | text 60 | state
+> switch KADABRA
+  WEEPINBELL♀
+  FEAROW, good! Come back!
+  Go! KADABRA!
+  KADABRA♀
+  COOLTRAINER MARY sent out GLOOM!
+  GLOOM♀
+  -> menu; out now: KADABRA 58/58
+> auto 1 14
+  KADABRA used PSYBEAM!
+  It’s super effective!
+  Foe GLOOM fainted! /
+  KADABRA gained 621 EXP. Points! /
+  COOLTRAINER MARY is about to use IVYSAUR. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 1434856  not in the overworld (menu, battle or script screen)
+  map CeladonCity_Gym (10.16)  x 6 y 7  money 20098
+  badges: Kanto [1, 2, 3]  Johto none
+  party (6):
+    FEAROW       lv 21  hp 25/59       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 23  hp 58/58       PSYBEAM, CONFUSION, DISABLE, FLASH (HM05)
+    WARTORTLE    lv 33  hp 89/89       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 20  hp 35/35       SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[CeladonCity_Gym (6,7) facing UP; battle]
+
+### 2026-12-23T02:59:47Z took 2.93s
+$ auto 1 14 | text 60 | state | look
+> auto 1 14
+  COOLTRAINER MARY is about to use IVYSAUR. / Will RIVER change POKéMON?
+  COOLTRAINER MARY is about to use IVYSAUR. / Will RIVER change POKéMON?
+  COOLTRAINER MARY sent out IVYSAUR!
+  IVYSAUR♂
+  KADABRA used PSYBEAM!
+  It’s super effective!
+  Foe IVYSAUR used RAZOR LEAF!
+  Foe IVYSAUR’s attack missed!
+  -> menu; you KADABRA 58/58 , foe: IVYSAUR lv22 HP bar 3/48 
+  KADABRA used PSYBEAM!
+  It’s super effective!
+  Foe IVYSAUR fainted! /
+  KADABRA gained 664 EXP. Points! /
+  KADABRA♀
+  KADABRA grew to LV. 24! /
+  Player defeated COOLTRAINER MARY! /
+  Oh! Beaten!
+  RIVER got ¥792 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> state
+  frame 1437660  overworld
+  map CeladonCity_Gym (10.16)  x 6 y 7  money 20890
+  badges: Kanto [1, 2, 3]  Johto none
+  party (6):
+    FEAROW       lv 21  hp 25/59       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 24  hp 60/60       PSYBEAM, CONFUSION, DISABLE, FLASH (HM05)
+    WARTORTLE    lv 33  hp 89/89       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 20  hp 35/35       SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+> look
+  CeladonCity_Gym (6,7) facing UP; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +######.######+
+     1 +#############+
+     2 +#...........#+
+     3 +#..#######..#+
+     4 +##.##NNN.#.##+
+     5 +#..N.....#..#+
+     6 +#.N#.....N..#+
+     7 +#..#..@N.#N.#+
+     8 +#..###.###..#+
+     9 +#..##...##..#+
+    10 +#........N.##+
+    11 +##.N........#+
+    12 +#...........#+
+    13 +#..##...##..#+
+    14 +#..##...##..#+
+    15 +#...........#+
+    16 +#...S...S...#+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (3, 11) LASS TRAINER sight 3
+    (9, 10) BEAUTY TRAINER sight 3
+    (10, 7) PICNICKER TRAINER sight 2
+    (2, 6) BEAUTY TRAINER sight 4
+    (5, 4) BEAUTY TRAINER sight 3
+    (7, 4) LASS TRAINER sight 2
+    (6, 4) ERIKA
+    (7, 7) COOLTRAINER_F TRAINER sight 2
+    (3, 5) CUT_TREE
+    (9, 6) CUT_TREE
+  doors/warps: (6,18)->CELADON_CITY
+  signs/hidden: (4,16) (8,16)
+[CeladonCity_Gym (6,7) facing UP; free to move]
+
+### 2026-12-23T02:59:51Z took 1.42s
+$ use SUPER_POTION FEAROW | travel 6 5 | look
+> use SUPER_POTION FEAROW
+  chose party member 1: FEAROW lv21
+  -> now FEAROW 59/59
+> travel 6 5
+  at (6,5)
+> look
+  CeladonCity_Gym (6,5) facing UP; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +######.######+
+     1 +#############+
+     2 +#...........#+
+     3 +#..#######..#+
+     4 +##.##NNN.#.##+
+     5 +#..N..@..#..#+
+     6 +#.N#.....N..#+
+     7 +#..#...N.#N.#+
+     8 +#..###.###..#+
+     9 +#..##...##..#+
+    10 +#........N.##+
+    11 +##.N........#+
+    12 +#...........#+
+    13 +#..##...##..#+
+    14 +#..##...##..#+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (3, 11) LASS TRAINER sight 3
+    (9, 10) BEAUTY TRAINER sight 3
+    (10, 7) PICNICKER TRAINER sight 2
+    (2, 6) BEAUTY TRAINER sight 4
+    (5, 4) BEAUTY TRAINER sight 3
+    (7, 4) LASS TRAINER sight 2
+    (6, 4) ERIKA
+    (7, 7) COOLTRAINER_F TRAINER sight 2
+    (3, 5) CUT_TREE
+    (9, 6) CUT_TREE
+  doors/warps: (6,18)->CELADON_CITY
+  signs/hidden: (4,16) (8,16)
+[CeladonCity_Gym (6,5) facing UP; free to move]
+
+### 2026-12-23T02:59:55Z took 2.38s
+$ press UP | press A | text 60 | wait battle-menu 1500 | b
+> press UP
+  frame=1438905
+> press A
+  frame=1438921
+> text 60
+  "Hello… Lovely weather, isn’t it? It’s so pleasant… / …Oh, dear… I must have dozed off. Welcome. / My name is ERIKA. I am the LEADER of CELADON GYM. / I am a student of the art of flower arranging. / My POKéMON are solely of the GRASS type. / …Oh, I’m sorry, I had no idea that you wished to challenge me. / Very well, but I shall not lose."
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> wait battle-menu 1500
+  error: no battle-menu within 1500 frames
+  (that failed: the rest of this call is skipped)
+[CeladonCity_Gym (6,5) facing UP; battle]
+
+### 2026-12-23T02:59:56Z took 0.40s
+$ shot
+> shot
+  .reclamation/emu/river/shots/river-1797994796544.png
+[CeladonCity_Gym (6,5) facing UP; battle]
+
+### 2026-12-23T03:00:00Z took 0.43s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 1441389
+> b
+  TRAINER battle; battle
+    you: FEAROW lv21 hp 59/59 PAR
+    foe: VICTREEBEL lv29 HP bar 48/48 
+      move 1: PECK FLYING pp 28 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: PURSUIT DARK pp 20 power 40 accuracy 100  An attack move that works especially well on a foe that is switching out.
+      move 4: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+    party 1: FEAROW lv21 59/59 PAR
+    party 2: KADABRA lv24 60/60 
+    party 3: WARTORTLE lv33 89/89 
+    party 4: DIGLETT lv20 35/35 
+    party 5: RATTATA lv4 16/16 
+    party 6: PIDGEY lv3 15/15 
+    last text: What will FEAROW do?
+[CeladonCity_Gym (6,5) facing UP; battle]
+
+### 2026-12-23T03:00:02Z took 0.97s
+$ fight 1 | b
+> fight 1
+  Foe VICTREEBEL used ACID!
+  FEAROW used PECK!
+  It’s super effective!
+  What will FEAROW do?
+  -> menu; you FEAROW 37/59 PAR, foe: VICTREEBEL lv29 HP bar 34/48 
+> b
+  TRAINER battle; battle
+    you: FEAROW lv21 hp 37/59 PAR
+    foe: VICTREEBEL lv29 HP bar 34/48 
+      move 1: PECK FLYING pp 27 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: PURSUIT DARK pp 20 power 40 accuracy 100  An attack move that works especially well on a foe that is switching out.
+      move 4: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+    party 1: FEAROW lv21 37/59 PAR
+    party 2: KADABRA lv24 60/60 
+    party 3: WARTORTLE lv33 89/89 
+    party 4: DIGLETT lv20 35/35 
+    party 5: RATTATA lv4 16/16 
+    party 6: PIDGEY lv3 15/15 
+    last text: What will FEAROW do?
+[CeladonCity_Gym (6,5) facing UP; battle]
+
+### 2026-12-23T03:00:04Z took 0.76s
+$ fight 1 | b
+> fight 1
+  Foe VICTREEBEL used ACID!
+  FEAROW is paralyzed! It can’t move!
+  -> menu; you FEAROW 14/59 PAR, foe: VICTREEBEL lv29 HP bar 34/48 
+> b
+  TRAINER battle; battle
+    you: FEAROW lv21 hp 14/59 PAR
+    foe: VICTREEBEL lv29 HP bar 34/48 
+      move 1: PECK FLYING pp 27 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: PURSUIT DARK pp 20 power 40 accuracy 100  An attack move that works especially well on a foe that is switching out.
+      move 4: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+    party 1: FEAROW lv21 14/59 PAR
+    party 2: KADABRA lv24 60/60 
+    party 3: WARTORTLE lv33 89/89 
+    party 4: DIGLETT lv20 35/35 
+    party 5: RATTATA lv4 16/16 
+    party 6: PIDGEY lv3 15/15 
+    last text: What will FEAROW do?
+[CeladonCity_Gym (6,5) facing UP; battle]
+
+### 2026-12-23T03:00:07Z took 1.40s
+$ switch KADABRA | b
+> switch KADABRA
+  VICTREEBEL♀
+  FEAROW, come back!
+  Go! KADABRA!
+  KADABRA♀
+  Foe VICTREEBEL used ACID!
+  KADABRA’s DEFENSE fell!
+  -> menu; out now: KADABRA 26/60
+> b
+  TRAINER battle; battle
+    you: KADABRA lv24 hp 26/60 
+    foe: VICTREEBEL lv29 HP bar 34/48 
+      move 1: PSYBEAM PSYCHC pp 17 power 65 accuracy 100  A peculiar ray is shot at the foe. It may leave the foe confused.
+      move 2: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 3: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 4: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+    party 1: FEAROW lv21 14/59 PAR
+    party 2: KADABRA lv24 26/60 
+    party 3: WARTORTLE lv33 89/89 
+    party 4: DIGLETT lv20 35/35 
+    party 5: RATTATA lv4 16/16 
+    party 6: PIDGEY lv3 15/15 
+    last text: What will KADABRA do?
+[CeladonCity_Gym (6,5) facing UP; battle]
+
+### 2026-12-23T03:00:10Z took 1.29s
+$ fight 1 | b
+> fight 1
+  KADABRA used PSYBEAM!
+  It’s super effective!
+  Foe VICTREEBEL fainted! /
+  FEAROW gained 592 EXP. Points! /
+  KADABRA gained 592 EXP. Points! /
+  LEADER ERIKA is about to use TANGELA. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: KADABRA lv24 hp 26/60 
+    foe: VICTREEBEL lv29 HP bar 0/48 
+      move 1: PSYBEAM PSYCHC pp 16 power 65 accuracy 100  A peculiar ray is shot at the foe. It may leave the foe confused.
+      move 2: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 3: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 4: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+    party 1: FEAROW lv21 14/59 PAR
+    party 2: KADABRA lv24 26/60 
+    party 3: WARTORTLE lv33 89/89 
+    party 4: DIGLETT lv20 35/35 
+    party 5: RATTATA lv4 16/16 
+    party 6: PIDGEY lv3 15/15 
+    last text: LEADER ERIKA is about to use TANGELA. / Will RIVER change POKéMON?
+[CeladonCity_Gym (6,5) facing UP; battle]
+
+### 2026-12-23T03:00:15Z took 1.72s
+$ fight 1 | b
+> fight 1
+  KADABRA used PSYBEAM!
+  Foe TANGELA used INGRAIN!
+  Foe TANGELA planted its roots!
+  Foe TANGELA absorbed nutrients with its roots!
+  What will KADABRA do?
+  -> menu; you KADABRA 26/60 , foe: TANGELA lv24 HP bar 15/48 
+> b
+  TRAINER battle; battle
+    you: KADABRA lv24 hp 26/60 
+    foe: TANGELA lv24 HP bar 15/48 
+      move 1: PSYBEAM PSYCHC pp 15 power 65 accuracy 100  A peculiar ray is shot at the foe. It may leave the foe confused.
+      move 2: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 3: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 4: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+    party 1: FEAROW lv21 14/59 PAR
+    party 2: KADABRA lv24 26/60 
+    party 3: WARTORTLE lv33 89/89 
+    party 4: DIGLETT lv20 35/35 
+    party 5: RATTATA lv4 16/16 
+    party 6: PIDGEY lv3 15/15 
+    last text: What will KADABRA do?
+[CeladonCity_Gym (6,5) facing UP; battle]
+
+### 2026-12-23T03:00:17Z took 1.34s
+$ fight 1 | b
+> fight 1
+  KADABRA used PSYBEAM!
+  Foe TANGELA fainted! /
+  KADABRA gained 853 EXP. Points! /
+  KADABRA♀
+  KADABRA grew to LV. 25! /
+  KADABRA is trying to learn RECOVER. /
+  But, KADABRA can’t learn more than four moves. /
+  Delete a move to make room for RECOVER?
+  -> a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it
+> b
+  TRAINER battle; battle
+    you: KADABRA lv25 hp 28/62 
+    foe: TANGELA lv24 HP bar 0/48 
+      move 1: PSYBEAM PSYCHC pp 14 power 65 accuracy 100  A peculiar ray is shot at the foe. It may leave the foe confused.
+      move 2: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 3: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 4: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+    party 1: FEAROW lv21 14/59 PAR
+    party 2: KADABRA lv25 28/62 
+    party 3: WARTORTLE lv33 89/89 
+    party 4: DIGLETT lv20 35/35 
+    party 5: RATTATA lv4 16/16 
+    party 6: PIDGEY lv3 15/15 
+    last text: Delete a move to make room for RECOVER?
+[CeladonCity_Gym (6,5) facing UP; battle]
+
+### 2026-12-23T03:00:20Z took 1.50s
+$ learn DISABLE | text 60 | b
+> learn DISABLE
+  TANGELA♀
+  1, 2, and… … … Poof! /
+  KADABRA forgot DISABLE. /
+  And… /
+  KADABRA learned RECOVER! /
+  LEADER ERIKA is about to use VILEPLUME. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: KADABRA lv25 hp 28/62 
+    foe: TANGELA lv24 HP bar 0/48 
+      move 1: PSYBEAM PSYCHC pp 14 power 65 accuracy 100  A peculiar ray is shot at the foe. It may leave the foe confused.
+      move 2: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+    party 1: FEAROW lv21 14/59 PAR
+    party 2: KADABRA lv25 28/62 
+    party 3: WARTORTLE lv33 89/89 
+    party 4: DIGLETT lv20 35/35 
+    party 5: RATTATA lv4 16/16 
+    party 6: PIDGEY lv3 15/15 
+    last text: LEADER ERIKA is about to use VILEPLUME. / Will RIVER change POKéMON?
+[CeladonCity_Gym (6,5) facing UP; battle]
+
+### 2026-12-23T03:00:24Z took 1.59s
+$ fight 1 | b
+> fight 1
+  KADABRA used PSYBEAM!
+  It’s super effective!
+  Foe VILEPLUME used ACID!
+  KADABRA fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: KADABRA lv25 hp 0/62 
+    foe: VILEPLUME lv29 HP bar 16/48 
+      move 1: PSYBEAM PSYCHC pp 13 power 65 accuracy 100  A peculiar ray is shot at the foe. It may leave the foe confused.
+      move 2: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+    party 1: KADABRA lv25 0/62 FNT
+    party 2: FEAROW lv21 14/59 PAR
+    party 3: WARTORTLE lv33 89/89 
+    party 4: DIGLETT lv20 35/35 
+    party 5: RATTATA lv4 16/16 
+    party 6: PIDGEY lv3 15/15 
+    last text: 
+[CeladonCity_Gym (6,5) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:00:29Z took 0.60s
+$ switch WARTORTLE | b
+> switch WARTORTLE
+  VILEPLUME♀
+  Go for it, WARTORTLE!
+  WARTORTLE♂
+  -> menu; out now: WARTORTLE 89/89
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv33 hp 89/89 
+    foe: VILEPLUME lv29 HP bar 16/48 
+      move 1: DIG GROUND pp 10 power 60 accuracy 100  An attack that hits on the 2nd turn. Can also be used to exit dungeons.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: FEAROW lv21 14/59 PAR
+    party 2: KADABRA lv25 0/62 FNT
+    party 3: WARTORTLE lv33 89/89 
+    party 4: DIGLETT lv20 35/35 
+    party 5: RATTATA lv4 16/16 
+    party 6: PIDGEY lv3 15/15 
+    last text: What will WARTORTLE do?
+[CeladonCity_Gym (6,5) facing UP; battle]
+
+### 2026-12-23T03:00:32Z took 1.35s
+$ fight 3 | b
+> fight 3
+  WARTORTLE used BITE!
+  A critical hit!
+  Foe VILEPLUME fainted! /
+  WARTORTLE gained 1143 EXP. Points! /
+  Player defeated LEADER ERIKA! /
+  Oh! I concede defeat. You are remarkably strong. / I must confer on you the RAINBOWBADGE.
+  RIVER got ¥2900 for winning! /
+  -> battle over; a script is running (use text): The RAINBOWBADGE will make POKéMON up to Lv. 50 obey. / It also allows POKéMON to use STRENGTH in and out of battle. / Please also take this with you.
+> b
+  not in a battle
+[CeladonCity_Gym (6,5) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:00:35Z took 1.52s
+$ text 90 | text 90 | state | bag
+> text 90
+  "The RAINBOWBADGE will make POKéMON up to Lv. 50 obey. / It also allows POKéMON to use STRENGTH in and out of battle. / Please also take this with you."
+  "RIVER received TM19 from ERIKA."
+  "RIVER put the TM19 in the TM CASE."
+  "TM19 contains GIGA DRAIN. / Half the damage it inflicts is drained to heal your POKéMON. / Wouldn’t you agree that it’s a wonderful move?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> text 90
+  "TM19 contains GIGA DRAIN. / Half the damage it inflicts is drained to heal your POKéMON. / Wouldn’t you agree that it’s a wonderful move?"
+  -> free to move
+> state
+  frame 1453679  overworld
+  map CeladonCity_Gym (10.16)  x 6 y 5  money 23790
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 21  hp 14/59       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 25  hp 0/62        PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    WARTORTLE    lv 33  hp 89/89       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 20  hp 35/35       SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+> bag
+  ITEMS: AWAKENING x3, SUPER_POTION x3
+  KEY ITEMS: TEACHY_TV x1, TM_CASE x1, DOME_FOSSIL x1, FAME_CHECKER x1, SS_TICKET x1, VS_SEEKER x1, OLD_ROD x1, BICYCLE x1
+  POKE BALLS: POKE_BALL x5
+  TMs: HM01 x1, HM05 x1, TM09 x1, TM34 x1, TM39 x1, TM19 x1
+  BERRIES: -
+[CeladonCity_Gym (6,5) facing UP; free to move]
+
+### 2026-12-23T03:00:41Z took 4.31s
+$ travel 6 17 | walk down 2 | travel 40 36 | press UP | press A | text 60 | frames 200 | travel 48 11 | goto 7 4 | press UP | press A | text 60 | save | state | shot
+> travel 6 17
+  at (6,17)
+> walk down 2
+  went through a warp to CeladonCity (11,30)
+> travel 40 36
+  at (40,36)
+> press UP
+  frame=1454448
+> press A
+  frame=1454464
+> text 60
+  "This tree looks like it can be CUT down! / Would you like to CUT it?"
+  "DIGLETT used CUT!"
+  -> free to move
+> frames 200
+  frame=1455184
+> travel 48 11
+  went through the door: now in CeladonCity_PokemonCenter_1F (7,8)
+> goto 7 4
+  at (7,4)
+> press UP
+  frame=1455842
+> press A
+  frame=1455858
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> save
+  saved
+> state
+  frame 1458230  overworld
+  map CeladonCity_PokemonCenter_1F (10.12)  x 7 y 4  money 23790
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 21  hp 59/59       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 25  hp 62/62       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    WARTORTLE    lv 33  hp 89/89       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 20  hp 35/35       SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+> shot
+  .reclamation/emu/river/shots/river-1797994841728.png
+[CeladonCity_PokemonCenter_1F (7,4) facing UP; free to move]
+

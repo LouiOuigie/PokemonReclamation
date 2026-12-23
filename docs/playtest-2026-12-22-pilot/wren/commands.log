@@ -13249,3 +13249,2249 @@ $ run | walk LEFT 3 | walk RIGHT 3 | walk LEFT 3 | walk RIGHT 3 | walk LEFT 3 | 
     last text: What will QUILAVA do?
 [Route34 (14,25) facing RIGHT; battle]
 
+### 2026-12-23T02:57:56Z took 2.90s
+$ run | goto 15 25 | walk LEFT 3 | walk RIGHT 3 | walk LEFT 3 | walk RIGHT 3 | walk LEFT 3 | walk RIGHT 3 | walk LEFT 3 | walk RIGHT 3 | walk LEFT 3 | walk RIGHT 3 | walk LEFT 3 | walk RIGHT 3 | walk LEFT 3 | text 20 | wait battle-menu 900 | b
+> run
+  Got away safely! /
+  -> battle over
+> goto 15 25
+  at (15,25)
+> walk LEFT 3
+  at (12,25), moved 3 of 3
+> walk RIGHT 3
+  at (15,25), moved 3 of 3
+> walk LEFT 3
+  at (12,25), moved 3 of 3
+> walk RIGHT 3
+  at (12,25), moved 0 of 3 (blocked or turned)
+> walk LEFT 3
+  at (12,25), moved 0 of 3 (blocked or turned)
+> walk RIGHT 3
+  at (12,25), moved 0 of 3 (blocked or turned)
+> walk LEFT 3
+  at (12,25), moved 0 of 3 (blocked or turned)
+> walk RIGHT 3
+  at (12,25), moved 0 of 3 (blocked or turned)
+> walk LEFT 3
+  at (12,25), moved 0 of 3 (blocked or turned)
+> walk RIGHT 3
+  at (12,25), moved 0 of 3 (blocked or turned)
+> walk LEFT 3
+  at (12,25), moved 0 of 3 (blocked or turned)
+> walk RIGHT 3
+  at (12,25), moved 0 of 3 (blocked or turned)
+> walk LEFT 3
+  at (12,25), moved 0 of 3 (blocked or turned)
+> text 20
+  "Huh?"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 900
+  error: no battle-menu within 900 frames
+  (that failed: the rest of this call is skipped)
+[Route34 (12,25) facing LEFT; free to move]
+
+### 2026-12-23T02:57:59Z took 1.23s
+$ shot | frames 900 | text 60 | shot
+> shot
+  .reclamation/emu/wren/shots/wren-1797994678486.png
+> frames 900
+  frame=1033374
+> text 60
+  -> free to move
+> shot
+  .reclamation/emu/wren/shots/wren-1797994679314.png
+[Route34 (12,25) facing LEFT; free to move]
+
+### 2026-12-23T02:58:01Z took 0.37s
+$ state
+> state
+  frame 1033376  overworld
+  map Route34 (44.34)  x 12 y 25  money 7080
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (4):
+    QUILAVA      lv 25  hp 66/66       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 21  hp 61/61     @EXP_SHARE  VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 19  hp 52/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+[Route34 (12,25) facing LEFT; free to move]
+
+### 2026-12-23T02:58:04Z took 1.02s
+$ goto 15 25 | walk LEFT 3 | walk RIGHT 3 | walk LEFT 3 | walk RIGHT 3 | walk LEFT 3 | walk RIGHT 3 | walk LEFT 3 | walk RIGHT 3 | walk LEFT 3 | walk RIGHT 3 | walk LEFT 3 | walk RIGHT 3 | walk LEFT 3 | text 20 | wait battle-menu 900 | b
+> goto 15 25
+  stopped at (15, 25): a battle started (b shows it)
+> walk LEFT 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> text 20
+  -> a battle started (b shows it)
+> wait battle-menu 900
+  battle-menu at frame 1033861
+> b
+  WILD battle; battle
+    you: QUILAVA lv25 hp 66/66 
+    foe: RATTATA lv19 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv25 66/66 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv21 61/61 
+    party 4: DROWZEE lv19 52/52 
+    last text: What will QUILAVA do?
+[Route34 (15,25) facing RIGHT; battle]
+
+### 2026-12-23T02:58:07Z took 1.30s
+$ run | goto 15 25 | walk LEFT 3 | walk RIGHT 3 | walk LEFT 3 | walk RIGHT 3 | walk LEFT 3 | walk RIGHT 3 | walk LEFT 3 | walk RIGHT 3 | walk LEFT 3 | walk RIGHT 3 | walk LEFT 3 | walk RIGHT 3 | walk LEFT 3 | text 20 | wait battle-menu 900 | b
+> run
+  Got away safely! /
+  -> battle over
+> goto 15 25
+  at (15,25)
+> walk LEFT 3
+  at (12,25), moved 3 of 3
+> walk RIGHT 3
+  at (15,25), moved 3 of 3
+> walk LEFT 3
+  at (12,25), moved 3 of 3
+> walk RIGHT 3
+  at (15,25), moved 3 of 3
+> walk LEFT 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> text 20
+  -> a battle started (b shows it)
+> wait battle-menu 900
+  battle-menu at frame 1034877
+> b
+  WILD battle; battle
+    you: QUILAVA lv25 hp 66/66 
+    foe: RATTATA lv20 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv25 66/66 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv21 61/61 
+    party 4: DROWZEE lv19 52/52 
+    last text: What will QUILAVA do?
+[Route34 (14,25) facing LEFT; battle]
+
+### 2026-12-23T02:58:10Z took 1.34s
+$ run | goto 15 25 | walk LEFT 3 | walk RIGHT 3 | walk LEFT 3 | walk RIGHT 3 | walk LEFT 3 | walk RIGHT 3 | walk LEFT 3 | walk RIGHT 3 | walk LEFT 3 | walk RIGHT 3 | walk LEFT 3 | walk RIGHT 3 | walk LEFT 3 | text 20 | wait battle-menu 900 | b
+> run
+  Got away safely! /
+  -> battle over
+> goto 15 25
+  stopped at (15, 25): a battle started (b shows it)
+> walk LEFT 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> text 20
+  -> a battle started (b shows it)
+> wait battle-menu 900
+  battle-menu at frame 1035545
+> b
+  WILD battle; battle
+    you: QUILAVA lv25 hp 66/66 
+    foe: DROWZEE lv19 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv25 66/66 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv21 61/61 
+    party 4: DROWZEE lv19 52/52 
+    last text: What will QUILAVA do?
+[Route34 (15,25) facing RIGHT; battle]
+
+### 2026-12-23T02:58:14Z took 1.24s
+$ run | goto 14 26 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | text 20 | wait battle-menu 900 | b
+> run
+  Got away safely! /
+  -> battle over
+> goto 14 26
+  at (14,26)
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> text 20
+  -> a battle started (b shows it)
+> wait battle-menu 900
+  battle-menu at frame 1036490
+> b
+  WILD battle; battle
+    you: QUILAVA lv25 hp 66/66 
+    foe: DROWZEE lv19 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv25 66/66 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv21 61/61 
+    party 4: DROWZEE lv19 52/52 
+    last text: What will QUILAVA do?
+[Route34 (14,26) facing LEFT; battle]
+
+### 2026-12-23T02:58:17Z took 1.75s
+$ run | goto 14 26 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | text 20 | wait battle-menu 900 | b
+> run
+  Got away safely! /
+  -> battle over
+> goto 14 26
+  at (14,26)
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> text 20
+  -> a battle started (b shows it)
+> wait battle-menu 900
+  battle-menu at frame 1037643
+> b
+  WILD battle; battle
+    you: QUILAVA lv25 hp 66/66 
+    foe: RATTATA lv20 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv25 66/66 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv21 61/61 
+    party 4: DROWZEE lv19 52/52 
+    last text: What will QUILAVA do?
+[Route34 (14,26) facing RIGHT; battle]
+
+### 2026-12-23T02:58:21Z took 1.87s
+$ run | goto 14 26 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | text 20 | wait battle-menu 900 | b
+> run
+  Got away safely! /
+  -> battle over
+> goto 14 26
+  at (14,26)
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> text 20
+  -> a battle started (b shows it)
+> wait battle-menu 900
+  battle-menu at frame 1038932
+> b
+  WILD battle; battle
+    you: QUILAVA lv25 hp 66/66 
+    foe: DITTO lv18 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv25 66/66 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv21 61/61 
+    party 4: DROWZEE lv19 52/52 
+    last text: What will QUILAVA do?
+[Route34 (14,26) facing RIGHT; battle]
+
+### 2026-12-23T02:58:26Z took 2.03s
+$ run | goto 14 26 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | text 20 | wait battle-menu 900 | b
+> run
+  Got away safely! /
+  -> battle over
+> goto 14 26
+  at (14,26)
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> text 20
+  -> a battle started (b shows it)
+> wait battle-menu 900
+  battle-menu at frame 1040379
+> b
+  WILD battle; battle
+    you: QUILAVA lv25 hp 66/66 
+    foe: RATTATA lv19 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv25 66/66 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv21 61/61 
+    party 4: DROWZEE lv19 52/52 
+    last text: What will QUILAVA do?
+[Route34 (14,26) facing LEFT; battle]
+
+### 2026-12-23T02:58:30Z took 2.06s
+$ run | goto 14 26 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | text 20 | wait battle-menu 900 | b
+> run
+  Got away safely! /
+  -> battle over
+> goto 14 26
+  at (14,26)
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> text 20
+  -> a battle started (b shows it)
+> wait battle-menu 900
+  battle-menu at frame 1041959
+> b
+  WILD battle; battle
+    you: QUILAVA lv25 hp 66/66 
+    foe: RATTATA lv19 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv25 66/66 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv21 61/61 
+    party 4: DROWZEE lv19 52/52 
+    last text: What will QUILAVA do?
+[Route34 (14,26) facing LEFT; battle]
+
+### 2026-12-23T02:58:34Z took 2.33s
+$ run | goto 14 26 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | text 20 | wait battle-menu 900 | b
+> run
+  Got away safely! /
+  -> battle over
+> goto 14 26
+  at (14,26)
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> text 20
+  -> free to move
+> wait battle-menu 900
+  error: no battle-menu within 900 frames
+  (that failed: the rest of this call is skipped)
+[Route34 (14,26) facing RIGHT; free to move]
+
+### 2026-12-23T02:58:37Z took 0.83s
+$ walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | text 20 | wait battle-menu 900 | b
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> text 20
+  -> a battle started (b shows it)
+> wait battle-menu 900
+  battle-menu at frame 1044572
+> b
+  WILD battle; battle
+    you: QUILAVA lv25 hp 66/66 
+    foe: DROWZEE lv20 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv25 66/66 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv21 61/61 
+    party 4: DROWZEE lv19 52/52 
+    last text: What will QUILAVA do?
+[Route34 (14,26) facing LEFT; battle]
+
+### 2026-12-23T02:58:41Z took 1.83s
+$ run | goto 14 26 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | text 20 | wait battle-menu 900 | b
+> run
+  Got away safely! /
+  -> battle over
+> goto 14 26
+  at (14,26)
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> text 20
+  -> a battle started (b shows it)
+> wait battle-menu 900
+  battle-menu at frame 1045759
+> b
+  WILD battle; battle
+    you: QUILAVA lv25 hp 66/66 
+    foe: JIGGLYPUFF lv20 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv25 66/66 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv21 61/61 
+    party 4: DROWZEE lv19 52/52 
+    last text: What will QUILAVA do?
+[Route34 (14,26) facing LEFT; battle]
+
+### 2026-12-23T02:58:45Z took 2.01s
+$ run | goto 14 26 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | text 20 | wait battle-menu 900 | b
+> run
+  Got away safely! /
+  -> battle over
+> goto 14 26
+  at (14,26)
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> text 20
+  -> a battle started (b shows it)
+> wait battle-menu 900
+  battle-menu at frame 1047188
+> b
+  WILD battle; battle
+    you: QUILAVA lv25 hp 66/66 
+    foe: SNUBBULL lv18 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv25 66/66 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv21 61/61 
+    party 4: DROWZEE lv19 52/52 
+    last text: What will QUILAVA do?
+[Route34 (14,26) facing LEFT; battle]
+
+### 2026-12-23T02:58:51Z took 2.49s
+$ run | goto 14 26 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | text 20 | wait battle-menu 900 | b
+> run
+  Got away safely! /
+  -> battle over
+> goto 14 26
+  at (14,26)
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> text 20
+  -> free to move
+> wait battle-menu 900
+  error: no battle-menu within 900 frames
+  (that failed: the rest of this call is skipped)
+[Route34 (14,26) facing RIGHT; free to move]
+
+### 2026-12-23T02:58:54Z took 1.16s
+$ walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | text 20 | wait battle-menu 900 | b
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> text 20
+  -> a battle started (b shows it)
+> wait battle-menu 900
+  battle-menu at frame 1049807
+> b
+  WILD battle; battle
+    you: QUILAVA lv25 hp 66/66 
+    foe: DROWZEE lv18 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv25 66/66 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv21 61/61 
+    party 4: DROWZEE lv19 52/52 
+    last text: What will QUILAVA do?
+[Route34 (14,26) facing LEFT; battle]
+
+### 2026-12-23T02:58:58Z took 1.73s
+$ run | goto 14 26 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | text 20 | wait battle-menu 900 | b
+> run
+  Got away safely! /
+  -> battle over
+> goto 14 26
+  at (14,26)
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> text 20
+  -> a battle started (b shows it)
+> wait battle-menu 900
+  battle-menu at frame 1050963
+> b
+  WILD battle; battle
+    you: QUILAVA lv25 hp 66/66 
+    foe: DROWZEE lv20 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv25 66/66 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv21 61/61 
+    party 4: DROWZEE lv19 52/52 
+    last text: What will QUILAVA do?
+[Route34 (14,26) facing RIGHT; battle]
+
+### 2026-12-23T02:59:02Z took 1.91s
+$ run | goto 14 26 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | text 20 | wait battle-menu 900 | b
+> run
+  Got away safely! /
+  -> battle over
+> goto 14 26
+  at (14,26)
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> text 20
+  -> a battle started (b shows it)
+> wait battle-menu 900
+  battle-menu at frame 1052030
+> b
+  WILD battle; battle
+    you: QUILAVA lv25 hp 66/66 
+    foe: DROWZEE lv18 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv25 66/66 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv21 61/61 
+    party 4: DROWZEE lv19 52/52 
+    last text: What will QUILAVA do?
+[Route34 (14,26) facing LEFT; battle]
+
+### 2026-12-23T02:59:08Z took 2.20s
+$ auto 2 | text 40 | goto 14 26 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | text 20 | wait battle-menu 900 | b
+> auto 2
+  QUILAVA used AERIAL ACE!
+  Wild DROWZEE used CONFUSION!
+  -> menu; you QUILAVA 58/66 , foe: DROWZEE lv18 HP bar 21/48 
+  QUILAVA used AERIAL ACE!
+  Wild DROWZEE fainted! /
+  QUILAVA gained 131 EXP. Points! /
+  WEEPINBELL gained 131 EXP. Points! /
+  -> battle over
+> text 40
+  -> free to move
+> goto 14 26
+  at (14,26)
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> text 20
+  -> a battle started (b shows it)
+> wait battle-menu 900
+  battle-menu at frame 1054022
+> b
+  WILD battle; battle
+    you: QUILAVA lv25 hp 58/66 
+    foe: RATTATA lv19 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 18 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv25 58/66 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv21 61/61 
+    party 4: DROWZEE lv19 52/52 
+    last text: What will QUILAVA do?
+[Route34 (14,26) facing RIGHT; battle]
+
+### 2026-12-23T02:59:13Z took 2.77s
+$ auto 2 | text 40 | goto 14 26 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | text 20 | wait battle-menu 900 | b
+> auto 2
+  QUILAVA used AERIAL ACE!
+  Wild RATTATA used TACKLE!
+  A critical hit!
+  -> menu; you QUILAVA 43/66 , foe: RATTATA lv19 HP bar 12/48 
+  QUILAVA used AERIAL ACE!
+  Wild RATTATA fainted! /
+  QUILAVA gained 77 EXP. Points! /
+  WEEPINBELL gained 77 EXP. Points! /
+  -> battle over
+> text 40
+  -> free to move
+> goto 14 26
+  at (14,26)
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> text 20
+  -> a battle started (b shows it)
+> wait battle-menu 900
+  battle-menu at frame 1056410
+> b
+  WILD battle; battle
+    you: QUILAVA lv25 hp 43/66 
+    foe: DROWZEE lv18 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 16 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv25 43/66 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv21 61/61 
+    party 4: DROWZEE lv19 52/52 
+    last text: What will QUILAVA do?
+[Route34 (14,26) facing LEFT; battle]
+
+### 2026-12-23T02:59:19Z took 3.68s
+$ auto 2 | text 40 | use POTION QUILAVA | goto 14 26 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | text 20 | wait battle-menu 900 | b
+> auto 2
+  QUILAVA used AERIAL ACE!
+  Wild DROWZEE used DISABLE!
+  Wild DROWZEE’s attack missed!
+  -> menu; you QUILAVA 43/66 , foe: DROWZEE lv18 HP bar 21/48 
+  QUILAVA used AERIAL ACE!
+  Wild DROWZEE fainted! /
+  QUILAVA gained 131 EXP. Points! /
+  WEEPINBELL gained 131 EXP. Points! /
+  -> battle over
+> text 40
+  -> free to move
+> use POTION QUILAVA
+  chose party member 1: QUILAVA lv25
+  -> now QUILAVA 63/66
+> goto 14 26
+  at (14,26)
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> text 20
+  -> a battle started (b shows it)
+> wait battle-menu 900
+  battle-menu at frame 1059865
+> b
+  WILD battle; battle
+    you: QUILAVA lv25 hp 63/66 
+    foe: RATTATA lv20 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 14 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv25 63/66 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv21 61/61 
+    party 4: DROWZEE lv19 52/52 
+    last text: What will QUILAVA do?
+[Route34 (14,26) facing LEFT; battle]
+
+### 2026-12-23T02:59:24Z took 2.61s
+$ auto 2 | text 40 | goto 14 26 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | text 20 | wait battle-menu 900 | b
+> auto 2
+  QUILAVA used AERIAL ACE!
+  Wild RATTATA used FOCUS ENERGY!
+  Wild RATTATA is getting pumped!
+  -> menu; you QUILAVA 63/66 , foe: RATTATA lv20 HP bar 17/48 
+  QUILAVA used AERIAL ACE!
+  Wild RATTATA fainted! /
+  QUILAVA gained 81 EXP. Points! /
+  WEEPINBELL gained 81 EXP. Points! /
+  -> battle over
+> text 40
+  -> free to move
+> goto 14 26
+  at (14,26)
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  at (14,26), moved 2 of 2
+> walk LEFT 2
+  at (12,26), moved 2 of 2
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> text 20
+  -> a battle started (b shows it)
+> wait battle-menu 900
+  battle-menu at frame 1061857
+> b
+  WILD battle; battle
+    you: QUILAVA lv25 hp 63/66 
+    foe: ABRA lv18 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 12 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv25 63/66 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv21 61/61 
+    party 4: DROWZEE lv19 52/52 
+    last text: What will QUILAVA do?
+[Route34 (14,26) facing RIGHT; battle]
+
+### 2026-12-23T02:59:27Z took 1.78s
+$ ball POKE_BALL | state
+> ball POKE_BALL
+  ABRA♂
+  DEBUG used POKé BALL!
+  Gotcha! ABRA was caught! /
+  Give a nickname to the captured ABRA?
+  -> battle over; CAUGHT (now in the party)
+> state
+  frame 1063079  overworld
+  map Route34 (44.34)  x 14 y 26  money 7080
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (5):
+    QUILAVA      lv 25  hp 63/66       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 21  hp 61/61     @EXP_SHARE  VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 19  hp 52/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    ABRA         lv 18  hp 40/40       TELEPORT
+[Route34 (14,26) facing RIGHT; free to move]
+
+### 2026-12-23T02:59:31Z took 2.15s
+$ travel 11 0 | walk UP 1 | goto 26 30 | goto 4 2 | goto 9 2 | goto 3 2 | goto 9 2 | goto 3 2 | look
+> travel 11 0
+  at (11,0)
+> walk UP 1
+  went through a warp to GoldenrodCity (21,39)
+> goto 26 30
+  went through the door: now in GoldenrodCity_DepartmentStore_1F (2,14)
+> goto 4 2
+  went through (walking LEFT): now in GoldenrodCity_DepartmentStore_2F (3,2)
+> goto 9 2
+  went through (walking RIGHT): now in GoldenrodCity_DepartmentStore_3F (9,2)
+> goto 3 2
+  went through (walking LEFT): now in GoldenrodCity_DepartmentStore_4F (3,2)
+> goto 9 2
+  went through (walking RIGHT): now in GoldenrodCity_DepartmentStore_5F (9,2)
+> goto 3 2
+  went through (walking LEFT): now in GoldenrodCity_DepartmentStore_Roof (15,6)
+> look
+  GoldenrodCity_DepartmentStore_Roof (15,6) facing LEFT; free to move
+                1         
+       1234567890123456789
+    -1 +++++++++++++++++++
+     0 ##################+
+     1 ##################+
+     2 ##################+
+     3 ........#SSS#S####+
+     4 ....N..........###+
+     5 ...##...N......###+
+     6 ...##.........@###+
+     7 ...............###+
+     8 ..N.........N..###+
+     9 ##################+
+    10 ##################+
+    11 ##################+
+    12 ##################+
+    13 ##################+
+    14 +++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (9, 5) MAN
+    (5, 4) WOMAN_2
+    (3, 8) FISHER
+    (13, 8) LITTLE_GIRL
+  doors/warps: (15,6)->GOLDENROD_CITY_DEPARTMENT_STORE_5F
+  signs/hidden: (14,3) (10,3) (11,3) (12,3)
+[GoldenrodCity_DepartmentStore_Roof (15,6) facing LEFT; free to move]
+
+### 2026-12-23T02:59:33Z took 0.47s
+$ walk RIGHT 1 | walk RIGHT 1 | look
+> walk RIGHT 1
+  went through a warp to GoldenrodCity_DepartmentStore_5F (3,2)
+  (you stand on a door mat: `goto 3 2` goes through it, walking LEFT)
+> walk RIGHT 1
+  at (4,2), moved 1 of 1
+> look
+  GoldenrodCity_DepartmentStore_5F (4,2) facing RIGHT; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +######D#S####+
+     2 +###D@....D###+
+     3 +###.......###+
+     4 +###.......###+
+     5 +..#.....N.###+
+     6 +.N#.......N..+
+     7 +.N#..........+
+     8 +###...N##.##.+
+     9 +.......##.##.+
+    10 +.............+
+    11 +.##.##.......+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (1, 7) CLERK
+    (6, 8) LASS
+    (10, 6) GENTLEMAN
+    (1, 6) WORKER_F
+    (8, 5) COOLTRAINER_M
+  doors/warps: (6,1)->GOLDENROD_CITY_DEPARTMENT_STORE_ELEVATOR; (9,2)->GOLDENROD_CITY_DEPARTMENT_STORE_4F; (3,2)->GOLDENROD_CITY_DEPARTMENT_STORE_ROOF
+  signs/hidden: (8,1)
+[GoldenrodCity_DepartmentStore_5F (4,2) facing RIGHT; free to move]
+
+### 2026-12-23T02:59:35Z took 0.67s
+$ goto 7 5 | walk RIGHT 1 | press A | text 60 | shot
+> goto 7 5
+  at (7,5)
+> walk RIGHT 1
+  at (7,5), moved 0 of 1 (blocked or turned)
+> press A
+  frame=1064988
+> text 60
+  "I’m looking for the POKéMON ABRA! / Wanna trade one for my MAKUHITA?"
+  -> a menu or scene opened (look at a shot)
+> shot
+  .reclamation/emu/wren/shots/wren-1797994775575.png
+[GoldenrodCity_DepartmentStore_5F (7,5) facing RIGHT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T02:59:38Z took 0.40s
+$ press UP | frames 10 | press UP | frames 10 | shot
+> press UP
+  frame=1065186
+> frames 10
+  frame=1065196
+> press UP
+  frame=1065212
+> frames 10
+  frame=1065222
+> shot
+  .reclamation/emu/wren/shots/wren-1797994778427.png
+[GoldenrodCity_DepartmentStore_5F (7,5) facing RIGHT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T02:59:41Z took 0.42s
+$ press A | frames 90 | shot
+> press A
+  frame=1065240
+> frames 90
+  frame=1065330
+> shot
+  .reclamation/emu/wren/shots/wren-1797994781815.png
+[GoldenrodCity_DepartmentStore_5F (7,5) facing RIGHT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T02:59:47Z took 2.75s
+$ frames 1800 | press A | frames 600 | press A | frames 600 | text 60 | state
+> frames 1800
+  frame=1067132
+> press A
+  frame=1067148
+> frames 600
+  frame=1067748
+> press A
+  frame=1067764
+> frames 600
+  frame=1068364
+> text 60
+  -> free to move
+> state
+  frame 1068364  overworld
+  map GoldenrodCity_DepartmentStore_5F (43.36)  x 7 y 5  money 7080
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (5):
+    QUILAVA      lv 25  hp 63/66       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 21  hp 61/61     @EXP_SHARE  VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 19  hp 52/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    MAKUHITA     lv 18  hp 56/56     @SITRUS_BERRY  FOCUS_ENERGY, SAND_ATTACK, ARM_THRUST, VITAL_THROW  "MUSCLE"
+[GoldenrodCity_DepartmentStore_5F (7,5) facing RIGHT; free to move]
+
+### 2026-12-23T02:59:53Z took 1.45s
+$ goto 3 2 | walk RIGHT 1 | goto 9 2 | goto 3 2 | goto 9 2 | goto 3 2 | look
+> goto 3 2
+  went through (walking LEFT): now in GoldenrodCity_DepartmentStore_Roof (15,6)
+> walk RIGHT 1
+  went through a warp to GoldenrodCity_DepartmentStore_5F (3,2)
+  (you stand on a door mat: `goto 3 2` goes through it, walking LEFT)
+> goto 9 2
+  went through (walking RIGHT): now in GoldenrodCity_DepartmentStore_4F (9,2)
+> goto 3 2
+  went through (walking LEFT): now in GoldenrodCity_DepartmentStore_3F (3,2)
+> goto 9 2
+  went through (walking RIGHT): now in GoldenrodCity_DepartmentStore_2F (9,2)
+> goto 3 2
+  went through (walking LEFT): now in GoldenrodCity_DepartmentStore_1F (4,2)
+> look
+  GoldenrodCity_DepartmentStore_1F (4,2) facing RIGHT; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +######D#S####+
+     2 +####@.....###+
+     3 +####......###+
+     4 +####......###+
+     5 +...........##+
+     6 +...........N.+
+     7 +#............+
+     8 +...#######...+
+     9 +...#.....#.N.+
+    10 +...#..N..#.N.+
+    11 +...######S...+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 10) WORKER_F
+    (11, 6) GENTLEMAN
+    (11, 9) WOMAN_2
+    (11, 10) BUG_CATCHER
+  doors/warps: (2,14)->GOLDENROD_CITY; (10,14)->GOLDENROD_CITY; (6,1)->GOLDENROD_CITY_DEPARTMENT_STORE_ELEVATOR; (4,2)->GOLDENROD_CITY_DEPARTMENT_STORE_2F
+  signs/hidden: (9,11) (8,1)
+[GoldenrodCity_DepartmentStore_1F (4,2) facing RIGHT; free to move]
+
+### 2026-12-23T02:59:56Z took 2.17s
+$ goto 4 2 | goto 2 8 | walk LEFT 1 | press A | text 30 | buy SUPER_POTION 6 | bag
+> goto 4 2
+  went through (walking LEFT): now in GoldenrodCity_DepartmentStore_2F (3,2)
+> goto 2 8
+  at (3,8), facing LEFT toward (2,8) (press A to talk or read)
+> walk LEFT 1
+  at (3,8), moved 0 of 1 (blocked or turned)
+> press A
+  frame=1069706
+> text 30
+  "Hi, there! May I help you?"
+  -> a menu or scene opened (look at a shot)
+> buy SUPER_POTION 6
+  bought SUPER_POTION x6: spent 4200, money now 2880
+> bag
+  ITEMS: AWAKENING x1, REVIVE x1, SUPER_POTION x6
+  KEY ITEMS: BICYCLE x1, TM_CASE x1
+  POKE BALLS: POKE_BALL x9
+  TMs: HM01 x1, TM47 x1
+  BERRIES: -
+[GoldenrodCity_DepartmentStore_2F (3,8) facing LEFT; free to move]
+
+### 2026-12-23T03:00:02Z took 2.87s
+$ goto 3 2 | goto 2 14 | walk DOWN 1 | lead MAKUHITA | goto 20 5 | goto 4 1 | travel 17 7 | look
+> goto 3 2
+  went through (walking LEFT): now in GoldenrodCity_DepartmentStore_1F (4,2)
+> goto 2 14
+  went through (walking DOWN): now in GoldenrodCity (26,30)
+> walk DOWN 1
+  at (26,31), moved 1 of 1
+> lead MAKUHITA
+  party now: MAKUHITA, TOGEPI, WEEPINBELL, DROWZEE, QUILAVA
+> goto 20 5
+  went through a door or stairs: now in Route35_GoldenrodGate (4,9)
+> goto 4 1
+  went through a door or stairs: now in Route35 (11,32)
+> travel 17 7
+  stopped at (6, 10): a script or conversation started (use text): I’m practicing my fire breathing.
+> look
+  Route35 (6,10) facing UP; script or conversation running (use text)
+        0         1         2
+        012345678901234567890
+     1 +##################..#
+     2 +##################..#
+     3 +##################..#
+     4 +##################..#
+     5 +####DD############..#
+     6 +##.....N..########..#
+     7 +##.S......########N.#
+     8 +##........,,,,,,,,,,#
+     9 +##........,,,,,,,,,,#
+    10 +####.N@N##########,,#
+    11 +##.#....#.########,,#
+    12 +##.#....#.########,,#
+    13 +##.#....#.########,,#
+    14 +##.#....#.########,,#
+    15 +##.#....#.########,,#
+    16 +##.#....#......N##,,#
+    17 +##.#....#.......##,,#
+    18 +##.#....#######.##,,#
+    19 +##.#..N.......#.##,,#
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 19) CAMPER TRAINER sight 2
+    (10, 20) CAMPER TRAINER sight 3
+    (9, 20) PICNICKER TRAINER sight 3
+    (12, 26) PICNICKER TRAINER sight 1
+    (16, 28) YOUNGSTER TRAINER sight 1
+    (5, 10) POKE_MANIAC TRAINER sight 2
+    (18, 7) BUG_CATCHER TRAINER sight 3
+    (7, 10) ROCKER TRAINER sight 2
+    (7, 6) POLICEMAN TRAINER sight 0
+    (15, 16) ITEM_BALL
+  doors/warps: (11,32)->ROUTE35_GOLDENROD_GATE; (12,32)->ROUTE35_GOLDENROD_GATE; (4,5)->ROUTE35_NATIONAL_PARK_GATE; (5,5)->ROUTE35_NATIONAL_PARK_GATE
+  signs/hidden: (3,7) (13,31)
+  connections: down->GOLDENROD_CITY; up->ROUTE36
+  text: I’m practicing my fire breathing.
+[Route35 (6,10) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:00:04Z took 0.93s
+$ press A | text 60 | wait battle-menu 1500 | b
+> press A
+  frame=1073440
+> text 60
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1074146
+> b
+  TRAINER battle; battle
+    you: MAKUHITA lv18 hp 56/56 
+    foe: MAGMAR lv19 HP bar 48/48 
+      move 1: FOCUS_ENERGY NORMAL pp 30 power - accuracy -  The user takes a deep breath and focuses to raise its critical-hit ratio.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: ARM_THRUST FIGHT pp 20 power 15 accuracy 100  A quick flurry of straight-arm punches that hit two to five times.
+      move 4: VITAL_THROW FIGHT pp 10 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: MAKUHITA lv18 56/56 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv21 61/61 
+    party 4: DROWZEE lv19 52/52 
+    party 5: QUILAVA lv25 63/66 
+    last text: What will MUSCLE do?
+[Route35 (6,10) facing UP; battle]
+
+### 2026-12-23T03:00:06Z took 1.07s
+$ auto 4 | text 80 | state
+> auto 4
+  Foe MAGMAR used FIRE PUNCH!
+  A critical hit!
+  MUSCLE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> text 80
+  -> a battle started (b shows it)
+> state
+  frame 1074778  not in the overworld (menu, battle or script screen)
+  map Route35 (44.37)  x 6 y 10  money 2880
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (5):
+    MAKUHITA     lv 18  hp 0/56      @SITRUS_BERRY  FOCUS_ENERGY, SAND_ATTACK, ARM_THRUST, VITAL_THROW  "MUSCLE"
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 21  hp 61/61     @EXP_SHARE  VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 19  hp 52/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    QUILAVA      lv 25  hp 63/66       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+[Route35 (6,10) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:00:09Z took 1.91s
+$ switch QUILAVA | auto 2 | text 80 | state
+> switch QUILAVA
+  MAGMAR♂
+  Go! QUILAVA!
+  QUILAVA♂
+  -> menu; out now: QUILAVA 63/66
+> auto 2
+  QUILAVA used AERIAL ACE!
+  Foe MAGMAR used LEER!
+  QUILAVA’s DEFENSE fell!
+  -> menu; you QUILAVA 63/66 , foe: MAGMAR lv19 HP bar 25/48 
+  QUILAVA used AERIAL ACE!
+  Foe MAGMAR used LEER!
+  QUILAVA’s DEFENSE fell!
+  -> menu; you QUILAVA 63/66 , foe: MAGMAR lv19 HP bar 2/48 
+  QUILAVA used AERIAL ACE!
+  Foe MAGMAR fainted! /
+  WEEPINBELL gained 339 EXP. Points! /
+  QUILAVA gained 339 EXP. Points! /
+  BURGLAR WALT is about to use MAGMAR. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 80
+  -> a battle started (b shows it)
+> state
+  frame 1076632  not in the overworld (menu, battle or script screen)
+  map Route35 (44.37)  x 6 y 10  money 2880
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (5):
+    MAKUHITA     lv 18  hp 0/56      @SITRUS_BERRY  FOCUS_ENERGY, SAND_ATTACK, ARM_THRUST, VITAL_THROW  "MUSCLE"
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 21  hp 61/61     @EXP_SHARE  VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 19  hp 52/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    QUILAVA      lv 25  hp 63/66       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+[Route35 (6,10) facing UP; battle]
+
+### 2026-12-23T03:00:13Z took 2.90s
+$ auto 2 | text 80 | state
+> auto 2
+  BURGLAR WALT is about to use MAGMAR. / Will DEBUG change POKéMON?
+  BURGLAR WALT is about to use MAGMAR. / Will DEBUG change POKéMON?
+  BURGLAR WALT sent out MAGMAR!
+  MAGMAR♂
+  QUILAVA used AERIAL ACE!
+  Foe MAGMAR used LEER!
+  QUILAVA’s DEFENSE fell!
+  What will QUILAVA do?
+  -> menu; you QUILAVA 63/66 , foe: MAGMAR lv21 HP bar 28/48 
+  Foe MAGMAR used FIRE PUNCH!
+  It’s not very effective…
+  QUILAVA used AERIAL ACE!
+  -> menu; you QUILAVA 51/66 , foe: MAGMAR lv21 HP bar 10/48 
+  QUILAVA used AERIAL ACE!
+  Foe MAGMAR fainted! /
+  WEEPINBELL gained 375 EXP. Points! /
+  WEEPINBELL grew to LV. 22! /
+  QUILAVA gained 375 EXP. Points! /
+  QUILAVA♂
+  QUILAVA grew to LV. 26! /
+  Player defeated BURGLAR WALT! /
+  Ow! I scorched the tip of my nose!
+  DEBUG got ¥1848 for winning! /
+  -> battle over
+> text 80
+  -> free to move
+> state
+  frame 1079530  overworld
+  map Route35 (44.37)  x 6 y 10  money 4728
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (5):
+    MAKUHITA     lv 18  hp 0/56      @SITRUS_BERRY  FOCUS_ENERGY, SAND_ATTACK, ARM_THRUST, VITAL_THROW  "MUSCLE"
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 22  hp 63/63     @EXP_SHARE  VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 19  hp 52/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    QUILAVA      lv 26  hp 53/68       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+[Route35 (6,10) facing UP; free to move]
+
+### 2026-12-23T03:00:20Z took 3.54s
+$ travel 11 32 | goto 4 9 | goto 15 30 | goto 7 4 | press A | text 60 | save | goto 7 8 | text 10 | goto 21 39 | walk DOWN 1 | travel 14 26 | state
+> travel 11 32
+  went through (walking DOWN): now in Route35_GoldenrodGate (4,2)
+> goto 4 9
+  went through (walking DOWN): now in GoldenrodCity (20,6)
+> goto 15 30
+  went through the door: now in GoldenrodCity_PokemonCenter_1F (7,8)
+> goto 7 4
+  at (7,4)
+> press A
+  frame=1080630
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> save
+  saved
+> goto 7 8
+  went through (walking DOWN): now in GoldenrodCity (15,30)
+> text 10
+  "DEBUG saved the game."
+  -> free to move
+> goto 21 39
+  at (21,39)
+> walk DOWN 1
+  went through a warp to Route34 (11,0)
+> travel 14 26
+  at (14,26)
+> state
+  frame 1082759  overworld
+  map Route34 (44.34)  x 14 y 26  money 4728
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (5):
+    MAKUHITA     lv 18  hp 56/56     @SITRUS_BERRY  FOCUS_ENERGY, SAND_ATTACK, ARM_THRUST, VITAL_THROW  "MUSCLE"
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 22  hp 63/63     @EXP_SHARE  VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 19  hp 52/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    QUILAVA      lv 26  hp 68/68       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+[Route34 (14,26) facing RIGHT; free to move]
+
+### 2026-12-23T03:00:25Z took 2.58s
+$ grind 12 26 14 26 move 3 | state
+> grind 12 26 14 26 move 3
+  1. RATTATA lv21: -> battle over  (lead lv18 15/56)
+  -> stopped: the lead is below 35% HP
+> state
+  frame 1085201  overworld
+  map Route34 (44.34)  x 14 y 26  money 4728
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (5):
+    MAKUHITA     lv 18  hp 15/56     @SITRUS_BERRY  FOCUS_ENERGY, SAND_ATTACK, ARM_THRUST, VITAL_THROW  "MUSCLE"
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 22  hp 63/63     @EXP_SHARE  VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 19  hp 52/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    QUILAVA      lv 26  hp 68/68       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+[Route34 (14,26) facing RIGHT; free to move]
+
+### 2026-12-23T03:00:35Z took 3.13s
+$ travel 11 0 | walk UP 1 | goto 15 30 | goto 7 4 | press A | text 60 | lead QUILAVA | save | state
+> travel 11 0
+  at (11,0)
+> walk UP 1
+  went through a warp to GoldenrodCity (21,39)
+> goto 15 30
+  went through the door: now in GoldenrodCity_PokemonCenter_1F (7,8)
+> goto 7 4
+  at (7,4)
+> press A
+  frame=1085861
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> lead QUILAVA
+  party now: QUILAVA, TOGEPI, WEEPINBELL, DROWZEE, MAKUHITA
+> save
+  saved
+> state
+  frame 1088043  overworld
+  map GoldenrodCity_PokemonCenter_1F (43.31)  x 7 y 4  money 4728
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (5):
+    QUILAVA      lv 26  hp 68/68       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 22  hp 63/63     @EXP_SHARE  VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 19  hp 52/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    MAKUHITA     lv 18  hp 56/56     @SITRUS_BERRY  FOCUS_ENERGY, SAND_ATTACK, ARM_THRUST, VITAL_THROW  "MUSCLE"
+[GoldenrodCity_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T03:00:39Z took 2.88s
+$ goto 7 8 | text 10 | goto 28 7 | goto 8 4 | walk UP 1 | press A | text 60 | wait battle-menu 1500 | b
+> goto 7 8
+  went through (walking DOWN): now in GoldenrodCity (15,30)
+> text 10
+  "DEBUG saved the game."
+  -> free to move
+> goto 28 7
+  went through the door: now in GoldenrodCity_Gym (2,17)
+> goto 8 4
+  at (8,4)
+> walk UP 1
+  at (8,4), moved 0 of 1 (blocked or turned)
+> press A
+  frame=1089855
+> text 60
+  "Hi! I’m WHITNEY! / Everyone was into POKéMON, so I got into it too! / POKéMON are super-cute! / You want to battle? I’m warning you--I’m good!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1090821
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv26 hp 68/68 
+    foe: CLEFAIRY lv22 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv26 68/68 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv18 56/56 
+    last text: What will QUILAVA do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:00:42Z took 1.38s
+$ fight 4 | fight 4 | b
+> fight 4
+  QUILAVA used EMBER!
+  Foe CLEFAIRY used DOUBLESLAP!
+  Hit 3 time(s)!
+  -> menu; you QUILAVA 58/68 , foe: CLEFAIRY lv22 HP bar 33/48 
+> fight 4
+  QUILAVA used EMBER!
+  Foe CLEFAIRY used METRONOME!
+  Foe CLEFAIRY used DOOM DESIRE!
+  Foe CLEFAIRY chose DOOM DESIRE as its destiny!
+  What will QUILAVA do?
+  -> menu; you QUILAVA 58/68 , foe: CLEFAIRY lv22 HP bar 18/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv26 hp 58/68 
+    foe: CLEFAIRY lv22 HP bar 18/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 23 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv26 58/68 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv18 56/56 
+    last text: What will QUILAVA do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:00:44Z took 0.91s
+$ fight 4 | b
+> fight 4
+  QUILAVA used EMBER!
+  Foe CLEFAIRY used DOUBLESLAP!
+  Hit 4 time(s)!
+  -> menu; you QUILAVA 46/68 , foe: CLEFAIRY lv22 HP bar 3/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv26 hp 46/68 
+    foe: CLEFAIRY lv22 HP bar 3/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 22 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv26 46/68 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv18 56/56 
+    last text: What will QUILAVA do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:00:46Z took 1.06s
+$ fight 2 | b
+> fight 2
+  LEADER WHITNEY used SUPER POTION!
+  Foe CLEFAIRY’s SUPER POTION restored health!
+  QUILAVA used AERIAL ACE!
+  QUILAVA took the DOOM DESIRE attack!
+  -> menu; you QUILAVA 31/68 , foe: CLEFAIRY lv22 HP bar 22/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv26 hp 31/68 
+    foe: CLEFAIRY lv22 HP bar 22/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 19 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 22 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv26 31/68 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv18 56/56 
+    last text: What will QUILAVA do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:00:48Z took 0.95s
+$ fight 4 | b
+> fight 4
+  QUILAVA used EMBER!
+  Foe CLEFAIRY used DOUBLESLAP!
+  Hit 5 time(s)!
+  -> menu; you QUILAVA 16/68 , foe: CLEFAIRY lv22 HP bar 7/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv26 hp 16/68 
+    foe: CLEFAIRY lv22 HP bar 7/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 19 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 21 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv26 16/68 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv18 56/56 
+    last text: What will QUILAVA do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:00:51Z took 0.77s
+$ fight 4 | b
+> fight 4
+  QUILAVA used EMBER!
+  Foe CLEFAIRY fainted! /
+  QUILAVA gained 159 EXP. Points! /
+  WEEPINBELL gained 159 EXP. Points! /
+  LEADER WHITNEY is about to use MILTANK. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv26 hp 16/68 
+    foe: CLEFAIRY lv22 HP bar 0/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 19 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 20 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv26 16/68 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv18 56/56 
+    last text: LEADER WHITNEY is about to use MILTANK. / Will DEBUG change POKéMON?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:00:54Z took 1.38s
+$ switch WEEPINBELL | fight 3 | b
+> switch WEEPINBELL
+  CLEFAIRY♀
+  QUILAVA, good! Come back!
+  Go! WEEPINBELL!
+  WEEPINBELL♀
+  LEADER WHITNEY sent out MILTANK!
+  MILTANK♀
+  -> menu; out now: WEEPINBELL 63/63
+> fight 3
+  Foe MILTANK used STOMP!
+  WEEPINBELL used SLEEP POWDER!
+  Foe MILTANK fell asleep!
+  -> menu; you WEEPINBELL 34/63 , foe: MILTANK lv24 HP bar 48/48 SLP
+> b
+  TRAINER battle; battle
+    you: WEEPINBELL lv22 hp 34/63 
+    foe: MILTANK lv24 HP bar 48/48 SLP
+      move 1: VINE_WHIP GRASS pp 10 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 14 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: QUILAVA lv26 16/68 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 34/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv18 56/56 
+    last text: What will WEEPINBELL do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:00:56Z took 0.86s
+$ switch MAKUHITA | b
+> switch MAKUHITA
+  MILTANK♀
+  WEEPINBELL, that’s enough! Come back!
+  Go! MUSCLE!
+  MUSCLE♂
+  Foe MILTANK is fast asleep.
+  -> menu; out now: MAKUHITA 56/56
+> b
+  TRAINER battle; battle
+    you: MAKUHITA lv18 hp 56/56 
+    foe: MILTANK lv24 HP bar 48/48 SLP
+      move 1: FOCUS_ENERGY NORMAL pp 30 power - accuracy -  The user takes a deep breath and focuses to raise its critical-hit ratio.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: ARM_THRUST FIGHT pp 20 power 15 accuracy 100  A quick flurry of straight-arm punches that hit two to five times.
+      move 4: VITAL_THROW FIGHT pp 10 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: QUILAVA lv26 16/68 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 34/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv18 56/56 
+    last text: What will MUSCLE do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:00:58Z took 0.93s
+$ fight 4 | wait battle-menu 900 | b
+> fight 4
+  Foe MILTANK woke up!
+  Foe MILTANK used STOMP!
+  MUSCLE flinched!
+  MUSCLE’s SITRUS BERRY restored health!
+  -> menu; you MAKUHITA 31/56 , foe: MILTANK lv24 HP bar 48/48 
+> wait battle-menu 900
+  battle-menu at frame 1098279
+> b
+  TRAINER battle; battle
+    you: MAKUHITA lv18 hp 31/56 
+    foe: MILTANK lv24 HP bar 48/48 
+      move 1: FOCUS_ENERGY NORMAL pp 30 power - accuracy -  The user takes a deep breath and focuses to raise its critical-hit ratio.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: ARM_THRUST FIGHT pp 20 power 15 accuracy 100  A quick flurry of straight-arm punches that hit two to five times.
+      move 4: VITAL_THROW FIGHT pp 10 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: QUILAVA lv26 16/68 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 34/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv18 31/56 
+    last text: What will MUSCLE do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:01:12Z took 1.70s
+$ use SUPER_POTION WEEPINBELL | wait battle-menu 900 | b
+> use SUPER_POTION WEEPINBELL
+  chose party member 5: WEEPINBELL lv22
+  Foe MILTANK used STOMP!
+  MUSCLE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> wait battle-menu 900
+  error: no battle-menu within 900 frames
+  (that failed: the rest of this call is skipped)
+[GoldenrodCity_Gym (8,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:01:14Z took 0.85s
+$ switch WEEPINBELL | b | fight 3 | b
+> switch WEEPINBELL
+  MILTANK♀
+  Go! WEEPINBELL!
+  WEEPINBELL♀
+  What will WEEPINBELL do?
+  -> menu; out now: WEEPINBELL 63/63
+> b
+  TRAINER battle; battle
+    you: WEEPINBELL lv22 hp 63/63 
+    foe: MILTANK lv24 HP bar 48/48 
+      move 1: VINE_WHIP GRASS pp 10 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 14 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: QUILAVA lv26 16/68 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv18 0/56 FNT
+    last text: What will WEEPINBELL do?
+> fight 3
+  Foe MILTANK used STOMP!
+  WEEPINBELL flinched!
+  What will WEEPINBELL do?
+  -> menu; you WEEPINBELL 35/63 , foe: MILTANK lv24 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: WEEPINBELL lv22 hp 35/63 
+    foe: MILTANK lv24 HP bar 48/48 
+      move 1: VINE_WHIP GRASS pp 10 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 14 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: QUILAVA lv26 16/68 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 35/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv18 0/56 FNT
+    last text: What will WEEPINBELL do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:01:18Z took 0.86s
+$ fight 3 | b
+> fight 3
+  Foe MILTANK used STOMP!
+  WEEPINBELL used SLEEP POWDER!
+  Foe MILTANK fell asleep!
+  -> menu; you WEEPINBELL 6/63 , foe: MILTANK lv24 HP bar 48/48 SLP
+> b
+  TRAINER battle; battle
+    you: WEEPINBELL lv22 hp 6/63 
+    foe: MILTANK lv24 HP bar 48/48 SLP
+      move 1: VINE_WHIP GRASS pp 10 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 13 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: QUILAVA lv26 16/68 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 6/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv18 0/56 FNT
+    last text: What will WEEPINBELL do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:01:23Z took 0.73s
+$ use REVIVE MUSCLE | b
+> use REVIVE MUSCLE
+  no MUSCLE in the party: WEEPINBELL, TOGEPI, QUILAVA, DROWZEE, MAKUHITA
+  -> REVIVE would have no effect: nothing used
+> b
+  TRAINER battle; battle
+    you: WEEPINBELL lv22 hp 6/63 
+    foe: MILTANK lv24 HP bar 48/48 SLP
+      move 1: VINE_WHIP GRASS pp 10 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 13 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: QUILAVA lv26 16/68 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 6/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv18 0/56 FNT
+    last text: MILTANK♀
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:01:25Z took 0.90s
+$ use REVIVE MAKUHITA | wait battle-menu 900 | b
+> use REVIVE MAKUHITA
+  chose party member 5: MAKUHITA lv18
+  Foe MILTANK is fast asleep.
+  -> menu
+> wait battle-menu 900
+  battle-menu at frame 1102779
+> b
+  TRAINER battle; battle
+    you: WEEPINBELL lv22 hp 6/63 
+    foe: MILTANK lv24 HP bar 48/48 SLP
+      move 1: VINE_WHIP GRASS pp 10 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 13 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: QUILAVA lv26 16/68 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 6/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv18 28/56 
+    last text: What will WEEPINBELL do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:01:27Z took 0.74s
+$ use SUPER_POTION MAKUHITA | wait battle-menu 900 | b
+> use SUPER_POTION MAKUHITA
+  SUPER_POTION: no party screen opened (this item may not need a target; look at a shot)
+> wait battle-menu 900
+  battle-menu at frame 1103431
+> b
+  TRAINER battle; battle
+    you: WEEPINBELL lv22 hp 6/63 
+    foe: MILTANK lv24 HP bar 48/48 SLP
+      move 1: VINE_WHIP GRASS pp 10 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 13 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: QUILAVA lv26 16/68 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 6/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv18 28/56 
+    last text: What will WEEPINBELL do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:01:29Z took 0.29s
+$ shot | bag
+> shot
+  .reclamation/emu/wren/shots/wren-1797994889013.png
+> bag
+  ITEMS: AWAKENING x1, SUPER_POTION x5
+  KEY ITEMS: BICYCLE x1, TM_CASE x1
+  POKE BALLS: POKE_BALL x9
+  TMs: HM01 x1, TM47 x1
+  BERRIES: -
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:01:31Z took 0.56s
+$ use SUPER_POTION MAKUHITA | shot | b
+> use SUPER_POTION MAKUHITA
+  SUPER_POTION: no party screen opened (this item may not need a target; look at a shot)
+> shot
+  .reclamation/emu/wren/shots/wren-1797994891305.png
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: WEEPINBELL lv22 hp 6/63 
+    foe: MILTANK lv24 HP bar 48/48 SLP
+      move 1: VINE_WHIP GRASS pp 10 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 13 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: QUILAVA lv26 16/68 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 6/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv18 28/56 
+    last text: What will WEEPINBELL do?
+[GoldenrodCity_Gym (8,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:01:33Z took 0.30s
+$ shot
+> shot
+  .reclamation/emu/wren/shots/wren-1797994893168.png
+[GoldenrodCity_Gym (8,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:01:35Z took 0.42s
+$ press A | frames 150 | shot
+> press A
+  frame=1103817
+> frames 150
+  frame=1103967
+> shot
+  .reclamation/emu/wren/shots/wren-1797994895260.png
+[GoldenrodCity_Gym (8,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:01:38Z took 0.34s
+$ press UP | frames 10 | press UP | frames 10 | shot
+> press UP
+  frame=1103985
+> frames 10
+  frame=1103995
+> press UP
+  frame=1104011
+> frames 10
+  frame=1104021
+> shot
+  .reclamation/emu/wren/shots/wren-1797994898214.png
+[GoldenrodCity_Gym (8,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:01:42Z took 1.34s
+$ press A | frames 150 | press A | frames 150 | press A | frames 200 | wait battle-menu 900 | b
+> press A
+  frame=1104039
+> frames 150
+  frame=1104189
+> press A
+  frame=1104205
+> frames 150
+  frame=1104355
+> press A
+  frame=1104371
+> frames 200
+  frame=1104571
+> wait battle-menu 900
+  error: no battle-menu within 900 frames
+  (that failed: the rest of this call is skipped)
+[GoldenrodCity_Gym (8,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:01:43Z took 0.29s
+$ shot | b
+> shot
+  .reclamation/emu/wren/shots/wren-1797994903672.png
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: WEEPINBELL lv22 hp 0/63 
+    foe: MILTANK lv24 HP bar 48/48 
+      move 1: VINE_WHIP GRASS pp 10 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 13 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: WEEPINBELL lv22 0/63 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: QUILAVA lv26 16/68 
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv18 56/56 
+    last text: 
+[GoldenrodCity_Gym (8,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:01:46Z took 1.15s
+$ switch MAKUHITA | fight 4 | b
+> switch MAKUHITA
+  MILTANK♀
+  Go! MUSCLE!
+  MUSCLE♂
+  What will MUSCLE do?
+  -> menu; out now: MAKUHITA 56/56
+> fight 4
+  Foe MILTANK used ROLLOUT!
+  It’s not very effective…
+  MUSCLE used VITAL THROW!
+  It’s super effective!
+  -> menu; you MAKUHITA 42/56 , foe: MILTANK lv24 HP bar 35/48 
+> b
+  TRAINER battle; battle
+    you: MAKUHITA lv18 hp 42/56 
+    foe: MILTANK lv24 HP bar 35/48 
+      move 1: FOCUS_ENERGY NORMAL pp 30 power - accuracy -  The user takes a deep breath and focuses to raise its critical-hit ratio.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: ARM_THRUST FIGHT pp 20 power 15 accuracy 100  A quick flurry of straight-arm punches that hit two to five times.
+      move 4: VITAL_THROW FIGHT pp 9 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: QUILAVA lv26 16/68 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv18 42/56 
+    last text: What will MUSCLE do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:01:54Z took 0.90s
+$ fight 4 | b
+> fight 4
+  Foe MILTANK used ROLLOUT!
+  It’s not very effective…
+  MUSCLE used VITAL THROW!
+  It’s super effective!
+  -> menu; you MAKUHITA 11/56 , foe: MILTANK lv24 HP bar 23/48 
+> b
+  TRAINER battle; battle
+    you: MAKUHITA lv18 hp 11/56 
+    foe: MILTANK lv24 HP bar 23/48 
+      move 1: FOCUS_ENERGY NORMAL pp 30 power - accuracy -  The user takes a deep breath and focuses to raise its critical-hit ratio.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: ARM_THRUST FIGHT pp 20 power 15 accuracy 100  A quick flurry of straight-arm punches that hit two to five times.
+      move 4: VITAL_THROW FIGHT pp 8 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: QUILAVA lv26 16/68 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv18 11/56 
+    last text: What will MUSCLE do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+

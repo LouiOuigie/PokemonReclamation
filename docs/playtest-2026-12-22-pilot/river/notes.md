@@ -73,3 +73,12 @@ Process slip: I wrote early notes with printf/echo shell commands although only 
 62-64m: Aide in Route 2 east building wants 10 species for HM05 (had 6). Caught Rattata, Pidgey (Route 2 north grass), Caterpie, Weedle (Viridian Forest; boxed). Got HM05 Flash.
 65-68m: Sold Nugget + Star Piece (+9900), got BICYCLE in Cerulean, taught Flash to Kadabra. Route 9 (from Cerulean: through house (30,11), back yard, east). Spearow trained 13->16; fainted to Venonat's poison (field poison). Healed + saved at Route 10 Center. Next: Rock Tunnel.
 69-72m: Rock Tunnel done (Flash via START>POKEMON>Kadabra; ladders: 1F 45,2 -> B1F 33,3 -> 1F 4,2... 20,13 -> B1F 2,3 -> 1F exit 18,37). Kadabra learned Psybeam over Teleport. Healed + saved in Lavender. Next: Route 8 west -> Celadon.
+73-76m: Route 8 -> Underground Path -> Route 7 -> Celadon. Gym reached via cut tree at (40,35). Spearow evolved to FEAROW (Lv20). Beat Erika: RAINBOWBADGE (4th), TM19 Giga Drain. Kadabra fainted to Vileplume's Acid; Wartortle finished. No battle losses in Part 5. Healed + saved. STOPPED: assignment done.
+
+### Handover (end of Part 5)
+- Saved inside Celadon City Pokemon Center. Badges: Boulder, Cascade, Thunder, Rainbow. Money 23790.
+- Party: Wartortle Lv33 (Dig, Water Pulse, Bite, Withdraw; anchor), Kadabra Lv25 (Psybeam, Confusion, Recover, Flash; hits hardest, frail), Fearow Lv21 (Peck, Growl, Pursuit, Fury Attack; raised from Spearow this part), Diglett Lv20 (Scratch, Cut, Magnitude, Dig; Cut user, electric immunity), Rattata Lv4 and Pidgey Lv3 (caught only for the 10-species count; swap or box them). Box 1: Caterpie, Weedle.
+- Bag: Super Potion x3, Awakening x3, Poke Ball x5, Dome Fossil, TM09, TM19, TM34, TM39, HM01, HM05; Old Rod, VS Seeker, Bicycle. No Antidotes.
+- Unused: SELECT-register the Bicycle. Wartortle evolves at 36.
+- Next (no clue heard yet; FireRed memory): Game Corner in Celadon (Rocket hideout, Silph Scope), then Pokemon Tower in Lavender. Buy Super Potions/Antidotes first; a Fire type (Route 7/8 Growlithe/Vulpix) would round out the team.
+- Tool quirks seen: `auto N` loops up to 60 turns if the move is disabled; `use SUPER_POTION` in battle once stopped on the bag USE screen (press A, pick member with A).
