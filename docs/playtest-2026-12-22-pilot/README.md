@@ -96,11 +96,13 @@ Louie started this wave after the first-hour report. `river`, `flint` and `wren`
 |---|---|---|
 | `rowan` | Summons, blind -> Mr. Pokemon's house, new sign | Read the sign, took the right-hand path, inside after 12 min, 0 losses |
 | `hazel` | Same | Read the sign, took the right-hand path, inside after 14 min, 1 loss (Gold in the lab) |
-| `birch` | Same | Still playing when this was written |
+| `birch` | Same | Inside after 15 min, 1 loss (Gold in the lab). Took the right-hand path but walked past the sign without reading it |
 | `flint` | League save, plus one caught Weepinbell -> Silver | Attempt 1 lost to Will, 2 to Karen, 3 to Silver |
 | `wren` | Its badge save -> next badge (assisted since Route 30) | Lost twice to Gold at Violet's south exit, paused, went on with its own plan |
-| `river` | New game in Kanto, blind -> first badge | Still playing when this was written |
+| `river` | New game in Kanto, blind -> first badge | Boulder Badge from Brock in 17 min, 0 losses: Squirtle Lv14, its only Pokemon |
 
-- The sign readings are checked against the players' screenshots (`rowan/sign/`, `hazel/sign/`).
+- The sign readings are checked against the players' screenshots (`rowan/sign/`, `hazel/sign/`, `birch/sign/`). Two of three read the new sign, and both followed it to the house in under 30 seconds. `birch` is no evidence for the sign.
+- All three struggled on Route 29's one-way ledges. `rowan` and `birch` also had trouble finding Cherrygrove's narrow north exit.
+- `river` corrected its own notes: it recognised FireRed and used its memory of it, so it is not a clue-only run. It lost about 4 minutes finding Viridian Forest's north exit.
 - These players' assignment names Mr. Pokemon's house as the stopping point, which `wren` and `moss` were not told. The test covers the fork, not whether players know to look for the house.
 - `flint`: Weepinbell (level 52) entered against Swampert twice at full HP and was knocked out both times before it moved, by Ice Beam and by Earthquake. The supervisor told `flint` about Swampert and where to catch a Grass-type.
