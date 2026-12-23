@@ -40,8 +40,8 @@ return function(mod, ctx)
   local function giveBack()
     ctx.setFlag("FLAG_LOCKOUT_ACTIVE", false)
     ctx.setFlag("FLAG_SYS_PC_STORAGE_DISABLED", false)
-    local _, toPC = Theft.returnEverything(ctx.session(), ctx.state())
-    return toPC
+    local _, toPC, late = Theft.returnEverything(ctx.session(), ctx.state())
+    return toPC, late
   end
   out.theftTake, out.theftReturn = take, giveBack
 
@@ -50,11 +50,21 @@ return function(mod, ctx)
     out.history.taken(ctx.state().stolen.party)
   end)
   -- VAR_RESULT: TRUE if some items had to go to the item PC (the script says so).
+  -- VAR_0x8004: how many Pokemon the PC had no room for (the script says that too).
   ctx.special("TheftReturnEverything", function(script)
     local stolen = ctx.state().stolen
     if stolen then out.history.homecoming(script, stolen.party) end
-    Flags.setVar(Space.store, script, C.vars.VAR_RESULT, giveBack() and 1 or 0)
+    local toPC, late = giveBack()
+    Flags.setVar(Space.store, script, C.vars.VAR_RESULT, toPC and 1 or 0)
+    Flags.setVar(Space.store, script, C.vars.VAR_0x8004, late)
   end)
+  -- ShowPokemonStorageSystemPC: whoever the full PC kept waiting comes when it is opened.
+  local BoxStorageUI = require("src.ui.game3.box_storage_ui")
+  local show = BoxStorageUI.show
+  function BoxStorageUI.show(...)
+    if ctx.state().latecomers then Theft.returnLatecomers(ctx.session(), ctx.state()) end
+    return show(...)
+  end
   -- {STR_VAR_1} becomes the species of the Stolen Party's lead.
   ctx.special("BufferStolenPartyLead", function(script, adapters)
     local name = Pokemon.name(Theft.leadSpecies(ctx.state()) or C.species.SPECIES_DRAGONITE)

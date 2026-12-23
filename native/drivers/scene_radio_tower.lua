@@ -96,14 +96,15 @@ return function(game)
       end
     end
   end
-  local function talk(direction)
+  local function talk(direction, mayWalkOff)
     L.face(direction)
     for _ = 1, 4 do
       L.wait(8)
       L.tap("a")
       L.wait(12)
-      if L.event() then return end
+      if L.event() then return true end
     end
+    if mayWalkOff then return false end
     L.check(false, "somebody or something answered " .. direction .. " of " .. L.where())
   end
   -- Talk to the object with this graphics name, from whichever side can be reached.
@@ -116,13 +117,12 @@ return function(game)
       end
     end
     if not L.check(who ~= nil, gfx .. " is here") then return false end
-    for _ = 1, 3 do
+    for _ = 1, 6 do
       for _, side in ipairs({ { 0, 1, "up" }, { 1, 0, "left" }, { -1, 0, "right" }, { 0, -1, "down" } }) do
         local sx, sy = who.cellX + side[1], who.cellY + side[2]
         if Collision.isWalkable(sx, sy) and ((Player.cellX == sx and Player.cellY == sy) or L.goTo(sx, sy, true) == "there")
           and who.cellX + side[1] == Player.cellX and who.cellY + side[2] == Player.cellY then
-          talk(side[3])
-          return true
+          if talk(side[3], true) then return true end -- else: they wandered off; go after them
         end
         if L.event() then scene(nil) end
       end

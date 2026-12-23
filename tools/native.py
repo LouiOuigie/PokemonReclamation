@@ -11,6 +11,7 @@
     tools/native.py build                 the ROM and its symbol file, from game/ in this worktree
     tools/native.py import [--force]      import the built ROM into the engine (about 25 s)
     tools/native.py run DRIVER [PHASE..]  play a driver (native/drivers/DRIVER.lua) off-screen
+    tools/native.py suite [DRIVER..]      every driver, six at a time, the slowest first; one line each
     tools/native.py scenes [NAME..]       the scene checklist; with names, replay those scenes
     tools/native.py sheet DIR [OUT.png]   a driver's numbered screenshots in one picture
     tools/native.py film OUT.mp4 ITEM..   clips (frames folders) and 'card:TEXT' cards, with sound
@@ -29,6 +30,7 @@ import fcntl
 import glob
 import hashlib
 import importlib.util
+import json
 import os
 import re
 import shutil
@@ -36,6 +38,7 @@ import signal
 import subprocess
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor
 from typing import IO
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -283,6 +286,40 @@ def run(driver: str, phases: list[str], speed: int = 20, variant: str = '') -> b
     return ok
 
 
+SKIP = {'lib', 'rec', 'film_reel'}   # helpers, and footage that is only for looking at
+ONLY = {'scene_reclamation': ['theft', 'reclaim', 'restored']}  # `normal` is 25 minutes at real speed
+
+
+def suite(drivers: list[str]) -> bool:
+    """Every driver, each in its own process and save, six games at a time. The last run's times are
+    kept, so that the slowest start first and the end is not one long driver alone."""
+    build()
+    import_rom().close()
+    names = drivers or sorted({os.path.basename(f)[:-4] for f in glob.glob(os.path.join(DRIVERS, '*.lua'))} - SKIP)
+    record = os.path.join(OUT, 'suite.json')
+    times = json.load(open(record)) if os.path.exists(record) else {}
+    names.sort(key=lambda n: -times.get(n, 1e9))  # never timed: first
+    begun, failed = time.time(), []
+
+    def one(name: str) -> None:
+        started = time.time()
+        done = subprocess.run([sys.executable, os.path.abspath(__file__), 'run', name, *ONLY.get(name, [])],
+                              capture_output=True, text=True)
+        times[name] = round(time.time() - started)
+        print(f'{"ok    " if done.returncode == 0 else "FAILED"} {name:<24} {times[name]:>4} s', flush=True)
+        if done.returncode:
+            failed.append(name)
+            print('\n'.join('       ' + line for line in (done.stdout + done.stderr).splitlines()
+                            if re.match(r'FAIL|LUA|driver error|== .*FAILED|native:', line)), flush=True)
+
+    with ThreadPoolExecutor(6) as pool:
+        list(pool.map(one, names))
+    json.dump(times, open(record, 'w'), indent=1)
+    print(f'{len(names) - len(failed)} of {len(names)} drivers pass, {time.time() - begun:.0f} s'
+          + (f'; failed: {" ".join(failed)}' if failed else ''))
+    return not failed
+
+
 def scenes(names: list[str]) -> bool:
     """The scene checklist (native/scenes.py): print it, or replay the named scenes' drivers."""
     spec = importlib.util.spec_from_file_location('scenes', SCENES)
@@ -345,6 +382,7 @@ def main() -> None:
     p = commands.add_parser('play'); p.add_argument('--new', action='store_true'); p.add_argument('--scenario', default='')
     p = commands.add_parser('run'); p.add_argument('driver'); p.add_argument('phases', nargs='*')
     p.add_argument('--speed', type=int, default=20); p.add_argument('--variant', default='')
+    p = commands.add_parser('suite'); p.add_argument('drivers', nargs='*')
     p = commands.add_parser('scenes'); p.add_argument('names', nargs='*')
     p = commands.add_parser('sheet'); p.add_argument('folder'); p.add_argument('out', nargs='?')
     p = commands.add_parser('film'); p.add_argument('out'); p.add_argument('items', nargs='+')
@@ -357,6 +395,8 @@ def main() -> None:
         play(a.new, a.scenario)
     elif a.command == 'run':
         sys.exit(0 if run(a.driver, a.phases, a.speed, a.variant) else 1)
+    elif a.command == 'suite':
+        sys.exit(0 if suite(a.drivers) else 1)
     elif a.command == 'scenes':
         sys.exit(0 if scenes(a.names) else 1)
     elif a.command == 'sheet':

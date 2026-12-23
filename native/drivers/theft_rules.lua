@@ -345,5 +345,47 @@ return function(game)
   L.check(potions == ctx.state().testPotions and Bag.get(sess.bag, item("POTION")) == 0 and Bag.get(sess.bag, item("ULTRA_BALL")) == 10,
     "after reload: the POTIONs still in the item PC (" .. potions .. "), 10 ULTRA BALLs, not doubled")
   L.note("money after reload: " .. sess.money)
+
+  -- A full PC at the Reclamation (issue 113): two slots are free for six Pokemon. The other four
+  -- wait, and come when the PC is opened with room. Nobody is lost or doubled.
+  local function fake(name)
+    local mon = {}
+    for k, v in pairs(sess.party[1]) do mon[k] = v end
+    mon.nickname = name
+    return mon
+  end
+  local function names()
+    local out, seen = 0, {}
+    for b = 1, Storage.TOTAL_BOXES_COUNT do
+      for i = 1, Storage.IN_BOX_COUNT do
+        local mon = sess.storage.boxes[b].mons[i]
+        local n = mon and tostring(mon.nickname) or ""
+        if n:match("^STOLEN") then out = out + 1; L.check(not seen[n], n .. " is there once"); seen[n] = true end
+      end
+    end
+    return out
+  end
+  for b = 1, Storage.TOTAL_BOXES_COUNT do
+    for i = 1, Storage.IN_BOX_COUNT do sess.storage.boxes[b].mons[i] = fake("FILLER") end
+  end
+  sess.storage.boxes[14].mons[29], sess.storage.boxes[14].mons[30] = nil, nil
+  local party = {}
+  for i = 1, 6 do party[i] = fake("STOLEN" .. i) end
+  ctx.state().stolen = { party = party, bag = {}, sealed = {}, sealedBoxCount = 0, money = 0 }
+  local result = { stringVars = {}, specialVars = {} }
+  special("TheftReturnEverything", result)
+  local function late() return Flags.getVar(Space.store, result, C.vars.VAR_0x8004) end
+  L.check(late() == 4 and names() == 2 and #ctx.state().latecomers == 4, "a full PC: two came, four wait: " .. late())
+  L.check(game:saveGame() ~= false, "saved while they wait")
+  local BoxStorageUI = require("src.ui.game3.box_storage_ui")
+  local function openPC() BoxStorageUI.show({ session = sess, mode = "withdraw" }); L.wait(30); BoxStorageUI.close(); L.wait(30) end
+  openPC()
+  L.check(names() == 2, "the PC opened while still full: nobody came")
+  for i = 1, 3 do sess.storage.boxes[2].mons[i] = nil end
+  openPC()
+  L.check(names() == 5 and #ctx.state().latecomers == 1, "three slots freed: three more came")
+  sess.storage.boxes[3].mons[7] = nil
+  openPC()
+  L.check(names() == 6 and ctx.state().latecomers == nil, "all six are home")
   L.finish()
 end

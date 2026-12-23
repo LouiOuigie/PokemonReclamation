@@ -66,9 +66,19 @@ local function firstFreeSlot(storage)
       if not storage.boxes[b].mons[s] then return b, s end
     end
   end
-  -- The Theft frees the slots it fills again here; only a player who filled all
-  -- 420 slots during the Lockout gets here. Not worth handling (as in theft.c).
-  error("the PC is full")
+end
+
+-- ReturnStolenParty, TheftReturnLatecomers: whoever waits in state.latecomers goes to
+-- the first free PC slots. Returns how many still had no room (issue 113).
+function Theft.returnLatecomers(session, state)
+  local waiting, left = state.latecomers or {}, {}
+  local storage = Storage.ensure(session)
+  for _, mon in ipairs(waiting) do
+    local b, s = firstFreeSlot(storage)
+    if b then storage.boxes[b].mons[s] = mon else left[#left + 1] = mon end
+  end
+  state.latecomers = #left > 0 and left or nil
+  return #left
 end
 
 -- TrainerUsesStolenParty's first test: stolen.partyCount != 0.
@@ -184,10 +194,11 @@ end
 -- TheftReturnEverything: the Stolen Party to the first free PC slots, the sealed
 -- boxes open, the bag and the money back. The Johto party stays in hand.
 -- Returns false when nothing is held (theft.c then adds zeros: a second call
--- gives nothing twice), and then whether some items went to the item PC.
+-- gives nothing twice), then whether some items went to the item PC, then how
+-- many Pokemon the PC had no room for (returnLatecomers brings them later).
 function Theft.returnEverything(session, state)
   local stolen = state.stolen
-  if not stolen then return false, false end
+  if not stolen then return false, false, 0 end
   local storage = Storage.ensure(session)
 
   -- The sealed boxes come back at the front; what was stored during the Lockout
@@ -198,24 +209,21 @@ function Theft.returnEverything(session, state)
     local b = math.floor((i - 1) / Storage.IN_BOX_COUNT) + 1
     storage.boxes[b].mons[(i - 1) % Storage.IN_BOX_COUNT + 1] = mon
   end
-  local homeless = {}
+  local waiting = {} -- in the ROM nothing stored has to move: what does here goes first
   for _, entry in ipairs(lockoutMons) do
     local b = entry.box + stolen.sealedBoxCount
     if b <= Storage.TOTAL_BOXES_COUNT then
       storage.boxes[b].mons[entry.slot] = entry.mon
     else
-      homeless[#homeless + 1] = entry.mon
+      waiting[#waiting + 1] = entry.mon
     end
   end
   for _, mon in ipairs(stolen.party) do
-    local b, s = firstFreeSlot(storage)
     if type(mon.maxPp) == "table" then mon.pp = deepCopy(mon.maxPp) end -- BoxMonRestorePP
-    storage.boxes[b].mons[s] = mon
+    waiting[#waiting + 1] = mon
   end
-  for _, mon in ipairs(homeless) do
-    local b, s = firstFreeSlot(storage)
-    storage.boxes[b].mons[s] = mon
-  end
+  state.latecomers = waiting
+  local late = Theft.returnLatecomers(session, state)
   storage.currentBox = 1 -- the PC opens on the returned team
 
   local toPC = false
@@ -227,7 +235,7 @@ function Theft.returnEverything(session, state)
   session.money = math.min(Theft.MAX_MONEY, (tonumber(session.money) or 0) + stolen.money)
 
   state.stolen = nil
-  return true, toPC
+  return true, toPC, late
 end
 
 -- BufferStolenPartyLead: the species of the first Pokemon of the Stolen Party
