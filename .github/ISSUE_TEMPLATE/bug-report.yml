@@ -14,7 +14,9 @@ body:
     id: patch-version
     attributes:
       label: Patch version
-      description: Once you have saved, it is on the menu with CONTINUE, at the top right. It is also in the name of the .bps file.
+      description: |
+        For the rolling playtest, copy the source revision from the checksums.txt you downloaded with the patch.
+        For a numbered release, use the version in the .bps filename or at the top right of the CONTINUE menu.
       placeholder: v1.0.0
     validations:
       required: true

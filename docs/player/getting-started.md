@@ -33,7 +33,9 @@ Capital or small letters make no difference. If your ROM is inside a `.zip`, tak
 
 ## 2. Download the patch
 
-Open the [Releases page](../../../../releases) and download the file ending in **`.bps`** from the newest release. It is about 0.9 MB. You don't need the "Source code" files.
+Open the [Releases page](../../../../releases). For normal play, download the **`.bps`** file from the newest numbered release. If you see only a prerelease, the first public release is still ahead. You can skip the “Source code” files.
+
+**Playtesting?** Open the [rolling playtest](../../../../releases/tag/playtest). Download `PokemonReclamation-playtest.bps` and `checksums.txt` together. Keep both files. The playtest changes as we work, even when the version on the CONTINUE menu stays the same. Include the source revision from your copy of `checksums.txt` when reporting a bug.
 
 ## 3. Apply the patch
 

@@ -10,7 +10,7 @@ It is made for players who have already beaten FireRed. There are no tutorials i
 
 The first public release is planned for **December 29, 2026**.
 
-- **[Download the patch](../../releases)**
+- **[Numbered releases](../../releases)** · [Rolling playtest](../../releases/tag/playtest) for testers
 - **[Getting started](docs/player/getting-started.md)**: from your own copy of FireRed to the title screen, step by step
 - **[FAQ](docs/player/faq.md)**: hints first, spoilers only if you ask
 - **[Release notes](docs/player/release-notes-v1.0.0.md)** (draft)
