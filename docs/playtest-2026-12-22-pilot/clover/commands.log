@@ -14626,3 +14626,289 @@ $ fight 1 | b
     last text: 
 [JohtoLeague_AndrewsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
 
+### 2026-12-23T13:57:17Z took 2.29s
+$ switch PIDGEOT | fight 2 | b
+> switch PIDGEOT
+  GRANBULL♀
+  Go for it, PIDGEOT!
+  PIDGEOT♂
+  What will PIDGEOT do?
+  -> menu; out now: PIDGEOT 173/173
+> fight 2
+  PIDGEOT used WING ATTACK!
+  Foe GRANBULL fainted! /
+  PILOSWINE gained 1105 EXP. Points! /
+  PIDGEOT gained 1105 EXP. Points! /
+  ELITE FOUR ANDREW is about to use URSARING. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: PIDGEOT lv55 hp 173/173 
+    foe: GRANBULL lv58 HP bar 0/48 
+      move 1: WHIRLWIND NORMAL pp 20 power - accuracy 100  The foe is made to switch out with an ally. In the wild, the battle ends.
+      move 2: WING_ATTACK FLYING pp 34 power 60 accuracy 100  The foe is struck with large, imposing wings spread wide.
+      move 3: FEATHER_DANCE FLYING pp 15 power - accuracy 100  The foe is covered with a mass of down that sharply cuts the ATTACK stat.
+      move 4: FLY (HM02) FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+    party 1: PILOSWINE lv57 122/198 
+    party 2: TYPHLOSION lv62 0/189 FNT
+    party 3: POLIWRATH lv60 65/197 
+    party 4: AMPHAROS lv58 34/191 
+    party 5: PIDGEOT lv55 173/173 
+    last text: ELITE FOUR ANDREW is about to use URSARING. / Will DEBUG change POKéMON?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T13:57:22Z took 2.44s
+$ fight 2 | b
+> fight 2
+  PIDGEOT used WING ATTACK!
+  Foe URSARING used ROCK SLIDE!
+  It’s super effective!
+  -> menu; you PIDGEOT 60/173 , foe: URSARING lv59 HP bar 37/48 
+> b
+  TRAINER battle; battle
+    you: PIDGEOT lv55 hp 60/173 
+    foe: URSARING lv59 HP bar 37/48 
+      move 1: WHIRLWIND NORMAL pp 20 power - accuracy 100  The foe is made to switch out with an ally. In the wild, the battle ends.
+      move 2: WING_ATTACK FLYING pp 33 power 60 accuracy 100  The foe is struck with large, imposing wings spread wide.
+      move 3: FEATHER_DANCE FLYING pp 15 power - accuracy 100  The foe is covered with a mass of down that sharply cuts the ATTACK stat.
+      move 4: FLY (HM02) FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+    party 1: PILOSWINE lv57 122/198 
+    party 2: TYPHLOSION lv62 0/189 FNT
+    party 3: POLIWRATH lv60 65/197 
+    party 4: AMPHAROS lv58 34/191 
+    party 5: PIDGEOT lv55 60/173 
+    last text: What will PIDGEOT do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T13:57:27Z took 3.04s
+$ switch PILOSWINE | fight 1 | b
+> switch PILOSWINE
+  URSARING♂
+  PIDGEOT, come back!
+  Go! PILOSWINE!
+  PILOSWINE♂
+  Foe URSARING used ROCK SLIDE!
+  -> menu; out now: PILOSWINE 72/198
+> fight 1
+  PILOSWINE used EARTHQUAKE!
+  Foe URSARING used SLASH!
+  What will PILOSWINE do?
+  -> menu; you PILOSWINE 9/198 , foe: URSARING lv59 HP bar 15/48 
+> b
+  TRAINER battle; battle
+    you: PILOSWINE lv57 hp 9/198 
+    foe: URSARING lv59 HP bar 15/48 
+      move 1: EARTHQUAKE GROUND pp 6 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: TAKE_DOWN NORMAL pp 20 power 90 accuracy 85  A reckless, full- body charge attack that also hurts the user a little.
+      move 3: ICE_BEAM ICE pp 9 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 4: ROCK_SMASH (HM06) FIGHT pp 15 power 20 accuracy 100  An attack that may also cut DEFENSE. It can also smash cracked boulders.
+    party 1: PILOSWINE lv57 9/198 
+    party 2: TYPHLOSION lv62 0/189 FNT
+    party 3: POLIWRATH lv60 65/197 
+    party 4: AMPHAROS lv58 34/191 
+    party 5: PIDGEOT lv55 60/173 
+    last text: What will PILOSWINE do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T13:57:32Z took 2.14s
+$ fight 1 | b
+> fight 1
+  PILOSWINE used EARTHQUAKE!
+  Foe URSARING fainted! /
+  PILOSWINE gained 1791 EXP. Points! /
+  PIDGEOT gained 597 EXP. Points! /
+  Player defeated ELITE FOUR ANDREW! /
+  Hah! Beaten fair and square!
+  DEBUG got ¥5900 for winning! /
+  -> battle over; a script is running (use text): Hah! Beaten fair and square!
+> b
+  not in a battle
+[JohtoLeague_AndrewsRoom (6,6) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T13:57:47Z took 8.75s
+$ text 60 | use REVIVE TYPHLOSION | use MAX_POTION POLIWRATH | use MAX_POTION PILOSWINE | lead POLIWRATH | goto 6 3 | walk UP 1 | frames 300 | goto 6 6 | press UP | press A | text 60 | wait battle-menu 2000 | b
+> text 60
+  "Hah! Beaten fair and square!"
+  "That was a plain, honest win. The best kind there is. / One more stands before the CHAMPION. Her room is dark. / Mind your step."
+  -> free to move
+> use REVIVE TYPHLOSION
+  chose party member 2: TYPHLOSION lv62
+  -> now TYPHLOSION 94/189
+> use MAX_POTION POLIWRATH
+  chose party member 3: POLIWRATH lv60
+  -> now POLIWRATH 197/197
+> use MAX_POTION PILOSWINE
+  chose party member 1: PILOSWINE lv57
+  -> now PILOSWINE 198/198
+> lead POLIWRATH
+  party now: POLIWRATH, TYPHLOSION, PILOSWINE, AMPHAROS, PIDGEOT
+> goto 6 3
+  at (6,3)
+> walk UP 1
+  at (6,2), moved 1 of 1
+> frames 300
+  frame=1914880
+> goto 6 6
+  at (6,6)
+> press UP
+  frame=1914961
+> press A
+  frame=1914977
+> text 60
+  "I am KAREN of the ELITE FOUR. / You’re DEBUG? The CHAMPION who lost everything? / How amusing. / I love dark-type POKéMON. I find their wild, tough image appealing. / And they are so strong. / Think you can take them? Just try to entertain me. Let’s go."
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> wait battle-menu 2000
+  battle-menu at frame 1917101
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv60 hp 197/197 
+    foe: UMBREON lv57 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF (HM03) WATER pp 13 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: POLIWRATH lv60 197/197 
+    party 2: TYPHLOSION lv62 94/189 
+    party 3: PILOSWINE lv57 198/198 
+    party 4: AMPHAROS lv58 34/191 
+    party 5: PIDGEOT lv55 60/173 
+    last text: What will POLIWRATH do?
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-23T13:57:56Z took 7.23s
+$ fight 3 | fight 3 | fight 3 | b
+> fight 3
+  POLIWRATH used SURF!
+  Foe UMBREON used FAINT ATTACK!
+  It’s not very effective…
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu; you POLIWRATH 183/197 , foe: UMBREON lv57 HP bar 36/48 
+> fight 3
+  POLIWRATH used SURF!
+  Foe UMBREON used MOONLIGHT!
+  Foe UMBREON regained health!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu; you POLIWRATH 183/197 , foe: UMBREON lv57 HP bar 48/48 
+> fight 3
+  POLIWRATH used SURF!
+  Foe UMBREON used TOXIC!
+  POLIWRATH is badly poisoned!
+  POLIWRATH is hurt by poison!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu; you POLIWRATH 171/197 TOX, foe: UMBREON lv57 HP bar 36/48 
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv60 hp 171/197 TOX
+    foe: UMBREON lv57 HP bar 36/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF (HM03) WATER pp 10 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: POLIWRATH lv60 171/197 TOX
+    party 2: TYPHLOSION lv62 94/189 
+    party 3: PILOSWINE lv57 198/198 
+    party 4: AMPHAROS lv58 34/191 
+    party 5: PIDGEOT lv55 60/173 
+    last text: What will POLIWRATH do?
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-23T13:58:04Z took 6.61s
+$ switch PILOSWINE | fight 1 | fight 1 | b
+> switch PILOSWINE
+  UMBREON♂
+  POLIWRATH, come back!
+  Go! PILOSWINE!
+  PILOSWINE♂
+  Foe UMBREON used FAINT ATTACK!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu; out now: PILOSWINE 162/198
+> fight 1
+  Foe UMBREON used FAINT ATTACK!
+  PILOSWINE used EARTHQUAKE!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  What will PILOSWINE do?
+  -> menu; you PILOSWINE 130/198 , foe: UMBREON lv57 HP bar 27/48 
+> fight 1
+  Foe UMBREON used FAINT ATTACK!
+  PILOSWINE used EARTHQUAKE!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  What will PILOSWINE do?
+  -> menu; you PILOSWINE 93/198 , foe: UMBREON lv57 HP bar 13/48 
+> b
+  TRAINER battle; battle
+    you: PILOSWINE lv57 hp 93/198 
+    foe: UMBREON lv57 HP bar 13/48 
+      move 1: EARTHQUAKE GROUND pp 3 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: TAKE_DOWN NORMAL pp 20 power 90 accuracy 85  A reckless, full- body charge attack that also hurts the user a little.
+      move 3: ICE_BEAM ICE pp 9 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 4: ROCK_SMASH (HM06) FIGHT pp 15 power 20 accuracy 100  An attack that may also cut DEFENSE. It can also smash cracked boulders.
+    party 1: POLIWRATH lv60 171/197 TOX
+    party 2: TYPHLOSION lv62 94/189 
+    party 3: PILOSWINE lv57 93/198 
+    party 4: AMPHAROS lv58 34/191 
+    party 5: PIDGEOT lv55 60/173 
+    last text: What will PILOSWINE do?
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-23T13:58:09Z took 2.53s
+$ fight 1 | b
+> fight 1
+  Foe UMBREON used FAINT ATTACK!
+  PILOSWINE used EARTHQUAKE!
+  A critical hit!
+  Foe UMBREON fainted! /
+  POLIWRATH gained 601 EXP. Points! /
+  PILOSWINE gained 1804 EXP. Points! /
+  ELITE FOUR KAREN is about to use HOUNDOOM. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: PILOSWINE lv57 hp 61/198 
+    foe: UMBREON lv57 HP bar 0/48 
+      move 1: EARTHQUAKE GROUND pp 2 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: TAKE_DOWN NORMAL pp 20 power 90 accuracy 85  A reckless, full- body charge attack that also hurts the user a little.
+      move 3: ICE_BEAM ICE pp 9 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 4: ROCK_SMASH (HM06) FIGHT pp 15 power 20 accuracy 100  An attack that may also cut DEFENSE. It can also smash cracked boulders.
+    party 1: POLIWRATH lv60 171/197 TOX
+    party 2: TYPHLOSION lv62 94/189 
+    party 3: PILOSWINE lv57 61/198 
+    party 4: AMPHAROS lv58 34/191 
+    party 5: PIDGEOT lv55 60/173 
+    last text: ELITE FOUR KAREN is about to use HOUNDOOM. / Will DEBUG change POKéMON?
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-23T13:58:17Z took 4.56s
+$ switch POLIWRATH | fight 3 | b
+> switch POLIWRATH
+  UMBREON♂
+  PILOSWINE, good! Come back!
+  Go! POLIWRATH!
+  POLIWRATH♀
+  ELITE FOUR KAREN sent out HOUNDOOM!
+  HOUNDOOM♀
+  POLIWRATH is hurt by poison!
+  -> menu; out now: POLIWRATH 159/197
+> fight 3
+  Foe HOUNDOOM used FLAMETHROWER!
+  A critical hit!
+  It’s not very effective…
+  POLIWRATH used SURF!
+  It’s super effective!
+  POLIWRATH is hurt by poison!
+  -> menu; you POLIWRATH 47/197 TOX, foe: HOUNDOOM lv60 HP bar 10/48 
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv60 hp 47/197 TOX
+    foe: HOUNDOOM lv60 HP bar 10/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF (HM03) WATER pp 9 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: POLIWRATH lv60 47/197 TOX
+    party 2: TYPHLOSION lv62 94/189 
+    party 3: PILOSWINE lv57 61/198 
+    party 4: AMPHAROS lv58 34/191 
+    party 5: PIDGEOT lv55 60/173 
+    last text: What will POLIWRATH do?
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+

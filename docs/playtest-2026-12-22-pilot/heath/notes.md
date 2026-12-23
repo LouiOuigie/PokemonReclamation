@@ -25,3 +25,6 @@ Prior knowledge of this particular game's story: nothing. (Looks like a Pokemon 
 - min 49: Cerulean Mart sells no Revives (balls, potions up to Super, status heals, rope, repel). min 53: LOSS #2 vs Misty. My error: did not heal Ampharos. 3rd try: keep Ampharos healthy with 3 Hyper Potions.
 - min 56: LOSS #3 in a row vs Misty, down to her last Pokemon (Starmie). STOPPED (assignment rule). Screen left on "Player lost against LEADER MISTY!" (not advanced; no save by me). Screenshot: .reclamation/emu/heath/heath-703105.png
 - Would try next: buy/find Revives elsewhere (Cerulean has none), level Ampharos or add a Grass/second Electric type, keep a healthy Electric for Starmie.
+
+## Part 3
+- Start (min 56): in a Pokemon Center. Budget: until min 106. Plan: check party/bag, then strengthen (TMs, shop, catch) before Misty or another leader.

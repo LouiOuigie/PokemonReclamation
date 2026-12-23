@@ -16,3 +16,4 @@ Prior knowledge of this particular game's story: nothing specific. It looks like
 - 31m: Route 30. Balls used up on Poliwag (failed). Beat a trainer's Pidgey, Chikorita L10, 8/30 HP -> retreating to Cherrygrove to heal (no potions, no other way seen).
 - 33m: Healed at Cherrygrove; bought Poke Balls + Potions (money was 3776). Next: Route 30 north to Violet again.
 - 36m: Caught Poliwag (water, coverage). Team: Chikorita L11, Pidgey L3, Poliwag L6. Heading north to Violet.
+- 37m: Reached VIOLET CITY, healed. Next: find the GYM.

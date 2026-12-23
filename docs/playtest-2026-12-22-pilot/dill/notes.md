@@ -19,3 +19,6 @@ Prior knowledge of this game's story: nothing beyond the brief (was Kanto Champi
 
 ## Part 2
 Known story: was Kanto Champion, lost team to Team Rocket, restarted in Johto, three badges, just beat Whitney in Goldenrod. Assignment: find next goal and get the 4th badge (~55 min budget from minute 40).
+- 39-40 min: finished Whitney's farewell; no next-goal clue yet. START menu has no quest log.
+- 40-50 min: could not get from Whitney back to the exit mats. Floor art doesn't show which edges block; moves stop on floor that looks open. Reached the guide's side many times but never the mats.
+- STOPPED at 50 min: stuck in Goldenrod Gym (dill-51471.png). Not saved, nothing reset.
