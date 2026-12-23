@@ -30,3 +30,12 @@ Story known going in: ex-Kanto Champion, lost team to Team Rocket, restarted in 
 - Hesitated a long while (~39-42 min) on Victory Road upper floor: ladders visible top right but ledges/rock columns unclear on screen; kept ending up in the same pocket by the hole. Wanted: clearer difference between ledge, wall and walkable floor.
 - STOPPED at 46 min: out of reliable ideas on Victory Road upper floor. Ladders seen top right, never reached. Game left running, not saved/reset by me. Next to try: go north from the left side of the hole, or back down and explore the lower floor east.
 - East exit: Cooltrainer Megan (Bulbasaur/Ivysaur/Venusaur 51), won with Typhlosion. Wild: 2 Goldeen, both ran.
+
+## Part 3
+Story known going in: ex-Kanto Champion, lost team to Team Rocket, restarted in Johto, 8 badges; in Victory Road before the League.
+- Start (46 min): supervisor hint: south ~5 tiles, then all the way east, ladder near middle of floor.
+- 46-51 min: followed the hint; a thin ledge (rows 5+) and a rock column stop eastward movement. The ledge seems one-way (west only). Saw ladders to the upper right. Ran from ~12 wild Golbat etc. Next: try the upper rows around the hole, then east.
+- 52 min: the north side is blocked right away, so no way round there.
+- 53-54 min: surprise: the "N"-shaped thing south of the start is a ladder hole DOWN (walked onto it, came back up).
+- 55 min: thought the thin fence might be a boulder + floor switch barrier (my general Pokemon knowledge, not anything seen here). Poliwrath knows Strength; "Can't use that here" where I stood. Pressed A at a lone rock: nothing.
+- STOPPED at 56 min: out of reliable ideas. No save or reset. Party hurt (Ampharos fainted). Next: ask whether the fence should be open; else look for a boulder, or explore the lower floor. (Bulbasaur/Ivysaur/Venusaur 51), won with Typhlosion. Wild: 2 Goldeen, both ran.

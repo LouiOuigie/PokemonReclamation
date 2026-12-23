@@ -218,6 +218,9 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
   - Exciting: Surf as the Dance Theater's gift, Silver in the maze, the floor giving way and the beasts, then the sage's legend, which "landed better because I'd already seen them". Dull: Flareon's Sand-Attack; about 3 min lost in the tower's maze.
   - Townspeople gave it every goal but one: it met Silver by chance. It could not find the east tower and wanted someone to say where it is or why it is closed.
   - Small: the Kimono Girls battle as "LADY", in a sun hat. `tansy/end/`.
+- **`clover`, third part: still stuck in Johto's Victory Road, because the supervisor's hint was poor** (clock 46 -> 56; 2:19 on the game's clock). "Go down about five tiles, then all the way east" left out the step up through a gap in the rocks at (6,39) to (6,37). Following it leads to the ledge that stopped the player. This run says nothing about the cave's difficulty.
+  - **The way is open:** the supervisor walked it from `clover`'s own save (`clover/route-check/walk.png`): (6,39), up to (6,37), (11,37), (11,41), (14,41), (14,43), (19,43), (19,38), (14,38), and up the ladder at (14,32) to the last floor. The last stretch to the exit is checked on the map only.
+  - 18 more wild battles in 10 min, all run from: "testing one tile at a time was slow". `clover/end-3/`.
 - **New Bark Town to the League, blind: `clover`'s next player reached Johto's Victory Road and got stuck on its upper floor** (clock 7 -> 46; 2:08 on the game's clock from Blackthorn; `39412083d`; no team losses).
   - Good: Elm names the whole way to the League; the healer's house on Route 26; Trainers "a real challenge" (Tessa, Vince, the "steel, sea and fire" team).
   - It found by itself, after about 3 min, that Tohjo Falls needs WATERFALL, and that it owned it untaught.
