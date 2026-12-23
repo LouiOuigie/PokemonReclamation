@@ -269,6 +269,10 @@
 - 294: BEAT ROXANNE (Pewter gym, L58-63, Y6300) and BROCK (Tyranitar69, Golem, Aerodactyl, Cradily, Regirock70, Omastar; Y7000) first try. LAPRAS Surf/Ice Beam did nearly all. Got HELIX FOSSIL (Brock said Cinnabar lab). Fly + Magnet Train back to Kanto is quick. Next: Cinnabar (fossil, Blaine -> Mew per FAQ).
 - 295: Revived OMANYTE (BOX1). Surprise: Cinnabar gym door "locked" and no Secret Key in bag (no old Kanto key items at all).
 - 296-297: SECRET KEY found in Mansion B1F lab (stand (4,7) face right, press A). Route: 2F (9,3) -> 3F press statue at (12,5) -> drop (19,18) -> 1F (25,27) walk left to B1F -> statues (24,29) then (27,5) -> lab. Out: B1F press (24,29) again -> 1F (34,33).
+- 298-299: Cinnabar quiz answers: Y, N, N, N, Y, N. BEAT FLANNERY and BLAINE (Magmar, Typhlosion, Blaziken, Houndoom, Arcanine, Moltres76) first try -> TM35. Blaine's riddle points to MEW in the Mansion basement.
+- 300: GOLD ambushed outside the gym (heals you first) -> BEAT first try (Umbreon67, Sudowoodo69, Politoed71, Pidgeot68, Heracross70, Typhlosion72). Charizard carried.
+- 301: CAUGHT MEW lv70 (BOX1) at B1F (6,19): Thunder Wave + Snorlax Shadow Ball + 1 Ultra Ball. Same switches again. MEW's SYNCHRONIZE paralyzed Ampharos.
+- 302-303: BEAT WALLACE and MISTY (last: KYOGRE71). AMPHAROS one-shot Wailord/Tentacruel with Thunder; Snorlax Body Slam finished Kyogre. 3 of 8 Masters leaders done: BROCK, BLAINE, MISTY (each with a HOENN partner fought first).
 
 ## Part 13
 - 230: sold spare TMs (not TM30) to Indigo clerk for 6000. Taught GYARADOS STRENGTH over Ice Beam (physical, Dragon Dance boosts it).

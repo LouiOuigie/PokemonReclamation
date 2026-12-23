@@ -156,3 +156,5 @@ Prior knowledge of this particular game's story: nothing specific. It looks like
 - 303-307m: Route 40 south by SURF (clue: FAQ/Jasmine). Swimmers L32-34 are a jump up. Simon, Randall, a Starmie owner beaten; Pidgeotto fainted (Confuse Ray), Bayleef finished Starmie. Fun/tense.
 - 310m: Reached CIANWOOD after Route 41 rock maze (HESITATION: whirlpool/rock lines, several dead ends). Wild Tentacruel L34 downed Graveler, only Poliwag9/Togepi left; fled. My error: used Super Repel instead of a Super Potion. Healed. Next: PHARMACY (Jasmine), then CHUCK (FAQ).
 - 311m: PHARMACY (sign) -> SECRETPOTION for Jasmine. Gym here (FAQ: CHUCK) is nearest badge; Pidgeotto should suit a Fighting gym (my own type knowledge). Saved at Cianwood 311m.
+- 313m: Cianwood Gym: beat trainers (Pidgeotto), but boulders need STRENGTH; no HM04 in TM case. No clue where to get it. Switch plan: take SECRETPOTION to Jasmine (she asked) -> Mineral Badge in Olivine.
+- 321m: Back in OLIVINE, healed (sea return: many Tentacool/Tentacruel, several swimmers; dull + tense). Next: climb Lighthouse to JASMINE with the medicine.

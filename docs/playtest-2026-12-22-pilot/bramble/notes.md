@@ -90,3 +90,16 @@ Known story: ex-KANTO Champion, restarted in JOHTO, seven badges, ROCKET driven 
 - Pushing boulder 3 DOWN one from above (7,-1) opens the way south (it resets if you go far away). Could not find a way to stand EAST of boulder 1, at (4,1): (4,0), (5,0), (6,1) seemed solid, and boulder 3 would not move left.
 - 203: STOPPED, stuck (believed). No badge. Not saved, session intact. Screenshot bramble-790653.png. Party: TYPHLOSION 47 (now lead), PIDGEOT 40, GYARADOS (asleep), POLIWHIRL 39, AMPHAROS 51 (35 HP).
 - Next idea: from the SW ladder, look for a route along the bottom rows to boulder 2's side and up to (4,1); or ask the friend which way they walk to get behind boulder 1.
+
+## Part 8
+Known story: ex-KANTO Champion, restarted in JOHTO, seven badges, ROCKET driven out of the RADIO TOWER. (I also know GSC generally: CLAIR in BLACKTHORN, then DRAGON'S DEN. Hack may differ.)
+(Written at the end of the session, not line by line.)
+- Start (204): ICE PATH B1F. Goal: the new boulder page, then BLACKTHORN badge.
+- 205: STRENGTH from the party menu on the START ladder: "Can't use that here". Facing a boulder and pressing A works.
+- 205-213: ALL FOUR boulders down. The page's push lists are all correct. It gives no walking route to boulders 2-4 or WAY ON.
+- 209-212: boulder 3 ended up against the east wall twice (my detours nudged it). ~10 tiles away did not reset it; ~15 did.
+- 214-216: B2F ice. Entry landing -> left, down, left, up, right reaches the middle strip and the ladder down.
+- 216-224: ladders between B2F and B3F. Trick: hop down the one-way rim, stop against a rock, slide left, enter the ladder from its left side. Some ladders only let you in from one side.
+- 224-227: lower ice field: ledges are one-way. Took the left ladder to a new floor; got PROTEIN.
+- 229: STOPPED, stuck (believed). New floor with two ladders: lower one is where I arrived, the upper one I could not reach (rock wall between). Ice patch top-left not explored. No badge, no losses. Not saved, session intact. Screenshot bramble-154433.png.
+- Next idea: find a way onto the top-left ice patch on this floor and slide toward the upper ladder. A map of the floors below B1F would help.
