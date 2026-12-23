@@ -28,6 +28,7 @@ TinTower_1F_OnTransition::
 	call_if_unset FLAG_FOUGHT_SUICUNE, TinTower_1F_EventScript_ShowSuicune
 	goto_if_eq VAR_MAP_SCENE_TIN_TOWER_1F, 0, TinTower_1F_EventScript_ShowBeasts
 	clearflag FLAG_TEMP_5
+	call TinTower_1F_EventScript_SuicuneStays     @ setobjectxyperm lasts one visit
 	end
 
 TinTower_1F_EventScript_ShowSuicune::
@@ -83,8 +84,8 @@ TinTower_1F_EventScript_Scene::
 	playse SE_WARP_OUT
 	applymovement LOCALID_TIN_TOWER_SUICUNE, TinTower_1F_Movement_BeastApproaches
 	waitmovement 0
-	setvar VAR_MAP_SCENE_TIN_TOWER_1F, 1
 	call TinTower_1F_EventScript_SuicuneBattle
+	setvar VAR_MAP_SCENE_TIN_TOWER_1F, 1    @ after the battle, as Crystal: lost, the scene plays again
 	delay 20
 	call TinTower_1F_EventScript_EusineArrives
 	releaseall

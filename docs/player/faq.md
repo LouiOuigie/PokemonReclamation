@@ -95,6 +95,20 @@ You need Waterfall to reach the League.
 
 </details>
 
+### The Johto League is too hard.
+
+It is meant to be the hardest part of Johto. If you came straight from the last Gym, you are probably not ready yet.
+
+<details>
+<summary>Show me what helps</summary>
+
+- **Levels.** The first opponents are around level 55 and the last is above 60. A few well-trained Pokémon do better than six weaker ones.
+- **Where to train.** Wild Pokémon in the last cave before the League are around level 50. Use the **VS Seeker** to battle beaten Trainers again, and give a weaker Pokémon the **Exp. Share**.
+- **Free healing.** An old woman in a house on Route 26 heals your Pokémon.
+- **Spend your money first.** Losing costs you money, and you can't leave between battles. Buy Revives and Full Restores before you go in, and save.
+
+</details>
+
 ### How do the switches under Goldenrod work?
 
 The **order** matters, not just which switches are on. Most shutters open and close out of sight. The Rockets down there talk about it, so listen to them after you beat them.
