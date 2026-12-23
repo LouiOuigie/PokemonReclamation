@@ -47,7 +47,7 @@ either route is the ROM hack's C code. Details and commands: `recomp/HANDOFF.md`
 
 The ROM hack's ROM (main `b429df5f4`) is imported by the engine fork, and `native/mod/` supplies
 what the hack does in C (about 7,200 lines of Lua). Every implemented original scene on the
-checklist (`tools/native.py scenes`, 31 entries) can be played; 29 pass, 2 are partial. Each
+checklist (`tools/native.py scenes`, 30 entries) can be played; 28 pass, 2 are partial. Each
 entry's note says what was shortened, set by hand or not tested.
 
 **Recommendation, for the project owner to accept or reject: do not switch now.** Ship the FireRed
