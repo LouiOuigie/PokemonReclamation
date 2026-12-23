@@ -12,3 +12,7 @@ Prior knowledge of this particular game's story: nothing specific. It looks like
 - 20m: Reached CHERRYGROVE, healed. Route 29 took ~11 minutes (ledges). Next: Route 30 north, Mr. Pokemon (clue: Elm).
 - 23m: Mr. Pokemon gave MYSTERY EGG; phone call, Elm sounds upset -> return to New Bark now. (Sign "up the path to the right" helped.) I expect trouble at the lab (theft?).
 - 25m: Rival (red hair, dropped Trainer Card) ambushed at Cherrygrove exit; Chikorita beat Totodile first try. Heading back to Elm.
+- 27m: Delivered egg (theft: SILVER, red-haired boy). Elm: take the GYM challenge; nearest = VIOLET CITY, north of Route 30 & 31. Re-talking to Elm repeats the whole speech.
+- 31m: Route 30. Balls used up on Poliwag (failed). Beat a trainer's Pidgey, Chikorita L10, 8/30 HP -> retreating to Cherrygrove to heal (no potions, no other way seen).
+- 33m: Healed at Cherrygrove; bought Poke Balls + Potions (money was 3776). Next: Route 30 north to Violet again.
+- 36m: Caught Poliwag (water, coverage). Team: Chikorita L11, Pidgey L3, Poliwag L6. Heading north to Violet.

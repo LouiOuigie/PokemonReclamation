@@ -230,6 +230,13 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
   - **The lighthouse was where it was most lost:** "I couldn't tell which one I was on after a ladder. A floor number or an arrival banner would fix that." Second player in a row to ask, after `fennel` in the Radio Tower.
   - It saw no hint of where to find a Pokemon that can learn Surf. There are some at hand (from the game's files): a house in Olivine gives the Good Rod, and Krabby bite there.
   - It suspected the HP bars of being drawn wrong. Checked in its picture: the bar shows a red sliver, as it should. `tansy/end-2/`.
+- **Clair and the Dragon's Den, blind: `mallow` won the Rising Badge on the first try, no losses** (28 min; 1:08 on the game's clock; `ecab1ebb8`; prepared team 50-53). It guessed Dragons from Ice Beam lying unused in the TM case, taught it to Piloswine, and the Gym guide confirmed it.
+  - Clair was "properly hard": three fainted, about eight Hyper Potions, Milotic the longest. Her Gym's and the Den's Trainers were easy.
+  - "The withheld badge was the best surprise": Clair's refusal, the shrine quiz, the elder's threat to tell Lance.
+  - Dull: finding the Gym (which gap in the ledges leads up), and the Den's lake with nothing to show where the shrine is.
+  - It went to Professor Elm by its own guess; he gave the whole way to the League.
+  - **Small fault of the game, reproduced:** a surfer can land behind the Gym's roof, unseen, and seem frozen (`game-faults/blackthorn-gym-roof/`). `mallow/end/`.
+- **`heath` goes on in the Masters League on `7f6b459b1`,** its save moved over, as a planned experiment: its own preparation, then Misty again, at most three more losses.
 - **The Reclamation with only those four, settled: `teasel` lost its last two tries too** (second part, clock 13 -> 26; 0:46 on the game's clock in all; `9d16f6282`). Four tries by two players, four losses, and Max's Lapras was never beaten; best, about a third of its HP left. `teasel/end-2/`.
   - **What this shows:** the starter is not needed, but a team needs an answer to Lapras 70. Won: with Typhlosion, without Typhlosion but with Ampharos. Lost: without both. Not tested: a Grass or strong Fighting attack in Ampharos's place.
   - "LAPRAS looked over at DEBUG...": it understood that the old team remembers its trainer.

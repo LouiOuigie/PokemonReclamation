@@ -54,3 +54,8 @@ Known about this story: only the assignment text and Parts 1-2 (lost team to Roc
 ## Part 4
 Known about this story: only the assignment text and Parts 1-3 above.
 - 96 min: taking over (limit: 40 min, so ~136). On a lighthouse floor, floor number unknown. Trainer up-right, ladder lower-right. Plan: map the floor, find the way up.
+- 97 min: popup "LIGHTHOUSE 2F/3F/4F" on arrival = the floor clue. Ladders look identical up/down; holes drop you (fell several times).
+- 101-103 min: reached 5F by one route, a dead end (item: Rare Candy). A trainer NPC blocks a 1-wide path on 4F.
+- 104 min: dropping into the hole beside that trainer -> closed-off 3F -> ladders -> new part of 5F. That was the key. No NPC or sign hinted at it. Surprise: player name shows as DEBUG in battle text.
+- 105 min: reached Jasmine on 6F, delivered medicine. Came down top -> 2F in seconds via holes.
+- 110 min: LOSS 1 vs Jasmine. Magneton/Steelix/Skarmory each fell to one Flame Wheel; Omastar L40 (surprise, Water/Rock) swept all four. Next: Smokescreen + potions, Flaaffy.

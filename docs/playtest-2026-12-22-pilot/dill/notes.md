@@ -16,3 +16,6 @@ Prior knowledge of this game's story: nothing beyond the brief (was Kanto Champi
 - LOSS 2 (~31 min): paralysis+Growl+Sand-Attack worked; lost to Attract freezing male Quilava/Drowzee + Milk Drink, and only 2 Super Potions. Fix: sell Nugget, buy 2nd Brick Break for female Flaaffy, buy Super Potions.
 - WIN (~39 min, 3rd attempt): Quilava on Clefairy/Teddiursa; Flaaffy (female, immune to Attract) Thunder Wave + Growl + 2nd Brick Break + Lemonade; Pidgeotto Sand-Attack x3; Quilava finished Miltank.
 - Whitney cries after losing; badge only after stepping back, the Lass talks to me, then talk to Whitney again. PLAINBADGE received (~40 min). Stopped.
+
+## Part 2
+Known story: was Kanto Champion, lost team to Team Rocket, restarted in Johto, three badges, just beat Whitney in Goldenrod. Assignment: find next goal and get the 4th badge (~55 min budget from minute 40).

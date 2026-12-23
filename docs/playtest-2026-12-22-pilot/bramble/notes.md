@@ -34,3 +34,5 @@ Known story: ex-KANTO Champion, lost team to TEAM ROCKET, restarted in JOHTO, si
 - Start (54 min). Goal: leave base, get 7th badge. Clue: assignment + journal.
 - 55 min: surprise, the generator room was NOT finished: 3 ELECTRODEs left (LANCE: "Leave this side to me"). No line said "defeat them". Self-destructs fainted PIDGEOT, TYPHLOSION, GYARADOS. The walls around them took fiddling.
 - 58 min: LANCE: signal stopped, gave HM09 WHIRLPOOL, "your old team is out there". Named NO next goal. Comes from my knowledge: MAHOGANY GYM next. Now finding the way out.
+- 59 min: out of the base (warp panel on the floor led to the shop). Healed. 61: GYM is an ice-sliding puzzle; trial and error ~4 min; beat 5 trainers. 66: reached PRYCE (stop tile just below; approach from the row on the left).
+- 68 min: beat PRYCE first try (AMPHAROS, TYPHLOSION fainted to PILOSWINE, GYARADOS finished). GLACIERBADGE + ICE BEAM TM; PRYCE named no next place. Stepping outside, radio broadcast: TEAM ROCKET took the GOLDENROD RADIO TOWER. Very clear, exciting. Goal: heal, FLY to GOLDENROD.

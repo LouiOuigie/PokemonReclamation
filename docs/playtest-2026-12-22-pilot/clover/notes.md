@@ -13,6 +13,8 @@ Prior knowledge of this particular game's story: nothing beyond the briefing. (G
 - Route 29: went east (my knowledge of Johto); the sign "Cherrygrove City - New Bark Town" agreed.
 - Arrived in New Bark Town at 7 minutes.
 
+(Part 6 short form, updated as I go; full section at the end.)
+
 ## Part 2
 Story known going in: ex-Kanto Champion, lost team to Team Rocket, restarted in Johto, 8 badges; League is east across water.
 - Game calls me "DEBUG" in dialogue (surprised).
