@@ -23,4 +23,7 @@ Story known going in: ex-Kanto Champion, lost team to Team Rocket, restarted in 
 - Route 26 reached at ~19 min. Elm's "north up Route 26" is the clue I follow.
 - Surprise: Fisherman Scott's Qwilfish used Destiny Bond and took Ampharos down with it.
 - Route 26 house (~22 min): woman healed the whole team ("look a little tired"), revived Ampharos. Very welcome. Psychic Richard (Espeon 55) before it.
+- Route 26: Cooltrainer Gaven, a bug/water/electric-weak team Trainer, Cooltrainer Beth (Rapidash). Ledges and tree columns made me double back a few times. Gate guards check badges; Victory Road entered ~26 min. Healed Poliwrath there.
+- Victory Road (~27-29 min): encounters very frequent, no Repel. Beat Cooltrainer Tessa (Flareon/Jolteon/Vaporeon 54-55), memorable. Ledges make routing confusing; next guess is to work around toward other Trainer.
+- Cooltrainer Vince (Machamp, Rhydon) knocked out Pidgeot and Poliwrath; Typhlosion finished. Hardest fight so far. Healing from bag next.
 - East exit: Cooltrainer Megan (Bulbasaur/Ivysaur/Venusaur 51), won with Typhlosion. Wild: 2 Goldeen, both ran.
