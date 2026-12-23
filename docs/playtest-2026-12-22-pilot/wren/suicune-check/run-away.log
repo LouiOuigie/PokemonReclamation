@@ -1,0 +1,69 @@
+== RUN AWAY, build 22e8195b0, tintower start. After EUSINE leaves, WITHOUT leaving the tower:
+> goto 9 11
+  at (9,11)
+> press UP
+  frame=18796
+> press A
+  frame=18812
+> frames 400
+  frame=19212
+> b
+  WILD battle; battle
+    you: TYPHLOSION lv50 hp 154/154 
+    foe: SUICUNE lv50 HP bar 48/48 
+      move 1: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 24 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv50 154/154 
+    party 2: PIDGEOT lv47 149/149 
+    party 3: AMPHAROS lv47 156/156 
+    party 4: POLIWRATH lv46 153/153 
+    party 5: PILOSWINE lv46 162/162 
+    last text: Wild SUICUNE appeared! /
+[TinTower_1F (9,11) facing UP; battle]
+
+== The same save, but out of the tower and back in:
+> goto 9 15
+  went through (walking DOWN): now in EcruteakCity (36,6)
+> goto 36 6
+  went through the door: now in TinTower_1F (9,15)
+> goto 9 11
+  at (9,11)
+> press UP
+  frame=19285
+> press A
+  frame=19301
+> frames 400
+  frame=19701
+> look
+  TinTower_1F (9,11) facing UP; free to move
+        0         1         2
+        012345678901234567890
+     2 +###.......D......###+
+     3 +###..............###+
+     4 +###...########...###+
+     5 +###...########...###+
+     6 +####..########N.####+
+     7 +####..########..####+
+     8 +####..########..####+
+     9 +###..N###N####...###+
+    10 +####..########..####+
+    11 +####.....@.N....####+
+    12 +####............####+
+    13 +###..............###+
+    14 +########....########+
+    15 +########.DD.########+
+    16 +####################+
+    17 +####################+
+    18 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (9, 9) SUICUNE
+    (5, 9) OLD_MAN_1
+    (11, 11) OLD_MAN_1
+    (14, 6) OLD_MAN_1
+  doors/warps: (9,15)->ECRUTEAK_CITY; (10,15)->ECRUTEAK_CITY; (10,2)->TIN_TOWER_2F
+> shot
+  .reclamation/emu/supsui-run/shots/supsui-run-1798001332780.png
+[TinTower_1F (9,11) facing UP; free to move]

@@ -77,3 +77,13 @@ Party (healed): Poliwrath87 (carry), Piloswine62 (Ice/ground, immune to electric
 Bag: Hyper x11, Revive x3, Full Heal x3, Awakening x1, Guard Spec x1, Poke Ball x7.
 Old team (Lapras, Jolteon, Nidoking, Dragonite, Snorlax, Charizard "BLAZE") was reported sent to the PC; boxes NOT opened/checked. BOX1 also has Typhlosion53, Piloswine50, Pidgeot51, Tangela47.
 Next would do: check PC at a Pokemon Center (Viridian), visit OAK's LAB, then go to Indigo Plateau for the announcement. Refill PP at a Center before big fights.
+
+## Part 5
+- 103 min: OAK's lab -> RAINBOW WING: opens sealed upper floors of TIN TOWER (Ecruteak), HO-OH; MAGNET TRAIN from Saffron goes to Johto.
+- 104 min: PC Box1 = whole old team + my spares (all other boxes empty). New six: Poliwrath, Ampharos (carried the Johto journey), BLAZE, Snorlax (held back against me under MAX - they're coming home), Dragonite (Fly), Nidoking (ground/poison, coverage). Left: Lapras (Poliwrath already covers water/ice), Jolteon (Ampharos is my electric), Golbat, Ursaring, Piloswine, Gligar (still holds Exp.Share), Typhlosion, Piloswine50, Pidgeot, Tangela.
+- 106 min: Flew to Indigo (Gold's announcement): LANCE opens MASTERS LEAGUE: 7 Kanto leaders any order at full strength, Giovanni last, then Elite Four. BLUE waits atop MT. SILVER. LEAF is Kanto champion. Bought 10 Full Restore, 6 Revive.
+- 108 min: beat ROXANNE (Pewter gym, extra) and BROCK (lv69-70, Tyranitar/Regirock; Surf + Ampharos) -> TM37 Sandstorm.
+- 108-110 min: Cerulean: WALLACE (extra) beaten; LOSS #1 to MISTY (ends with KYOGRE lv71, rain).
+- 111 min: beat MISTY (try 2): Nidoking Thunderbolt on Gyarados, Dragonite Fly on Poliwrath, Snorlax Body Slam/Shadow Ball, Poliwrath Strength on Kyogre.
+- 112 min: GOLD ambush outside Cerulean gym (he heals you first), beat him. He hints he'll wait "somewhere you'll have to pass".
+- 115 min: beat WATTSON + LT. SURGE (ends with Zapdos) -> TM24 Thunderbolt. Vermilion trash-can switches needed (memory of FireRed); Nidoking + Blaze EQ lead.

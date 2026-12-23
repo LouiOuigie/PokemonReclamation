@@ -1,0 +1,88 @@
+== LOSE TO SUICUNE, build 22e8195b0. The supervisor set the team to 1 HP on a copy, cheats off, so it loses at once.
+  FLAG_CHEAT_ONE_HIT_KO=False
+  FLAG_CHEAT_NO_DAMAGE=False
+  FLAG_CHEAT_REPEL=False
+[(157, 1), (18, 0), (181, 0), (62, 0), (221, 0)]
+> goto 36 6
+  went through the door: now in TinTower_1F (9,14)
+> text 100
+  "I see… / We, the WISE TRIO, have been given the responsibility of protecting the legendary POKéMON. We are to allow passage only to those people who possess the power and soul of truth. / Please, do go on and enter the TIN TOWER ahead. / SUICUNE will put you to the test."
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 17077
+> fight 1
+  TYPHLOSION used EMBER!
+  It’s not very effective…
+  Wild SUICUNE used BUBBLEBEAM!
+  It’s super effective!
+  TYPHLOSION fainted! /
+  DEBUG is out of usable POKéMON! /
+  DEBUG panicked and lost ¥5000… / … … … … / DEBUG whited out!
+  -> battle over; a script is running (use text): DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
+[EcruteakCity_PokemonCenter_1F (7,4) facing UP; script or conversation running (use text)]
+> text 100
+  "DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /"
+  "First, you should restore your POKéMON to full health."
+  "Your POKéMON have been healed to perfect health. / We hope you excel!"
+  -> free to move
+> text 100
+  -> free to move
+> look
+  people/objects:
+  doors/warps: (7,8)->ECRUTEAK_CITY
+[EcruteakCity_PokemonCenter_1F (7,4) facing UP; free to move]
+  FLAG_FOUGHT_SUICUNE=False
+  VAR_MAP_SCENE_TIN_TOWER_1F=1
+
+== back to the Tin Tower after losing
+> goto 7 8
+  went through (walking DOWN): now in EcruteakCity (23,27)
+> goto 18 11
+  went through the door: now in EcruteakCity_TinTowerEntrance (4,17)
+> goto 5 3
+  stopped at (17, 15): a script or conversation started (use text): Your POKéMON have been healed to perfect health. / We hope you excel!
+> goto 17 3
+  went through a door or stairs: now in EcruteakCity_WiseTriosRoom (1,4)
+> goto 7 4
+  went through (walking RIGHT): now in EcruteakCity (20,2)
+> goto 36 6
+  went through the door: now in TinTower_1F (9,15)
+> goto 9 11
+  at (9,11)
+> press UP
+  frame=21962
+> press A
+  frame=21978
+> frames 400
+  frame=22378
+> look
+  TinTower_1F (9,11) facing UP; free to move
+        0         1         2
+        012345678901234567890
+     2 +###.......D......###+
+     3 +###..............###+
+     4 +###...########...###+
+     5 +###...########...###+
+     6 +####..########N.####+
+     7 +####..########..####+
+     8 +####..########..####+
+     9 +###..N###N####...###+
+    10 +####..########..####+
+    11 +####.....@.N....####+
+    12 +####............####+
+    13 +###..............###+
+    14 +########....########+
+    15 +########.DD.########+
+    16 +####################+
+    17 +####################+
+    18 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (9, 9) SUICUNE
+    (5, 9) OLD_MAN_1
+    (11, 11) OLD_MAN_1
+    (14, 6) OLD_MAN_1
+  doors/warps: (9,15)->ECRUTEAK_CITY; (10,15)->ECRUTEAK_CITY; (10,2)->TIN_TOWER_2F
+> shot
+  .reclamation/emu/supsui-lose/shots/supsui-lose-1798001362204.png
+[TinTower_1F (9,11) facing UP; free to move]

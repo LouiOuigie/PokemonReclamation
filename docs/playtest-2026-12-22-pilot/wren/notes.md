@@ -173,6 +173,16 @@ Prior knowledge of this game's story: nothing
 - [158-161m] BEAT the 5F executive (try 1 of 3). Got CLEAR BELL + SILVER WING. CLUES (director): Rocket up to something at TIN TOWER (Ecruteak); Lugia-like sleeper in WHIRL ISLANDS (Route 41). Fun: yes, tense. Sudowoodo sacrifice -> Fake Out trick finished Nidoking.
 - [161-165m] Ecruteak TIN TOWER (entrance (18,11) -> passages (5,3),(17,3) -> (36,6)): beat WISE TRIO (3 fights), then wild SUICUNE L50. 24 Great Balls, it never stayed in; ran. Eusine's thanks = story done. Bought 16 more Great Balls but Suicune (9,9) could not be re-engaged (tile in front is solid). Saved in tower. Money 10200. Fun: yes.
 - [166m] No one has named the 8th Gym yet; going Mahogany -> Route 44 east (my memory of G/S: Blackthorn).
+- [167-174m] ICE PATH: B1F has 4 boulders, all 4 must go down holes to stop the slide on B2F (no sign says so). Strength via talking to a boulder. After a turn, each step into a boulder pushes it AND moves you: check position. Solved; big fun but ~7m and many wild fights.
+- [174m] BLACKTHORN reached; healed, saved, bought Hyper Potions + Revives (mart).
+- [175-177m] BEAT CLAIR 1st try (Gyarados, 2x Dragonair, Kingdra, Milotic; ended with only Muscle standing). No badge yet: she sends you to the DRAGON'S DEN shrine (behind the Gym, door (20,2)).
+- [178m] Dragon's Den: beat 1 trainer, DRAGON SHRINE (19,29), elder's quiz (Pal, Strategy, Anybody, Love, Both) -> RISINGBADGE. 8 Johto badges. STOPPED (goal reached). No losses in Part 13.
+
+### Handoff (end of Part 13)
+- State: DragonShrine (5,3) in Blackthorn's Dragon's Den, free to move, SAVED after the badge. 8 Kanto + 8 Johto badges. Money 10088.
+- Party: HARIYAMA "MUSCLE" 46 (74/196, not healed; carried Clair's fight), GYARADOS 44 (female; Ice Beam/Surf), HYPNO 40 (Psychic/Hypnosis), WEEPINBELL 39 (Exp. Share; Sleep Powder, Cut), TYPHLOSION 38 (starter), SUDOWOODO 30 (Strength, Hard Stone). Same six all part; none caught or dropped.
+- Bag: 1 Hyper Potion, 10 Super Potions, 2 Revives, 3 Awakenings, 1 Ether, 3 Antidotes, 7 Poke Balls, 16 Great Balls.
+- Would do next: POKEMON LEAGUE (elder mentioned it; way there not yet told). Train Typhlosion/Sudowoodo/Weepinbell first, the team is uneven. Optional: Whirl Islands (SILVER WING), Suicune (still standing in Tin Tower, could not interact).
 
 ## Part 12 (from 142 min; stop at 192, next badge, 3 losses to one foe, or red flag)
 - [142-143m] Mahogany -> Goldenrod on foot (radio clue). TM13 Ice Beam on Gyarados over Dragon Rage; Exp. Share to Weepinbell.
@@ -190,3 +200,5 @@ Prior knowledge of this game's story: nothing
 - Party: HARIYAMA "MUSCLE" 43, GYARADOS 43 (Ice Beam/Surf/Hydro Pump), HYPNO 40 (Psychic/Shadow Ball/Hypnosis), TYPHLOSION 38, WEEPINBELL 36 (Exp. Share; Cut, Sleep Powder), SUDOWOODO 30 (lead; Rock Slide, Strength). Same six, no catches or drops.
 - Bag: 14 Super Potions, 4 Awakenings, 1 Ether, 3 Antidotes, 7 Poke Balls, 1 Great Ball. No Revives.
 - Would do next (if the supervisor allows more tries): don't walk straight back in. Level Typhlosion/Hypno to ~45 and buy Revives + Hyper Potions at the Cianwood pharmacy. In the fight keep Muscle and one healthy attacker (not Fire-weak, not Dark-weak: Hypno can't use Psychic on Houndoom) for Houndoom; Surf with Muscle or Gyarados is the answer to it.
+
+## Part 14 (from 179 min; stop at LEAGUE win, 239 min, 3 losses to one foe, or red flag)
