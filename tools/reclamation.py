@@ -52,6 +52,7 @@ Editing
 
 Playing
     play ROM [--fresh-save]         open a ROM in the mGBA app (keeps its save unless --fresh-save)
+    play-stats LOG[:FIRST-LAST] ... compare recorded playtest calls, offline
     emu ...                         headless emulator: run inputs, screenshots, memory, save states
                                     (tools/reclamation.py emu -h)
     check ilex|ruins [--build]      emulator smoke tests on a fresh game (need mgba-src): Ilex Forest;
@@ -443,6 +444,75 @@ def cmd_test(a: argparse.Namespace) -> int:
         if r.returncode:
             print(r.stdout + r.stderr)
     return 1 if failed else 0
+
+
+# ---------------------------------------------------------------------------------------------
+# Offline playtest comparisons
+
+def play_stats(spec: str) -> dict[str, str]:
+    """Summarize an inclusive range of calls from one supervisor log."""
+    import datetime, shlex
+
+    path = spec
+    interval = ''
+    if match := re.search(r':(\d+-\d+)$', spec):
+        path, interval = spec[:match.start()], match[1]
+    try:
+        records = re.split(r'^### ', read(path), flags=re.M)[1:]
+        first, last = map(int, interval.split('-')) if interval else (1, len(records))
+        if not 1 <= first <= last <= len(records):
+            die(f'{spec}: expected a nonempty range within {len(records)} calls')
+        times = []
+        seconds = 0.0
+        requested = 0
+        snapshots = {}
+        for i in range(first, last + 1):
+            header, line, output = records[i - 1].split('\n', 2)
+            stamp, duration = header.split(' took ')
+            times.append(datetime.datetime.fromisoformat(stamp))
+            seconds += float(duration.removesuffix('s'))
+            if not line.startswith('$ '):
+                die(f'{path}: missing command at call {i}')
+            command = line[2:]
+            if command.startswith('tools/reclamation.py '):
+                # Early players logged the shell command, including the session name.
+                requested += sum(not arg.startswith('--') for arg in shlex.split(command)[4:])
+            else:
+                requested += len(command.split(' | '))
+            for match in re.finditer(r'^> (state|bag)\n((?:  .*\n)+)', output, re.M):
+                kind, text = match.groups()
+                if text.startswith('  frame ' if kind == 'state' else '  ITEMS:'):
+                    snapshots[kind] = (str(i), [line.strip() for line in text.splitlines()])
+    except (OSError, ValueError) as err:
+        die(f'{spec}: {err}')
+    state_call, state = snapshots.get('state', ('unknown', []))
+    bag_call, bag = snapshots.get('bag', ('unknown', []))
+    metrics = {
+        'calls': str(last - first + 1),
+        'requested commands': str(requested),
+        'logged runtime (s)': f'{seconds:.2f}',
+        'first to last timestamp (s)': f'{(times[-1] - times[0]).total_seconds():g}',
+        'last state call': state_call,
+        'last bag call': bag_call,
+    }
+    if len(state) >= 4:
+        metrics['map and position'], _, metrics['money'] = state[1].partition('  money ')
+        metrics['badges'] = state[2].removeprefix('badges: ')
+        for slot, mon in enumerate(state[4:], 1):
+            metrics[f'party {slot}'] = ' '.join(mon.split())
+    for pocket in bag:
+        label, _, contents = pocket.partition(': ')
+        metrics[label] = contents
+    return metrics
+
+
+def cmd_play_stats(a: argparse.Namespace) -> int:
+    """Tab-separated columns, one per assignment. No emulator or save access."""
+    columns = [play_stats(spec) for spec in a.logs]
+    print('metric', *a.logs, sep='\t')
+    for key in dict.fromkeys(k for col in columns for k in col):
+        print(key, *(col.get(key) or 'unknown' for col in columns), sep='\t')
+    return 0
 
 
 # ---------------------------------------------------------------------------------------------
@@ -2171,6 +2241,10 @@ def parser() -> argparse.ArgumentParser:
     c.add_argument('what', choices=sorted(CHECKS))
     c.add_argument('--build', action='store_true', help='rebuild that debug ROM first (the normal ROM is kept)')
 
+    stats = s.add_parser('play-stats', help='compare supervisor logs offline (tab-separated columns)')
+    stats.add_argument('logs', nargs='+', metavar='LOG[:FIRST-LAST]',
+                       help='commands.log path, optionally restricted to inclusive call numbers starting at 1')
+
     pl = s.add_parser('play', help='open a ROM in the mGBA app')
     pl.add_argument('rom')
     pl.add_argument('--fresh-save', action='store_true', help="delete the ROM's save first (kept by default)")
@@ -2295,7 +2369,7 @@ def main(argv: list[str]) -> int:
             return cmd_crystal_trainer(a) if a.crystal_cmd == 'trainer' else cmd_crystal_map(a)
         return {'build': cmd_build, 'build-playtest': cmd_build_playtest, 'rebuild-all': cmd_rebuild_all, 'test': cmd_test, 'play': cmd_play,
                 'mapinfo': cmd_mapinfo, 'lint': cmd_lint, 'compare': cmd_compare, 'free-ids': cmd_free_ids, 'offsetof': cmd_offsetof,
-                'sub': cmd_sub, 'emu': cmd_emu, 'check': cmd_check}[a.cmd](a)
+                'play-stats': cmd_play_stats, 'sub': cmd_sub, 'emu': cmd_emu, 'check': cmd_check}[a.cmd](a)
     except ToolError as e:
         sys.stdout.flush()                   # so the error comes after the output that led to it
         print(f'reclamation: {e}', file=sys.stderr)

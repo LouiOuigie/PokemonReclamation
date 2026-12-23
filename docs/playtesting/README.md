@@ -106,3 +106,17 @@ revision | session / parent | player / mode | start → goal | party / levels | 
 ```
 
 Keep human and AI results side by side in separate rows. Split at each intervention. Include failures. Compare like starts and keep assisted and unassisted totals separate. For example, a natural loss, helper win and fresh player’s discovery are three observations.
+
+### Compare recorded calls offline (#89)
+
+The supervisor can compare one or more `commands.log` files without running the game. Give each file an optional inclusive range of calls, counting from 1. For example, the first 40 calls for each player cover Will in the December 22 pilot.
+
+```sh
+tools/reclamation.py play-stats reef/commands.log:1-40 cinder/commands.log:1-40
+```
+
+Each tab-separated column describes one segment. A call can request several commands. A failed command may skip the rest. Logged runtime sums the durations reported by the wrapper. The span between timestamps includes pauses and excludes time beyond the last timestamp. Neither measures active player time.
+
+The report uses the last recorded `state` and `bag` within each range and identifies their call numbers. They can predate the goal. For accelerated runs, request both at each checkpoint. For blind runs, keep this information private and use a copy of the checkpoint if you need to inspect it. Missing observations are unknown. Keep the row above for context, fights, interventions and outcomes.
+
+A run that ends at Brock is a focused check. If the same save continues toward the Reclamation and return home, count the segments once as a full Kanto+Johto journey in progress.
