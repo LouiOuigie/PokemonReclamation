@@ -14,3 +14,16 @@ Prior knowledge of this game's story: nothing
 - [8m] Elm: visit MR. POKEMON, ROUTE 30 north of CHERRYGROVE; go west on ROUTE 29. Elm heals. Heading west.
 - [9m] Hesitation: Route 29, a vertical ledge blocks the westward path; spent ~1 min finding the way around. Sign seen but clue wanted: which way past the ledge.
 - [10-11m] Hesitation: Route 29 ledge maze (one-way ledges); lost ~1-2 min hunting the gap. Wanted a sign/arrow pointing the way through to Cherrygrove.
+- [12m] Reached CHERRYGROVE. Next: heal at Pokemon Center, then north on ROUTE 30 to Mr. Pokemon (Elm's clue).
+- [13m] Small hesitation: finding the Route 30 exit from Cherrygrove (narrow gap in the trees, both ends of the north path dead-end). No sign seen pointing to it.
+- [14m] Berry house on Route 30 is not Mr. Pokemon's (checked it by mistake). Sign: "Mr. Pokemon's house straight ahead".
+- [14m] LOSS 2: blacked out to wild PIDGEY L5 (I kept fighting at 3 HP, lost 56). My choice, not a bug.
+- [15-17m] Hesitation: Route 30 upper section is a tree-column maze; couldn't see the way north past the "Mr. Pokemon straight ahead" sign. "Straight ahead" was not literal for me. Wanted a clearer path or second sign.
+- [18m] Beat two trainers on Route 30 (incl. YOUNGSTER MIKEY). Cyndaquil L10, 7/28 HP. Route north goes west of the sign, not "straight".
+- [19m] Surprise: walked north into ROUTE 31 without seeing Mr. Pokemon's house; turning back to look for an eastern branch. HP 3/30.
+- [21m] Still can't reach the house with the mailbox east of the Route 30 tree wall. Overshot to ROUTE 31 (cave, sign). HP low (3/30), fleeing wilds.
+- [22m] PAUSED (out of ideas): cannot find the way to the house with the mailbox east of the Route 30 tree wall. Probed from north and from berry tree side. Game left running, not saved. Screenshot wren-230907.png
+
+## Part 2 (new 30 minutes)
+- HINT GIVEN by supervisor: at the "MR. POKEMON'S HOUSE STRAIGHT AHEAD!" sign on Route 30, take the path that goes up right beside the sign (right-hand fork); I had taken the left one.
+- Start: 22 min on the clock, Route 30 by the berry tree, Cyndaquil L11 3/30. Plan: heal first (Cherrygrove), then the right fork.

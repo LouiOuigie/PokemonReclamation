@@ -16,7 +16,7 @@ At 23:46 UTC Louie asked for a different player model, so three fresh players st
 |---|---|---|---|---|
 | `reef` | Same save as `tide`, no shopping | Beat Will on attempt 1 | 0 | about 2 min |
 | `cinder` | Same save, told to shop before its first attempt | Beat Will on attempt 1 | 0 | about 2 min |
-| `wren` | Oak's Summons, blind: buttons and screenshots only | Still playing when this was written | | |
+| `wren` | Oak's Summons, blind: buttons and screenshots only | Stopped on Route 30, see below | 2 | 22 min |
 
 - `cinder` bought 10 Revives and 8 Full Heals (19800) and used 1 Full Heal and 1 Hyper Potion. The starting bag already held both kinds, so the purchases did not decide this win.
 - `reef` used 1 Awakening, 1 Hyper Potion and 2 Full Restores. Three of its five fainted.
@@ -37,6 +37,26 @@ At 23:46 UTC Louie asked for a different player model, so three fresh players st
 - Concluded: the supplied team has no move that hits Swampert hard. It is a preset team, so this says little about a team a player builds.
 - One run each: the extra Revives went with a deeper run, but this does not prove they caused it.
 - **Tool gaps:** the move-learning prompt suggests `learn MOVE`, which the players' control script did not allow (the supervisor's omission). `use` does nothing while the game asks whether to change POKeMON.
+
+### Preparing and trying again
+
+`cinder` knew Silver's team, prepared its own way for about 3 minutes and had two more League attempts. It lost to Karen both times and never reached Silver again.
+
+- Prepared: taught Piloswine Ice Beam, sold 20 balls, bought 8 Revives, 15 Lemonades and 2 Full Restores (16280 down to 30). Before the second attempt: 4 Revives and 1 Full Restore.
+- Seen: attempt 1 ended at Umbreon, attempt 2 at Murkrow with Gengar left. It finished with 2 Revives and 1 Full Restore unused, and says one switch command went wrong in attempt 2.
+- Concluded: the supplied bag carried the first run. Once it is spent, this team's money does not replace it.
+- **Tool faults, seen in the log, not reproduced:** `hold ORAN_BERRY POLIWRATH` said "no ORAN_BERRY in the bag" while `bag` listed one; `teach` left the teaching screens open when the Pokemon could not learn the move.
+
+### Blind from the Summons
+
+| Session | Result | Losses | Play time | Calls |
+|---|---|---|---|---|
+| `wren` | Stopped, out of ideas, on Route 30 before Mr. Pokemon's house: Cyndaquil Lv11 | 2 (Gold in the lab; a wild Pidgey) | 22 min | 452 (241 s in the emulator) |
+
+- Seen: at the sign "MR. POKeMON'S HOUSE STRAIGHT AHEAD!" `wren` took the left-hand fork, which leads behind a line of trees and on to Route 31. The supervisor walked a copy up the right-hand path to the door, so the way is open (`wren/supervisor-check/`).
+- Seen in its notes: it also lost time finding the Vermilion pier entrance, on Route 29's one-way ledges, and at Cherrygrove's exit to Route 30.
+- Concluded: a signposting problem for this player, not a blocked map.
+- **Hint given:** after it stopped, `wren` was told to take the right-hand path at that sign. `wren/end/` is its save from before the hint. Everything later is assisted.
 
 ## First set, notes
 
