@@ -50,8 +50,8 @@ what the hack does in C (about 7,200 lines of Lua). Every implemented original s
 checklist (`tools/native.py scenes`, 30 entries) can be played; 28 pass, 2 are partial. Each
 entry's note says what was shortened, set by hand or not tested.
 
-**Recommendation, for the project owner to accept or reject: do not switch now.** Ship the FireRed
-ROM on 2026-12-29 and keep this branch as the candidate for what comes after version 1.
+**Decided by the project owner on 2026-12-22: ship FireRed.** The FireRed ROM is the 2026-12-29
+release; this branch stays as the candidate for what comes after version 1.
 
 ### Measured, same machine, same day, both sides already built once
 
@@ -88,7 +88,7 @@ versions exist, every change to the hack's C is done twice.
    has a fixed length, the Mystic Ticket is not given at the Hall of Fame, the Unown puzzles and the
    Bug Contest use ordinary menus, signs use the dialogue frame.
 
-### What would change the recommendation
+### What would reopen the decision
 
 Our build running on the owner's iPhone, one person playing from New Game to the Reclamation, and a
 version 2 idea that the GBA cannot hold. The team's history is such an idea only in full: six

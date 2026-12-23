@@ -2,8 +2,7 @@
 
 ## Open on 2026-12-22
 
-1. Accept the recommendation in `docs/adr/native-experiment-on-gen1recomp.md` (ship the ROM, keep
-   this branch for later)?
+1. (Answered 2026-12-22: ship FireRed. See `docs/adr/native-experiment-on-gen1recomp.md`.)
 2. The team's history (`native/mod/parts/history.lua`): keep it, and are its lines right?
 3. Night battles use a night background (`DayNight.battleLight`). Keep?
 4. ROM hack bugs found here, not changed on main: losing to Silver at Cherrygrove leaves the player
