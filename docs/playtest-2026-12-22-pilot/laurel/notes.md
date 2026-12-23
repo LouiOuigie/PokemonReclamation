@@ -100,6 +100,11 @@
 - Money 58724. Hyper Potion x3, Super Potion x1, Ether, X Attack, Awakening, Great Ball x12, Poke Ball x3, TM13, TM01, TM23, TM30, TM45, HM09 (Whirlpool, not taught), Red Scale.
 - Next: radio broadcast says TEAM ROCKET took over GOLDENROD RADIO TOWER -> fly to Goldenrod (and Bill's uncollected gift there). Ice Beam TM13 could go on Gyarados. Then Blackthorn via Route 44 (MEMORY of Johto games). Lance says Rocket has the old champion team somewhere.
 
+## Part 10 (filed above Part 5; see the END of this section for the current state)
+- 127-134: trained on ROUTE 45 (south of Blackthorn; fly back to heal) and the two gym trainers on Clair's floor. SWINUB -> PILOSWINE at 48. Route 45 gave a NUGGET (6,51) and Revive (5,66). Sold 2 Nuggets, bought 15 Hyper Potions + 2 Revives at Blackthorn Mart.
+- 132: lost to Camper Quentin (Route 45, Tauros) - careless; -4700.
+- 135-138: LOSS to CLAIR (1st this part). Her MILOTIC has RECOVER (also Toxic, Ice Beam, Surf): chip damage is useless, need big hits.
+
 ## Part 5
 - Ecruteak Dance Theater: man offered a gift for beating all 5 KIMONO GIRLS (Eeveelutions lv25) -> HM03 SURF. Geodude -> GRAVELER (25).
 - West via Route 38/39 (trainers) to Olivine. Good Rod house (13,15) -> GOOD ROD (`use GOOD_ROD` facing water works).

@@ -145,3 +145,13 @@ Saw: a Rocket's line on B2F says the boss talked of seeing ghosts with the SILPH
 ## Part 10
 127m: Plan (FireRed memory): catch ZAPDOS at Power Plant with the Master Ball (replaces Rattata; answers Water/Flying at the League), then Route 22 -> Victory Road, training on the way.
 130m: CAUGHT ZAPDOS Lv50 (3 min from Viridian: Fly Route 10, surf south). Rattata deposited. Taught Zapdos TM34 Shock Wave; Snorlax TM26 Earthquake + HM04 Strength. Healed + saved.
+131-144m: Route 22 Gary won; Victory Road (boulder switches; cliffs make `map`/`travel` misleading, use `shot` to find stairs). Indigo Plateau 145m.
+145-160m League runs: #1 lost to Champion Gary (his last mon); #2 lost to Lorelei; (sold TMs 06/09/19/32/38/39/50 to buy items); #3 lost to Lance; #4 lost to Lance again (entered him with Blastoise at 2 HP). Zapdos 59, Blastoise 53.
+163m: #5 lost to Lance again (third Lance loss in a row) -> STOPPED by the three-losses rule.
+
+### Handover (end of Part 10)
+- Saved inside the Indigo Plateau Pokemon Center. Badges 8. Money 10290. League NOT won (best: Champion Gary's last POKeMON, run #1).
+- Party: Zapdos Lv61 (Thunder Wave, Agility, Shock Wave, Drill Peck; declined Charge; carries everything), Blastoise Lv54 (Dig, Water Pulse, Bite, Surf; second carrier), Kadabra Lv38 (dies in one hit at the League), Snorlax Lv32 (Strength, Yawn, Rest, Earthquake; Strength user), Fearow Lv28 (Fly), Diglett Lv21 (Cut). Rattata is in the PC.
+- Bag: Full Heal x2, Awakening x3, Moon Stone, TM04; no Full Restore or Revive (buy at the Plateau mart, left counter). TMs 06/09/19/32/38/39/50 were sold.
+- Why it fails: only two POKeMON are strong enough; items run out by Lance; Zapdos has only 7-ish Shock Wave/Drill Peck left by then and dies to Dragonite's Outrage/Hyper Beam.
+- Next: needs a new go-ahead (stop rule). Before retrying, level a third member (Snorlax, or catch another strong one such as Articuno for an Ice move against Lance, from FireRed memory) and/or raise Blastoise; spend money on Revive + Full Restore and save Full Restores for Lance and Gary.
