@@ -25,3 +25,4 @@ Known: briefing + Part 1 log. Supervisor hint: no Surf needed; in the inner cave
 - Hesitation: rock maze in inner cave; DOWN often blocked on floor that looks open. Found south exit near the east ledge (19 min) -> comes out east of the waterfall. New ground.
 - South-east exit of that area -> back on Route 42 (20 min), "Waterfall Cave" sign. Beat Pokemaniac Shane (Nidorina, Nidorino); Quilava 35, poisoned. No antidote.
 - Choice: could try east toward Mahogany now, but Kiyo not found yet. Will heal with potion and go back in.
+- Black Belt Hank by the boulder ("Then only I stand in your way"): LOSS (1st) at 24 min. Onix: Pidgeotto resisted, Ampharos can't damage it, Quilava already down.
