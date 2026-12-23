@@ -354,12 +354,12 @@ Beat Blaine in the Masters League, then look in the basement of the Cinnabar Man
 <details>
 <summary>Show me the way down</summary>
 
-Bring REPELs. Each statue has a switch that opens some shutters and closes others, on every floor. Its eyes show which way it is set: **red** or **dark**.
+Bring two or three MAX REPELs. Each statue has a switch that opens some shutters and closes others, on every floor. Stand below a statue and press A to use it. Its eyes show which way it is set: **red** or **dark**.
 
 1. On the first floor, take the stairs in the left half.
-2. On the second floor, take the stairs near the top left.
+2. On the second floor, take the stairs near the top left. If a shutter blocks the way, set the statue just left of where you arrived to **dark** first.
 3. On the third floor, set the statue to the right of the stairs to **red**. Go right, then down through the gap in the wall. Keep going down and step off the broken edge of the floor.
-4. You land in a closed-off part of the first floor. Go down, then right to the stairs to the basement.
+4. You land in a closed-off part of the first floor. Go down, then right to the stairs to the basement. Walk onto them from the right, going **left**.
 5. In the basement, go up, then left, and down into the room with a table. Set the statue there to **dark**.
 6. Leave that room by its left side and go up, then right, back past the stairs. Go up to the top right and set the statue there to **red**.
 7. Go down a little, then left all the way to the lab. The new diary page is on its table, and Mew is among the plants below.
