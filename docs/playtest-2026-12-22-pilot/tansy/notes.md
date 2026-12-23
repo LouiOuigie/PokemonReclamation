@@ -59,3 +59,7 @@ Known about this story: only the assignment text and Parts 1-3 above.
 - 104 min: dropping into the hole beside that trainer -> closed-off 3F -> ladders -> new part of 5F. That was the key. No NPC or sign hinted at it. Surprise: player name shows as DEBUG in battle text.
 - 105 min: reached Jasmine on 6F, delivered medicine. Came down top -> 2F in seconds via holes.
 - 110 min: LOSS 1 vs Jasmine. Magneton/Steelix/Skarmory each fell to one Flame Wheel; Omastar L40 (surprise, Water/Rock) swept all four. Next: Smokescreen + potions, Flaaffy.
+- 115 min: LOSS 2 vs Jasmine. Beat Omastar with Flaaffy, then a 5th mon, Scizor L41, appeared (surprise; party-ball row showed 5). Next: Rare Candy Flaaffy, save Typhlosion for Scizor.
+- 116-118 min: Flaaffy -> Ampharos (Thunder Punch). BEAT Jasmine 3rd try. MINERALBADGE, TM23.
+- 119-125 min: looked for the next destination (Jasmine, Center, cafe, old man, signs, Route 39, a house, Key Items): no explicit pointer found. Best lead is the old Lake of Rage rumour -> Ecruteak's east road (inference).
+- 125 min: STOPPED inside a house north of Olivine's Center (fisherman), dialogue closed, not saved by me. Party Typhlosion 45+, Ampharos 30, Krabby 30, Pidgeotto 26. 6 badges. Losses this part: Jasmine 2.

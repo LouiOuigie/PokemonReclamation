@@ -28,3 +28,7 @@ Prior knowledge of this particular game's story: nothing. (Looks like a Pokemon 
 
 ## Part 3
 - Start (min 56): in a Pokemon Center. Budget: until min 106. Plan: check party/bag, then strengthen (TMs, shop, catch) before Misty or another leader.
+- min 57: TM case has only EQ/Flamethrower/Sandstorm, nothing for Ampharos (it still has Flash). Chose Lt. Surge first: 3 Ground users.
+- min 58: Indigo Plateau shop sells Revive + Full Restore. Bought 10 of each (₽53992 -> ₽8992).
+- min 61: surprise leader WATTSON before Surge; Piloswine swept with EQ (nice moment).
+- min 65: LOSS #1 vs LT. SURGE (Magneton67, Ampharos68, Electabuzz70, Lanturn69...). Mistake: didn't check PP; Piloswine's 10 EQ were spent on Wattson. Next: fresh PP, retry now.

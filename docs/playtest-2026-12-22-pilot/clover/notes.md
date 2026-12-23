@@ -14,6 +14,7 @@ Prior knowledge of this particular game's story: nothing beyond the briefing. (G
 - Arrived in New Bark Town at 7 minutes.
 
 (Part 6 short form, updated as I go; full section at the end.)
+- P6: at 136 min, 7 of 8 total losses (GOLD 1, WILL 4, KAREN 1, SILVER 1). NEXT LOSS ENDS THE RUN. All E4 beaten once; SILVER (champion) lead Sneasel 59.
 
 ## Part 2
 Story known going in: ex-Kanto Champion, lost team to Team Rocket, restarted in Johto, 8 badges; League is east across water.

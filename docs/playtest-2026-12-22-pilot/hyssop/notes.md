@@ -17,3 +17,8 @@ Prior knowledge of this particular game's story: nothing specific. It looks like
 - 33m: Healed at Cherrygrove; bought Poke Balls + Potions (money was 3776). Next: Route 30 north to Violet again.
 - 36m: Caught Poliwag (water, coverage). Team: Chikorita L11, Pidgey L3, Poliwag L6. Heading north to Violet.
 - 37m: Reached VIOLET CITY, healed. Next: find the GYM.
+- 39m: Violet Gym = FALKNER (gym guide sign text). Flying types vs my grass starter. Beat first gym trainer (Spearow L12), Chikorita L12. Going to heal before continuing.
+- 41m: LOSS 1: gym Bird Keeper Rod (2 Pidgey L10) after using a potion; Poliwag/Pidgey far too weak. Should train on Route 31 or use more potions. Plan: retry with more potion use.
+- 44m: Beat Bird Keeper Rod on retry (potions; Sand-Attack made Chikorita miss a lot: tense + a bit tedious). Healing before Falkner.
+- 46m: LOSS vs FALKNER (#1 vs him): Pidgey L12, out of potions. Reflect helped (~11 dmg/turn < potion 20). Plan: buy potions, retry with Reflect up first. No grind (only 13 min left).
+- 49m: LOSS 2 vs FALKNER (3rd gym-building loss overall: 1 to Bird Keeper, 2 to Falkner). His Pidgey L12 alone beat Chikorita L13 + Poliwag L6 + Pidgey L3; never saw his 2nd mon. STOPPED before a long grind. Session intact, standing in Violet Pokemon Center, party healed. Did not save deliberately.

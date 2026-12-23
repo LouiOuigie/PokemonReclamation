@@ -22,3 +22,12 @@ Known story: was Kanto Champion, lost team to Team Rocket, restarted in Johto, t
 - 39-40 min: finished Whitney's farewell; no next-goal clue yet. START menu has no quest log.
 - 40-50 min: could not get from Whitney back to the exit mats. Floor art doesn't show which edges block; moves stop on floor that looks open. Reached the guide's side many times but never the mats.
 - STOPPED at 50 min: stuck in Goldenrod Gym (dill-51471.png). Not saved, nothing reset.
+
+## Part 3
+Known story: was Kanto Champion, lost team to Team Rocket, restarted in Johto, three badges, beat Whitney. Budget: minute 50 to 105.
+- 50 min: supervisor walked me out; in front of Goldenrod Gym. No next-goal clue yet. Plan: heal at Center, talk to people in the city.
+- 51 min: healed. Trainer in Center gave VS Seeker. Player character is literally named DEBUG (surprising in text).
+- 53 min: FLOWER SHOP (NE of Gym): "wiggly tree growing on ROUTE 36", her little sister went to see it. Goal: go north to Route 36.
+- 53-59 min: Route 35 (gate north of Gym), 4 trainers, poison+paralysis, then National Park. Park exit hard to find (~1.5 min): gate building on the east side.
+- 60 min: ROUTE 36.
+- 63 min: found wiggly tree (A on it: nothing). Floria (flower shop's little sister): water made it wiggle; "I'll tell my sis and borrow her water bottle". Next: back to Goldenrod flower shop, get the bottle, return.
