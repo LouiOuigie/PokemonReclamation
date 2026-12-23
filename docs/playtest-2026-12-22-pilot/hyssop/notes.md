@@ -41,3 +41,15 @@ Prior knowledge of this particular game's story: nothing specific. It looks like
 - 74m: STOPPED inside Union Cave (lost the way, time nearly up). Geodude16 (33 HP or so), Pidgey3, Poliwag6, Chikorita15, Egg. Did not save.
 
 (Supervisor: the game was saved where you stood in UNION CAVE and moved to a newer build of the game.)
+
+## Part 3
+- 74m: Start inside Union Cave. 77m: "found the exit" but it was the north entrance again (recognised Route 32 Center, pier, "Union Cave ahead" sign).
+- 80-87m: HESITATION, big: cave layout. Ledges, raised platforms and floor look alike; the south exit needed a long loop through the east side. Wanted: a sign, NPC pointer or clearer ledge art.
+- 83m: Geodude fainted to poison (Burglar); Chikorita -> Bayleef.
+- 88m: Route 33, Azalea. Elm aide gave EXP. SHARE (-> Pidgey). Gym door blocked by a man in dark clothes; he talked about Slowpoke Tail.
+- 91m: Well guard ("off-limits"); old man: tails being sold. 92m: found KURT's house; Kurt: Rockets are at the well, ran off. Followed.
+- 93m: Gold at well: their boss wiped Gold's team. Kurt (hurt) asked me to take them on.
+- 99-100m: MAX used BLAZE, my stolen CHARIZARD L74. Unwinnable; Rockets left, I woke in the Center.
+- 101-103m: LOSS 1 to Bugsy (Scyther L21).
+- 104m: bought 4 Super Potions. 105-108m: HESITATION: Gym walkways and dark pits; two girls I had beaten stood in the way; took several minutes to reach Bugsy again.
+- 111m: BEAT BUGSY (Butterfree 18, Scyther 21, Pineco 18). HIVE BADGE, TM47 Steel Wing. STOPPED (assignment complete). Party: Geodude20 (PAR, low HP), Pidgey16 (fainted), Poliwag6, Bayleef17, Egg. Did not save.

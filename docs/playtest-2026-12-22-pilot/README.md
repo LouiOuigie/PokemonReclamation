@@ -231,6 +231,14 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
   - **The lighthouse was where it was most lost:** "I couldn't tell which one I was on after a ladder. A floor number or an arrival banner would fix that." Second player in a row to ask, after `fennel` in the Radio Tower.
   - It saw no hint of where to find a Pokemon that can learn Surf. There are some at hand (from the game's files): a house in Olivine gives the Good Rod, and Krabby bite there.
   - It suspected the HP bars of being drawn wrong. Checked in its picture: the bar shows a red sliver, as it should. `tansy/end-2/`.
+- **A team of its own to the second badge, blind: `hyssop` got the Hive Badge** (third part, 37 min, clock 74 -> 111; 5:25 on the game's clock since the Summons; `33b3d6085`). Geodude 20, Bayleef 17, Pidgey 16, Poliwag 6, Egg.
+  - Bugsy on the second try: four Super Potions, Rock Throw for Butterfree and Scyther, Bayleef's poison for Pineco.
+  - "The best moment of the session": Max in the Slowpoke Well sends out its own stolen Charizard, level 74. It understood that the battle cannot be won and that the Rockets leave all the same.
+  - Every goal had a source: the road sign and Gold for Azalea, a woman for Kurt, Kurt for the well, the nurse for the Gym. Wanted: a sign on Kurt's house.
+  - Dull: Union Cave, about 13 min. It came out at the north entrance first; floor, platforms and ledges look alike to it.
+  - **Evening and night colors, first blind player:** evening from about 4:35 of play, then night. "A bit darker but still readable"; signs, roads and people can be made out (`hyssop/colors/`). No trouble from them.
+  - Checked, no faults: "not very effective" was Koffing's Smog on Geodude; the two girls in the Gym's middle entrance stand there from the start, and the way round the top is open.
+  - `hyssop/end-3/`. **Goes on** on the same build; since then main has changed no game code.
 - **Mew, blind: Blaine's hint hooked `heath`, and the Mansion's maze stopped it** (fifth part, 17 min, clock 109 -> 126; 7:05 on the game's clock in all; `126e74a45`). It had beaten Blaine before Mew was in the game; the hint came all the same.
   - "That hooked me at once: a specific question, with a place attached, from someone I had already beaten." The old diary ("MEW gave birth") told it what the pink thing was: "the best moment".
   - Then about ten minutes of maze that "felt like a chore": wild battles, no Repel, and no sign of which shutter a statue moves. It gave up on the ground floor.
