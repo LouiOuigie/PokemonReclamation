@@ -126191,3 +126191,4279 @@ $ fight 3 | b
     last text: What will ZAPDOS do?
 [PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
 
+### 2026-12-23T19:31:40Z took 1.35s
+$ fight 3 | b
+> fight 3
+  ZAPDOS used SHOCK WAVE!
+  It’s super effective!
+  Foe DEWGONG fainted! /
+  ZAPDOS gained 2413 EXP. Points! /
+  ELITE FOUR LORELEI is about to use CLOYSTER. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv69 hp 94/210 
+    foe: DEWGONG lv64 HP bar 0/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 17 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 20 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv69 94/210 
+    party 2: BLASTOISE lv61 185/185 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 209/209 
+    party 6: ALAKAZAM lv51 134/134 
+    last text: ELITE FOUR LORELEI is about to use CLOYSTER. / Will RIVER change POKéMON?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T19:31:46Z took 4.55s
+$ fight 3 | fight 3 | b
+> fight 3
+  ZAPDOS used SHOCK WAVE!
+  It’s super effective!
+  Foe CLOYSTER fainted! /
+  ZAPDOS gained 2740 EXP. Points! /
+  ZAPDOS
+  ZAPDOS grew to LV. 70! /
+  ELITE FOUR LORELEI is about to use LAPRAS. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> fight 3
+  ZAPDOS used SHOCK WAVE!
+  It’s super effective!
+  Foe LAPRAS used ICE BEAM!
+  It’s super effective!
+  ZAPDOS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: ZAPDOS lv70 hp 0/213 
+    foe: LAPRAS lv66 HP bar 18/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 15 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 20 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv70 0/213 FNT
+    party 2: BLASTOISE lv61 185/185 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 209/209 
+    party 6: ALAKAZAM lv51 134/134 
+    last text: 
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T19:31:50Z took 2.44s
+$ switch 5 | fight 2 | b
+> switch 5
+  LAPRAS♂
+  Go for it, SNORLAX!
+  SNORLAX♂
+  What will SNORLAX do?
+  -> menu; out now: SNORLAX 209/209
+> fight 2
+  Foe LAPRAS used ICE BEAM!
+  SNORLAX used BODY SLAM!
+  Foe LAPRAS is paralyzed! It may be unable to move!
+  Foe LAPRAS’s CHERI BERRY cured paralysis!
+  -> menu; you SNORLAX 101/209 , foe: LAPRAS lv66 HP bar 8/48 
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv46 hp 101/209 
+    foe: LAPRAS lv66 HP bar 8/48 
+      move 1: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: BODY_SLAM NORMAL pp 14 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 4: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+    party 1: ZAPDOS lv70 0/213 FNT
+    party 2: BLASTOISE lv61 185/185 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 101/209 
+    party 6: ALAKAZAM lv51 134/134 
+    last text: What will SNORLAX do?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T19:31:53Z took 1.46s
+$ fight 2 | b
+> fight 2
+  Foe LAPRAS used ICE BEAM!
+  A critical hit!
+  SNORLAX fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: SNORLAX lv46 hp 0/209 
+    foe: LAPRAS lv66 HP bar 8/48 
+      move 1: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: BODY_SLAM NORMAL pp 14 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 4: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+    party 1: SNORLAX lv46 0/209 FNT
+    party 2: BLASTOISE lv61 185/185 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: ZAPDOS lv70 0/213 FNT
+    party 6: ALAKAZAM lv51 134/134 
+    last text: 
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T19:31:57Z took 2.21s
+$ switch BLASTOISE | fight 3 | b
+> switch BLASTOISE
+  LAPRAS♂
+  Go for it, BLASTOISE!
+  BLASTOISE♂
+  -> menu; out now: BLASTOISE 185/185
+> fight 3
+  BLASTOISE used BITE!
+  Foe LAPRAS used THUNDER!
+  It’s super effective!
+  BLASTOISE is paralyzed! It may be unable to move!
+  -> menu; you BLASTOISE 66/185 PAR, foe: LAPRAS lv66 HP bar 2/48 
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv61 hp 66/185 PAR
+    foe: LAPRAS lv66 HP bar 2/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 24 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: ZAPDOS lv70 0/213 FNT
+    party 2: BLASTOISE lv61 66/185 PAR
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 0/209 FNT
+    party 6: ALAKAZAM lv51 134/134 
+    last text: What will BLASTOISE do?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T19:32:00Z took 1.48s
+$ fight 3 | fight 3 | b
+> fight 3
+  Foe LAPRAS used THUNDER!
+  It’s super effective!
+  BLASTOISE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> fight 3
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: BLASTOISE lv61 hp 0/185 
+    foe: LAPRAS lv66 HP bar 2/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 24 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: BLASTOISE lv61 0/185 FNT
+    party 2: SNORLAX lv46 0/209 FNT
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: ZAPDOS lv70 0/213 FNT
+    party 6: ALAKAZAM lv51 134/134 
+    last text: 
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T19:32:03Z took 1.82s
+$ switch ALAKAZAM | fight 2 | b
+> switch ALAKAZAM
+  LAPRAS♂
+  Your foe’s weak! Get ’em, ALAKAZAM!
+  ALAKAZAM♀
+  -> menu; out now: ALAKAZAM 134/134
+> fight 2
+  ALAKAZAM used PSYCHIC!
+  Foe LAPRAS fainted! /
+  ALAKAZAM gained 3096 EXP. Points! /
+  ELITE FOUR LORELEI is about to use PILOSWINE. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: ALAKAZAM lv51 hp 134/134 
+    foe: LAPRAS lv66 HP bar 0/48 
+      move 1: PSYBEAM PSYCHC pp 20 power 65 accuracy 100  A peculiar ray is shot at the foe. It may leave the foe confused.
+      move 2: PSYCHIC PSYCHC pp 9 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+    party 1: ZAPDOS lv70 0/213 FNT
+    party 2: BLASTOISE lv61 0/185 FNT
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 0/209 FNT
+    party 6: ALAKAZAM lv51 134/134 
+    last text: ELITE FOUR LORELEI is about to use PILOSWINE. / Will RIVER change POKéMON?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T19:32:06Z took 0.31s
+$ use REVIVE BLASTOISE | b
+> use REVIVE BLASTOISE
+  ELITE FOUR LORELEI is about to use PILOSWINE. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: ALAKAZAM lv51 hp 134/134 
+    foe: LAPRAS lv66 HP bar 0/48 
+      move 1: PSYBEAM PSYCHC pp 20 power 65 accuracy 100  A peculiar ray is shot at the foe. It may leave the foe confused.
+      move 2: PSYCHIC PSYCHC pp 9 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+    party 1: ZAPDOS lv70 0/213 FNT
+    party 2: BLASTOISE lv61 0/185 FNT
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 0/209 FNT
+    party 6: ALAKAZAM lv51 134/134 
+    last text: ELITE FOUR LORELEI is about to use PILOSWINE. / Will RIVER change POKéMON?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T19:32:09Z took 1.90s
+$ fight 2 | b
+> fight 2
+  ALAKAZAM used PSYCHIC!
+  Foe PILOSWINE used EARTHQUAKE!
+  ALAKAZAM fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: ALAKAZAM lv51 hp 0/134 
+    foe: PILOSWINE lv63 HP bar 27/48 
+      move 1: PSYBEAM PSYCHC pp 20 power 65 accuracy 100  A peculiar ray is shot at the foe. It may leave the foe confused.
+      move 2: PSYCHIC PSYCHC pp 8 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+    party 1: ALAKAZAM lv51 0/134 FNT
+    party 2: SNORLAX lv46 0/209 FNT
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: ZAPDOS lv70 0/213 FNT
+    party 6: BLASTOISE lv61 0/185 FNT
+    last text: 
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T19:32:14Z took 2.68s
+$ switch FEAROW | use REVIVE BLASTOISE | b
+> switch FEAROW
+  PILOSWINE♂
+  Do it! FEAROW!
+  FEAROW♀
+  What will FEAROW do?
+  -> menu; out now: FEAROW 76/76
+> use REVIVE BLASTOISE
+  chose party member 6: BLASTOISE lv61
+  Foe PILOSWINE used ROCK SLIDE!
+  It’s super effective!
+  FEAROW fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: FEAROW lv28 hp 0/76 
+    foe: PILOSWINE lv63 HP bar 27/48 
+      move 1: PECK FLYING pp 35 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: FLY (HM02) FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+      move 3: PURSUIT DARK pp 20 power 40 accuracy 100  An attack move that works especially well on a foe that is switching out.
+      move 4: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+    party 1: FEAROW lv28 0/76 FNT
+    party 2: SNORLAX lv46 0/209 FNT
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: ALAKAZAM lv51 0/134 FNT
+    party 5: ZAPDOS lv70 0/213 FNT
+    party 6: BLASTOISE lv61 92/185 
+    last text: 
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T19:32:18Z took 1.98s
+$ switch BLASTOISE | fight 4 | b
+> switch BLASTOISE
+  PILOSWINE♂
+  Do it! BLASTOISE!
+  BLASTOISE♂
+  -> menu; out now: BLASTOISE 92/185
+> fight 4
+  BLASTOISE used SURF!
+  It’s super effective!
+  Foe PILOSWINE fainted! /
+  BLASTOISE gained 2160 EXP. Points! /
+  ELITE FOUR LORELEI is about to use JYNX. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv61 hp 92/185 
+    foe: PILOSWINE lv63 HP bar 0/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 24 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 14 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: ZAPDOS lv70 0/213 FNT
+    party 2: BLASTOISE lv61 92/185 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 0/76 FNT
+    party 5: SNORLAX lv46 0/209 FNT
+    party 6: ALAKAZAM lv51 0/134 FNT
+    last text: ELITE FOUR LORELEI is about to use JYNX. / Will RIVER change POKéMON?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T19:32:22Z took 1.69s
+$ fight 3 | b
+> fight 3
+  Foe JYNX used LOVELY KISS!
+  BLASTOISE fell asleep!
+  BLASTOISE is fast asleep.
+  What will BLASTOISE do?
+  -> menu; you BLASTOISE 92/185 SLP, foe: JYNX lv66 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv61 hp 92/185 SLP
+    foe: JYNX lv66 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 24 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 14 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: ZAPDOS lv70 0/213 FNT
+    party 2: BLASTOISE lv61 92/185 SLP
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 0/76 FNT
+    party 5: SNORLAX lv46 0/209 FNT
+    party 6: ALAKAZAM lv51 0/134 FNT
+    last text: What will BLASTOISE do?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T19:32:26Z took 2.39s
+$ use FULL_RESTORE BLASTOISE | fight 3 | b
+> use FULL_RESTORE BLASTOISE
+  chose party member 1: BLASTOISE lv61
+  Foe JYNX used PSYCHIC!
+  -> menu
+> fight 3
+  Foe JYNX used LOVELY KISS!
+  BLASTOISE fell asleep!
+  BLASTOISE is fast asleep.
+  What will BLASTOISE do?
+  -> menu; you BLASTOISE 106/185 SLP, foe: JYNX lv66 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv61 hp 106/185 SLP
+    foe: JYNX lv66 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 24 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 14 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: ZAPDOS lv70 0/213 FNT
+    party 2: BLASTOISE lv61 106/185 SLP
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 0/76 FNT
+    party 5: SNORLAX lv46 0/209 FNT
+    party 6: ALAKAZAM lv51 0/134 FNT
+    last text: What will BLASTOISE do?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T19:32:29Z took 1.43s
+$ use REVIVE ZAPDOS | b
+> use REVIVE ZAPDOS
+  chose party member 5: ZAPDOS lv70
+  Foe JYNX used PSYCHIC!
+  What will BLASTOISE do?
+  -> menu
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv61 hp 31/185 SLP
+    foe: JYNX lv66 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 24 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 14 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: ZAPDOS lv70 106/213 
+    party 2: BLASTOISE lv61 31/185 SLP
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 0/76 FNT
+    party 5: SNORLAX lv46 0/209 FNT
+    party 6: ALAKAZAM lv51 0/134 FNT
+    last text: What will BLASTOISE do?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T19:32:35Z took 2.85s
+$ use FULL_RESTORE BLASTOISE | fight 3 | b
+> use FULL_RESTORE BLASTOISE
+  chose party member 1: BLASTOISE lv61
+  Foe JYNX used ICE BEAM!
+  It’s not very effective…
+  BLASTOISE was frozen solid!
+  What will BLASTOISE do?
+  -> menu
+> fight 3
+  Foe JYNX used PSYCHIC!
+  BLASTOISE is frozen solid!
+  -> menu; you BLASTOISE 70/185 FRZ, foe: JYNX lv66 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv61 hp 70/185 FRZ
+    foe: JYNX lv66 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 24 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 14 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: ZAPDOS lv70 106/213 
+    party 2: BLASTOISE lv61 70/185 FRZ
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 0/76 FNT
+    party 5: SNORLAX lv46 0/209 FNT
+    party 6: ALAKAZAM lv51 0/134 FNT
+    last text: What will BLASTOISE do?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T19:32:39Z took 1.75s
+$ use FULL_RESTORE ZAPDOS | b
+> use FULL_RESTORE ZAPDOS
+  chose party member 5: ZAPDOS lv70
+  Foe JYNX used PSYCHIC!
+  A critical hit!
+  BLASTOISE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: BLASTOISE lv61 hp 0/185 
+    foe: JYNX lv66 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 24 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 14 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: BLASTOISE lv61 0/185 FNT
+    party 2: SNORLAX lv46 0/209 FNT
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: ALAKAZAM lv51 0/134 FNT
+    party 5: ZAPDOS lv70 213/213 
+    party 6: FEAROW lv28 0/76 FNT
+    last text: 
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T19:32:43Z took 2.71s
+$ switch ZAPDOS | fight 4 | fight 4 | b
+> switch ZAPDOS
+  JYNX♀
+  Go! ZAPDOS!
+  ZAPDOS
+  What will ZAPDOS do?
+  -> menu; out now: ZAPDOS 213/213
+> fight 4
+  ZAPDOS used DRILL PECK!
+  Foe JYNX used LOVELY KISS!
+  ZAPDOS fell asleep!
+  What will ZAPDOS do?
+  -> menu; you ZAPDOS 213/213 SLP, foe: JYNX lv66 HP bar 6/48 
+> fight 4
+  ELITE FOUR LORELEI used FULL RESTORE!
+  Foe JYNX’s FULL RESTORE restored health!
+  ZAPDOS is fast asleep.
+  -> menu; you ZAPDOS 213/213 SLP, foe: JYNX lv66 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv70 hp 213/213 SLP
+    foe: JYNX lv66 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 15 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 19 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv70 213/213 SLP
+    party 2: BLASTOISE lv61 0/185 FNT
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 0/76 FNT
+    party 5: SNORLAX lv46 0/209 FNT
+    party 6: ALAKAZAM lv51 0/134 FNT
+    last text: What will ZAPDOS do?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T19:32:48Z took 1.67s
+$ use AWAKENING ZAPDOS | b
+> use AWAKENING ZAPDOS
+  chose party member 1: ZAPDOS lv70
+  JYNX♀
+  Foe JYNX used ICE BEAM!
+  It’s super effective!
+  -> menu
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv70 hp 63/213 
+    foe: JYNX lv66 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 15 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 19 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv70 63/213 
+    party 2: BLASTOISE lv61 0/185 FNT
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 0/76 FNT
+    party 5: SNORLAX lv46 0/209 FNT
+    party 6: ALAKAZAM lv51 0/134 FNT
+    last text: What will ZAPDOS do?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T19:32:51Z took 1.70s
+$ fight 4 | b
+> fight 4
+  ZAPDOS used DRILL PECK!
+  Foe JYNX used ICE BEAM!
+  It’s super effective!
+  ZAPDOS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: ZAPDOS lv70 hp 0/213 
+    foe: JYNX lv66 HP bar 7/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 15 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 18 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv70 0/213 FNT
+    party 2: SNORLAX lv46 0/209 FNT
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: ALAKAZAM lv51 0/134 FNT
+    party 5: BLASTOISE lv61 0/185 FNT
+    party 6: FEAROW lv28 0/76 FNT
+    last text: 
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T19:32:58Z took 2.29s
+$ switch NIDOQUEEN | use REVIVE BLASTOISE | b
+> switch NIDOQUEEN
+  JYNX♀
+  Go for it, NIDOQUEEN!
+  NIDOQUEEN♀
+  -> menu; out now: NIDOQUEEN 88/88
+> use REVIVE BLASTOISE
+  chose party member 5: BLASTOISE lv61
+  Foe JYNX used ICE BEAM!
+  It’s super effective!
+  NIDOQUEEN fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: NIDOQUEEN lv26 hp 0/88 
+    foe: JYNX lv66 HP bar 7/48 
+      move 1: DOUBLE_KICK FIGHT pp 30 power 30 accuracy 100  Two legs are used to quickly kick the foe twice in one turn.
+      move 2: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 4: ROCK_SMASH (HM06) FIGHT pp 15 power 20 accuracy 100  An attack that may also cut DEFENSE. It can also smash cracked boulders.
+    party 1: NIDOQUEEN lv26 0/88 FNT
+    party 2: SNORLAX lv46 0/209 FNT
+    party 3: ZAPDOS lv70 0/213 FNT
+    party 4: ALAKAZAM lv51 0/134 FNT
+    party 5: BLASTOISE lv61 92/185 
+    party 6: FEAROW lv28 0/76 FNT
+    last text: 
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T19:33:01Z took 1.62s
+$ switch BLASTOISE | fight 3 | b
+> switch BLASTOISE
+  JYNX♀
+  Go for it, BLASTOISE!
+  BLASTOISE♂
+  What will BLASTOISE do?
+  -> menu; out now: BLASTOISE 92/185
+> fight 3
+  Foe JYNX used LOVELY KISS!
+  BLASTOISE fell asleep!
+  BLASTOISE is fast asleep.
+  What will BLASTOISE do?
+  -> menu; you BLASTOISE 92/185 SLP, foe: JYNX lv66 HP bar 7/48 
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv61 hp 92/185 SLP
+    foe: JYNX lv66 HP bar 7/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 24 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 14 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: ZAPDOS lv70 0/213 FNT
+    party 2: BLASTOISE lv61 92/185 SLP
+    party 3: NIDOQUEEN lv26 0/88 FNT
+    party 4: FEAROW lv28 0/76 FNT
+    party 5: SNORLAX lv46 0/209 FNT
+    party 6: ALAKAZAM lv51 0/134 FNT
+    last text: What will BLASTOISE do?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T19:33:05Z took 1.08s
+$ use AWAKENING BLASTOISE | b
+> use AWAKENING BLASTOISE
+  chose party member 1: BLASTOISE lv61
+  JYNX♀
+  Foe JYNX used PSYCHIC!
+  -> menu
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv61 hp 19/185 
+    foe: JYNX lv66 HP bar 7/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 24 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 14 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: ZAPDOS lv70 0/213 FNT
+    party 2: BLASTOISE lv61 19/185 
+    party 3: NIDOQUEEN lv26 0/88 FNT
+    party 4: FEAROW lv28 0/76 FNT
+    party 5: SNORLAX lv46 0/209 FNT
+    party 6: ALAKAZAM lv51 0/134 FNT
+    last text: What will BLASTOISE do?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T19:33:09Z took 2.88s
+$ fight 3 | text 120 | state | look
+> fight 3
+  Foe JYNX used PSYCHIC!
+  BLASTOISE fainted! /
+  RIVER is out of usable POKéMON! / Player lost against ELITE FOUR LORELEI!
+  RIVER paid ¥1466 as the prize money… / … … … … / RIVER whited out!
+  -> battle over; a script is running (use text): RIVER scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
+> text 120
+  "RIVER scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /"
+  "First, you should restore your POKéMON to full health."
+  "Your POKéMON have been healed to perfect health. / We hope you excel!"
+  -> free to move
+> state
+  frame 1477186  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 70  hp 213/213     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ALAKAZAM     lv 51  hp 134/134     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+> look
+  IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move
+        0         1         2     
+        01234567890123456789012345
+     3 +.....N...################+
+     4 +........#################+
+     5 +##.......################+
+     6 +.#......#################+
+     7 +N#.......################+
+     8 +##......#################+
+     9 +..........#######P####NN#+
+    10 +.##.......###N.##........+
+    11 +.##.......#######........+
+    12 +.............@...........+
+    13 +..................##.##N.+
+    14 +#D.....N..........##.##..+
+    15 +.................N.......+
+    16 +...........D.............+
+    17 +#########################+
+    18 +++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+    (23, 13) BLACK_BELT
+    (22, 9) 0
+    (17, 15) COOLTRAINER_M
+    (23, 9) 0
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
+
+### 2026-12-23T19:33:16Z took 1.49s
+$ bag | save
+> bag
+  ITEMS: REVIVE x10, FULL_RESTORE x7, MAX_ETHER x1, THUNDER_STONE x1, UP_GRADE x1
+  KEY ITEMS: TEACHY_TV x1, TM_CASE x1, FAME_CHECKER x1, SS_TICKET x1, VS_SEEKER x1, OLD_ROD x1, BICYCLE x1, LIFT_KEY x1, SILPH_SCOPE x1, POKE_FLUTE x1, CARD_KEY x1, SECRET_KEY x1, RAINBOW_PASS x1, TOWN_MAP x1, BERRY_POUCH x1, GOOD_ROD x1
+  POKE BALLS: ULTRA_BALL x5
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM05 x1, HM06 x1, HM07 x1, TM04 x1
+  BERRIES: IAPAPA_BERRY x1
+> save
+  saved
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
+
+### 2026-12-23T19:33:28Z took 1.23s
+$ lead BLASTOISE | goto 11 16 | walk down 1 | frames 100 | state
+> lead BLASTOISE
+  party now: BLASTOISE, ZAPDOS, NIDOQUEEN, FEAROW, SNORLAX, ALAKAZAM
+> goto 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> walk down 1
+  at (11,7), moved 1 of 1
+> frames 100
+  frame=1479286
+> state
+  frame 1479286  overworld
+  map IndigoPlateau_Exterior (3.9)  x 11 y 7  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    ZAPDOS       lv 70  hp 213/213     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ALAKAZAM     lv 51  hp 134/134     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+[IndigoPlateau_Exterior (11,7) facing DOWN; free to move]
+
+### 2026-12-23T19:33:32Z took 1.00s
+$ press START | frames 30 | press A | frames 150 | press DOWN | press DOWN | press DOWN | press A | frames 60 | press DOWN | press A | frames 200 | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press DOWN | press DOWN | press DOWN | press DOWN | press DOWN | press DOWN | frames 30 | shot
+> press START
+  frame=1479302
+> frames 30
+  frame=1479332
+> press A
+  frame=1479348
+> frames 150
+  frame=1479498
+> press DOWN
+  frame=1479514
+> press DOWN
+  frame=1479530
+> press DOWN
+  frame=1479546
+> press A
+  frame=1479562
+> frames 60
+  frame=1479622
+> press DOWN
+  frame=1479638
+> press A
+  frame=1479654
+> frames 200
+  frame=1479854
+> press RIGHT
+  frame=1479870
+> press RIGHT
+  frame=1479886
+> press RIGHT
+  frame=1479902
+> press RIGHT
+  frame=1479918
+> press RIGHT
+  frame=1479934
+> press RIGHT
+  frame=1479950
+> press RIGHT
+  frame=1479966
+> press RIGHT
+  frame=1479982
+> press RIGHT
+  frame=1479998
+> press RIGHT
+  frame=1480014
+> press RIGHT
+  frame=1480030
+> press RIGHT
+  frame=1480046
+> press DOWN
+  frame=1480062
+> press DOWN
+  frame=1480078
+> press DOWN
+  frame=1480094
+> press DOWN
+  frame=1480110
+> press DOWN
+  frame=1480126
+> press DOWN
+  frame=1480142
+> frames 30
+  frame=1480172
+> shot
+  .reclamation/emu/river/shots/river-1798054412010.png
+[IndigoPlateau_Exterior (11,7) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:33:37Z took 2.72s
+$ press A | frames 600 | goto 23 32 | walk down 1 | press A | text 90 | shot
+> press A
+  frame=1480190
+> frames 600
+  frame=1480790
+> goto 23 32
+  at (23,32)
+> walk down 1
+  at (23,33), moved 1 of 1
+> press A
+  frame=1482190
+> text 90
+  "Ah, you have a RAINBOW PASS. / Would you like to board a SEAGALLOP ferry?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> shot
+  .reclamation/emu/river/shots/river-1798054417518.png
+[VermilionCity (23,33) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T19:33:39Z took 0.84s
+$ press A | frames 200 | text 90 | shot
+> press A
+  frame=1482460
+> frames 200
+  frame=1482660
+> text 90
+  "Okay, everything’s in order. / SEAGALLOP HI-SPEED 7 will be departing immediately."
+  -> a menu or scene opened (look at a shot)
+> shot
+  .reclamation/emu/river/shots/river-1798054419622.png
+[VermilionCity (23,33) facing RIGHT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:33:43Z took 1.09s
+$ frames 900 | state | look
+> frames 900
+  frame=1483902
+> state
+  frame 1483902  overworld
+  map OneIsland_Harbor (32.4)  x 8 y 5  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    ZAPDOS       lv 70  hp 213/213     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ALAKAZAM     lv 51  hp 134/134     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+> look
+  OneIsland_Harbor (8,5) facing DOWN; free to move
+        0         1       
+        012345678901234567
+    -1 +++++++++++++++++++
+     0 +#################+
+     1 +#################+
+     2 +########D########+
+     3 +.................+
+     4 +#######...#######+
+     5 +#######.@.#######+
+     6 +########N########+
+     7 +#################+
+     8 +#################+
+     9 +########N########+
+    10 +#################+
+    11 +#################+
+    12 +#################+
+    13 +++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 9) SEAGALLOP
+    (8, 6) SAILOR
+  doors/warps: (8,2)->ONE_ISLAND
+[OneIsland_Harbor (8,5) facing DOWN; free to move]
+
+### 2026-12-23T19:33:47Z took 2.23s
+$ press A | text 90 | press DOWN | press DOWN | press DOWN | press DOWN | press A | frames 100 | press A | frames 600 | text 90 | frames 900 | state
+> press A
+  frame=1483918
+> text 90
+  "Ahoy, there! Where do you want to sail?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press DOWN
+  frame=1484106
+> press DOWN
+  frame=1484122
+> press DOWN
+  frame=1484138
+> press DOWN
+  frame=1484154
+> press A
+  frame=1484170
+> frames 100
+  frame=1484270
+> press A
+  frame=1484286
+> frames 600
+  frame=1484886
+> text 90
+  "All right! All aboard SEAGALLOP HI-SPEED 6!"
+  -> a menu or scene opened (look at a shot)
+> frames 900
+  frame=1485926
+> state
+  frame 1485926  overworld
+  map FiveIsland_Harbor (36.2)  x 8 y 5  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    ZAPDOS       lv 70  hp 213/213     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ALAKAZAM     lv 51  hp 134/134     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+[FiveIsland_Harbor (8,5) facing DOWN; free to move]
+
+### 2026-12-23T19:33:50Z took 0.61s
+$ goto 8 2 | frames 100 | travel 12 1 | walk up 3 | map
+> goto 8 2
+  went through a door or stairs: now in FiveIsland (12,14)
+> frames 100
+  frame=1486143
+> travel 12 1
+  no way found from (12, 14) to (12,1): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[FiveIsland (12,14) facing UP; free to move]
+
+### 2026-12-23T19:33:51Z took 0.32s
+$ map
+> map
+  FiveIsland (12,14) facing UP; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1 ++  ++  +++++  +++  ++++++
+     0 +~~~~##~~~~~##~~~~~~~##~~+
+     1 +~~~~##~~~~~##~~~~~~~##~~+
+     2 +~~~##~~~~~############~~+
+     3 +~~~##~~~..############## 
+     4 +~~##~~~~..############## 
+     5 +~~##~~~~N.############## 
+     6 +~##~~~~~..##D#####D###.# 
+     7 +~##~~~~~..#..........### 
+     8 +~~##~~~~..#.........S### 
+     9 +~~##~~~~..#...##.....#D# 
+    10 +~##~~~~~.......#N......# 
+    11 +~##~~~~~.......#########+
+    12 +~~~##~~~~...............+
+    13 +~~~##~~~~~~...~~~~~~~~~~+
+    14 +##~~~##~~~~.@.~~~~####~~ 
+    15 +##~~~####~#####~######## 
+    16 +~~~~~~~###########~~~~##+
+    17 +~~~~~~~~~#######~~##~~~~+
+    18 +~##~~~~~~#######~~##~~~~+
+    19 +~##~~~~~~#######~~~~~~~~+
+    20 ++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 5) FISHER
+    (16, 10) BUG_CATCHER
+  doors/warps: (12,14)->FIVE_ISLAND_HARBOR; (18,6)->FIVE_ISLAND_POKEMON_CENTER_1F; (12,6)->FIVE_ISLAND_HOUSE1; (22,9)->FIVE_ISLAND_HOUSE2
+  signs/hidden: (20,8)
+  connections: up->FIVE_ISLAND_WATER_LABYRINTH; right->FIVE_ISLAND_MEADOW
+[FiveIsland (12,14) facing UP; free to move]
+
+### 2026-12-23T19:33:55Z took 1.14s
+$ travel 8 0 | walk up 3 | map
+> travel 8 0
+  at (8,0)
+> walk up 3
+  went through a warp to FiveIsland_WaterLabyrinth (56,19)
+> map
+  FiveIsland_WaterLabyrinth (56,19) facing UP SURFING; free to move
+        0         1         2         3         4         5         6         7  
+        0123456789012345678901234567890123456789012345678901234567890123456789012
+    -1 ++++++++++++++++++++++++++++++++++++++++++++++++++++    +++++++++++  +++++
+     0 +~~~~~##~~~~~~~~~~##~~~~~~~####~~~~~~~~~~~~##~~~~~~~##~~~~~~~~##~~~##~~~~+
+     1 +~##~~##~~~##~~~~~##~~~~~~~####~~~~~~##########~~~~##~~~~~~~~~##~####~~~~+
+     2 +~##~~~########~~~~~~~~~~##~~~~##~~########~~########~##~~~~##~~~##~~~~~~+
+     3 +~~~~######~~####~~~~~~####~~~~######~~~~~~~~~~####~~~##~~~~##~~##~~~~~~~+
+     4 +~~####~~~~~~~~######~~##~~~~~~~~##~~~~~~~##~~~~~~~~~~~~~~~~~~####~~~~~~~+
+     5 +~~##~~~~~~~~~~~~######~~~~~~~~~~~~~~~~##~####~~~~~~~~~~~~~~~~####~~~~##~+
+     6 +~~~##~~.........~~~~##~~~~####~~~~~~####~~~##~~~~~~~~~~~~~~~~~~##~~~~##~+
+     7 +~~~##~~..N......~~##~~########~~######~~~~~~~~~~~##~~~~~~~~~####~~~~~~~~+
+     8 +~~##~~~.........~~##~~####~~~~~~####~~~~~~##~~~~~##~~~~~~~~~####~~~~~~~~+
+     9 +~~##~~~~..........~~~~~~~##~~~~##~~~~~~~~~##~~~~~~~##~~~~~~~~##~~~~~~~~~+
+    10 +~~~##~~~~~........~~~~~~~##~~~~####~~~~~~~~~~~~~~~~##~~~~~~####~~~##~~~~+
+    11 +~~~####~~~~.......~~~~~~~~~##~~~~##~~~~##~~##~~~~~~~~~~~~~~##~~~~~##~~~~+
+    12 +##~~~##~~~~.......~~~~~~~~~##~~~~~~##~~######~##~~####~~~~~##~~~~~~~~~~~+
+    13 +##~~##~##~~.......~~~##~~~~~~##~~~~##~##~##~##########~~~~~####~~~~~~~~~+
+    14 +~~~~##~##~~~~~~~~~~####~##~~~##~~~~~####~~~~##~~##~~~##~~~~~~##~~~~~##~~+
+    15 +~##~##~~~~~~~~~~~~~##~####~~~~~~~~~~##~~~~##~~~~~~~~~##~~~~~##~~~~~~####+
+    16 +~##~######~~##~~####~~##~~##~~~####~~~~~####~~##~~~~~##~~~~~####~~~~~~##+
+    17 +~~~~~~##############~~~~~~##~~~####~~~~~##~~~~##~~~~~##~~~~~~~##~~~~~~~~+
+    18 +~~~##~~~~~##~~##~~~~~##~~~~~####~~######~~~~~~~~~##~~##~~~~~##~~~##~~~~~+
+    19 +~~~##~~~~~~~~~~~~~~~~##~~~~~####~~######~~~~~~~~~##~~##~@~~~##~~~##~~~~~+
+    20 +++++++++++++++++++++++++++++++++++++++++++++++++++++  +++++  +++++++  +++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (56, 25) GENTLEMAN
+    (9, 7) WOMAN_2 TRAINER sight 1
+  connections: up->FIVE_ISLAND_RESORT_GORGEOUS; down->FIVE_ISLAND
+[FiveIsland_WaterLabyrinth (56,19) facing UP; free to move]
+
+### 2026-12-23T19:34:01Z took 4.25s
+$ travel 9 8 | press UP | press A | text 90 | wait battle-menu 1500 | b
+> travel 9 8
+  ran from TENTACOOL lv10: -> battle over
+  at (9,8)
+> press UP
+  frame=1488942
+> press A
+  frame=1488958
+> text 90
+  -> free to move
+> wait battle-menu 1500
+  error: no battle-menu within 1500 frames
+  (that failed: the rest of this call is skipped)
+[FiveIsland_WaterLabyrinth (9,8) facing UP; battle]
+
+### 2026-12-23T19:34:03Z took 0.39s
+$ b
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv61 hp 185/185 
+    foe: PIKACHU lv48 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: BLASTOISE lv61 185/185 
+    party 2: ZAPDOS lv70 213/213 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 209/209 
+    party 6: ALAKAZAM lv51 134/134 
+    last text: PKMN BREEDER ALIZE would like to battle! /
+[FiveIsland_WaterLabyrinth (9,8) facing UP; battle]
+
+### 2026-12-23T19:34:11Z took 6.29s
+$ auto 4 | auto 4 | auto 4 | auto 4 | b
+> auto 4
+  PKMN BREEDER ALIZE would like to battle! /
+  PKMN BREEDER ALIZE sent out PIKACHU!
+  PIKACHU♂
+  Go! BLASTOISE!
+  BLASTOISE♂
+  BLASTOISE used SURF!
+  Foe PIKACHU fainted! /
+  BLASTOISE gained 843 EXP. Points! /
+  PKMN BREEDER ALIZE is about to use CLEFAIRY. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 4
+  PKMN BREEDER ALIZE is about to use CLEFAIRY. / Will RIVER change POKéMON?
+  PKMN BREEDER ALIZE is about to use CLEFAIRY. / Will RIVER change POKéMON?
+  PKMN BREEDER ALIZE sent out CLEFAIRY!
+  CLEFAIRY♀
+  BLASTOISE used SURF!
+  Foe CLEFAIRY fainted! /
+  BLASTOISE gained 699 EXP. Points! /
+  PKMN BREEDER ALIZE is about to use MARILL. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 4
+  PKMN BREEDER ALIZE is about to use MARILL. / Will RIVER change POKéMON?
+  PKMN BREEDER ALIZE is about to use MARILL. / Will RIVER change POKéMON?
+  PKMN BREEDER ALIZE sent out MARILL!
+  MARILL♂
+  BLASTOISE used SURF!
+  It’s not very effective…
+  Foe MARILL used DOUBLE-EDGE!
+  Foe MARILL is hit with recoil!
+  -> menu; you BLASTOISE 177/185 , foe: MARILL lv48 HP bar 4/48 
+  BLASTOISE used SURF!
+  It’s not very effective…
+  Foe MARILL fainted! /
+  BLASTOISE gained 595 EXP. Points! /
+  Player defeated PKMN BREEDER ALIZE! /
+  Your POKéMON are growing up admirably well!
+  RIVER got ¥1344 for winning! /
+  -> battle over
+> auto 4
+  not in a battle
+> b
+  not in a battle
+[FiveIsland_WaterLabyrinth (9,8) facing UP; free to move]
+
+### 2026-12-23T19:34:12Z took 0.40s
+$ text 30 | travel 9 0 | walk up 2 | map
+> text 30
+  -> free to move
+> travel 9 0
+  no way found from (9, 8) to (9,0): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[FiveIsland_WaterLabyrinth (9,8) facing UP; free to move]
+
+### 2026-12-23T19:34:14Z took 0.33s
+$ map
+> map
+  FiveIsland_WaterLabyrinth (9,8) facing UP; free to move
+        0         1         2         3         4         5         6         7  
+        0123456789012345678901234567890123456789012345678901234567890123456789012
+    -1 ++++++++++++++++++++++++++++++++++++++++++++++++++++    +++++++++++  +++++
+     0 +~~~~~##~~~~~~~~~~##~~~~~~~####~~~~~~~~~~~~##~~~~~~~##~~~~~~~~##~~~##~~~~+
+     1 +~##~~##~~~##~~~~~##~~~~~~~####~~~~~~##########~~~~##~~~~~~~~~##~####~~~~+
+     2 +~##~~~########~~~~~~~~~~##~~~~##~~########~~########~##~~~~##~~~##~~~~~~+
+     3 +~~~~######~~####~~~~~~####~~~~######~~~~~~~~~~####~~~##~~~~##~~##~~~~~~~+
+     4 +~~####~~~~~~~~######~~##~~~~~~~~##~~~~~~~##~~~~~~~~~~~~~~~~~~####~~~~~~~+
+     5 +~~##~~~~~~~~~~~~######~~~~~~~~~~~~~~~~##~####~~~~~~~~~~~~~~~~####~~~~##~+
+     6 +~~~##~~.........~~~~##~~~~####~~~~~~####~~~##~~~~~~~~~~~~~~~~~~##~~~~##~+
+     7 +~~~##~~..N......~~##~~########~~######~~~~~~~~~~~##~~~~~~~~~####~~~~~~~~+
+     8 +~~##~~~..@......~~##~~####~~~~~~####~~~~~~##~~~~~##~~~~~~~~~####~~~~~~~~+
+     9 +~~##~~~~..........~~~~~~~##~~~~##~~~~~~~~~##~~~~~~~##~~~~~~~~##~~~~~~~~~+
+    10 +~~~##~~~~~........~~~~~~~##~~~~####~~~~~~~~~~~~~~~~##~~~~~~####~~~##~~~~+
+    11 +~~~####~~~~...N...~~~~~~~~~##~~~~##~~~~##~~##~~~~~~~~~~~~~~##~~~~~##~~~~+
+    12 +##~~~##~~~~.......~~~~~~~~~##~~~~~~##~~######~##~~####~~~~~##~~~~~~~~~~~+
+    13 +##~~##~##~~.......~~~##~~~~~~##~~~~##~##~##~##########~~~~~####~~~~~~~~~+
+    14 +~~~~##~##~~~~~~~~~~####~##~~~##~~~~~####~~~~##~~##~~~##~~~~~~##~~~~~##~~+
+    15 +~##~##~~~~~~~~~~~~~##~####~~~~~~~~~~##~~~~##~~~~~~~~~##~~~~~##~~~~~~####+
+    16 +~##~######~~##~~####~~##~~##~~~####~~~~~####~~##~~~~~##~~~~~####~~~~~~##+
+    17 +~~~~~~##############~~~~~~##~~~####~~~~~##~~~~##~~~~~##~~~~~~~##~~~~~~~~+
+    18 +~~~##~~~~~##~~##~~~~~##~~~~~####~~######~~~~~~~~~##~~##~~~~~##~~~##~~~~~+
+    19 +~~~##~~~~~~~~~~~~~~~~##~~~~~####~~######~~~~~~~~~##~~##~~~~~##~~~##~~~~~+
+    20 +++++++++++++++++++++++++++++++++++++++++++++++++++++  +++++  +++++++  +++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (14, 11) GENTLEMAN
+    (9, 7) WOMAN_2 TRAINER sight 1
+  connections: up->FIVE_ISLAND_RESORT_GORGEOUS; down->FIVE_ISLAND
+[FiveIsland_WaterLabyrinth (9,8) facing UP; free to move]
+
+### 2026-12-23T19:34:16Z took 0.41s
+$ travel 2 0 | walk up 2 | state
+> travel 2 0
+  no way found from (9, 8) to (2,0): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[FiveIsland_WaterLabyrinth (9,8) facing UP; free to move]
+
+### 2026-12-23T19:34:18Z took 0.37s
+$ travel 30 0 | walk up 2 | state
+> travel 30 0
+  no way found from (9, 8) to (30,0): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[FiveIsland_WaterLabyrinth (9,8) facing UP; free to move]
+
+### 2026-12-23T19:34:21Z took 1.02s
+$ travel 8 8 | walk left 1 | press A | text 60 | press A | text 60 | travel 30 0 | state
+> travel 8 8
+  at (8,8)
+> walk left 1
+  at (7,8), moved 1 of 1
+> press A
+  frame=1496552
+> text 60
+  "The water is dyed a deep blue… Would you like to SURF?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=1496780
+> text 60
+  "BLASTOISE used SURF!"
+  -> free to move
+> travel 30 0
+  no way found from (6, 8) to (30,0): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[FiveIsland_WaterLabyrinth (6,8) facing LEFT; free to move]
+
+### 2026-12-23T19:34:23Z took 0.35s
+$ travel 4 0 | travel 0 0 | travel 45 0 | travel 56 0 | travel 63 0 | state
+> travel 4 0
+  no way found from (6, 8) to (4,0): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[FiveIsland_WaterLabyrinth (6,8) facing LEFT; free to move]
+
+### 2026-12-23T19:34:26Z took 0.32s
+$ travel 14 0 | walk up 2 | state
+> travel 14 0
+  no way found from (6, 8) to (14,0): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[FiveIsland_WaterLabyrinth (6,8) facing LEFT; free to move]
+
+### 2026-12-23T19:34:33Z took 1.63s
+$ travel 30 9 | travel 30 0 | state
+> travel 30 9
+  at (30,9)
+> travel 30 0
+  no way found from (30, 9) to (30,0): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[FiveIsland_WaterLabyrinth (30,9) facing UP; free to move]
+
+### 2026-12-23T19:34:35Z took 0.32s
+$ travel 48 0 | walk up 2 | state
+> travel 48 0
+  no way found from (30, 9) to (48,0): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[FiveIsland_WaterLabyrinth (30,9) facing UP; free to move]
+
+### 2026-12-23T19:34:37Z took 0.68s
+$ travel 45 4 | travel 45 0 | travel 5 0 | state
+> travel 45 4
+  at (45,4)
+> travel 45 0
+  no way found from (45, 4) to (45,0): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[FiveIsland_WaterLabyrinth (45,4) facing RIGHT; free to move]
+
+### 2026-12-23T19:34:39Z took 0.31s
+$ travel 46 1 | travel 15 0 | travel 49 1 | state
+> travel 46 1
+  no way found from (45, 4) to (46,1): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[FiveIsland_WaterLabyrinth (45,4) facing RIGHT; free to move]
+
+### 2026-12-23T19:34:50Z took 2.75s
+$ travel 56 19 | walk down 2 | travel 12 14 | frames 100 | state
+> travel 56 19
+  ran from MARILL lv48: -> battle over
+  at (56,19)
+> walk down 2
+  went through a warp to FiveIsland (8,0)
+> travel 12 14
+  went through (walking DOWN): now in FiveIsland_Harbor (8,3)
+> frames 100
+  frame=1500025
+> state
+  frame 1500025  overworld
+  map FiveIsland_Harbor (36.2)  x 8 y 3  money 1344
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    BLASTOISE    lv 61  hp 177/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    ZAPDOS       lv 70  hp 213/213     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ALAKAZAM     lv 51  hp 134/134     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+[FiveIsland_Harbor (8,3) facing DOWN; free to move]
+
+### 2026-12-23T19:34:52Z took 0.71s
+$ walk down 2 | press A | text 90 | press DOWN | press DOWN | press DOWN | press DOWN | press A | frames 60 | shot
+> walk down 2
+  at (8,5), moved 2 of 2
+> press A
+  frame=1500098
+> text 90
+  "Ahoy, there! Where do you want to sail?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press DOWN
+  frame=1500286
+> press DOWN
+  frame=1500302
+> press DOWN
+  frame=1500318
+> press DOWN
+  frame=1500334
+> press A
+  frame=1500350
+> frames 60
+  frame=1500410
+> shot
+  .reclamation/emu/river/shots/river-1798054492830.png
+[FiveIsland_Harbor (8,5) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T19:34:58Z took 2.78s
+$ press DOWN | press DOWN | press A | frames 600 | text 90 | frames 900 | goto 8 2 | frames 100 | travel 8 19 | walk down 2 | state
+> press DOWN
+  frame=1500428
+> press DOWN
+  frame=1500444
+> press A
+  frame=1500460
+> frames 600
+  frame=1501060
+> text 90
+  "All right! All aboard SEAGALLOP HI-SPEED 6!"
+  -> a menu or scene opened (look at a shot)
+> frames 900
+  frame=1502100
+> goto 8 2
+  went through a door or stairs: now in SevenIsland (16,13)
+> frames 100
+  frame=1502317
+> travel 8 19
+  at (8,19)
+> walk down 2
+  went through a warp to SevenIsland_SevaultCanyon_Entrance (8,0)
+> state
+  frame 1502525  overworld
+  map SevenIsland_SevaultCanyon_Entrance (3.63)  x 8 y 0  money 1344
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    BLASTOISE    lv 61  hp 177/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    ZAPDOS       lv 70  hp 213/213     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ALAKAZAM     lv 51  hp 134/134     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+[SevenIsland_SevaultCanyon_Entrance (8,0) facing DOWN; free to move]
+
+### 2026-12-23T19:35:00Z took 0.61s
+$ travel 8 8 | travel 12 15 | travel 12 11 | travel 16 11 | travel 7 15 | state
+> travel 8 8
+  at (8,8)
+> travel 12 15
+  at (12,15)
+> travel 12 11
+  no way found from (12, 15) to (12,11): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[SevenIsland_SevaultCanyon_Entrance (12,15) facing RIGHT; free to move]
+
+### 2026-12-23T19:35:03Z took 1.69s
+$ walk up 4 | walk right 4 | state | travel 7 15 | state
+> walk up 4
+  at (12,11), moved 4 of 4
+> walk right 4
+  at (16,11), moved 4 of 4
+> state
+  frame 1502896  overworld
+  map SevenIsland_SevaultCanyon_Entrance (3.63)  x 16 y 11  money 1344
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    BLASTOISE    lv 61  hp 177/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    ZAPDOS       lv 70  hp 213/213     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ALAKAZAM     lv 51  hp 134/134     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+> travel 7 15
+  ran from SENTRET lv15: -> battle over
+  at (7,16), facing UP toward (7,15) (press A to talk or read)
+> state
+  frame 1503799  overworld
+  map SevenIsland_SevaultCanyon_Entrance (3.63)  x 7 y 16  money 1344
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    BLASTOISE    lv 61  hp 177/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    ZAPDOS       lv 70  hp 213/213     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ALAKAZAM     lv 51  hp 134/134     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+[SevenIsland_SevaultCanyon_Entrance (7,16) facing UP; free to move]
+
+### 2026-12-23T19:35:06Z took 1.95s
+$ travel 13 18 | travel 15 18 | walk down 4 | travel 14 29 | travel 22 31 | walk up 3 | walk right 4 | state
+> travel 13 18
+  at (13,18)
+> travel 15 18
+  at (15,18)
+> walk down 4
+  at (15,22), moved 4 of 4
+> travel 14 29
+  ran from SPEAROW lv44: -> battle over
+  at (14,29)
+> travel 22 31
+  at (22,31)
+> walk up 3
+  at (22,28), moved 3 of 3
+> walk right 4
+  went through a warp to SevenIsland_SevaultCanyon (0,8)
+> state
+  frame 1505156  overworld
+  map SevenIsland_SevaultCanyon (3.64)  x 0 y 8  money 1344
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    BLASTOISE    lv 61  hp 177/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    ZAPDOS       lv 70  hp 213/213     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ALAKAZAM     lv 51  hp 134/134     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+[SevenIsland_SevaultCanyon (0,8) facing RIGHT; free to move]
+
+### 2026-12-23T19:35:11Z took 2.99s
+$ travel 13 41 | state
+> travel 13 41
+  ran from CUBONE lv46: -> battle over
+  stopped at (4, 35): a script or conversation started (use text): I work to protect the environment. In turn, nature protects me!
+> state
+  frame 1506896  overworld
+  map SevenIsland_SevaultCanyon (3.64)  x 4 y 35  money 1344
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    BLASTOISE    lv 61  hp 177/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    ZAPDOS       lv 70  hp 213/213     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ALAKAZAM     lv 51  hp 134/134     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+[SevenIsland_SevaultCanyon (4,35) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T19:35:14Z took 1.60s
+$ text 90 | wait battle-menu 1500 | b
+> text 90
+  "I work to protect the environment. In turn, nature protects me!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1508018
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv61 hp 177/185 
+    foe: TANGELA lv49 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 11 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: BLASTOISE lv61 177/185 
+    party 2: ZAPDOS lv70 213/213 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 209/209 
+    party 6: ALAKAZAM lv51 134/134 
+    last text: What will BLASTOISE do?
+[SevenIsland_SevaultCanyon (4,35) facing DOWN; battle]
+
+### 2026-12-23T19:35:18Z took 2.88s
+$ switch ZAPDOS | auto 4 | b
+> switch ZAPDOS
+  TANGELA♂
+  BLASTOISE, that’s enough! Come back!
+  Go! ZAPDOS!
+  ZAPDOS
+  Foe TANGELA used MEGA DRAIN!
+  It’s not very effective…
+  ZAPDOS had its energy drained!
+  -> menu; out now: ZAPDOS 205/213
+> auto 4
+  ZAPDOS used DRILL PECK!
+  It’s super effective!
+  Foe TANGELA fainted! /
+  BLASTOISE gained 871 EXP. Points! /
+  ZAPDOS gained 871 EXP. Points! /
+  PKMN RANGER JACKSON is about to use EXEGGCUTE. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv70 hp 205/213 
+    foe: TANGELA lv49 HP bar 0/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 20 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 19 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: BLASTOISE lv61 177/185 
+    party 2: ZAPDOS lv70 205/213 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 209/209 
+    party 6: ALAKAZAM lv51 134/134 
+    last text: PKMN RANGER JACKSON is about to use EXEGGCUTE. / Will RIVER change POKéMON?
+[SevenIsland_SevaultCanyon (4,35) facing DOWN; battle]
+
+### 2026-12-23T19:35:24Z took 4.50s
+$ auto 4 | auto 4 | auto 4 | auto 4 | b
+> auto 4
+  PKMN RANGER JACKSON is about to use EXEGGCUTE. / Will RIVER change POKéMON?
+  PKMN RANGER JACKSON is about to use EXEGGCUTE. / Will RIVER change POKéMON?
+  PKMN RANGER JACKSON sent out EXEGGCUTE!
+  EXEGGCUTE♂
+  ZAPDOS used DRILL PECK!
+  It’s super effective!
+  Foe EXEGGCUTE fainted! /
+  ZAPDOS gained 1029 EXP. Points! /
+  PKMN RANGER JACKSON is about to use EXEGGUTOR. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 4
+  PKMN RANGER JACKSON is about to use EXEGGUTOR. / Will RIVER change POKéMON?
+  PKMN RANGER JACKSON is about to use EXEGGUTOR. / Will RIVER change POKéMON?
+  PKMN RANGER JACKSON sent out EXEGGUTOR!
+  EXEGGUTOR♂
+  ZAPDOS used DRILL PECK!
+  It’s super effective!
+  Foe EXEGGUTOR fainted! /
+  ZAPDOS gained 2226 EXP. Points! /
+  Player defeated PKMN RANGER JACKSON! /
+  Whoa! You’re tough! How about protecting me?
+  RIVER got ¥1764 for winning! /
+  -> battle over
+> auto 4
+  not in a battle
+> auto 4
+  not in a battle
+> b
+  not in a battle
+[SevenIsland_SevaultCanyon (4,35) facing DOWN; free to move]
+
+### 2026-12-23T19:35:27Z took 1.40s
+$ text 30 | travel 4 36 | press LEFT | press A | text 90 | wait battle-menu 1500 | b
+> text 30
+  -> free to move
+> travel 4 36
+  stopped at (4, 36): a script or conversation started (use text): Whoa! You’re tough! How about protecting me?
+> press LEFT
+  frame=1514911
+> press A
+  frame=1514927
+> text 90
+  "Those shoes you have are pretty snazzy."
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1515959
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv61 hp 177/185 
+    foe: CHANSEY lv52 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 11 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: BLASTOISE lv61 177/185 
+    party 2: ZAPDOS lv70 205/213 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 209/209 
+    party 6: ALAKAZAM lv51 134/134 
+    last text: What will BLASTOISE do?
+[SevenIsland_SevaultCanyon (4,36) facing DOWN; battle]
+
+### 2026-12-23T19:35:41Z took 12.66s
+$ auto 1 | auto 1 | auto 1 | auto 1 | b
+> auto 1
+  BLASTOISE used WATERFALL!
+  Foe CHANSEY used MINIMIZE!
+  Foe CHANSEY’s evasiveness rose!
+  What will BLASTOISE do?
+  -> menu; you BLASTOISE 177/185 , foe: CHANSEY lv52 HP bar 38/48 
+  BLASTOISE used WATERFALL!
+  Foe CHANSEY used EGG BOMB!
+  -> menu; you BLASTOISE 170/185 , foe: CHANSEY lv52 HP bar 27/48 
+  BLASTOISE used WATERFALL!
+  BLASTOISE’s attack missed!
+  Foe CHANSEY used SOFTBOILED!
+  Foe CHANSEY regained health!
+  What will BLASTOISE do?
+  -> menu; you BLASTOISE 170/185 , foe: CHANSEY lv52 HP bar 48/48 
+  BLASTOISE used WATERFALL!
+  Foe CHANSEY used MINIMIZE!
+  Foe CHANSEY’s evasiveness rose!
+  What will BLASTOISE do?
+  -> menu; you BLASTOISE 170/185 , foe: CHANSEY lv52 HP bar 38/48 
+  BLASTOISE used WATERFALL!
+  BLASTOISE’s attack missed!
+  Foe CHANSEY used MINIMIZE!
+  Foe CHANSEY’s evasiveness rose!
+  -> menu; you BLASTOISE 170/185 , foe: CHANSEY lv52 HP bar 38/48 
+  BLASTOISE used WATERFALL!
+  Foe CHANSEY used DEFENSE CURL!
+  Foe CHANSEY’s DEFENSE rose!
+  -> menu; you BLASTOISE 170/185 , foe: CHANSEY lv52 HP bar 28/48 
+  BLASTOISE used WATERFALL!
+  BLASTOISE’s attack missed!
+  Foe CHANSEY used SOFTBOILED!
+  Foe CHANSEY regained health!
+  -> menu; you BLASTOISE 170/185 , foe: CHANSEY lv52 HP bar 48/48 
+  BLASTOISE used WATERFALL!
+  BLASTOISE’s attack missed!
+  Foe CHANSEY used MINIMIZE!
+  Foe CHANSEY’s evasiveness rose!
+  -> menu; you BLASTOISE 170/185 , foe: CHANSEY lv52 HP bar 48/48 
+  BLASTOISE used WATERFALL!
+  Foe CHANSEY used EGG BOMB!
+  -> menu; you BLASTOISE 163/185 , foe: CHANSEY lv52 HP bar 37/48 
+  BLASTOISE used WATERFALL!
+  BLASTOISE’s attack missed!
+  Foe CHANSEY used EGG BOMB!
+  -> menu; you BLASTOISE 155/185 , foe: CHANSEY lv52 HP bar 37/48 
+  BLASTOISE used WATERFALL!
+  Foe CHANSEY used EGG BOMB!
+  -> menu; you BLASTOISE 147/185 , foe: CHANSEY lv52 HP bar 27/48 
+  BLASTOISE used WATERFALL!
+  Foe CHANSEY used SOFTBOILED!
+  Foe CHANSEY regained health!
+  -> menu; you BLASTOISE 147/185 , foe: CHANSEY lv52 HP bar 40/48 
+  BLASTOISE used WATERFALL!
+  BLASTOISE’s attack missed!
+  Foe CHANSEY used EGG BOMB!
+  -> menu; you BLASTOISE 140/185 , foe: CHANSEY lv52 HP bar 40/48 
+  BLASTOISE used WATERFALL!
+  BLASTOISE’s attack missed!
+  Foe CHANSEY used MINIMIZE!
+  Foe CHANSEY’s evasiveness rose!
+  -> menu; you BLASTOISE 140/185 , foe: CHANSEY lv52 HP bar 40/48 
+  BLASTOISE used WATERFALL!
+  Foe CHANSEY used DEFENSE CURL!
+  Foe CHANSEY’s DEFENSE rose!
+  -> menu; you BLASTOISE 140/185 , foe: CHANSEY lv52 HP bar 31/48 
+  -> stopped: no move with PP in slot 1
+> auto 1
+  -> stopped: no move with PP in slot 1
+> auto 1
+  -> stopped: no move with PP in slot 1
+> auto 1
+  -> stopped: no move with PP in slot 1
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv61 hp 140/185 
+    foe: CHANSEY lv52 HP bar 31/48 
+      move 1: WATERFALL (HM07) WATER pp 0 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 11 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: BLASTOISE lv61 140/185 
+    party 2: ZAPDOS lv70 205/213 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 209/209 
+    party 6: ALAKAZAM lv51 134/134 
+    last text: What will BLASTOISE do?
+[SevenIsland_SevaultCanyon (4,36) facing DOWN; battle]
+
+### 2026-12-23T19:35:47Z took 4.62s
+$ switch ZAPDOS | auto 4 | auto 4 | b
+> switch ZAPDOS
+  CHANSEY♀
+  BLASTOISE, that’s enough! Come back!
+  Do it! ZAPDOS!
+  ZAPDOS
+  Foe CHANSEY used SOFTBOILED!
+  Foe CHANSEY regained health!
+  What will ZAPDOS do?
+  -> menu; out now: ZAPDOS 205/213
+> auto 4
+  ZAPDOS used DRILL PECK!
+  Foe CHANSEY fainted! /
+  BLASTOISE gained 1420 EXP. Points! /
+  BLASTOISE grew to LV. 62! /
+  ZAPDOS gained 1420 EXP. Points! /
+  Player defeated PKMN RANGER KATELYN! /
+  You’re hot stuff in spite of your cute looks.
+  RIVER got ¥1872 for winning! /
+  -> battle over
+> auto 4
+  not in a battle
+> b
+  not in a battle
+[SevenIsland_SevaultCanyon (4,36) facing DOWN; free to move]
+
+### 2026-12-23T19:35:50Z took 0.93s
+$ text 30 | travel 13 41 | state
+> text 30
+  -> free to move
+> travel 13 41
+  stopped at (13, 41): a script or conversation started (use text): You’re hot stuff in spite of your cute looks.
+> state
+  frame 1532710  overworld
+  map SevenIsland_SevaultCanyon (3.64)  x 13 y 41  money 4980
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    BLASTOISE    lv 62  hp 143/188     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    ZAPDOS       lv 70  hp 205/213     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ALAKAZAM     lv 51  hp 134/134     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+[SevenIsland_SevaultCanyon (13,41) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T19:35:54Z took 2.43s
+$ text 90 | wait battle-menu 1500 | switch ZAPDOS | b
+> text 90
+  "My conditioning’s in top form!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1533752
+> switch ZAPDOS
+  PRIMEAPE♂
+  BLASTOISE, that’s enough! Come back!
+  Go! ZAPDOS!
+  ZAPDOS
+  Foe PRIMEAPE used SEISMIC TOSS!
+  What will ZAPDOS do?
+  -> menu; out now: ZAPDOS 157/213
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv70 hp 157/213 
+    foe: PRIMEAPE lv48 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 20 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 16 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: BLASTOISE lv62 143/188 
+    party 2: ZAPDOS lv70 157/213 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 209/209 
+    party 6: ALAKAZAM lv51 134/134 
+    last text: What will ZAPDOS do?
+[SevenIsland_SevaultCanyon (13,41) facing RIGHT; battle]
+
+### 2026-12-23T19:36:01Z took 5.90s
+$ auto 4 | auto 4 | auto 4 | auto 4 | auto 4 | b
+> auto 4
+  ZAPDOS used DRILL PECK!
+  It’s super effective!
+  Foe PRIMEAPE fainted! /
+  BLASTOISE gained 765 EXP. Points! /
+  ZAPDOS gained 765 EXP. Points! /
+  CRUSH GIRL CYNDY is about to use HITMONTOP. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 4
+  CRUSH GIRL CYNDY is about to use HITMONTOP. / Will RIVER change POKéMON?
+  CRUSH GIRL CYNDY is about to use HITMONTOP. / Will RIVER change POKéMON?
+  CRUSH GIRL CYNDY sent out HITMONTOP!
+  HITMONTOP♂
+  Foe HITMONTOP’s INTIMIDATE cuts ZAPDOS’s ATTACK!
+  ZAPDOS used DRILL PECK!
+  It’s super effective!
+  Foe HITMONTOP fainted! /
+  ZAPDOS gained 1419 EXP. Points! /
+  CRUSH GIRL CYNDY is about to use MACHOKE. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 4
+  CRUSH GIRL CYNDY is about to use MACHOKE. / Will RIVER change POKéMON?
+  CRUSH GIRL CYNDY is about to use MACHOKE. / Will RIVER change POKéMON?
+  CRUSH GIRL CYNDY sent out MACHOKE!
+  MACHOKE♂
+  What will ZAPDOS do?
+  ZAPDOS used DRILL PECK!
+  It’s super effective!
+  Foe MACHOKE fainted! /
+  ZAPDOS gained 1501 EXP. Points! /
+  Player defeated CRUSH GIRL CYNDY! /
+  Huh? Something’s not right…
+  RIVER got ¥1152 for winning! /
+  -> battle over
+> auto 4
+  not in a battle
+> auto 4
+  not in a battle
+> b
+  not in a battle
+[SevenIsland_SevaultCanyon (13,41) facing RIGHT; free to move]
+
+### 2026-12-23T19:36:04Z took 1.25s
+$ text 30 | travel 7 57 | text 90 | state
+> text 30
+  -> free to move
+> travel 7 57
+  stopped at (7, 57): a script or conversation started (use text): Huh? Something’s not right…
+> text 90
+  "You look strong. Let me battle you, please!"
+  -> a menu or scene opened (look at a shot)
+> state
+  frame 1540838  not in the overworld (menu, battle or script screen)
+  map SevenIsland_SevaultCanyon (3.64)  x 7 y 57  money 6132
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    BLASTOISE    lv 62  hp 143/188     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    ZAPDOS       lv 70  hp 157/213     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ALAKAZAM     lv 51  hp 134/134     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+[SevenIsland_SevaultCanyon (7,57) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:36:06Z took 1.09s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 1541770
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv62 hp 143/188 
+    foe: RHYDON lv47 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 0 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 11 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: BLASTOISE lv62 143/188 
+    party 2: ZAPDOS lv70 157/213 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 209/209 
+    party 6: ALAKAZAM lv51 134/134 
+    last text: What will BLASTOISE do?
+[SevenIsland_SevaultCanyon (7,57) facing LEFT; battle]
+
+### 2026-12-23T19:37:10Z took 62.36s
+$ auto 4 | auto 4 | auto 4 | auto 4 | auto 4 | b
+> auto 4
+  BLASTOISE used SURF!
+  It’s super effective!
+  Foe RHYDON fainted! /
+  BLASTOISE gained 2053 EXP. Points! /
+  COOLTRAINER LEROY is about to use SLOWBRO. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 4
+  COOLTRAINER LEROY is about to use SLOWBRO. / Will RIVER change POKéMON?
+  COOLTRAINER LEROY is about to use SLOWBRO. / Will RIVER change POKéMON?
+  COOLTRAINER LEROY sent out SLOWBRO!
+  SLOWBRO♂
+  BLASTOISE used SURF!
+  It’s not very effective…
+  Foe SLOWBRO used DISABLE!
+  BLASTOISE’s SURF was disabled!
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  -> stopped: 60 turns
+> auto 4
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  -> stopped: 60 turns
+> auto 4
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  -> stopped: 60 turns
+> auto 4
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  BLASTOISE’s SURF is disabled! /
+  TYPE/WATER
+  -> menu; you BLASTOISE 143/188 , foe: SLOWBRO lv48 HP bar 28/48 
+  -> stopped: 60 turns
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv62 hp 143/188 
+    foe: SLOWBRO lv48 HP bar 28/48 
+      move 1: WATERFALL (HM07) WATER pp 0 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 9 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: BLASTOISE lv62 143/188 
+    party 2: ZAPDOS lv70 157/213 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 209/209 
+    party 6: ALAKAZAM lv51 134/134 
+    last text: What will BLASTOISE do?
+[SevenIsland_SevaultCanyon (7,57) facing LEFT; battle]
+
+### 2026-12-23T19:37:14Z took 2.09s
+$ fight 3 | fight 3 | b
+> fight 3
+  BLASTOISE used BITE!
+  It’s super effective!
+  Foe SLOWBRO fainted! /
+  BLASTOISE gained 1686 EXP. Points! /
+  COOLTRAINER LEROY is about to use URSARING. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> fight 3
+  BLASTOISE used BITE!
+  Foe URSARING used SLASH!
+  What will BLASTOISE do?
+  -> menu; you BLASTOISE 109/188 , foe: URSARING lv50 HP bar 32/48 
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv62 hp 109/188 
+    foe: URSARING lv50 HP bar 32/48 
+      move 1: WATERFALL (HM07) WATER pp 0 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 23 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 9 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: BLASTOISE lv62 109/188 
+    party 2: ZAPDOS lv70 157/213 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 209/209 
+    party 6: ALAKAZAM lv51 134/134 
+    last text: What will BLASTOISE do?
+[SevenIsland_SevaultCanyon (7,57) facing LEFT; battle]
+
+### 2026-12-23T19:37:17Z took 2.16s
+$ fight 4 | fight 4 | b
+> fight 4
+  BLASTOISE used SURF!
+  Foe URSARING fainted! /
+  BLASTOISE gained 2025 EXP. Points! /
+  COOLTRAINER LEROY is about to use KANGASKHAN. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> fight 4
+  BLASTOISE used SURF!
+  Foe KANGASKHAN used DIZZY PUNCH!
+  What will BLASTOISE do?
+  -> menu; you BLASTOISE 88/188 , foe: KANGASKHAN lv47 HP bar 3/48 
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv62 hp 88/188 
+    foe: KANGASKHAN lv47 HP bar 3/48 
+      move 1: WATERFALL (HM07) WATER pp 0 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 23 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 7 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: BLASTOISE lv62 88/188 
+    party 2: ZAPDOS lv70 157/213 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 209/209 
+    party 6: ALAKAZAM lv51 134/134 
+    last text: What will BLASTOISE do?
+[SevenIsland_SevaultCanyon (7,57) facing LEFT; battle]
+
+### 2026-12-23T19:37:19Z took 1.07s
+$ fight 3 | text 90 | state
+> fight 3
+  COOLTRAINER LEROY used FULL RESTORE!
+  Foe KANGASKHAN’s FULL RESTORE restored health!
+  BLASTOISE used BITE!
+  -> menu; you BLASTOISE 88/188 , foe: KANGASKHAN lv47 HP bar 28/48 
+> text 90
+  -> a battle started (b shows it)
+> state
+  frame 1615592  not in the overworld (menu, battle or script screen)
+  map SevenIsland_SevaultCanyon (3.64)  x 7 y 57  money 6132
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    BLASTOISE    lv 62  hp 88/188      WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    ZAPDOS       lv 70  hp 157/213     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ALAKAZAM     lv 51  hp 134/134     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+[SevenIsland_SevaultCanyon (7,57) facing LEFT; battle]
+
+### 2026-12-23T19:37:22Z took 1.15s
+$ fight 4 | b
+> fight 4
+  BLASTOISE used SURF!
+  Foe KANGASKHAN fainted! /
+  BLASTOISE gained 1762 EXP. Points! /
+  COOLTRAINER LEROY is about to use MACHOKE. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv62 hp 88/188 
+    foe: KANGASKHAN lv47 HP bar 0/48 
+      move 1: WATERFALL (HM07) WATER pp 0 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 22 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 6 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: BLASTOISE lv62 88/188 
+    party 2: ZAPDOS lv70 157/213 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 209/209 
+    party 6: ALAKAZAM lv51 134/134 
+    last text: COOLTRAINER LEROY is about to use MACHOKE. / Will RIVER change POKéMON?
+[SevenIsland_SevaultCanyon (7,57) facing LEFT; battle]
+
+### 2026-12-23T19:37:25Z took 1.97s
+$ fight 4 | fight 4 | text 90 | state
+> fight 4
+  BLASTOISE used SURF!
+  Foe MACHOKE fainted! /
+  BLASTOISE gained 1501 EXP. Points! /
+  Player defeated COOLTRAINER LEROY! /
+  I knew it! You’re as tough as I thought!
+  RIVER got ¥1800 for winning! /
+  -> battle over
+> fight 4
+  -> battle over
+> text 90
+  -> free to move
+> state
+  frame 1618126  overworld
+  map SevenIsland_SevaultCanyon (3.64)  x 7 y 57  money 7932
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    BLASTOISE    lv 62  hp 88/188      WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    ZAPDOS       lv 70  hp 157/213     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ALAKAZAM     lv 51  hp 134/134     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+[SevenIsland_SevaultCanyon (7,57) facing LEFT; free to move]
+
+### 2026-12-23T19:37:30Z took 3.10s
+$ lead ZAPDOS | travel 11 62 | text 90 | wait battle-menu 1500 | b
+> lead ZAPDOS
+  party now: ZAPDOS, BLASTOISE, NIDOQUEEN, FEAROW, SNORLAX, ALAKAZAM
+> travel 11 62
+  ran from MEOWTH lv43: -> battle over
+  at (11,62)
+> text 90
+  -> free to move
+> wait battle-menu 1500
+  error: no battle-menu within 1500 frames
+  (that failed: the rest of this call is skipped)
+[SevenIsland_SevaultCanyon (11,62) facing RIGHT; battle]
+
+### 2026-12-23T19:37:32Z took 0.32s
+$ b
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv70 hp 157/213 
+    foe: PERSIAN lv47 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 20 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 13 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv70 157/213 
+    party 2: BLASTOISE lv62 88/188 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 209/209 
+    party 6: ALAKAZAM lv51 134/134 
+    last text: COOLTRAINER MICHELLE sent out PERSIAN!
+[SevenIsland_SevaultCanyon (11,62) facing RIGHT; battle]
+
+### 2026-12-23T19:37:38Z took 4.62s
+$ fight 3 | fight 3 | fight 3 | b
+> fight 3
+  ZAPDOS used SHOCK WAVE!
+  Foe PERSIAN fainted! /
+  ZAPDOS gained 1489 EXP. Points! /
+  COOLTRAINER MICHELLE is about to use DEWGONG. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> fight 3
+  ZAPDOS used SHOCK WAVE!
+  It’s super effective!
+  Foe DEWGONG fainted! /
+  ZAPDOS gained 1771 EXP. Points! /
+  COOLTRAINER MICHELLE is about to use NINETALES. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> fight 3
+  ZAPDOS used SHOCK WAVE!
+  Foe NINETALES used WILL-O-WISP!
+  ZAPDOS was burned!
+  ZAPDOS is hurt by its burn!
+  -> menu; you ZAPDOS 131/213 BRN, foe: NINETALES lv48 HP bar 5/48 
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv70 hp 131/213 BRN
+    foe: NINETALES lv48 HP bar 5/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 17 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 13 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv70 131/213 BRN
+    party 2: BLASTOISE lv62 88/188 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 209/209 
+    party 6: ALAKAZAM lv51 134/134 
+    last text: What will ZAPDOS do?
+[SevenIsland_SevaultCanyon (11,62) facing RIGHT; battle]
+
+### 2026-12-23T19:37:42Z took 2.52s
+$ fight 3 | fight 3 | text 90 | b
+> fight 3
+  COOLTRAINER MICHELLE used HYPER POTION!
+  Foe NINETALES’s HYPER POTION restored health!
+  ZAPDOS used SHOCK WAVE!
+  ZAPDOS is hurt by its burn!
+  -> menu; you ZAPDOS 105/213 BRN, foe: NINETALES lv48 HP bar 1/48 
+> fight 3
+  ZAPDOS used SHOCK WAVE!
+  Foe NINETALES fainted! /
+  ZAPDOS gained 1830 EXP. Points! /
+  COOLTRAINER MICHELLE is about to use RAPIDASH. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 90
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv70 hp 105/213 BRN
+    foe: NINETALES lv48 HP bar 0/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 15 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 13 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv70 105/213 BRN
+    party 2: BLASTOISE lv62 88/188 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 209/209 
+    party 6: ALAKAZAM lv51 134/134 
+    last text: COOLTRAINER MICHELLE is about to use RAPIDASH. / Will RIVER change POKéMON?
+[SevenIsland_SevaultCanyon (11,62) facing RIGHT; battle]
+
+### 2026-12-23T19:37:47Z took 3.79s
+$ fight 4 | fight 4 | fight 4 | text 90 | state
+> fight 4
+  ZAPDOS used DRILL PECK!
+  Foe RAPIDASH used AGILITY!
+  Foe RAPIDASH’s SPEED sharply rose!
+  ZAPDOS is hurt by its burn!
+  -> menu; you ZAPDOS 53/213 BRN, foe: RAPIDASH lv48 HP bar 19/48 
+> fight 4
+  Foe RAPIDASH used TAKE DOWN!
+  Foe RAPIDASH is hit with recoil!
+  ZAPDOS used DRILL PECK!
+  Foe RAPIDASH fainted! /
+  ZAPDOS gained 1974 EXP. Points! /
+  COOLTRAINER MICHELLE is about to use GIRAFARIG. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> fight 4
+  COOLTRAINER MICHELLE is about to use GIRAFARIG. / Will RIVER change POKéMON?
+  COOLTRAINER MICHELLE is about to use GIRAFARIG. / Will RIVER change POKéMON?
+  COOLTRAINER MICHELLE sent out GIRAFARIG!
+  GIRAFARIG♀
+  ZAPDOS is hurt by its burn!
+  ZAPDOS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> text 90
+  -> a battle started (b shows it)
+> state
+  frame 1631797  not in the overworld (menu, battle or script screen)
+  map SevenIsland_SevaultCanyon (3.64)  x 11 y 62  money 7932
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 70  hp 0/213       THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    BLASTOISE    lv 62  hp 88/188      WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ALAKAZAM     lv 51  hp 134/134     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+[SevenIsland_SevaultCanyon (11,62) facing RIGHT; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T19:37:50Z took 1.70s
+$ switch SNORLAX | fight 2 | fight 2 | b
+> switch SNORLAX
+  GIRAFARIG♀
+  Go! SNORLAX!
+  SNORLAX♂
+  -> menu; out now: SNORLAX 209/209
+> fight 2
+  Foe GIRAFARIG used STOMP!
+  SNORLAX used BODY SLAM!
+  What will SNORLAX do?
+  -> menu; you SNORLAX 164/209 , foe: GIRAFARIG lv50 HP bar 20/48 
+> fight 2
+  Foe GIRAFARIG used STOMP!
+  SNORLAX flinched!
+  -> menu; you SNORLAX 113/209 , foe: GIRAFARIG lv50 HP bar 20/48 
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv46 hp 113/209 
+    foe: GIRAFARIG lv50 HP bar 20/48 
+      move 1: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: BODY_SLAM NORMAL pp 14 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 4: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+    party 1: ZAPDOS lv70 0/213 FNT
+    party 2: BLASTOISE lv62 88/188 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 113/209 
+    party 6: ALAKAZAM lv51 134/134 
+    last text: What will SNORLAX do?
+[SevenIsland_SevaultCanyon (11,62) facing RIGHT; battle]
+
+### 2026-12-23T19:37:53Z took 1.73s
+$ fight 2 | fight 2 | text 90 | state
+> fight 2
+  Foe GIRAFARIG used STOMP!
+  SNORLAX used BODY SLAM!
+  Foe GIRAFARIG fainted! /
+  SNORLAX gained 1596 EXP. Points! /
+  Player defeated COOLTRAINER MICHELLE! /
+  Thank you. I feel like I’ve been set free by losing to you.
+  RIVER got ¥1800 for winning! /
+  -> battle over
+> fight 2
+  -> battle over
+> text 90
+  -> free to move
+> state
+  frame 1634753  overworld
+  map SevenIsland_SevaultCanyon (3.64)  x 11 y 62  money 9732
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 70  hp 0/213       THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    BLASTOISE    lv 62  hp 88/188      WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 62/209      STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ALAKAZAM     lv 51  hp 134/134     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+[SevenIsland_SevaultCanyon (11,62) facing RIGHT; free to move]
+
+### 2026-12-23T19:37:57Z took 0.79s
+$ press START | frames 30 | press A | frames 150 | press DOWN | press DOWN | press DOWN | press A | frames 60 | press DOWN | press A | frames 200 | press UP | press LEFT | frames 30 | shot
+> press START
+  frame=1634769
+> frames 30
+  frame=1634799
+> press A
+  frame=1634815
+> frames 150
+  frame=1634965
+> press DOWN
+  frame=1634981
+> press DOWN
+  frame=1634997
+> press DOWN
+  frame=1635013
+> press A
+  frame=1635029
+> frames 60
+  frame=1635089
+> press DOWN
+  frame=1635105
+> press A
+  frame=1635121
+> frames 200
+  frame=1635321
+> press UP
+  frame=1635337
+> press LEFT
+  frame=1635353
+> frames 30
+  frame=1635383
+> shot
+  .reclamation/emu/river/shots/river-1798054677279.png
+[SevenIsland_SevaultCanyon (11,62) facing RIGHT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:38:00Z took 0.41s
+$ press UP | frames 30 | shot
+> press UP
+  frame=1635401
+> frames 30
+  frame=1635431
+> shot
+  .reclamation/emu/river/shots/river-1798054680306.png
+[SevenIsland_SevaultCanyon (11,62) facing RIGHT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:38:03Z took 0.42s
+$ press UP | frames 30 | shot
+> press UP
+  frame=1635449
+> frames 30
+  frame=1635479
+> shot
+  .reclamation/emu/river/shots/river-1798054683206.png
+[SevenIsland_SevaultCanyon (11,62) facing RIGHT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:38:09Z took 3.47s
+$ press A | frames 600 | walk up 1 | frames 100 | goto 7 4 | press UP | press A | text 90 | press A | text 90 | save | state
+> press A
+  frame=1635497
+> frames 600
+  frame=1636097
+> walk up 1
+  at (12,3), moved 1 of 1
+> frames 100
+  frame=1636259
+> goto 7 4
+  at (7,4)
+> press UP
+  frame=1636340
+> press A
+  frame=1636356
+> text 90
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=1636744
+> text 90
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> save
+  saved
+> state
+  frame 1638730  overworld
+  map SevenIsland_PokemonCenter_1F (31.3)  x 7 y 4  money 9732
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 70  hp 213/213     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    BLASTOISE    lv 62  hp 188/188     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ALAKAZAM     lv 51  hp 134/134     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+[SevenIsland_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T19:38:19Z took 1.26s
+$ goto 7 8 | walk down 1 | frames 100 | press START | frames 30 | press A | frames 150 | press DOWN | press DOWN | press DOWN | press A | frames 60 | press DOWN | press A | frames 200 | shot
+> goto 7 8
+  went through (walking DOWN): now in SevenIsland (12,3)
+> walk down 1
+  at (12,4), moved 1 of 1
+> frames 100
+  frame=1639083
+> press START
+  frame=1639099
+> frames 30
+  frame=1639129
+> press A
+  frame=1639145
+> frames 150
+  frame=1639295
+> press DOWN
+  frame=1639311
+> press DOWN
+  frame=1639327
+> press DOWN
+  frame=1639343
+> press A
+  frame=1639359
+> frames 60
+  frame=1639419
+> press DOWN
+  frame=1639435
+> press A
+  frame=1639451
+> frames 200
+  frame=1639651
+> shot
+  .reclamation/emu/river/shots/river-1798054699919.png
+[SevenIsland (12,4) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:38:23Z took 0.56s
+$ press B | frames 100 | press B | frames 60 | press START | frames 30 | shot
+> press B
+  frame=1639669
+> frames 100
+  frame=1639769
+> press B
+  frame=1639785
+> frames 60
+  frame=1639845
+> press START
+  frame=1639861
+> frames 30
+  frame=1639891
+> shot
+  .reclamation/emu/river/shots/river-1798054703245.png
+[SevenIsland (12,4) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T19:38:27Z took 0.93s
+$ press UP | press UP | press UP | press UP | press A | frames 150 | press DOWN | press DOWN | press DOWN | press A | frames 60 | press DOWN | press A | frames 200 | shot
+> press UP
+  frame=1639909
+> press UP
+  frame=1639925
+> press UP
+  frame=1639941
+> press UP
+  frame=1639957
+> press A
+  frame=1639973
+> frames 150
+  frame=1640123
+> press DOWN
+  frame=1640139
+> press DOWN
+  frame=1640155
+> press DOWN
+  frame=1640171
+> press A
+  frame=1640187
+> frames 60
+  frame=1640247
+> press DOWN
+  frame=1640263
+> press A
+  frame=1640279
+> frames 200
+  frame=1640479
+> shot
+  .reclamation/emu/river/shots/river-1798054707241.png
+[SevenIsland (12,4) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:38:31Z took 0.55s
+$ press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press UP | press UP | press UP | frames 30 | shot
+> press RIGHT
+  frame=1640497
+> press RIGHT
+  frame=1640513
+> press RIGHT
+  frame=1640529
+> press RIGHT
+  frame=1640545
+> press RIGHT
+  frame=1640561
+> press RIGHT
+  frame=1640577
+> press RIGHT
+  frame=1640593
+> press RIGHT
+  frame=1640609
+> press RIGHT
+  frame=1640625
+> press RIGHT
+  frame=1640641
+> press RIGHT
+  frame=1640657
+> press RIGHT
+  frame=1640673
+> press UP
+  frame=1640689
+> press UP
+  frame=1640705
+> press UP
+  frame=1640721
+> frames 30
+  frame=1640751
+> shot
+  .reclamation/emu/river/shots/river-1798054711388.png
+[SevenIsland (12,4) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:38:37Z took 2.95s
+$ press A | frames 600 | travel 23 13 | walk right 2 | travel 0 9 | walk left 2 | travel 30 2 | map
+> press A
+  frame=1640769
+> frames 600
+  frame=1641369
+> travel 23 13
+  at (23,13)
+> walk right 2
+  went through a warp to SixIsland_WaterPath (0,53)
+> travel 0 9
+  at (0,9)
+> walk left 2
+  went through a warp to SixIsland_GreenPath (71,9)
+> travel 30 2
+  no way found from (71, 9) to (30,2): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[SixIsland_GreenPath (71,9) facing LEFT; free to move]
+
+### 2026-12-23T19:38:38Z took 0.31s
+$ travel 45 3 | map
+> travel 45 3
+  no way found from (71, 9) to (45,3): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[SixIsland_GreenPath (71,9) facing LEFT; free to move]
+
+### 2026-12-23T19:38:40Z took 0.32s
+$ map
+> map
+  SixIsland_GreenPath (71,9) facing LEFT; free to move
+        0         1         2         3         4         5         6         7  
+        0123456789012345678901234567890123456789012345678901234567890123456789012
+    -1 +  +++++  +++    ++  +++++++++++++++++++++++++++++++++++++++++++++++++++++
+     0 +##~~~~~##~~~##~##~~~~~##~~~~~~~~~~~##~~~~~##~~##~~~~~~~~~~~##~~~~~~~~~~~+
+     1 +~~~~~####~~~~~~##~~~~~##~~~~~~~~~~~##~##~~##~~##~~~~~~~~~~~##~~~~~~~~~~~+
+     2 +~~~~~##~##~~~~##~~~~~~~~~~~##~~~~~~~~~##~~######~~~~~~~~~~~~~~~~~~~~~~##+
+     3 +~~~~##~~##~~~~####~~~~~~~########~~~~~~~~~###########################~##+
+     4 +~~####~~~~~~~~~~##~~~~##~##~~####~~~~################################### 
+     5 +~~##~~~~~~~~~~~~~~######~##~~~~~~##~~##############################.....+
+     6 +~##~~~~~~~~.....~~####~####~##~~~##~~##################################.+
+     7 +~##~~~~~~##.....~~~~~~~##~~~####~~~####################################.+
+     8 +##~~~##~~##N.##.~~~~~~~~~~~~~~##~~~#####..############################..+
+     9 +##~~~##~~~..S##.~~~~~~~~~~~~##~~~~##~###..############################.@+
+    10 +~##~~~~~~~......~~~~~~~~~~~~##~~~~##~#..S####DD################DD####S..+
+    11 +~##~##~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#.........################.........+
+    12 +~~####~~~~~~~~~~~~~##~~~~~~~~~~~~~~~~#.........################.........+
+    13 +~~##~##~~~~~~~~~~~~##~~##~~~~~~~~~~~~#..#############################...+
+    14 +~~~~~####~~~##~~##~~~~~####~~~~~~~~~~....###########################....+
+    15 +~~~~~~~##~####~~####~~##~######~~~~~~....###########################...# 
+    16 +##~~~~~~####~~##~~######~~~####~~~~~~....###########################..## 
+    17 +##~~~~~~##~~####~~~~##~~~~~~~~~####~~####~############################## 
+    18 +~~~~~##~~~~~##~~~~~##~~##~##~~~##########~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~+
+    19 +~~~~~##~~~~~~~~~~~~##~~##~##~~~~~~~##~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~+
+    20 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (11, 8) WOMAN_1 TRAINER sight 2
+  doors/warps: (63,10)->SIX_ISLAND_PATTERN_BUSH; (64,10)->SIX_ISLAND_PATTERN_BUSH; (45,10)->SIX_ISLAND_PATTERN_BUSH; (46,10)->SIX_ISLAND_PATTERN_BUSH
+  signs/hidden: (40,10) (69,10) (12,9)
+  connections: up->SIX_ISLAND_OUTCAST_ISLAND; right->SIX_ISLAND_WATER_PATH
+[SixIsland_GreenPath (71,9) facing LEFT; free to move]
+
+### 2026-12-23T19:38:42Z took 0.30s
+$ travel 41 11 | travel 30 11 | travel 16 0 | walk up 2 | state
+> travel 41 11
+  no way found from (71, 9) to (41,11): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[SixIsland_GreenPath (71,9) facing LEFT; free to move]
+
+### 2026-12-23T19:38:45Z took 1.15s
+$ goto 64 10 | frames 60 | goto 3 26 | frames 60 | state
+> goto 64 10
+  went through (walking UP): now in SixIsland_PatternBush (55,26)
+> frames 60
+  frame=1643164
+> goto 3 26
+  stopped at (44, 24): a battle started (b shows it)
+> frames 60
+  frame=1643495
+> state
+  frame 1643495  not in the overworld (menu, battle or script screen)
+  map SixIsland_PatternBush (1.121)  x 44 y 24  money 9732
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 70  hp 213/213     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    BLASTOISE    lv 62  hp 188/188     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ALAKAZAM     lv 51  hp 134/134     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+[SixIsland_PatternBush (44,24) facing LEFT; battle]
+
+### 2026-12-23T19:38:52Z took 4.97s
+$ run | travel 4 25 | walk down 2 | frames 60 | travel 16 0 | walk up 2 | state
+> run
+  Got away safely! /
+  -> battle over
+> travel 4 25
+  ran from WEEDLE lv6: -> battle over
+  ran from LEDYBA lv14: -> battle over
+  ran from KAKUNA lv9: -> battle over
+  ran from WEEDLE lv6: -> battle over
+  at (4,25)
+> walk down 2
+  went through a warp to SixIsland_GreenPath (45,10)
+  (you stand on a door mat: `goto 45 10` goes through it, walking UP)
+> frames 60
+  frame=1647528
+> travel 16 0
+  no way found from (45, 10) to (16,0): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[SixIsland_GreenPath (45,10) facing DOWN; free to move]
+
+### 2026-12-23T19:38:56Z took 2.35s
+$ travel 40 11 | travel 12 9 | travel 10 8 | state
+> travel 40 11
+  at (40,11)
+> travel 12 9
+  ran from TENTACRUEL lv37: -> battle over
+  at (12,9)
+> travel 10 8
+  stopped at (11, 9): a script or conversation started (use text): …Huh? / I was envisioning my house, but this is where I TELEPORT?
+> state
+  frame 1649377  overworld
+  map SixIsland_GreenPath (3.59)  x 11 y 9  money 9732
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 70  hp 213/213     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    BLASTOISE    lv 62  hp 188/188     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ALAKAZAM     lv 51  hp 134/134     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+[SixIsland_GreenPath (11,9) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T19:39:06Z took 7.55s
+$ text 90 | wait battle-menu 1500 | auto 4 | auto 4 | auto 4 | auto 4 | text 90 | state
+> text 90
+  "…Huh? / I was envisioning my house, but this is where I TELEPORT?"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1650565
+> auto 4
+  ZAPDOS used DRILL PECK!
+  Foe NATU fainted! /
+  ZAPDOS gained 750 EXP. Points! /
+  PSYCHIC JACLYN is about to use SLOWBRO. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 4
+  PSYCHIC JACLYN is about to use SLOWBRO. / Will RIVER change POKéMON?
+  PSYCHIC JACLYN is about to use SLOWBRO. / Will RIVER change POKéMON?
+  PSYCHIC JACLYN sent out SLOWBRO!
+  SLOWBRO♀
+  ZAPDOS used DRILL PECK!
+  Foe SLOWBRO used YAWN!
+  Foe SLOWBRO made ZAPDOS drowsy!
+  -> menu; you ZAPDOS 213/213 , foe: SLOWBRO lv48 HP bar 18/48 
+  ZAPDOS used DRILL PECK!
+  Foe SLOWBRO fainted! /
+  ZAPDOS gained 1686 EXP. Points! /
+  ZAPDOS
+  ZAPDOS grew to LV. 71! /
+  PSYCHIC JACLYN is about to use KADABRA. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 4
+  PSYCHIC JACLYN is about to use KADABRA. / Will RIVER change POKéMON?
+  PSYCHIC JACLYN is about to use KADABRA. / Will RIVER change POKéMON?
+  PSYCHIC JACLYN sent out KADABRA!
+  KADABRA♂
+  ZAPDOS fell asleep!
+  ZAPDOS is fast asleep.
+  Foe KADABRA used PSYCHIC!
+  -> menu; you ZAPDOS 170/215 SLP, foe: KADABRA lv49 HP bar 48/48 
+  ZAPDOS is fast asleep.
+  Foe KADABRA used FUTURE SIGHT!
+  Foe KADABRA foresaw an attack!
+  -> menu; you ZAPDOS 170/215 SLP, foe: KADABRA lv49 HP bar 48/48 
+  ZAPDOS woke up!
+  ZAPDOS used DRILL PECK!
+  Foe KADABRA fainted! /
+  ZAPDOS gained 1522 EXP. Points! /
+  Player defeated PSYCHIC JACLYN! /
+  Big boo-boo!
+  RIVER got ¥980 for winning! /
+  -> battle over
+> auto 4
+  not in a battle
+> text 90
+  -> free to move
+> state
+  frame 1657645  overworld
+  map SixIsland_GreenPath (3.59)  x 11 y 9  money 10712
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 71  hp 170/215     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    BLASTOISE    lv 62  hp 188/188     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ALAKAZAM     lv 51  hp 134/134     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+[SixIsland_GreenPath (11,9) facing LEFT; free to move]
+
+### 2026-12-23T19:39:08Z took 0.48s
+$ travel 5 0 | walk up 2 | map
+> travel 5 0
+  no way found from (11, 9) to (5,0): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[SixIsland_GreenPath (11,9) facing LEFT; free to move]
+
+### 2026-12-23T19:39:11Z took 1.07s
+$ travel 14 0 | walk up 2 | map
+> travel 14 0
+  at (14,0)
+> walk up 2
+  at (14,0), moved 0 of 2 (blocked or turned)
+> map
+  SixIsland_GreenPath (14,0) facing UP SURFING; free to move
+        0         1         2         3         4         5         6         7  
+        0123456789012345678901234567890123456789012345678901234567890123456789012
+    -1 +  +++++  +++    ++  +++++++++++++++++++++++++++++++++++++++++++++++++++++
+     0 +##~~~~~##~~~##@##~~~~~##~~~~~~~~~~~##~~~~~##~~##~~~~~~~~~~~##~~~~~~~~~~~+
+     1 +~~~~~####~~~~~~##~~~~~##~~~~~~~~~~~##~##~~##~~##~~~~~~~~~~~##~~~~~~~~~~~+
+     2 +~~~~~##~##~~~~##~~~~~~~~~~~##~~~~~~~~~##~~######~~~~~~~~~~~~~~~~~~~~~~##+
+     3 +~~~~##~~##~~~~####~~~~~~~########~~~~~~~~~###########################~##+
+     4 +~~####~~~~~~~~~~##~~~~##~##~~####~~~~################################### 
+     5 +~~##~~~~~~~~~~~~~~######~##~~~~~~##~~##############################.....+
+     6 +~##~~~~~~~~.....~~####~####~##~~~##~~##################################.+
+     7 +~##~~~~~~##.....~~~~~~~##~~~####~~~####################################.+
+     8 +##~~~##~~##N.##.~~~~~~~~~~~~~~##~~~#####..############################..+
+     9 +##~~~##~~~..S##.~~~~~~~~~~~~##~~~~##~###..############################..+
+    10 +~##~~~~~~~......~~~~~~~~~~~~##~~~~##~#..S####DD################DD####S..+
+    11 +~##~##~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#.........################.........+
+    12 +~~####~~~~~~~~~~~~~##~~~~~~~~~~~~~~~~#.........################.........+
+    13 +~~##~##~~~~~~~~~~~~##~~##~~~~~~~~~~~~#..#############################...+
+    14 +~~~~~####~~~##~~##~~~~~####~~~~~~~~~~....###########################....+
+    15 +~~~~~~~##~####~~####~~##~######~~~~~~....###########################...# 
+    16 +##~~~~~~####~~##~~######~~~####~~~~~~....###########################..## 
+    17 +##~~~~~~##~~####~~~~##~~~~~~~~~####~~####~############################## 
+    18 +~~~~~##~~~~~##~~~~~##~~##~##~~~##########~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~+
+    19 +~~~~~##~~~~~~~~~~~~##~~##~##~~~~~~~##~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~+
+    20 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (11, 8) WOMAN_1 TRAINER sight 2
+  doors/warps: (63,10)->SIX_ISLAND_PATTERN_BUSH; (64,10)->SIX_ISLAND_PATTERN_BUSH; (45,10)->SIX_ISLAND_PATTERN_BUSH; (46,10)->SIX_ISLAND_PATTERN_BUSH
+  signs/hidden: (40,10) (69,10) (12,9)
+  connections: up->SIX_ISLAND_OUTCAST_ISLAND; right->SIX_ISLAND_WATER_PATH
+[SixIsland_GreenPath (14,0) facing UP; free to move]
+
+### 2026-12-23T19:39:12Z took 0.33s
+$ travel 17 0 | walk up 2 | travel 4 0 | walk up 2 | travel 21 0 | walk up 2 | state
+> travel 17 0
+  no way found from (14, 0) to (17,0): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[SixIsland_GreenPath (14,0) facing UP; free to move]
+
+### 2026-12-23T19:39:14Z took 0.46s
+$ travel 6 0 | walk up 2 | frames 60 | state
+> travel 6 0
+  no way found from (14, 0) to (6,0): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[SixIsland_GreenPath (14,0) facing UP; free to move]
+
+### 2026-12-23T19:39:16Z took 0.34s
+$ travel 20 0 | walk up 2 | travel 30 0 | walk up 2 | state
+> travel 20 0
+  no way found from (14, 0) to (20,0): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[SixIsland_GreenPath (14,0) facing UP; free to move]
+
+### 2026-12-23T19:39:18Z took 0.43s
+$ travel 24 0 | walk up 2 | state
+> travel 24 0
+  no way found from (14, 0) to (24,0): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[SixIsland_GreenPath (14,0) facing UP; free to move]
+
+### 2026-12-23T19:39:20Z took 0.71s
+$ travel 14 2 | travel 8 0 | walk up 1 | state | travel 7 0 | state
+> travel 14 2
+  at (14,1), facing DOWN toward (14,2) (press A to talk or read)
+> travel 8 0
+  at (9,0), facing LEFT toward (8,0) (press A to talk or read)
+> walk up 1
+  went through a warp to SixIsland_OutcastIsland (9,79)
+> state
+  frame 1658503  overworld
+  map SixIsland_OutcastIsland (3.58)  x 9 y 79  money 10712
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 71  hp 170/215     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    BLASTOISE    lv 62  hp 188/188     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ALAKAZAM     lv 51  hp 134/134     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+> travel 7 0
+  no way found from (9, 79) to (7,0): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[SixIsland_OutcastIsland (9,79) facing UP; free to move]
+
+### 2026-12-23T19:39:22Z took 0.36s
+$ map
+> map
+  SixIsland_OutcastIsland (9,79) facing UP SURFING; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1 ++++++++++++++++++++++++++
+     0 +~~~~~~~~~~~~~~~~~~~~~##~+
+     1 +~~~~~~~~~~~~##~~~~~~~##~+
+     2 +~~~~~~~~~~~~##~~~##~~~~~+
+     3 +##~~~~~##~~~~~~~~##~##~~+
+     4 +##~~~~~##~~~~~~~~~~~##~~+
+     5 +~~~~##~~~~~~~~~~~~~~~~##+
+     6 +~~~~##~~~~~~~~~~~##~~~##+
+     7 +##~~~~~~##~~~##~~##~~~~~+
+     8 +##~~~~~~##~~~##~~~~~~~~~+
+     9 +~~~~~~~~~~~~~~~##~####~~+
+    10 +~~#####~~~~~~####~####~~+
+    11 +~#######~~~####~###~~##~+
+    12 +~#######~####~~~###~~##~+
+    13 +~#######~##~~~~~~~~~~##~+
+    14 +~##########~~~~~~~~~~##~+
+    15 +~##########.N####~~~~~##+
+    16 +~##########N.####~~~~~##+
+    17 +~################~~~~##~+
+    18 +~~~##############~~~~##~+
+    19 +~~~##############~~~##~~+
+    20 +~~~##############~~~##~~+
+    21 +~######D#########~~~###~+
+    22 +~#####......####.~~~###~+
+    23 +##~~~.......####S~~~##~~+
+    24 +##~~~.S.....####.~~~####+
+    25 +~##~~.......####.~~~~~##+
+    26 +~##~~~~~#########~~~~~##+
+    27 +##~~~~~~#########~~~~~##+
+    28 +##~~~~######~~###~~~##~~+
+    29 +~##~~~######~~###~~~##~~+
+    30 +~##~~~#####.~~~~~~~~###~+
+    31 +~##~~~~~~~~~~~~~~~~~###~+
+    32 +~##~~~~~~~~~~~~~~~~~##~~+
+    33 +~~##~~~##~~~~~~~~~~~##~~+
+    34 +~~##~~~##~~~~N~~~~~##~~~+
+    35 +~~~##~~~~##~~~~######~~~+
+    36 +~####~~~~##~~~~####~~~~~+
+    37 +~##~~~~~~~~~~~~~~~##~~##+
+    38 +##~~~~~##~~~~~~~~~##~~##+
+    39 +##~~~~~##~~~~~~~###~~~~~+
+    40 +##~~##~~~~~~~~~~###~~~~~+
+    41 +##~~##~~~~~~~~~~##~~~~~~+
+    42 +~##~~~~~~~~~~~~~####~~~~+
+    43 +~##~~~~##~~~~~~~~~####~~+
+    44 +~###~~~##~NN~~~~~~~~##~~+
+    45 +~###~~~~~~~~~~##~~~~###~+
+    46 +~##~~~~~~~~~~~##~~~~###~+
+    47 +~##~~~##~~~~~~~~~~~~##~~+
+    48 +~~##~~##~~~~~~~##~~~####+
+    49 +~~##~~~~~~~~~~~##~~~~~##+
+    50 +~~~~##~~~~~~~~~~~~~~~##~+
+    51 +~~~~####~~~~~~~~##~####~+
+    52 +##~~~~##~~~~~~~~##~##~~~+
+    53 +##~~~##~##~~~~~~~~##~~~~+
+    54 +~~~~~##~##~~~~~~~~##~~##+
+    55 +~~##~~##~~~~~~##~##~~~##+
+    56 +~~##~~####~~~~##~##~~~##+
+    57 +~~~~~~~~##~~~~~~##~~~~##+
+    58 +~~##~~~~~##~~~~~####~~~~+
+    59 +~~##~~~~~##~~~~~~~##~~~~+
+    60 +~~~~~~~~~~##~~~##~~##~~~+
+    61 +~~~~~~~~~~##~~N##~~##~##+
+    62 +~~~~~##~~##~~~~~~##~~~##+
+    63 +~~~~~##~~##~~~~~~##~~~~~+
+    64 +~~~~##~~~~##~~~~##~~~~~~+
+    65 +~~~~##~~####~~~~##~~~~~~+
+    66 +~~~~~~~~##~~~~~~##~~~##~+
+    67 +~~~~~~~~##~~~~####~~~##~+
+    68 +~~~~~~~~##~~~~##~~~~~~~~+
+    69 +~~~~~~##~##~~##~~~~~~##~+
+    70 +~~~~~~##~##~~####~~~~##~+
+    71 +~~~~~~~~##~~~~~##~~~~~~~+
+    72 +~~~~~~~~##~~~##~~~##~~~~+
+    73 +~~~~##~~##~~~##~~~##~~~~+
+    74 +~~~~######~~~~##~~~~~~~~+
+    75 +~~##~~##~~~~~~##~##~~~~~+
+    76 +~~##~~~##~~~~##~~##~~~~~+
+    77 +~~~~~~~##~~~~##~~~~~~~~~+
+    78 +~~~~~~~##~~~~~##~~##~~~~+
+    79 +##~~~~~##@~~####~~##~~~~+
+    80 +  +++++  +++  +  +++++  +
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (11, 88) ROCKET_M TRAINER sight 1
+    (12, 15) FISHER TRAINER sight 1
+    (13, 34) SWIMMER_M_WATER TRAINER sight 1
+    (14, 61) SWIMMER_F_WATER TRAINER sight 1
+    (10, 44) SWIMMER_F_WATER TRAINER sight 1
+    (11, 44) TUBER_M_WATER TRAINER sight 1
+    (11, 16) ITEM_BALL
+  doors/warps: (7,21)->SIX_ISLAND_ALTERING_CAVE
+  signs/hidden: (16,23) (6,24)
+  connections: down->SIX_ISLAND_GREEN_PATH
+[SixIsland_OutcastIsland (9,79) facing UP; free to move]
+
+### 2026-12-23T19:39:26Z took 2.29s
+$ travel 14 62 | press UP | press A | text 90 | wait battle-menu 1500 | b
+> travel 14 62
+  at (14,62)
+> press UP
+  frame=1658705
+> press A
+  frame=1658721
+> text 90
+  -> free to move
+> wait battle-menu 1500
+  battle-menu at frame 1660105
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv71 hp 170/215 
+    foe: MARILL lv50 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 20 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 16 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv71 170/215 
+    party 2: BLASTOISE lv62 188/188 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 209/209 
+    party 6: ALAKAZAM lv51 134/134 
+    last text: What will ZAPDOS do?
+[SixIsland_OutcastIsland (14,62) facing UP; battle]
+
+### 2026-12-23T19:39:30Z took 2.88s
+$ fight 3 | fight 3 | fight 3 | fight 3 | text 90 | state
+> fight 3
+  ZAPDOS used SHOCK WAVE!
+  It’s super effective!
+  Foe MARILL fainted! /
+  ZAPDOS gained 621 EXP. Points! /
+  Player defeated SWIMMER♀ NICOLE! /
+  I didn’t lose to you at swimming. This doesn’t bother me.
+  RIVER got ¥200 for winning! /
+  -> battle over
+> fight 3
+  -> battle over
+> fight 3
+  -> battle over
+> fight 3
+  -> battle over
+> text 90
+  -> free to move
+> state
+  frame 1661703  overworld
+  map SixIsland_OutcastIsland (3.58)  x 14 y 62  money 10912
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 71  hp 170/215     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    BLASTOISE    lv 62  hp 188/188     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ALAKAZAM     lv 51  hp 134/134     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+[SixIsland_OutcastIsland (14,62) facing UP; free to move]
+
+### 2026-12-23T19:39:33Z took 0.34s
+$ press START | frames 30 | shot
+> press START
+  frame=1661719
+> frames 30
+  frame=1661749
+> shot
+  .reclamation/emu/river/shots/river-1798054773535.png
+[SixIsland_OutcastIsland (14,62) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T19:39:37Z took 0.78s
+$ press A | frames 150 | press DOWN | press DOWN | press DOWN | press A | frames 60 | press DOWN | press A | frames 200 | shot
+> press A
+  frame=1661767
+> frames 150
+  frame=1661917
+> press DOWN
+  frame=1661933
+> press DOWN
+  frame=1661949
+> press DOWN
+  frame=1661965
+> press A
+  frame=1661981
+> frames 60
+  frame=1662041
+> press DOWN
+  frame=1662057
+> press A
+  frame=1662073
+> frames 200
+  frame=1662273
+> shot
+  .reclamation/emu/river/shots/river-1798054777332.png
+[SixIsland_OutcastIsland (14,62) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:39:42Z took 1.36s
+$ press DOWN | press DOWN | press DOWN | press DOWN | press RIGHT | press RIGHT | frames 30 | press A | frames 600 | travel 11 23 | frames 100 | walk down 2 | press A | text 90 | press A | frames 600 | text 90 | frames 900 | press A | state
+> press DOWN
+  frame=1662291
+> press DOWN
+  frame=1662307
+> press DOWN
+  frame=1662323
+> press DOWN
+  frame=1662339
+> press RIGHT
+  frame=1662355
+> press RIGHT
+  frame=1662371
+> frames 30
+  frame=1662401
+> press A
+  frame=1662417
+> frames 600
+  frame=1663017
+> travel 11 23
+  cannot walk now: a menu or scene, not the overworld (look at a shot) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[SixIsland_OutcastIsland (14,62) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:39:43Z took 0.35s
+$ shot
+> shot
+  .reclamation/emu/river/shots/river-1798054783763.png
+[SixIsland_OutcastIsland (14,62) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:39:47Z took 0.48s
+$ press LEFT | frames 30 | shot
+> press LEFT
+  frame=1663035
+> frames 30
+  frame=1663065
+> shot
+  .reclamation/emu/river/shots/river-1798054787668.png
+[SixIsland_OutcastIsland (14,62) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:39:50Z took 0.42s
+$ press RIGHT | press RIGHT | press UP | frames 30 | shot
+> press RIGHT
+  frame=1663083
+> press RIGHT
+  frame=1663099
+> press UP
+  frame=1663115
+> frames 30
+  frame=1663145
+> shot
+  .reclamation/emu/river/shots/river-1798054790886.png
+[SixIsland_OutcastIsland (14,62) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:39:54Z took 0.42s
+$ press DOWN | frames 30 | shot | press DOWN | frames 30 | shot | press DOWN | frames 30 | shot
+> press DOWN
+  frame=1663163
+> frames 30
+  frame=1663193
+> shot
+  .reclamation/emu/river/shots/river-1798054794285.png
+> press DOWN
+  frame=1663211
+> frames 30
+  frame=1663241
+> shot
+  .reclamation/emu/river/shots/river-1798054794321.png
+> press DOWN
+  frame=1663259
+> frames 30
+  frame=1663289
+> shot
+  .reclamation/emu/river/shots/river-1798054794362.png
+[SixIsland_OutcastIsland (14,62) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:39:57Z took 0.37s
+$ press UP | press UP | press UP | press UP | press LEFT | frames 30 | shot
+> press UP
+  frame=1663307
+> press UP
+  frame=1663323
+> press UP
+  frame=1663339
+> press UP
+  frame=1663355
+> press LEFT
+  frame=1663371
+> frames 30
+  frame=1663401
+> shot
+  .reclamation/emu/river/shots/river-1798054797918.png
+[SixIsland_OutcastIsland (14,62) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:40:01Z took 0.38s
+$ press DOWN | press DOWN | press LEFT | frames 30 | shot | press DOWN | frames 30 | shot
+> press DOWN
+  frame=1663419
+> press DOWN
+  frame=1663435
+> press LEFT
+  frame=1663451
+> frames 30
+  frame=1663481
+> shot
+  .reclamation/emu/river/shots/river-1798054800979.png
+> press DOWN
+  frame=1663499
+> frames 30
+  frame=1663529
+> shot
+  .reclamation/emu/river/shots/river-1798054801015.png
+[SixIsland_OutcastIsland (14,62) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:40:05Z took 0.36s
+$ press UP | press UP | press RIGHT | frames 30 | shot
+> press UP
+  frame=1663547
+> press UP
+  frame=1663563
+> press RIGHT
+  frame=1663579
+> frames 30
+  frame=1663609
+> shot
+  .reclamation/emu/river/shots/river-1798054805278.png
+[SixIsland_OutcastIsland (14,62) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:40:10Z took 2.64s
+$ press A | frames 600 | travel 11 23 | frames 100 | walk down 2 | press A | text 90 | press A | frames 600 | text 90 | frames 900 | state
+> press A
+  frame=1663627
+> frames 600
+  frame=1664227
+> travel 11 23
+  went through (walking DOWN): now in SixIsland_Harbor (8,3)
+> frames 100
+  frame=1664501
+> walk down 2
+  at (8,5), moved 2 of 2
+> press A
+  frame=1664574
+> text 90
+  "Ahoy, there! Where do you want to sail?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=1664762
+> frames 600
+  frame=1665362
+> text 90
+  "All right! All aboard SEAGALLOP HI-SPEED 7!"
+  -> a menu or scene opened (look at a shot)
+> frames 900
+  frame=1666402
+> state
+  frame 1666402  overworld
+  map VermilionCity (3.5)  x 23 y 32  money 10912
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 71  hp 170/215     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    BLASTOISE    lv 62  hp 188/188     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ALAKAZAM     lv 51  hp 134/134     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+[VermilionCity (23,32) facing DOWN; free to move]
+
+### 2026-12-23T19:40:14Z took 1.02s
+$ walk up 4 | press START | frames 30 | press A | frames 150 | press DOWN | press DOWN | press DOWN | press A | frames 60 | press DOWN | press A | frames 200 | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press UP | press UP | press UP | press UP | press UP | press UP | frames 30 | shot
+> walk up 4
+  at (23,28), moved 4 of 4
+> press START
+  frame=1666515
+> frames 30
+  frame=1666545
+> press A
+  frame=1666561
+> frames 150
+  frame=1666711
+> press DOWN
+  frame=1666727
+> press DOWN
+  frame=1666743
+> press DOWN
+  frame=1666759
+> press A
+  frame=1666775
+> frames 60
+  frame=1666835
+> press DOWN
+  frame=1666851
+> press A
+  frame=1666867
+> frames 200
+  frame=1667067
+> press LEFT
+  frame=1667083
+> press LEFT
+  frame=1667099
+> press LEFT
+  frame=1667115
+> press LEFT
+  frame=1667131
+> press LEFT
+  frame=1667147
+> press LEFT
+  frame=1667163
+> press LEFT
+  frame=1667179
+> press LEFT
+  frame=1667195
+> press LEFT
+  frame=1667211
+> press LEFT
+  frame=1667227
+> press LEFT
+  frame=1667243
+> press LEFT
+  frame=1667259
+> press UP
+  frame=1667275
+> press UP
+  frame=1667291
+> press UP
+  frame=1667307
+> press UP
+  frame=1667323
+> press UP
+  frame=1667339
+> press UP
+  frame=1667355
+> frames 30
+  frame=1667385
+> shot
+  .reclamation/emu/river/shots/river-1798054814517.png
+[VermilionCity (23,28) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:40:21Z took 4.40s
+$ press A | frames 600 | walk up 1 | frames 120 | goto 13 11 | press UP | press A | text 90 | press A | text 90 | goto 1 7 | press LEFT | press A | text 90 | buy FULL_RESTORE 3 | bag | state
+> press A
+  frame=1667403
+> frames 600
+  frame=1668003
+> walk up 1
+  at (11,6), moved 1 of 1
+> frames 120
+  frame=1668185
+> goto 13 11
+  at (13,12), facing UP toward (13,11) (press A to talk or read)
+> press UP
+  frame=1668314
+> press A
+  frame=1668330
+> text 90
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=1668718
+> text 90
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> goto 1 7
+  at (2,7), facing LEFT toward (1,7) (press A to talk or read)
+> press LEFT
+  frame=1669879
+> press A
+  frame=1669895
+> text 90
+  "Hi, there! May I help you?"
+  -> a menu or scene opened (look at a shot)
+> buy FULL_RESTORE 3
+  bought FULL_RESTORE x3: spent 9000, money now 1912
+> bag
+  ITEMS: REVIVE x10, FULL_RESTORE x10, MAX_ETHER x1, THUNDER_STONE x1, UP_GRADE x1
+  KEY ITEMS: TEACHY_TV x1, TM_CASE x1, FAME_CHECKER x1, SS_TICKET x1, VS_SEEKER x1, OLD_ROD x1, BICYCLE x1, LIFT_KEY x1, SILPH_SCOPE x1, POKE_FLUTE x1, CARD_KEY x1, SECRET_KEY x1, RAINBOW_PASS x1, TOWN_MAP x1, BERRY_POUCH x1, GOOD_ROD x1
+  POKE BALLS: ULTRA_BALL x5
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM05 x1, HM06 x1, HM07 x1, TM04 x1
+  BERRIES: IAPAPA_BERRY x1
+> state
+  frame 1671859  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 2 y 7  money 1912
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 71  hp 215/215     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    BLASTOISE    lv 62  hp 188/188     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ALAKAZAM     lv 51  hp 134/134     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; free to move]
+
+### 2026-12-23T19:40:28Z took 4.01s
+$ save | goto 4 2 | walk up 1 | text 90 | walk up 1 | press A | text 90 | wait battle-menu 1500 | b
+> save
+  saved
+> goto 4 2
+  at (4,2)
+> walk up 1
+  at (4,1), moved 1 of 1
+> text 90
+  "RIVER saved the game."
+  -> free to move
+> walk up 1
+  at (6,6), moved 1 of 1
+> press A
+  frame=1673304
+> text 90
+  "Welcome to the POKéMON LEAGUE. / I, LORELEI of the ELITE FOUR, have returned! / You know how it goes. No one can best me when it comes to icy POKéMON. / Freezing moves are powerful. / Your POKéMON will be at my mercy when they are frozen solid. / Hahaha! Are you ready?"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1675572
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv71 hp 215/215 
+    foe: DEWGONG lv64 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 20 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 20 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv71 215/215 
+    party 2: BLASTOISE lv62 188/188 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 209/209 
+    party 6: ALAKAZAM lv51 134/134 
+    last text: What will ZAPDOS do?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T19:40:34Z took 3.75s
+$ fight 3 | fight 3 | b
+> fight 3
+  ZAPDOS used SHOCK WAVE!
+  A critical hit!
+  It’s super effective!
+  Foe DEWGONG fainted! /
+  ZAPDOS gained 2413 EXP. Points! /
+  ELITE FOUR LORELEI is about to use CLOYSTER. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> fight 3
+  ZAPDOS used SHOCK WAVE!
+  It’s super effective!
+  Foe CLOYSTER fainted! /
+  ZAPDOS gained 2740 EXP. Points! /
+  ELITE FOUR LORELEI is about to use LAPRAS. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv71 hp 215/215 
+    foe: CLOYSTER lv63 HP bar 0/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 18 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 20 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv71 215/215 
+    party 2: BLASTOISE lv62 188/188 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 209/209 
+    party 6: ALAKAZAM lv51 134/134 
+    last text: ELITE FOUR LORELEI is about to use LAPRAS. / Will RIVER change POKéMON?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T19:40:38Z took 2.45s
+$ fight 3 | b
+> fight 3
+  ZAPDOS used SHOCK WAVE!
+  It’s super effective!
+  Foe LAPRAS used ICE BEAM!
+  It’s super effective!
+  -> menu; you ZAPDOS 69/215 , foe: LAPRAS lv66 HP bar 14/48 
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv71 hp 69/215 
+    foe: LAPRAS lv66 HP bar 14/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 17 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 20 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv71 69/215 
+    party 2: BLASTOISE lv62 188/188 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 209/209 
+    party 6: ALAKAZAM lv51 134/134 
+    last text: What will ZAPDOS do?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T19:40:42Z took 2.01s
+$ fight 3 | b
+> fight 3
+  ZAPDOS used SHOCK WAVE!
+  It’s super effective!
+  Foe LAPRAS fainted! /
+  ZAPDOS gained 3096 EXP. Points! /
+  ELITE FOUR LORELEI is about to use JYNX. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv71 hp 69/215 
+    foe: LAPRAS lv66 HP bar 0/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 16 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 20 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv71 69/215 
+    party 2: BLASTOISE lv62 188/188 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 209/209 
+    party 6: ALAKAZAM lv51 134/134 
+    last text: ELITE FOUR LORELEI is about to use JYNX. / Will RIVER change POKéMON?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T19:40:47Z took 1.63s
+$ switch SNORLAX | b
+> switch SNORLAX
+  LAPRAS♂
+  ZAPDOS, good! Come back!
+  Go! SNORLAX!
+  SNORLAX♂
+  ELITE FOUR LORELEI sent out JYNX!
+  JYNX♀
+  What will SNORLAX do?
+  -> menu; out now: SNORLAX 209/209
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv46 hp 209/209 
+    foe: JYNX lv66 HP bar 48/48 
+      move 1: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: BODY_SLAM NORMAL pp 15 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 4: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+    party 1: ZAPDOS lv71 69/215 
+    party 2: BLASTOISE lv62 188/188 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 209/209 
+    party 6: ALAKAZAM lv51 134/134 
+    last text: What will SNORLAX do?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T19:40:50Z took 1.27s
+$ fight 2 | b
+> fight 2
+  Foe JYNX used LOVELY KISS!
+  Foe JYNX’s attack missed!
+  SNORLAX used BODY SLAM!
+  What will SNORLAX do?
+  -> menu; you SNORLAX 209/209 , foe: JYNX lv66 HP bar 21/48 
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv46 hp 209/209 
+    foe: JYNX lv66 HP bar 21/48 
+      move 1: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: BODY_SLAM NORMAL pp 14 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 4: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+    party 1: ZAPDOS lv71 69/215 
+    party 2: BLASTOISE lv62 188/188 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 209/209 
+    party 6: ALAKAZAM lv51 134/134 
+    last text: What will SNORLAX do?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T19:40:53Z took 1.19s
+$ fight 2 | b
+> fight 2
+  Foe JYNX used LOVELY KISS!
+  SNORLAX fell asleep!
+  SNORLAX is fast asleep.
+  -> menu; you SNORLAX 209/209 SLP, foe: JYNX lv66 HP bar 21/48 
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv46 hp 209/209 SLP
+    foe: JYNX lv66 HP bar 21/48 
+      move 1: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: BODY_SLAM NORMAL pp 14 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 4: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+    party 1: ZAPDOS lv71 69/215 
+    party 2: BLASTOISE lv62 188/188 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 209/209 SLP
+    party 6: ALAKAZAM lv51 134/134 
+    last text: What will SNORLAX do?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T19:40:57Z took 2.48s
+$ use FULL_RESTORE ZAPDOS | fight 2 | b
+> use FULL_RESTORE ZAPDOS
+  chose party member 5: ZAPDOS lv71
+  Foe JYNX used ICE BEAM!
+  -> menu
+> fight 2
+  Foe JYNX used PSYCHIC!
+  SNORLAX fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: SNORLAX lv46 hp 0/209 
+    foe: JYNX lv66 HP bar 21/48 
+      move 1: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: BODY_SLAM NORMAL pp 14 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 4: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+    party 1: SNORLAX lv46 0/209 FNT
+    party 2: BLASTOISE lv62 188/188 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: ZAPDOS lv71 215/215 
+    party 6: ALAKAZAM lv51 134/134 
+    last text: 
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T19:41:01Z took 1.64s
+$ switch ZAPDOS | fight 4 | b
+> switch ZAPDOS
+  JYNX♀
+  Do it! ZAPDOS!
+  ZAPDOS
+  -> menu; out now: ZAPDOS 215/215
+> fight 4
+  ZAPDOS used DRILL PECK!
+  Foe JYNX fainted! /
+  ZAPDOS gained 1936 EXP. Points! /
+  ELITE FOUR LORELEI is about to use PILOSWINE. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv71 hp 215/215 
+    foe: JYNX lv66 HP bar 0/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 16 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 19 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv71 215/215 
+    party 2: BLASTOISE lv62 188/188 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 0/209 FNT
+    party 6: ALAKAZAM lv51 134/134 
+    last text: ELITE FOUR LORELEI is about to use PILOSWINE. / Will RIVER change POKéMON?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T19:41:05Z took 3.18s
+$ switch BLASTOISE | fight 4 | text 90 | state | look
+> switch BLASTOISE
+  JYNX♀
+  ZAPDOS, good! Come back!
+  Go! BLASTOISE!
+  BLASTOISE♂
+  ELITE FOUR LORELEI sent out PILOSWINE!
+  PILOSWINE♂
+  What will BLASTOISE do?
+  -> menu; out now: BLASTOISE 188/188
+> fight 4
+  BLASTOISE used SURF!
+  It’s super effective!
+  Foe PILOSWINE fainted! /
+  BLASTOISE gained 2160 EXP. Points! /
+  Player defeated ELITE FOUR LORELEI! /
+  …Things shouldn’t be this way!
+  RIVER got ¥6600 for winning! /
+  -> battle over; a script is running (use text): …Things shouldn’t be this way!
+> text 90
+  "…Things shouldn’t be this way!"
+  "You’re better than I thought. Go on ahead. / You only got a taste of the POKéMON LEAGUE’s power."
+  -> free to move
+> state
+  frame 1690312  overworld
+  map PokemonLeague_LoreleisRoom (1.75)  x 6 y 6  money 8512
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 71  hp 215/215     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    BLASTOISE    lv 62  hp 188/188     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 0/209       STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ALAKAZAM     lv 51  hp 134/134     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+> look
+  PokemonLeague_LoreleisRoom (6,6) facing UP; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +######D######+
+     3 +#.#.......#.#+
+     4 +#...........#+
+     5 +#.#...N...#.#+
+     6 +#.#...@...#.#+
+     7 +#...........#+
+     8 +#.#.......#.#+
+     9 +#.#.......#.#+
+    10 +#...........#+
+    11 +#############+
+    12 +#############+
+    13 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 5) LORELEI
+  doors/warps: (6,2)->POKEMON_LEAGUE_BRUNOS_ROOM
+[PokemonLeague_LoreleisRoom (6,6) facing UP; free to move]
+
+### 2026-12-23T19:41:11Z took 2.47s
+$ use REVIVE SNORLAX | lead BLASTOISE | goto 6 3 | walk up 1 | text 90 | look
+> use REVIVE SNORLAX
+  chose party member 5: SNORLAX lv46
+  -> now SNORLAX 104/209
+> lead BLASTOISE
+  party now: BLASTOISE, ZAPDOS, NIDOQUEEN, FEAROW, SNORLAX, ALAKAZAM
+> goto 6 3
+  at (6,3)
+> walk up 1
+  at (6,2), moved 1 of 1
+> text 90
+  "EXIT"
+  -> free to move
+> look
+  PokemonLeague_BrunosRoom (6,7) facing UP; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +#############+
+     3 +#.#.......#.#+
+     4 +#...........#+
+     5 +#.#...N...#.#+
+     6 +#.#.......#.#+
+     7 +#.....@.....#+
+     8 +#.#.......#.#+
+     9 +#.#.......#.#+
+    10 +#...........#+
+    11 +#############+
+    12 +#############+
+    13 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 5) BRUNO
+  doors/warps: 
+[PokemonLeague_BrunosRoom (6,7) facing UP; free to move]
+
+### 2026-12-23T19:41:16Z took 2.78s
+$ walk up 1 | press A | text 90 | wait battle-menu 1500 | b
+> walk up 1
+  at (6,6), moved 1 of 1
+> press A
+  frame=1692633
+> text 90
+  "I am BRUNO of the ELITE FOUR! / Through rigorous training, people and POKéMON can become stronger without limit. / I’ve lived and trained with my fighting POKéMON! And that will never change! / RIVER! / We will grind you down with our superior power! / Hoo hah!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> wait battle-menu 1500
+  error: no battle-menu within 1500 frames
+  (that failed: the rest of this call is skipped)
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T19:41:18Z took 0.85s
+$ frames 600 | b
+> frames 600
+  frame=1695545
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv62 hp 188/188 
+    foe: STEELIX lv65 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 14 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: BLASTOISE lv62 188/188 
+    party 2: ZAPDOS lv71 215/215 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 104/209 
+    party 6: ALAKAZAM lv51 134/134 
+    last text: What will BLASTOISE do?
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T19:41:21Z took 1.95s
+$ fight 4 | b
+> fight 4
+  BLASTOISE used SURF!
+  It’s super effective!
+  Foe STEELIX fainted! /
+  BLASTOISE gained 2730 EXP. Points! /
+  BLASTOISE♂
+  BLASTOISE grew to LV. 63! /
+  ELITE FOUR BRUNO is about to use HITMONLEE. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv63 hp 192/192 
+    foe: STEELIX lv65 HP bar 0/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 13 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: BLASTOISE lv63 192/192 
+    party 2: ZAPDOS lv71 215/215 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 104/209 
+    party 6: ALAKAZAM lv51 134/134 
+    last text: ELITE FOUR BRUNO is about to use HITMONLEE. / Will RIVER change POKéMON?
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+

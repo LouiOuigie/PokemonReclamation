@@ -149,3 +149,10 @@ Prior knowledge of this particular game's story: nothing specific. It looks like
 - 299-302m: HESITATION, very big: a 4F pocket with two ladders ("upper right") is visible but I never found the way in. No Escape Rope in bag.
 - 302m: STOPPED as stuck (out of ideas), 13 min used. West 5F, near an item ball. Pidgeotto34 (hurt, ~18 HP), Bayleef25+, Graveler32, Poliwag9, Togepi6. 10 Super Potions. No losses. Did not save, no reset.
 - Next idea: check the small ladder nook at the far left of the fall spot on west 5F (seen, never stepped on); otherwise ask the friend which ladders lead into the 4F pocket.
+
+## Part 13
+- 302m: Start on Lighthouse 5F. Friend's hint (hole up-right, down the floors, out). Goal (Jasmine): medicine from Cianwood, then CHUCK/next badge. Stop at 352m.
+- 302m: OUT of the Lighthouse with the hint, under 1 min. Next: heal, save, SURF west to CIANWOOD pharmacy (clue: Jasmine; FAQ).
+- 303-307m: Route 40 south by SURF (clue: FAQ/Jasmine). Swimmers L32-34 are a jump up. Simon, Randall, a Starmie owner beaten; Pidgeotto fainted (Confuse Ray), Bayleef finished Starmie. Fun/tense.
+- 310m: Reached CIANWOOD after Route 41 rock maze (HESITATION: whirlpool/rock lines, several dead ends). Wild Tentacruel L34 downed Graveler, only Poliwag9/Togepi left; fled. My error: used Super Repel instead of a Super Potion. Healed. Next: PHARMACY (Jasmine), then CHUCK (FAQ).
+- 311m: PHARMACY (sign) -> SECRETPOTION for Jasmine. Gym here (FAQ: CHUCK) is nearest badge; Pidgeotto should suit a Fighting gym (my own type knowledge). Saved at Cianwood 311m.

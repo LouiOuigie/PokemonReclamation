@@ -46,3 +46,5 @@ Prior knowledge: only the brief and Parts 1-2 notes (ex-Champion of Kanto, Team 
 - [83] WON vs GOLD! Gust did the big chunk, Croconaw (never hit) finished. Most satisfying fight so far.
 - [83] GOLD: "people in black uniforms down south, near AZALEA TOWN... the guys who robbed you". Goal giver: Gold. Next: Route 32 -> Union Cave -> Azalea. Heal first, buy antidotes/potions with Y900.
 - [86] Route 32: guard gave MIRACLE SEED for Zephyrbadge. Beat fisherman + youngster. Poison drained Croconaw; used antidote+potion. Center at south end of Route 32 (very welcome). Healed. Next: Union Cave south -> Azalea.
+- [89] Union Cave: CROCONAW 21 learned BITE (forgot Leer). Got X ATTACK. Water Gun crushes the hikers. Cave layout: ledges/water, some trial and error.
+- [95] STOP: stuck/lost in UNION CAVE (~6 min circling east of the two Hikers; couldn't find the way south). Wanted: a visible path, sign or townsperson hint; FAQ only says "through Union Cave". Not saved; session left running. Screen sage-999299.png. Next try: from the entrance, test the ground east/south of the entrance mat, or take the north side of the pools.

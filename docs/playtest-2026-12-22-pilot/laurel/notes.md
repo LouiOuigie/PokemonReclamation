@@ -263,6 +263,12 @@
 
 ## Part 16 (newest; see end for state)
 - 286: Direction: HO-OH first (OAK's Rainbow Wing, collector's pull), then Masters League leaders.
+- 286-290: Route: bought 20 Ultra Balls; Fly to Saffron, Magnet Train (station 18,14) to Goldenrod, fly to Ecruteak. Tin Tower via entrance (18,11) -> Wise Trio room -> (36,6). FAQ route works; on 5F `goto` drops you in a one-way pocket, so walk it by hand.
+- 290: CAUGHT HO-OH lv70 (BOX1) with the FIRST Ultra Ball after SNORLAX Body Slam (paralysis) + Shadow Ball. Fire Blast KOd Ampharos first. Kept the team (HO-OH boxed, a trophy).
+- 292: Fly fails on the roof and indoors; walked down (RATICATE Super Fang/Pursuit, "can't escape" often).
+- 294: BEAT ROXANNE (Pewter gym, L58-63, Y6300) and BROCK (Tyranitar69, Golem, Aerodactyl, Cradily, Regirock70, Omastar; Y7000) first try. LAPRAS Surf/Ice Beam did nearly all. Got HELIX FOSSIL (Brock said Cinnabar lab). Fly + Magnet Train back to Kanto is quick. Next: Cinnabar (fossil, Blaine -> Mew per FAQ).
+- 295: Revived OMANYTE (BOX1). Surprise: Cinnabar gym door "locked" and no Secret Key in bag (no old Kanto key items at all).
+- 296-297: SECRET KEY found in Mansion B1F lab (stand (4,7) face right, press A). Route: 2F (9,3) -> 3F press statue at (12,5) -> drop (19,18) -> 1F (25,27) walk left to B1F -> statues (24,29) then (27,5) -> lab. Out: B1F press (24,29) again -> 1F (34,33).
 
 ## Part 13
 - 230: sold spare TMs (not TM30) to Indigo clerk for 6000. Taught GYARADOS STRENGTH over Ice Beam (physical, Dragon Dance boosts it).

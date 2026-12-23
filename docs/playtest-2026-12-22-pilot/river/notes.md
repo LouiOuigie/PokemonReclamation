@@ -267,3 +267,5 @@ Best value: Safari Zone (10 species in ~4 min, free balls after ¥500); stones o
 298m: SAPPHIRE obtained. Species 62.
 299m: SAPPHIRE given to CELIO (One Island). Species 62. Next: E4 prep (bring Alakazam + Snorlax back from PC, buy Revives/Full Restores).
 300-311m: Took back Alakazam + Snorlax (boxed Psyduck, Ninetales). Trained on unfought Sevii trainers (Seven Island canyon, Six Island Water Path + Pattern Bush): ¥20k -> ¥43k, Alakazam 46->51. Ferry to Vermilion -> Fly to Indigo Plateau. Bought 8 Full Restore + 12 Revive (have 10 + 13). Species 62. Starting E4.
+313m: LOSS #1 to LORELEI (Zapdos 70, Blastoise 61 too low vs lv 63-66; Lapras has Thunder + Ice Beam, Jynx Lovely Kiss). Money 0; 7 Full Restore + 10 Revive left. Training more before retrying.
+313-320m: Trained on Sevault Canyon trainers (lv 47-52, great money/EXP; way down from the entrance: go to (16,11), then walk toward (7,15)) -> Zapdos 71, Blastoise 62. Bought 3 more Full Restore (10 + 10 Revive). 320m: second League attempt. Species 62.
