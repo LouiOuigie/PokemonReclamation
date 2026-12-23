@@ -52,3 +52,11 @@ Prior knowledge: only the brief and Parts 1-2 notes (ex-Champion of Kanto, Team 
 ## Part 4
 Prior knowledge of this game's story: only the brief and Parts 1-3 notes (ex-Champion of Kanto, lost team to Team Rocket, Totodile from Elm, beat Falkner and Gold; Gold said people in black uniforms are near Azalea; stuck in Union Cave). Nothing else.
 - [95] Start in Union Cave by a pool and hikers. Opened FAQ (Union Cave "Show me"): from the middle hiker go right, down narrow east corridor, then left to west side, down, right, down to Route 33. Following that.
+- [96] Caught ZUBAT in Union Cave (team full: Croconaw, Caterpie, Egg, Pidgey, Hoppip, Zubat). Fun.
+- [96-100] Union Cave solved with FAQ directions, still fiddly: rock/cliff tiles look alike, took several tries to find each drop; many wild encounters. Great Ball + Potion found.
+- [100] Azalea Town reached, healed. Now: talk to townspeople for the story.
+- [102] Azalea: woman asked about KURT; townsfolk said SLOWPOKE vanished, tails sold; Rocket grunt blocks WELL; gym door blocked by a villager. KURT (his house) told me Rocket is at the WELL and ran off there. Goal giver: Kurt. Next: Slowpoke Well.
+- [105] SLOWPOKE WELL: 3 grunts, then TEAM ROCKET exec MAX with MY CHARIZARD "BLAZE" Lv74. Unwinnable (scripted); whole team fainted one by one. Very powerful moment, anger + motivation. MAX fled. Woke at Azalea PC; nurse: Rocket left, KURT asking for me. Goal giver: nurse -> Kurt. (Clicking through each fainting took a while.)
+- [106] KURT thanked me, gave a ball (works on water mons) and pointed to the GYM. Goal giver: Kurt. Entered Azalea Gym (Bug).
+- [108] Gym double battle 1 won; CATERPIE evolved to METAPOD. Fun.
+- [109] Gym: beat 3 bug catchers/twins; Croconaw 24. Heading to leader (pink-haired kid in the middle). Plain brick floor with holes is hard to read.

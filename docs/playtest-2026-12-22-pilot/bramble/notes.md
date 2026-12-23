@@ -116,3 +116,13 @@ Known story: ex-KANTO Champion, restarted in JOHTO, seven badges, ROCKET driven 
 - 249: one trainer battle inside (DRAGONAIR). 250-252: surfing maze; door needs approaching from below.
 - 252: MASTER's quiz. 253: RISINGBADGE. CLAIR: get HM07 on ICE PATH 1F (needed for waterfalls). STOPPED (goal reached). Not saved, session intact, in DRAGON'S DEN shrine.
 - Next: HM07 WATERFALL (ICE PATH 1F, second ice patch), then New Bark -> east -> League (FAQ). Heal first.
+
+## Part 10
+Known story: ex-KANTO Champion, restarted in JOHTO, eight badges, ROCKET driven out of the RADIO TOWER. (I also know GSC generally: WATERFALL, New Bark -> Tohjo Falls -> Victory Road -> League. Hack may differ.)
+(Written at the end, not line by line.)
+- 253: DRAGON'S DEN shrine. Read FAQ + getting started. Plan: heal, get HM07 (FAQ + CLAIR), then New Bark -> east.
+- 254-255: hesitated finding the Den exit (no Escape Rope); door at north of the lake. Healed at BLACKTHORN, flew to MAHOGANY.
+- 256-257: ROUTE 44: beat one trainer (GYARADOS SURF on RHYHORN). Fences/ledges made me wander. Entered ICE PATH 257.
+- 258-264: ICE PATH 1F. FAQ step 1 ice slides worked. "Walk right, up as far as you can, follow the floor back left" did not get me to the big sheet: from just under the wall below the top ice, every route looped back to the frozen ramp. Floor vs rock/wall hard to read; wild ZUBATs; no REPEL.
+- 264: STOPPED, stuck (believed). No WATERFALL, League not tried. No losses. Not saved, session intact. Screenshot bramble-70528.png.
+- Next idea: buy REPELs, re-enter the cave from ROUTE 44 and redo step 1, going further RIGHT before going up.

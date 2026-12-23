@@ -111,3 +111,10 @@ Known about this story: only the assignment text and Parts 1-6 above (seven badg
 - 222-230 min: Radio Tower stairs fiddly. Healed, Underground, BASEMENT KEY opened the orange door. Beat rival SILVER (Sneasel 44, Golbat 45, Meganium 47, Magneton, Haunter 45, Kadabra); only Ampharos fainted. Great fight.
 - 230-238 min: shutter puzzle (switch labels only read on A, two similar panels; I mixed them up once). All on in order 3,2,1. Then long wandering to find which shutter opened; a diamond tile (top right of a lower room) warps to the warehouse with yellow crates; a man (probably the DIRECTOR) is at its top right.
 - 239 min: STOPPED (time limit close), mid-battle vs a Rocket grunt's GOLBAT 40 in the warehouse, just after KINGLER fainted. Screenshot tansy-946122.png. Left alive: Gyarados 7/142 (Dragon Rage 0 PP), Pidgeotto 26. Not saved by me. No trainer losses. Next: finish grunt (likely a loss); if blacked out, heal at Goldenrod Center and return via Underground (door is opened) with PP restored.
+
+## Part 8
+Known about this story: only the assignment text and Parts 1-7 above (seven badges, Rocket in Radio Tower, impostor Director said the real one is in the Underground; warehouse, mid-battle).
+- 239 min: taking over (limit 50 min, so ~289). Finish this battle.
+- 240 min: won that Golbat fight with Gyarados (Hydro Pump). Saved in the warehouse. No Revives in bag; warehouse maze round the teal walls is fiddly.
+- 244 min: LOSS 1 vs second warehouse grunt (Grimer 42, Weezing 39) with only Gyarados (1 PP-starved) + Pidgeotto. Blacked out to Goldenrod Center, healed. Next: back via Underground, grunt again, then the Director (man beside him).
+- 245-248 min: back via Underground (switches stayed ON; hesitated ~1 min re-finding the warp room). Typhlosion 56 swept the grunts. Found the DIRECTOR. Next: listen to what they say.
