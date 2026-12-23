@@ -239,3 +239,8 @@ Prior knowledge of this game's story: nothing
 - Party: LUGIA 52 (Safeguard/Steel Wing/Recover/Hydro Pump), MUSCLE/Hariyama 51 (Fake Out/Seismic Toss/Surf/Vital Throw), HYPNO 50 (holds Exp. Share; Shadow Ball), TYPHLOSION 50 (Flame Wheel/Aerial Ace), GYARADOS 48 (Ice Beam/Surf/Waterfall/Whirlpool), WEEPINBELL 41 (Sleep Powder). Same six, no catches. SUDOWOODO 30, TOGEPI in BOX2.
 - Bag: 1 Super Potion, 1 Ether, 1 Awakening, 2 Antidotes, Moon Stone. No Revives, no balls.
 - Would do next: no money and no known unbeaten trainers, so levels are the lever: grind to 55+ first (especially Hypno). Then in the fight: Safeguard vs Slowking with Lugia, Hypno Shadow Ball x3; Typhlosion Flame Wheel on Jynx (not Hypno); Lugia Steel Wing works on Girafarig.
+
+## Part 16 (from 235 min; train up to 40 min, then LEAGUE; stop at 305, LEAGUE win, 3 losses to one foe, or red flag)
+- [235-250m] Training: 15 min on the clock, Victory Road wilds (grind 12 11 19 12 after entering at (14,7)), healing at Indigo each round, rotating lead + Exp. Share. 50-ish -> 54-55: Gyarados 55, Muscle/Hypno/Lugia/Typhlosion 54, Weepinbell 41. Fun: first levels yes, then repetitive; Golbat Mean Look + confusion was the only tension.
+- [237m] Found TM26 Earthquake (item ball (4,29)); taught Typhlosion over Quick Attack. One unfought trainer (PSYCHIC OSWIN, (15,37)). Money 520 after buying 1 Full Heal.
+- [253m] BEAT WILL (1st try at 54-55; got 5700). Order: Hypno Shadow Ball on Xatu; Lugia; Typhlosion Flame Wheel one-shot Jynx; Hypno on Slowking; Typhlosion EQ on Girafarig; Gyarados soaked while Full Heal cured Hypno; Hypno SB + Lugia on Espeon. Next room is DORIS, no heal between.

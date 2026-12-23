@@ -174,3 +174,12 @@ Surprises/lessons: Jynx kills Zapdos (use Blastoise on Jynx). Bruno drains Blast
 175m: Plan: VS Seeker rematches on routes near Fuchsia (XP + money), raising Kadabra and Snorlax.
 178-184m: Surprise: Routes 13/14/15 trainers were never fought (no VS Seeker needed). Kadabra evolved into ALAKAZAM Lv42 on Route 15; Snorlax 32->38, Body Slam replaced Yawn. Money 4470->25458. Next: Route 12 and Cycling Road trainers.
 185-195m: Route 12, 16/17/18 and sea Routes 19/20 trainers. ALAKAZAM and SNORLAX both Lv45 (training took ~20 game minutes, 175-195). Money 40170. No losses. Now: shop at Plateau, League.
+196m: Bought 9 Full Restore + 8 Revive (Plateau mart clerk, left side).
+196-201m: WON THE LEAGUE on the first try this part (Lorelei, Bruno, Agatha, Lance, Champion Gary). No losses. STOPPED at the Hall of Fame "LEAGUE CHAMPION!" screen.
+
+### Handover (end of Part 12)
+- State: Hall of Fame screen after winning; nothing left in the assignment. The credits follow on the next A press. I did not press it, and did not check what save the game has afterwards (my last manual save: Indigo Plateau Center, before the League).
+- Party: Zapdos Lv65 (carried: Lorelei, Lance, Champion), Snorlax Lv45 (trained; tank vs Jynx, Dragonair, Gary's Alakazam), Alakazam Lv46 (trained; Psychic/Psybeam swept Agatha and beat the Hitmons), Blastoise Lv59 (Onix, Machamp, Rhydon, Arcanine), Fearow Lv28 (Fly), Diglett Lv21 (Cut).
+- Money 30270. Bag: Revive x7, Full Heal x1, Awakening x2, no Full Restore.
+- What worked: fight the unfought trainers on Routes 12-20 (Route 15 first). Heal at Centers, fly between them. Alakazam is the answer to Agatha.
+- Next if continuing: nothing required. Sevii Islands (Bill in Cinnabar) were never visited.
