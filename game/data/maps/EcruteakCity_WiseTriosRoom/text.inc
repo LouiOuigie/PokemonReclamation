@@ -63,7 +63,7 @@ EcruteakCity_WiseTriosRoom_Text_SageMasaAfterBattle::
     .string "The view from the tops of the\n"
     .string "TOWERS must have been magnificent.\p"
     .string "At the time, an immense,\n"
-    .string "silvercolored POKéMON was said to\l"
+    .string "silver-colored POKéMON was said to\l"
     .string "make its roost atop the BRASS\l"
     .string "TOWER.\p"
     .string "However…\p"

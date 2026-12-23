@@ -62,7 +62,7 @@ EcruteakCity_Gym_Text_SagePingBeaten::
     .string "Ah! Well done!$"
 
 EcruteakCity_Gym_Text_SagePingAfterBattle::
-    .string "We use only ghosttype POKéMON.\p"
+    .string "We use only ghost-type POKéMON.\p"
     .string "No normal-type attack can harm\n"
     .string "them!$"
 

@@ -1,6 +1,6 @@
 OlivineCity_Text_Sailor1::
     .string "Dark roads are dangerous at night.\p"
-    .string "But in the pitchblack of night, the\n"
+    .string "But in the pitch-black of night, the\n"
     .string "sea is even more treacherous!\p"
     .string "Without the beacon of the\n"
     .string "LIGHTHOUSE to guide it, no ship can\l"

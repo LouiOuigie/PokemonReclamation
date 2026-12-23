@@ -31,7 +31,7 @@ RadioTower_3F_Text_Hero::
 
 RadioTower_3F_Text_SunnyDay::
     .string "It's SUNNY DAY. It powers up\n"
-    .string "firetype moves for a while.$"
+    .string "fire-type moves for a while.$"
 
 RadioTower_3F_Text_GruntM7Seen::
     .string "I've been given strict orders.\p"

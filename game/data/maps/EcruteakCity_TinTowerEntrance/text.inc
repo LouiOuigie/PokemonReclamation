@@ -46,7 +46,7 @@ EcruteakCity_TinTowerEntrance_Text_Sage_HeardClearBell::
     .string "Please, do go on.$"
 
 EcruteakCity_TinTowerEntrance_Text_WanderingSage::
-    .string "The TIN TOWER ahead is a ninetier\n"
+    .string "The TIN TOWER ahead is a nine-tier\n"
     .string "tower of divine beauty.\p"
     .string "It soothes the soul of all who see\n"
     .string "it.$"

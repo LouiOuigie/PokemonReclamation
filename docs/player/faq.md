@@ -218,6 +218,10 @@ Mew, Espeon, Umbreon, and the fossil you didn't choose at Mt. Moon with its evol
 
 </details>
 
+### What if I knock out Suicune or Lugia?
+
+Then it is gone for good, so SAVE before each battle. If you run, it stays where it is and you can try again.
+
 ### Can Eevee become Espeon or Umbreon?
 
 No. This release has no day and night, and both need it. Vaporeon, Jolteon and Flareon work as usual.
