@@ -22521,3 +22521,2343 @@ $ switch PILOSWINE | auto 1
   -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
 [JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
 
+### 2026-12-23T14:38:54Z took 4.27s
+$ auto 1 | auto 1
+> auto 1
+  ELITE FOUR ANDREW is about to use URSARING. / Will DEBUG change POKéMON?
+  ELITE FOUR ANDREW is about to use URSARING. / Will DEBUG change POKéMON?
+  ELITE FOUR ANDREW sent out URSARING!
+  URSARING♂
+  What will PILOSWINE do?
+  PILOSWINE used EARTHQUAKE!
+  Foe URSARING used FACADE!
+  -> menu; you PILOSWINE 181/229 , foe: URSARING lv59 HP bar 18/48 
+  PILOSWINE used EARTHQUAKE!
+  Foe URSARING fainted! /
+  PILOSWINE gained 1194 EXP. Points! /
+  TYPHLOSION gained 1194 EXP. Points! /
+  Player defeated ELITE FOUR ANDREW! /
+  Hah! Beaten fair and square!
+  DEBUG got ¥5900 for winning! /
+  -> battle over; a script is running (use text): Hah! Beaten fair and square!
+> auto 1
+  not in a battle
+[JohtoLeague_AndrewsRoom (6,6) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T14:39:03Z took 4.87s
+$ text 60 | goto 6 2 | frames 90 | use REVIVE POLIWRATH | lead POLIWRATH | goto 6 6 | press A | text 60 | wait battle-menu 1500 | b
+> text 60
+  "That was a plain, honest win. The best kind there is. / One more stands before the CHAMPION. Her room is dark. / Mind your step."
+  -> free to move
+> goto 6 2
+  went through (walking UP): now in JohtoLeague_KarensRoom (6,12)
+> frames 90
+  frame=3435350
+> use REVIVE POLIWRATH
+  chose party member 1: POLIWRATH lv75
+  -> now POLIWRATH 122/244
+> lead POLIWRATH
+  POLIWRATH is already first
+> goto 6 6
+  at (6,6)
+> press A
+  frame=3436771
+> text 60
+  "I am KAREN of the ELITE FOUR. / You’re DEBUG? The CHAMPION who lost everything? / How amusing. / I love dark-type POKéMON. I find their wild, tough image appealing. / And they are so strong. / Think you can take them? Just try to entertain me. Let’s go."
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 3438905
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv75 hp 122/244 
+    foe: UMBREON lv57 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF (HM03) WATER pp 8 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: POLIWRATH lv75 122/244 
+    party 2: AMPHAROS lv66 216/216 
+    party 3: PILOSWINE lv66 181/229 
+    party 4: URSARING lv56 174/174 
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv70 126/213 
+    last text: What will POLIWRATH do?
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-23T14:39:08Z took 3.81s
+$ auto 1
+> auto 1
+  POLIWRATH used WATERFALL!
+  Foe UMBREON used FAINT ATTACK!
+  It’s not very effective…
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 112/244 , foe: UMBREON lv57 HP bar 32/48 
+  POLIWRATH used WATERFALL!
+  A critical hit!
+  Foe UMBREON fainted! /
+  POLIWRATH gained 1203 EXP. Points! /
+  TYPHLOSION gained 1203 EXP. Points! /
+  ELITE FOUR KAREN is about to use HOUNDOOM. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-23T14:39:13Z took 3.68s
+$ auto 3 | auto 3
+> auto 3
+  ELITE FOUR KAREN is about to use HOUNDOOM. / Will DEBUG change POKéMON?
+  ELITE FOUR KAREN is about to use HOUNDOOM. / Will DEBUG change POKéMON?
+  ELITE FOUR KAREN sent out HOUNDOOM!
+  HOUNDOOM♀
+  POLIWRATH used SURF!
+  It’s super effective!
+  Foe HOUNDOOM fainted! /
+  POLIWRATH gained 1311 EXP. Points! /
+  TYPHLOSION gained 1311 EXP. Points! /
+  ELITE FOUR KAREN is about to use MURKROW. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 3
+  ELITE FOUR KAREN is about to use MURKROW. / Will DEBUG change POKéMON?
+  ELITE FOUR KAREN is about to use MURKROW. / Will DEBUG change POKéMON?
+  ELITE FOUR KAREN sent out MURKROW!
+  MURKROW♀
+  What will POLIWRATH do?
+  POLIWRATH used SURF!
+  Foe MURKROW fainted! /
+  POLIWRATH gained 664 EXP. Points! /
+  TYPHLOSION gained 664 EXP. Points! /
+  ELITE FOUR KAREN is about to use GENGAR. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-23T14:39:19Z took 4.67s
+$ auto 3 | auto 3
+> auto 3
+  ELITE FOUR KAREN is about to use GENGAR. / Will DEBUG change POKéMON?
+  ELITE FOUR KAREN is about to use GENGAR. / Will DEBUG change POKéMON?
+  ELITE FOUR KAREN sent out GENGAR!
+  GENGAR♀
+  POLIWRATH used SURF!
+  Foe GENGAR used HYPNOSIS!
+  POLIWRATH fell asleep!
+  -> menu; you POLIWRATH 112/244 SLP, foe: GENGAR lv57 HP bar 4/48 
+  ELITE FOUR KAREN used FULL RESTORE!
+  Foe GENGAR’s FULL RESTORE restored health!
+  POLIWRATH is fast asleep.
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 112/244 SLP, foe: GENGAR lv57 HP bar 48/48 
+  POLIWRATH is fast asleep.
+  Foe GENGAR used THUNDERBOLT!
+  It’s super effective!
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 20/244 SLP, foe: GENGAR lv57 HP bar 48/48 
+  -> stopped: POLIWRATH is at 20/244 (at or below 25%)
+> auto 3
+  -> stopped: POLIWRATH is at 20/244 (at or below 25%)
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-23T14:39:25Z took 2.72s
+$ switch PILOSWINE | fight 3
+> switch PILOSWINE
+  GENGAR♀
+  POLIWRATH, that’s enough! Come back!
+  Go! PILOSWINE!
+  PILOSWINE♂
+  Foe GENGAR used PSYCHIC!
+  PILOSWINE’s SP. DEF fell!
+  -> menu; out now: PILOSWINE 122/229
+> fight 3
+  Foe GENGAR used PSYCHIC!
+  PILOSWINE used ICE BEAM!
+  What will PILOSWINE do?
+  -> menu; you PILOSWINE 35/229 , foe: GENGAR lv57 HP bar 19/48 
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-23T14:39:29Z took 2.34s
+$ switch AMPHAROS | fight 3
+> switch AMPHAROS
+  GENGAR♀
+  PILOSWINE, OK! Come back!
+  Go for it, AMPHAROS!
+  AMPHAROS♀
+  Foe GENGAR used PSYCHIC!
+  What will AMPHAROS do?
+  -> menu; out now: AMPHAROS 173/216
+> fight 3
+  Foe GENGAR used HYPNOSIS!
+  AMPHAROS fell asleep!
+  AMPHAROS is fast asleep.
+  -> menu; you AMPHAROS 173/216 SLP, foe: GENGAR lv57 HP bar 19/48 
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-23T14:39:33Z took 2.70s
+$ fight 3 | fight 3
+> fight 3
+  Foe GENGAR used DESTINY BOND!
+  Foe GENGAR is trying to take its foe with it!
+  AMPHAROS woke up!
+  AMPHAROS used THUNDERPUNCH!
+  Foe GENGAR took AMPHAROS with it!
+  AMPHAROS fainted! /
+  Foe GENGAR fainted! /
+  POLIWRATH gained 579 EXP. Points! /
+  PILOSWINE gained 579 EXP. Points! /
+  TYPHLOSION gained 1159 EXP. Points! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> fight 3
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+[JohtoLeague_KarensRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T14:39:38Z took 2.73s
+$ switch TYPHLOSION | b
+> switch TYPHLOSION
+  GENGAR♀
+  Go! TYPHLOSION!
+  TYPHLOSION♂
+  ELITE FOUR KAREN sent out TYRANITAR!
+  TYRANITAR♀
+  Foe TYRANITAR’s SAND STREAM whipped up a sandstorm!
+  The sandstorm rages.
+  TYPHLOSION is buffeted by the sandstorm!
+  -> menu; out now: TYPHLOSION 113/213
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv70 hp 113/213 
+    foe: TYRANITAR lv59 HP bar 48/48 
+      move 1: FLAMETHROWER FIRE pp 5 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: POLIWRATH lv75 20/244 SLP
+    party 2: AMPHAROS lv66 0/216 FNT
+    party 3: PILOSWINE lv66 35/229 
+    party 4: URSARING lv56 174/174 
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv70 113/213 
+    last text: What will TYPHLOSION do?
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-23T14:39:44Z took 2.29s
+$ use FULL_RESTORE POLIWRATH
+> use FULL_RESTORE POLIWRATH
+  chose party member 3: POLIWRATH lv75
+  Foe TYRANITAR used ROCK SLIDE!
+  Foe TYRANITAR’s attack missed!
+  The sandstorm rages.
+  TYPHLOSION is buffeted by the sandstorm!
+  -> menu
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-23T14:39:51Z took 5.86s
+$ switch POLIWRATH | fight 3
+> switch POLIWRATH
+  TYRANITAR♀
+  TYPHLOSION, that’s enough! Come back!
+  Go! POLIWRATH!
+  POLIWRATH♀
+  Foe TYRANITAR used ROCK SLIDE!
+  It’s not very effective…
+  The sandstorm rages.
+  POLIWRATH is buffeted by the sandstorm!
+  -> menu; out now: POLIWRATH 212/244
+> fight 3
+  POLIWRATH used SURF!
+  It’s super effective!
+  Foe TYRANITAR used EARTHQUAKE!
+  The sandstorm rages.
+  POLIWRATH is buffeted by the sandstorm!
+  Foe TYRANITAR’s SITRUS BERRY restored health!
+  -> menu; you POLIWRATH 166/244 , foe: TYRANITAR lv59 HP bar 8/48 
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-23T14:39:55Z took 2.38s
+$ fight 1
+> fight 1
+  ELITE FOUR KAREN used FULL RESTORE!
+  Foe TYRANITAR’s FULL RESTORE restored health!
+  POLIWRATH used WATERFALL!
+  It’s super effective!
+  The sandstorm rages.
+  POLIWRATH is buffeted by the sandstorm!
+  -> menu; you POLIWRATH 151/244 , foe: TYRANITAR lv59 HP bar 5/48 
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-23T14:39:58Z took 2.12s
+$ fight 3 | state
+> fight 3
+  POLIWRATH used SURF!
+  It’s super effective!
+  Foe TYRANITAR fainted! /
+  POLIWRATH gained 688 EXP. Points! /
+  TYPHLOSION gained 2065 EXP. Points! /
+  Player defeated ELITE FOUR KAREN! /
+  Well, aren’t you good. I like that in a TRAINER.
+  DEBUG got ¥6000 for winning! /
+  -> battle over; a script is running (use text): Well, aren’t you good. I like that in a TRAINER.
+> state
+  frame 3464265  overworld
+  map JohtoLeague_KarensRoom (44.89)  x 6 y 6  money 23980
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 75  hp 151/244     WATERFALL (HM07), WHIRLPOOL (HM09), SURF (HM03), STRENGTH (HM04)
+    AMPHAROS     lv 66  hp 0/216       THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    PILOSWINE    lv 66  hp 35/229      EARTHQUAKE, TAKE_DOWN, ICE_BEAM, ROCK_SMASH (HM06)
+    URSARING     lv 56  hp 174/174     REST, SLASH, SNORE, THRASH
+    PIDGEOT      lv 57  hp 179/179     WHIRLWIND, WING_ATTACK, FEATHER_DANCE, FLY (HM02)
+    TYPHLOSION   lv 70  hp 100/213   @EXP_SHARE  FLAMETHROWER, STRENGTH (HM04), FLAME_WHEEL, CUT (HM01)
+[JohtoLeague_KarensRoom (6,6) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T14:40:04Z took 1.57s
+$ text 60 | goto 6 2 | frames 90 | look
+> text 60
+  "Well, aren’t you good. I like that in a TRAINER."
+  "Strong POKéMON. Weak POKéMON. That is only how people see them. / A skilled TRAINER wins with the ones they care for. / You have done it with two teams. Go on. The CHAMPION is waiting."
+  -> free to move
+> goto 6 2
+  went through a door or stairs: now in JohtoLeague_ChampionsRoom (6,9)
+> frames 90
+  frame=3465420
+> look
+  JohtoLeague_ChampionsRoom (6,9) facing UP; script or conversation running (use text)
+        0         1   
+        01234567890123
+     0 +#############+
+     1 +######.######+
+     2 +######D######+
+     3 +.............+
+     4 +.............+
+     5 +.............+
+     6 +.............+
+     7 +.............+
+     8 +......N......+
+     9 +......@......+
+    10 +.............+
+    11 +.............+
+    12 +.............+
+    13 +#...........#+
+    14 +#####...#####+
+    15 +#####...#####+
+    16 +#####...#####+
+    17 +#####...#####+
+    18 +#####...#####+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 8) SILVER
+  doors/warps: (6,19)->JOHTO_LEAGUE_KARENS_ROOM; (6,2)->JOHTO_LEAGUE_HALL_OF_FAME
+  text: SILVER: …So you made it, DEBUG. / I told you I’d become the strongest TRAINER there is. / I beat the ELITE FOUR while you were still crawling through that cave. / I stopped stealing. I stopped shouting at my POKéMON. Losing to you taught me that much. / But I never stopped wanting to win. / I went as far as HOENN for this one. Every POKéMON here is the strongest I could find. / This is the stronge
+[JohtoLeague_ChampionsRoom (6,9) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T14:40:09Z took 3.02s
+$ text 60 | wait battle-menu 1500 | b
+> text 60
+  "SILVER: …So you made it, DEBUG. / I told you I’d become the strongest TRAINER there is. / I beat the ELITE FOUR while you were still crawling through that cave. / I stopped stealing. I stopped shouting at my POKéMON. Losing to you taught me that much. / But I never stopped wanting to win. / I went as far as HOENN for this one. Every POKéMON here is the strongest I could find. / This is the strongest team there is! / As the CHAMPION, I’ll prove it!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> wait battle-menu 1500
+  error: no battle-menu within 1500 frames
+  (that failed: the rest of this call is skipped)
+[JohtoLeague_ChampionsRoom (6,9) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T14:40:11Z took 0.34s
+$ shot
+> shot
+  .reclamation/emu/clover/shots/clover-1798036811036.png
+[JohtoLeague_ChampionsRoom (6,9) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T14:40:15Z took 1.60s
+$ frames 600 | wait battle-menu 1500 | b
+> frames 600
+  frame=3468330
+> wait battle-menu 1500
+  battle-menu at frame 3468864
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv75 hp 151/244 
+    foe: SNEASEL lv59 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 12 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF (HM03) WATER pp 3 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: POLIWRATH lv75 151/244 
+    party 2: AMPHAROS lv66 0/216 FNT
+    party 3: PILOSWINE lv66 35/229 
+    party 4: URSARING lv56 174/174 
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv70 100/213 
+    last text: What will POLIWRATH do?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T14:40:19Z took 1.22s
+$ fight 1
+> fight 1
+  POLIWRATH used WATERFALL!
+  Foe SNEASEL used SLASH!
+  -> menu; you POLIWRATH 128/244 , foe: SNEASEL lv59 HP bar 12/48 
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T14:40:22Z took 2.06s
+$ fight 1
+> fight 1
+  POLIWRATH used WATERFALL!
+  Foe SNEASEL fainted! /
+  POLIWRATH gained 834 EXP. Points! /
+  TYPHLOSION gained 834 EXP. Points! /
+  TYPHLOSION grew to LV. 71! /
+  CHAMPION SILVER is about to use MAGNETON. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T14:40:27Z took 3.29s
+$ switch TYPHLOSION | fight 1
+> switch TYPHLOSION
+  SNEASEL♂
+  POLIWRATH, good! Come back!
+  Go! TYPHLOSION!
+  TYPHLOSION♂
+  CHAMPION SILVER sent out MAGNETON!
+  MAGNETON
+  What will TYPHLOSION do?
+  -> menu; out now: TYPHLOSION 102/215
+> fight 1
+  TYPHLOSION used FLAMETHROWER!
+  It’s super effective!
+  Foe MAGNETON fainted! /
+  TYPHLOSION gained 2103 EXP. Points! /
+  CHAMPION SILVER is about to use SWAMPERT. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T14:40:35Z took 3.84s
+$ switch URSARING | fight 4
+> switch URSARING
+  MAGNETON
+  TYPHLOSION, good! Come back!
+  Go! URSARING!
+  URSARING♂
+  CHAMPION SILVER sent out SWAMPERT!
+  SWAMPERT♂
+  -> menu; out now: URSARING 174/174
+> fight 4
+  Foe SWAMPERT used SURF!
+  URSARING used THRASH!
+  Foe SWAMPERT’s LEFTOVERS restored its HP a little!
+  Foe SWAMPERT used EARTHQUAKE!
+  URSARING fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T14:40:38Z took 1.32s
+$ switch POLIWRATH | b
+> switch POLIWRATH
+  SWAMPERT♂
+  Do it! POLIWRATH!
+  POLIWRATH♀
+  Foe SWAMPERT’s LEFTOVERS restored its HP a little!
+  -> menu; out now: POLIWRATH 128/244
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv75 hp 128/244 
+    foe: SWAMPERT lv63 HP bar 33/48 
+      move 1: WATERFALL (HM07) WATER pp 10 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF (HM03) WATER pp 3 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: POLIWRATH lv75 128/244 
+    party 2: AMPHAROS lv66 0/216 FNT
+    party 3: PILOSWINE lv66 35/229 
+    party 4: URSARING lv56 0/174 FNT
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv71 102/215 
+    last text: What will POLIWRATH do?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T14:40:43Z took 2.11s
+$ fight 4
+> fight 4
+  POLIWRATH used STRENGTH!
+  Foe SWAMPERT used EARTHQUAKE!
+  Foe SWAMPERT’s LEFTOVERS restored its HP a little!
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 71/244 , foe: SWAMPERT lv63 HP bar 19/48 
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T14:40:47Z took 1.50s
+$ fight 4 | b
+> fight 4
+  POLIWRATH used STRENGTH!
+  A critical hit!
+  Foe SWAMPERT fainted! /
+  POLIWRATH gained 1417 EXP. Points! /
+  TYPHLOSION gained 1417 EXP. Points! /
+  CHAMPION SILVER is about to use ALAKAZAM. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv75 hp 71/244 
+    foe: SWAMPERT lv63 HP bar 0/48 
+      move 1: WATERFALL (HM07) WATER pp 10 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF (HM03) WATER pp 3 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH (HM04) NORMAL pp 13 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: POLIWRATH lv75 71/244 
+    party 2: AMPHAROS lv66 0/216 FNT
+    party 3: PILOSWINE lv66 35/229 
+    party 4: URSARING lv56 0/174 FNT
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv71 102/215 
+    last text: CHAMPION SILVER is about to use ALAKAZAM. / Will DEBUG change POKéMON?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T14:40:53Z took 2.26s
+$ switch TYPHLOSION | fight 2
+> switch TYPHLOSION
+  SWAMPERT♂
+  POLIWRATH, good! Come back!
+  Go! TYPHLOSION!
+  TYPHLOSION♂
+  CHAMPION SILVER sent out ALAKAZAM!
+  ALAKAZAM♂
+  -> menu; out now: TYPHLOSION 102/215
+> fight 2
+  TYPHLOSION used STRENGTH!
+  Foe ALAKAZAM used PSYCHIC!
+  -> menu; you TYPHLOSION 26/215 , foe: ALAKAZAM lv61 HP bar 17/48 
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T14:40:55Z took 1.35s
+$ fight 2
+> fight 2
+  TYPHLOSION used STRENGTH!
+  Foe ALAKAZAM fainted! /
+  TYPHLOSION gained 2430 EXP. Points! /
+  CHAMPION SILVER is about to use GENGAR. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T14:40:59Z took 0.39s
+$ use FULL_RESTORE POLIWRATH
+> use FULL_RESTORE POLIWRATH
+  CHAMPION SILVER is about to use GENGAR. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T14:41:02Z took 0.80s
+$ press B | frames 400 | b | bag
+> press B
+  frame=3482310
+> frames 400
+  frame=3482710
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv71 hp 26/215 
+    foe: GENGAR lv61 HP bar 48/48 
+      move 1: FLAMETHROWER FIRE pp 4 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: STRENGTH (HM04) NORMAL pp 13 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: POLIWRATH lv75 71/244 
+    party 2: AMPHAROS lv66 0/216 FNT
+    party 3: PILOSWINE lv66 35/229 
+    party 4: URSARING lv56 0/174 FNT
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv71 26/215 
+    last text: What will TYPHLOSION do?
+> bag
+  ITEMS: AWAKENING x2, FULL_HEAL x2, FULL_RESTORE x2, REVIVE x3
+  KEY ITEMS: SQUIRTBOTTLE x1, TM_CASE x1, BERRY_POUCH x1, RED_SCALE x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: -
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM07 x1, HM09 x1, TM01 x1, TM02 x1, TM23 x1, TM30 x1
+  BERRIES: ORAN_BERRY x1
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T14:41:05Z took 1.94s
+$ use FULL_RESTORE POLIWRATH | b
+> use FULL_RESTORE POLIWRATH
+  chose party member 4: POLIWRATH lv75
+  Foe GENGAR used THUNDERBOLT!
+  TYPHLOSION fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: TYPHLOSION lv71 hp 0/215 
+    foe: GENGAR lv61 HP bar 48/48 
+      move 1: FLAMETHROWER FIRE pp 4 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: STRENGTH (HM04) NORMAL pp 13 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv71 0/215 FNT
+    party 2: AMPHAROS lv66 0/216 FNT
+    party 3: PILOSWINE lv66 35/229 
+    party 4: POLIWRATH lv75 244/244 
+    party 5: PIDGEOT lv57 179/179 
+    party 6: URSARING lv56 0/174 FNT
+    last text: 
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T14:41:08Z took 1.68s
+$ switch POLIWRATH | fight 3 | b
+> switch POLIWRATH
+  GENGAR♂
+  Go! POLIWRATH!
+  POLIWRATH♀
+  What will POLIWRATH do?
+  -> menu; out now: POLIWRATH 244/244
+> fight 3
+  POLIWRATH used SURF!
+  Foe GENGAR used HYPNOSIS!
+  Foe GENGAR’s attack missed!
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 244/244 , foe: GENGAR lv61 HP bar 12/48 
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv75 hp 244/244 
+    foe: GENGAR lv61 HP bar 12/48 
+      move 1: WATERFALL (HM07) WATER pp 10 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF (HM03) WATER pp 2 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH (HM04) NORMAL pp 13 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: POLIWRATH lv75 244/244 
+    party 2: AMPHAROS lv66 0/216 FNT
+    party 3: PILOSWINE lv66 35/229 
+    party 4: URSARING lv56 0/174 FNT
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv71 0/215 FNT
+    last text: What will POLIWRATH do?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T14:41:11Z took 2.05s
+$ fight 1 | b
+> fight 1
+  POLIWRATH used WATERFALL!
+  Foe GENGAR fainted! /
+  POLIWRATH gained 2482 EXP. Points! /
+  POLIWRATH♀
+  POLIWRATH grew to LV. 76! /
+  CHAMPION SILVER is about to use CROBAT. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv76 hp 247/247 
+    foe: GENGAR lv61 HP bar 0/48 
+      move 1: WATERFALL (HM07) WATER pp 9 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF (HM03) WATER pp 2 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH (HM04) NORMAL pp 13 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: POLIWRATH lv76 247/247 
+    party 2: AMPHAROS lv66 0/216 FNT
+    party 3: PILOSWINE lv66 35/229 
+    party 4: URSARING lv56 0/174 FNT
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv71 0/215 FNT
+    last text: CHAMPION SILVER is about to use CROBAT. / Will DEBUG change POKéMON?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T14:41:15Z took 1.68s
+$ fight 3 | b
+> fight 3
+  Foe CROBAT used AERIAL ACE!
+  It’s super effective!
+  POLIWRATH used SURF!
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 197/247 , foe: CROBAT lv60 HP bar 16/48 
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv76 hp 197/247 
+    foe: CROBAT lv60 HP bar 16/48 
+      move 1: WATERFALL (HM07) WATER pp 9 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF (HM03) WATER pp 1 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH (HM04) NORMAL pp 13 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: POLIWRATH lv76 197/247 
+    party 2: AMPHAROS lv66 0/216 FNT
+    party 3: PILOSWINE lv66 35/229 
+    party 4: URSARING lv56 0/174 FNT
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv71 0/215 FNT
+    last text: What will POLIWRATH do?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T14:41:18Z took 1.74s
+$ fight 1 | b
+> fight 1
+  Foe CROBAT used CONFUSE RAY!
+  POLIWRATH became confused!
+  POLIWRATH is confused!
+  It hurt itself in its confusion!
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 178/247 , foe: CROBAT lv60 HP bar 16/48 
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv76 hp 178/247 
+    foe: CROBAT lv60 HP bar 16/48 
+      move 1: WATERFALL (HM07) WATER pp 9 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF (HM03) WATER pp 1 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH (HM04) NORMAL pp 13 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: POLIWRATH lv76 178/247 
+    party 2: AMPHAROS lv66 0/216 FNT
+    party 3: PILOSWINE lv66 35/229 
+    party 4: URSARING lv56 0/174 FNT
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv71 0/215 FNT
+    last text: What will POLIWRATH do?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T14:41:21Z took 1.49s
+$ fight 1 | b
+> fight 1
+  Foe CROBAT used AERIAL ACE!
+  It’s super effective!
+  POLIWRATH is confused!
+  It hurt itself in its confusion!
+  -> menu; you POLIWRATH 108/247 , foe: CROBAT lv60 HP bar 16/48 
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv76 hp 108/247 
+    foe: CROBAT lv60 HP bar 16/48 
+      move 1: WATERFALL (HM07) WATER pp 9 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF (HM03) WATER pp 1 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH (HM04) NORMAL pp 13 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: POLIWRATH lv76 108/247 
+    party 2: AMPHAROS lv66 0/216 FNT
+    party 3: PILOSWINE lv66 35/229 
+    party 4: URSARING lv56 0/174 FNT
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv71 0/215 FNT
+    last text: What will POLIWRATH do?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T14:41:25Z took 2.46s
+$ fight 1 | b | state
+> fight 1
+  Foe CROBAT used AERIAL ACE!
+  It’s super effective!
+  POLIWRATH is confused!
+  POLIWRATH used WATERFALL!
+  Foe CROBAT fainted! /
+  POLIWRATH gained 2622 EXP. Points! /
+  Player defeated CHAMPION SILVER! /
+  …With all of this, I still lost…
+  DEBUG got ¥6300 for winning! /
+  -> battle over; a script is running (use text): SILVER: …Hmph. / The strongest POKéMON I could find, and you beat them with ones you raised from nothing. / …Maybe that’s the difference. / Maybe that
+> b
+  not in a battle
+> state
+  frame 3491670  overworld
+  map JohtoLeague_ChampionsRoom (44.90)  x 6 y 9  money 30280
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 76  hp 56/247      WATERFALL (HM07), WHIRLPOOL (HM09), SURF (HM03), STRENGTH (HM04)
+    AMPHAROS     lv 66  hp 0/216       THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    PILOSWINE    lv 66  hp 35/229      EARTHQUAKE, TAKE_DOWN, ICE_BEAM, ROCK_SMASH (HM06)
+    URSARING     lv 56  hp 0/174       REST, SLASH, SNORE, THRASH
+    PIDGEOT      lv 57  hp 179/179     WHIRLWIND, WING_ATTACK, FEATHER_DANCE, FLY (HM02)
+    TYPHLOSION   lv 71  hp 0/215     @EXP_SHARE  FLAMETHROWER, STRENGTH (HM04), FLAME_WHEEL, CUT (HM01)
+[JohtoLeague_ChampionsRoom (6,9) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T14:41:29Z took 1.79s
+$ text 80 | look
+> text 80
+  "SILVER: …Hmph. / The strongest POKéMON I could find, and you beat them with ones you raised from nothing. / …Maybe that’s the difference. / Maybe that’s what I still don’t have."
+  "OAK: DEBUG!"
+  "OAK: I came the moment I heard you had reached the LEAGUE! / When I sent you to JOHTO, I only asked for your help. I never imagined this. / Robbed of everything, and here you stand, a CHAMPION again, with a team that is all your own!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> look
+  JohtoLeague_ChampionsRoom (6,9) facing LEFT; script or conversation running (use text)
+        0         1   
+        01234567890123
+     0 +#############+
+     1 +######.######+
+     2 +######D######+
+     3 +.............+
+     4 +.............+
+     5 +.............+
+     6 +.............+
+     7 +.............+
+     8 +.....NN......+
+     9 +......@......+
+    10 +.............+
+    11 +.............+
+    12 +.............+
+    13 +#...........#+
+    14 +#####...#####+
+    15 +#####...#####+
+    16 +#####...#####+
+    17 +#####...#####+
+    18 +#####...#####+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 8) SILVER
+    (5, 8) PROF_OAK
+  doors/warps: (6,19)->JOHTO_LEAGUE_KARENS_ROOM; (6,2)->JOHTO_LEAGUE_HALL_OF_FAME
+  text: OAK: I came the moment I heard you had reached the LEAGUE! / When I sent you to JOHTO, I only asked for your help. I never imagined this. / Robbed of everything, and here you stand, a CHAMPION again, with a team that is all your own!
+[JohtoLeague_ChampionsRoom (6,9) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T14:41:32Z took 2.55s
+$ text 80
+> text 80
+  "OAK: I came the moment I heard you had reached the LEAGUE! / When I sent you to JOHTO, I only asked for your help. I never imagined this. / Robbed of everything, and here you stand, a CHAMPION again, with a team that is all your own!"
+  "OAK: And you are SILVER. PROF. ELM told me about you. / You took a POKéMON that wasn’t yours. Then you trained hard enough to sit in this room. / Both of those are true. Don’t forget either of them."
+  "SILVER: …I know. / DEBUG. I’ll keep training. Next time, this seat stays mine."
+  "OAK: DEBUG! Come with me!"
+  "OAK: Er-hem! Congratulations, DEBUG! / You know this floor. The POKéMON HALL OF FAME. / Your first team is recorded here. Whoever holds those POKéMON now cannot take that away. / Today your new team joins them. / DEBUG! You have worked hard to become the CHAMPION a second time! / Your POKéMON will be recorded in the HALL OF FAME!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+[JohtoLeague_HallOfFame (5,4) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T14:41:35Z took 1.27s
+$ frames 900 | shot
+> frames 900
+  frame=3496730
+> shot
+  .reclamation/emu/clover/shots/clover-1798036895074.png
+[JohtoLeague_HallOfFame (5,4) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T14:41:39Z took 1.66s
+$ press A | frames 600 | press A | frames 600 | shot
+> press A
+  frame=3496748
+> frames 600
+  frame=3497348
+> press A
+  frame=3497364
+> frames 600
+  frame=3497964
+> shot
+  .reclamation/emu/clover/shots/clover-1798036899056.png
+[JohtoLeague_HallOfFame (5,4) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T14:41:44Z took 2.81s
+$ frames 1800 | shot
+> frames 1800
+  frame=3499766
+> shot
+  .reclamation/emu/clover/shots/clover-1798036904268.png
+[JohtoLeague_HallOfFame (5,4) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T14:41:48Z took 1.93s
+$ press A | frames 900 | press A | frames 900 | shot
+> press A
+  frame=3499784
+> frames 900
+  frame=3500684
+> press A
+  frame=3500700
+> frames 900
+  frame=3501600
+> shot
+  .reclamation/emu/clover/shots/clover-1798036908526.png
+[IndigoPlateau_PokemonCenter_1F (4,4) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T14:41:52Z took 1.14s
+$ text 80 | look
+> text 80
+  "LANCE: DEBUG! The CHAMPION of JOHTO! / Forgive me. I should have been here to see it. / I was hunting. Since the RADIO TOWER I have followed MAX, and now I have found him. / He went back to the hideout under MAHOGANY’s shop. He sits in GIOVANNI’s old office with your POKéMON. / I could go in myself. But they are your team. I think only you can bring them home."
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> look
+  IndigoPlateau_PokemonCenter_1F (4,4) facing DOWN; script or conversation running (use text)
+        0         1        
+        0123456789012345678
+    -1 ++++++++++++++++++++
+     0 +###################
+     1 +####D##############
+     2 +..#...#..##########
+     3 +...N.N...##########
+     4 +....@...###########
+     5 +##..N....##########
+     6 +.#......###########
+     7 +N#.......##########
+     8 +##......###########
+     9 +..........#######P#
+    10 +.##.......###N.##..
+    11 +.##.......#######..
+    12 +...................
+    13 +..................#
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+    (3, 3) GOLD
+    (4, 5) LANCE
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+  text: LANCE: DEBUG! The CHAMPION of JOHTO! / Forgive me. I should have been here to see it. / I was hunting. Since the RADIO TOWER I have followed MAX, and now I have found him. / He went back to the hideout under MAHOGANY’s shop. He sits in GIOVANNI’s old office with your POKéMON. / I could go in myself. But they are your team. I think only you can bring them home.
+[IndigoPlateau_PokemonCenter_1F (4,4) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T14:41:54Z took 1.00s
+$ text 80
+> text 80
+  "LANCE: DEBUG! The CHAMPION of JOHTO! / Forgive me. I should have been here to see it. / I was hunting. Since the RADIO TOWER I have followed MAX, and now I have found him. / He went back to the hideout under MAHOGANY’s shop. He sits in GIOVANNI’s old office with your POKéMON. / I could go in myself. But they are your team. I think only you can bring them home."
+  "My DRAGONITE can carry you to MAHOGANY TOWN. Shall we go?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+[IndigoPlateau_PokemonCenter_1F (4,4) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T14:41:57Z took 0.50s
+$ state
+> state
+  frame 3503094  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 4 y 4  money 30280
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 76  hp 247/247     WATERFALL (HM07), WHIRLPOOL (HM09), SURF (HM03), STRENGTH (HM04)
+    AMPHAROS     lv 66  hp 216/216     THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    PILOSWINE    lv 66  hp 229/229     EARTHQUAKE, TAKE_DOWN, ICE_BEAM, ROCK_SMASH (HM06)
+    URSARING     lv 56  hp 174/174     REST, SLASH, SNORE, THRASH
+    PIDGEOT      lv 57  hp 179/179     WHIRLWIND, WING_ATTACK, FEATHER_DANCE, FLY (HM02)
+    TYPHLOSION   lv 71  hp 215/215   @EXP_SHARE  FLAMETHROWER, STRENGTH (HM04), FLAME_WHEEL, CUT (HM01)
+[IndigoPlateau_PokemonCenter_1F (4,4) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T14:42:01Z took 0.76s
+$ press B | text 60 | look
+> press B
+  frame=3503110
+> text 60
+  "LANCE: Then heal your team and find me here. Remember, you will face a CHAMPION’s POKéMON."
+  -> free to move
+> look
+  IndigoPlateau_PokemonCenter_1F (4,4) facing DOWN; free to move
+        0         1        
+        0123456789012345678
+    -1 ++++++++++++++++++++
+     0 +###################
+     1 +####D##############
+     2 +..#...#..##########
+     3 +...N.N...##########
+     4 +....@...###########
+     5 +##..N....##########
+     6 +.#......###########
+     7 +N#.......##########
+     8 +##......###########
+     9 +..........#######P#
+    10 +.##.......###N.##..
+    11 +.##.......#######..
+    12 +...................
+    13 +..................#
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+    (3, 3) GOLD
+    (4, 5) LANCE
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+[IndigoPlateau_PokemonCenter_1F (4,4) facing DOWN; free to move]
+
+### 2026-12-23T14:42:10Z took 5.98s
+$ goto 2 7 | press LEFT | frames 20 | buy FULL_RESTORE 6 | buy REVIVE 4 | buy FULL_HEAL 3 | save | goto 4 4 | look | bag
+> goto 2 7
+  at (2,7)
+> press LEFT
+  frame=3503575
+> frames 20
+  frame=3503595
+> buy FULL_RESTORE 6
+  bought FULL_RESTORE x6: spent 18000, money now 12280
+> buy REVIVE 4
+  bought REVIVE x4: spent 6000, money now 6280
+> buy FULL_HEAL 3
+  bought FULL_HEAL x3: spent 1800, money now 4480
+> save
+  saved
+> goto 4 4
+  at (4,4)
+> look
+  IndigoPlateau_PokemonCenter_1F (4,4) facing RIGHT; free to move
+        0         1        
+        0123456789012345678
+    -1 ++++++++++++++++++++
+     0 +###################
+     1 +####D##############
+     2 +..#...#..##########
+     3 +...N.N...##########
+     4 +....@...###########
+     5 +##..N....##########
+     6 +.#......###########
+     7 +N#.......##########
+     8 +##......###########
+     9 +..........#######P#
+    10 +.##.......###N.##..
+    11 +.##.......#######..
+    12 +...................
+    13 +..................#
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+    (3, 3) GOLD
+    (4, 5) LANCE
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+> bag
+  ITEMS: AWAKENING x2, FULL_HEAL x5, FULL_RESTORE x7, REVIVE x7
+  KEY ITEMS: SQUIRTBOTTLE x1, TM_CASE x1, BERRY_POUCH x1, RED_SCALE x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: -
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM07 x1, HM09 x1, TM01 x1, TM02 x1, TM23 x1, TM30 x1
+  BERRIES: ORAN_BERRY x1
+[IndigoPlateau_PokemonCenter_1F (4,4) facing RIGHT; free to move]
+
+### 2026-12-23T14:42:12Z took 0.94s
+$ walk down 1 | press A | frames 60 | text 60
+> walk down 1
+  at (4,4), moved 0 of 1 (blocked or turned)
+> press A
+  frame=3509086
+> frames 60
+  frame=3509146
+> text 60
+  "LANCE: MAX is in GIOVANNI’s old office, in the hideout under MAHOGANY’s shop."
+  "My DRAGONITE can carry you to MAHOGANY TOWN. Shall we go?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+[IndigoPlateau_PokemonCenter_1F (4,4) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T14:42:14Z took 0.65s
+$ press A | text 80 | look
+> press A
+  frame=3509654
+> text 80
+  "LANCE: Then hold on tight!"
+  -> free to move
+> look
+  MahoganyTown (11,8) facing DOWN; free to move
+        0         1         2
+        012345678901234567890
+    -1 +        ++++        +
+     0  #########..######### 
+     1  #########..######### 
+     2  ########......###### 
+     3  ########.......##### 
+     4 +....#..........#.... 
+     5 +.S..#vv.vv####..#### 
+     6 +..........####..#### 
+     7 +.........S#D##vv#D## 
+     8  ##....N....@N......N+
+     9  ##..................+
+    10  ##.#######...####### 
+    11  ###########.######## 
+    12  ##.#######...####### 
+    13  ##...#D#.S...##D#### 
+    14  ##................## 
+    15  ##................## 
+    16  #################### 
+    17  #################### 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (19, 8) FAT_MAN
+    (6, 8) OLD_MAN_1
+    (12, 8) LASS
+  doors/warps: (11,7)->MAHOGANY_TOWN_MART; (17,7)->MAHOGANY_TOWN_RED_GYARADOS_SPEECH_HOUSE; (15,13)->MAHOGANY_TOWN_POKEMON_CENTER_1F; (6,13)->MAHOGANY_GYM
+  signs/hidden: (1,5) (9,7) (9,13)
+  connections: left->ROUTE42; up->ROUTE43; right->ROUTE44
+[MahoganyTown (11,8) facing DOWN; free to move]
+
+### 2026-12-23T14:42:16Z took 0.57s
+$ goto 11 7 | frames 90 | text 10 | map
+> goto 11 7
+  went through the door: now in MahoganyTown_Mart (4,7)
+> frames 90
+  frame=3510164
+> text 10
+  -> free to move
+> map
+  MahoganyTown_Mart (4,7) facing UP; free to move
+        0         1 
+        012345678901
+    -1 +++++++++++++
+     0 +###########+
+     1 +#######D###+
+     2 +##.#....###+
+     3 +..N#.......+
+     4 +####...##.#+
+     5 +.......##.#+
+     6 +.##....##.#+
+     7 +....@......+
+     8 +###########+
+     9 +++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (2, 3) OLD_WOMAN
+  doors/warps: (4,7)->MAHOGANY_TOWN; (7,1)->TEAM_ROCKET_BASE_B1F
+[MahoganyTown_Mart (4,7) facing UP; free to move]
+
+### 2026-12-23T14:42:19Z took 0.86s
+$ goto 7 1 | frames 90 | map
+> goto 7 1
+  went through (walking RIGHT): now in TeamRocketBase_B1F (27,2)
+> frames 90
+  frame=3510543
+> map
+  TeamRocketBase_B1F (27,2) facing DOWN; free to move
+        0         1         2         3
+        0123456789012345678901234567890
+    -1 ++++++++++++++++++++++++++++++++
+     0 +##############################+
+     1 +#.....S.................S....#+
+     2 +#..........................@.#+
+     3 +#............................#+
+     4 +#.....###.####################+
+     5 +###...#.................S....#+
+     6 +#.....#.######.............N.#+
+     7 +#.....#.######...............#+
+     8 +#.....#############.######.###+
+     9 +#.....#................#.....#+
+    10 +#.....#..###############..##.#+
+    11 +#..S..#...........#SSS.#..##.#+
+    12 +#.....#......##......N.#.....#+
+    13 +#.....#......##........#.....#+
+    14 +#..D..####################...#+
+    15 +#....D..S.....N.......S......#+
+    16 +#............................#+
+    17 +##############################+
+    18 ++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (27, 6) ITEM_BALL
+    (14, 15) ITEM_BALL
+    (21, 12) ITEM_BALL
+  doors/warps: (27,2)->MAHOGANY_TOWN_MART; (3,14)->TEAM_ROCKET_BASE_B2F; (5,15)->TEAM_ROCKET_BASE_B1F
+  signs/hidden: (19,11) (24,1) (6,1) (8,15) (22,15) (24,5) (20,11) (21,11) (3,11)
+[TeamRocketBase_B1F (27,2) facing DOWN; free to move]
+
+### 2026-12-23T14:42:20Z took 0.68s
+$ travel 3 14 | frames 90 | map
+> travel 3 14
+  stopped at (24, 3): a script or conversation started (use text): Hey! Intruder alert!
+> frames 90
+  frame=3510858
+> map
+  TeamRocketBase_B1F (24,3) facing LEFT; script or conversation running (use text)
+        0         1         2         3
+        0123456789012345678901234567890
+    -1 ++++++++++++++++++++++++++++++++
+     0 +##############################+
+     1 +#.....S.................S....#+
+     2 +#..........................D.#+
+     3 +#......................N@....#+
+     4 +#.....###.####################+
+     5 +###...#.................S....#+
+     6 +#.....#.######.............N.#+
+     7 +#.....#.######...............#+
+     8 +#.....#############.######.###+
+     9 +#.....#................#.....#+
+    10 +#.....#..###############..##.#+
+    11 +#..S..#...........#SSS.#..##.#+
+    12 +#.....#......##......N.#.....#+
+    13 +#.....#......##........#.....#+
+    14 +#..D..####################...#+
+    15 +#....D..S.....N.......S......#+
+    16 +#............................#+
+    17 +##############################+
+    18 ++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (23, 3) ROCKET_M
+    (27, 6) ITEM_BALL
+    (14, 15) ITEM_BALL
+    (21, 12) ITEM_BALL
+  doors/warps: (27,2)->MAHOGANY_TOWN_MART; (3,14)->TEAM_ROCKET_BASE_B2F; (5,15)->TEAM_ROCKET_BASE_B1F
+  signs/hidden: (19,11) (24,1) (6,1) (8,15) (22,15) (24,5) (20,11) (21,11) (3,11)
+  text: Hey! Intruder alert!
+[TeamRocketBase_B1F (24,3) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T14:42:23Z took 1.47s
+$ lead POLIWRATH | text 60 | wait battle-menu 1500 | b
+> lead POLIWRATH
+  POLIWRATH is already first
+> text 60
+  "Hey! Intruder alert!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 3511860
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv76 hp 247/247 
+    foe: DROWZEE lv32 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: POLIWRATH lv76 247/247 
+    party 2: AMPHAROS lv66 216/216 
+    party 3: PILOSWINE lv66 229/229 
+    party 4: URSARING lv56 174/174 
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv71 215/215 
+    last text: What will POLIWRATH do?
+[TeamRocketBase_B1F (24,3) facing LEFT; battle]
+
+### 2026-12-23T14:42:24Z took 0.39s
+$ state
+> state
+  frame 3511860  not in the overworld (menu, battle or script screen)
+  map TeamRocketBase_B1F (43.83)  x 24 y 3  money 4480
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 76  hp 247/247     WATERFALL (HM07), WHIRLPOOL (HM09), SURF (HM03), STRENGTH (HM04)
+    AMPHAROS     lv 66  hp 216/216     THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    PILOSWINE    lv 66  hp 229/229     EARTHQUAKE, TAKE_DOWN, ICE_BEAM, ROCK_SMASH (HM06)
+    URSARING     lv 56  hp 174/174     REST, SLASH, SNORE, THRASH
+    PIDGEOT      lv 57  hp 179/179     WHIRLWIND, WING_ATTACK, FEATHER_DANCE, FLY (HM02)
+    TYPHLOSION   lv 71  hp 215/215   @EXP_SHARE  FLAMETHROWER, STRENGTH (HM04), FLAME_WHEEL, CUT (HM01)
+[TeamRocketBase_B1F (24,3) facing LEFT; battle]
+
+### 2026-12-23T14:42:29Z took 4.00s
+$ auto 3 | auto 3 | auto 3 | text 60 | state | look
+> auto 3
+  POLIWRATH used SURF!
+  Foe DROWZEE fainted! /
+  POLIWRATH gained 349 EXP. Points! /
+  TYPHLOSION gained 349 EXP. Points! /
+  TEAM ROCKET GRUNT is about to use ZUBAT. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 3
+  TEAM ROCKET GRUNT is about to use ZUBAT. / Will DEBUG change POKéMON?
+  TEAM ROCKET GRUNT is about to use ZUBAT. / Will DEBUG change POKéMON?
+  TEAM ROCKET GRUNT sent out ZUBAT!
+  ZUBAT♂
+  POLIWRATH used SURF!
+  Foe ZUBAT fainted! /
+  POLIWRATH gained 196 EXP. Points! /
+  TYPHLOSION gained 196 EXP. Points! /
+  Player defeated TEAM ROCKET GRUNT! /
+  Dang… I failed…
+  DEBUG got ¥1088 for winning! /
+  -> battle over; a script is running (use text): Dang… I failed…
+> auto 3
+  not in a battle
+> text 60
+  "It’s my turn! There’s no escape!"
+  -> a menu or scene opened (look at a shot)
+> state
+  frame 3515082  not in the overworld (menu, battle or script screen)
+  map TeamRocketBase_B1F (43.83)  x 24 y 3  money 5568
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 76  hp 247/247     WATERFALL (HM07), WHIRLPOOL (HM09), SURF (HM03), STRENGTH (HM04)
+    AMPHAROS     lv 66  hp 216/216     THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    PILOSWINE    lv 66  hp 229/229     EARTHQUAKE, TAKE_DOWN, ICE_BEAM, ROCK_SMASH (HM06)
+    URSARING     lv 56  hp 174/174     REST, SLASH, SNORE, THRASH
+    PIDGEOT      lv 57  hp 179/179     WHIRLWIND, WING_ATTACK, FEATHER_DANCE, FLY (HM02)
+    TYPHLOSION   lv 71  hp 215/215   @EXP_SHARE  FLAMETHROWER, STRENGTH (HM04), FLAME_WHEEL, CUT (HM01)
+> look
+  TeamRocketBase_B1F (24,3) facing LEFT; a menu or scene, not the overworld (look at a shot)
+       1         2         3
+       012345678901234567890
+    -1 +++++++++++++++++++++
+     0 ####################+
+     1 ..............S....#+
+     2 .................D.#+
+     3 .............N@....#+
+     4 ####################+
+     5 ..............S....#+
+     6 ####.............N.#+
+     7 ####...............#+
+     8 #########.######.###+
+     9 .............#.....#+
+    10 ##############..##.#+
+    11 ........#SSS.#..##.#+
+    12 ...##......N.#.....#+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (23, 3) ROCKET_M
+    (27, 6) ITEM_BALL
+    (14, 15) ITEM_BALL
+    (21, 12) ITEM_BALL
+  doors/warps: (27,2)->MAHOGANY_TOWN_MART; (3,14)->TEAM_ROCKET_BASE_B2F; (5,15)->TEAM_ROCKET_BASE_B1F
+  signs/hidden: (19,11) (24,1) (6,1) (8,15) (22,15) (24,5) (20,11) (21,11) (3,11)
+  text: It’s my turn! There’s no escape!
+[TeamRocketBase_B1F (24,3) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T14:42:37Z took 6.50s
+$ wait battle-menu 1500 | auto 3 | auto 3 | auto 3 | auto 3 | text 60 | look
+> wait battle-menu 1500
+  battle-menu at frame 3515954
+> auto 3
+  POLIWRATH used SURF!
+  Foe ZUBAT fainted! /
+  POLIWRATH gained 178 EXP. Points! /
+  TYPHLOSION gained 178 EXP. Points! /
+  TEAM ROCKET GRUNT is about to use GRIMER. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 3
+  TEAM ROCKET GRUNT is about to use GRIMER. / Will DEBUG change POKéMON?
+  TEAM ROCKET GRUNT is about to use GRIMER. / Will DEBUG change POKéMON?
+  TEAM ROCKET GRUNT sent out GRIMER!
+  GRIMER♂
+  POLIWRATH used SURF!
+  Foe GRIMER fainted! /
+  POLIWRATH gained 307 EXP. Points! /
+  TYPHLOSION gained 307 EXP. Points! /
+  TEAM ROCKET GRUNT is about to use RATTATA. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 3
+  TEAM ROCKET GRUNT is about to use RATTATA. / Will DEBUG change POKéMON?
+  TEAM ROCKET GRUNT is about to use RATTATA. / Will DEBUG change POKéMON?
+  TEAM ROCKET GRUNT sent out RATTATA!
+  RATTATA♂
+  Foe RATTATA used QUICK ATTACK!
+  POLIWRATH used SURF!
+  Foe RATTATA fainted! /
+  POLIWRATH gained 201 EXP. Points! /
+  TYPHLOSION gained 201 EXP. Points! /
+  Player defeated TEAM ROCKET GRUNT! /
+  Surveillance cams are in the POKéMON statues. / We’ll keep appearing until you trip a secret switch.
+  DEBUG got ¥1056 for winning! /
+  -> battle over; a script is running (use text): Surveillance cams are in the POKéMON statues. / We’ll keep appearing until you trip a secret switch.
+> auto 3
+  not in a battle
+> text 60
+  -> free to move
+> look
+  TeamRocketBase_B1F (24,3) facing LEFT; free to move
+       1         2         3
+       012345678901234567890
+    -1 +++++++++++++++++++++
+     0 ####################+
+     1 ..............S....#+
+     2 .................D.#+
+     3 ..............@....#+
+     4 ####################+
+     5 ..............S....#+
+     6 ####.............N.#+
+     7 ####...............#+
+     8 #########.######.###+
+     9 .............#.....#+
+    10 ##############..##.#+
+    11 ........#SSS.#..##.#+
+    12 ...##......N.#.....#+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (27, 6) ITEM_BALL
+    (14, 15) ITEM_BALL
+    (21, 12) ITEM_BALL
+  doors/warps: (27,2)->MAHOGANY_TOWN_MART; (3,14)->TEAM_ROCKET_BASE_B2F; (5,15)->TEAM_ROCKET_BASE_B1F
+  signs/hidden: (19,11) (24,1) (6,1) (8,15) (22,15) (24,5) (20,11) (21,11) (3,11)
+[TeamRocketBase_B1F (24,3) facing LEFT; free to move]
+
+### 2026-12-23T14:42:40Z took 0.94s
+$ travel 3 14 | frames 90 | look
+> travel 3 14
+  stopped at (6, 3): a script or conversation started (use text): Hey! Intruder alert!
+> frames 90
+  frame=3521243
+> look
+  TeamRocketBase_B1F (6,3) facing LEFT; script or conversation running (use text)
+        0         1         2
+        012345678901234567890
+    -1 ++++++++++++++++++++++
+     0 +#####################
+     1 +#.....S..............
+     2 +#....................
+     3 +#.....@..............
+     4 +#....N###.###########
+     5 +###...#..............
+     6 +#.....#.######.......
+     7 +#.....#.######.......
+     8 +#.....#############.#
+     9 +#.....#..............
+    10 +#.....#..############
+    11 +#..S..#...........#SS
+    12 +#.....#......##......
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 4) ROCKET_M
+    (27, 6) ITEM_BALL
+    (14, 15) ITEM_BALL
+    (21, 12) ITEM_BALL
+  doors/warps: (27,2)->MAHOGANY_TOWN_MART; (3,14)->TEAM_ROCKET_BASE_B2F; (5,15)->TEAM_ROCKET_BASE_B1F
+  signs/hidden: (19,11) (24,1) (6,1) (8,15) (22,15) (24,5) (20,11) (21,11) (3,11)
+  text: Hey! Intruder alert!
+[TeamRocketBase_B1F (6,3) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T14:42:48Z took 5.83s
+$ text 60 | wait battle-menu 1500 | auto 3 | auto 3 | auto 3 | auto 3 | text 60 | travel 3 14 | frames 90 | map
+> text 60
+  "Hey! Intruder alert!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 3522245
+> auto 3
+  POLIWRATH used SURF!
+  Foe DROWZEE fainted! /
+  POLIWRATH gained 349 EXP. Points! /
+  TYPHLOSION gained 349 EXP. Points! /
+  TEAM ROCKET GRUNT is about to use ZUBAT. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 3
+  TEAM ROCKET GRUNT is about to use ZUBAT. / Will DEBUG change POKéMON?
+  TEAM ROCKET GRUNT is about to use ZUBAT. / Will DEBUG change POKéMON?
+  TEAM ROCKET GRUNT sent out ZUBAT!
+  ZUBAT♂
+  POLIWRATH used SURF!
+  Foe ZUBAT fainted! /
+  POLIWRATH gained 196 EXP. Points! /
+  TYPHLOSION gained 196 EXP. Points! /
+  Player defeated TEAM ROCKET GRUNT! /
+  Dang… I failed…
+  DEBUG got ¥1088 for winning! /
+  -> battle over; a script is running (use text): Dang… I failed…
+> auto 3
+  not in a battle
+> auto 3
+  not in a battle
+> text 60
+  "It’s my turn! There’s no escape!"
+  -> a menu or scene opened (look at a shot)
+> travel 3 14
+  cannot walk now: a menu or scene, not the overworld (look at a shot) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[TeamRocketBase_B1F (6,3) facing RIGHT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T14:42:56Z took 6.82s
+$ wait battle-menu 1500 | auto 3 | auto 3 | auto 3 | auto 3 | text 60 | look
+> wait battle-menu 1500
+  battle-menu at frame 3526939
+> auto 3
+  POLIWRATH used SURF!
+  Foe ZUBAT fainted! /
+  POLIWRATH gained 178 EXP. Points! /
+  TYPHLOSION gained 178 EXP. Points! /
+  TEAM ROCKET GRUNT is about to use GRIMER. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 3
+  TEAM ROCKET GRUNT is about to use GRIMER. / Will DEBUG change POKéMON?
+  TEAM ROCKET GRUNT is about to use GRIMER. / Will DEBUG change POKéMON?
+  TEAM ROCKET GRUNT sent out GRIMER!
+  GRIMER♂
+  POLIWRATH used SURF!
+  Foe GRIMER fainted! /
+  POLIWRATH gained 307 EXP. Points! /
+  TYPHLOSION gained 307 EXP. Points! /
+  TEAM ROCKET GRUNT is about to use RATTATA. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 3
+  TEAM ROCKET GRUNT is about to use RATTATA. / Will DEBUG change POKéMON?
+  TEAM ROCKET GRUNT is about to use RATTATA. / Will DEBUG change POKéMON?
+  TEAM ROCKET GRUNT sent out RATTATA!
+  RATTATA♂
+  Foe RATTATA used QUICK ATTACK!
+  POLIWRATH used SURF!
+  Foe RATTATA fainted! /
+  POLIWRATH gained 201 EXP. Points! /
+  TYPHLOSION gained 201 EXP. Points! /
+  Player defeated TEAM ROCKET GRUNT! /
+  Surveillance cams are in the POKéMON statues. / We’ll keep appearing until you trip a secret switch.
+  DEBUG got ¥1056 for winning! /
+  -> battle over; a script is running (use text): Surveillance cams are in the POKéMON statues. / We’ll keep appearing until you trip a secret switch.
+> auto 3
+  not in a battle
+> text 60
+  -> free to move
+> look
+  TeamRocketBase_B1F (6,3) facing RIGHT; free to move
+        0         1         2
+        012345678901234567890
+    -1 ++++++++++++++++++++++
+     0 +#####################
+     1 +#.....S..............
+     2 +#....................
+     3 +#.....@..............
+     4 +#.....###.###########
+     5 +###...#..............
+     6 +#.....#.######.......
+     7 +#.....#.######.......
+     8 +#.....#############.#
+     9 +#.....#..............
+    10 +#.....#..############
+    11 +#..S..#...........#SS
+    12 +#.....#......##......
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (27, 6) ITEM_BALL
+    (14, 15) ITEM_BALL
+    (21, 12) ITEM_BALL
+  doors/warps: (27,2)->MAHOGANY_TOWN_MART; (3,14)->TEAM_ROCKET_BASE_B2F; (5,15)->TEAM_ROCKET_BASE_B1F
+  signs/hidden: (19,11) (24,1) (6,1) (8,15) (22,15) (24,5) (20,11) (21,11) (3,11)
+[TeamRocketBase_B1F (6,3) facing RIGHT; free to move]
+
+### 2026-12-23T14:43:02Z took 4.55s
+$ travel 3 14 | frames 90 | map
+> travel 3 14
+  ran from RATTATA lv33: -> battle over
+  ran from GEODUDE lv36: -> battle over
+  ran from GEODUDE lv36: -> battle over
+  ran from GEODUDE lv36: -> battle over
+  went through a door or stairs: now in TeamRocketBase_B2F (3,14)
+> frames 90
+  frame=3535498
+> map
+  TeamRocketBase_B2F (3,14) facing LEFT; free to move
+        0         1         2         3
+        0123456789012345678901234567890
+    -1 ++++++++++++++++++++++++++++++++
+     0 +##############################+
+     1 +#............................#+
+     2 +#..D..##################...D.#+
+     3 +#.....#................#.....#+
+     4 +##########..SSSSSS..####.....#+
+     5 +#.....#.....S####S.....#.....#+
+     6 +#..D..####..S####S..########.#+
+     7 +#.....#.....S####S.....###S#.#+
+     8 +#.########..S####S..######...#+
+     9 +#.....#.....SSSSSS.....#.....#+
+    10 +#..N..####..........##########+
+    11 +#.....#................#.....#+
+    12 +##############SS########.....#+
+    13 +#......................#.....#+
+    14 +#..@...................#...D.#+
+    15 +#.....###########....###.....#+
+    16 +#.....#......................#+
+    17 +##############################+
+    18 ++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (3, 10) ITEM_BALL
+  doors/warps: (3,14)->TEAM_ROCKET_BASE_B1F; (3,2)->TEAM_ROCKET_BASE_B3F; (27,2)->TEAM_ROCKET_BASE_B3F; (3,6)->TEAM_ROCKET_BASE_B3F; (27,14)->TEAM_ROCKET_BASE_B3F
+  signs/hidden: (14,12) (15,12) (12,9) (13,9) (14,9) (15,9) (16,9) (17,9) (12,4) (12,5) (12,6) (12,7) (12,8) (13,4) (14,4) (15,4) (16,4) (17,4) (17,5) (17,6) (17,7) (17,8) (26,7)
+[TeamRocketBase_B2F (3,14) facing LEFT; free to move]
+
+### 2026-12-23T14:43:03Z took 0.37s
+$ travel 3 2 | frames 90 | map
+> travel 3 2
+  no way found from (3, 14) to (3,2): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[TeamRocketBase_B2F (3,14) facing LEFT; free to move]
+
+### 2026-12-23T14:43:06Z took 1.11s
+$ travel 27 14 | frames 90 | map
+> travel 27 14
+  went through a door or stairs: now in TeamRocketBase_B3F (27,14)
+> frames 90
+  frame=3535889
+> map
+  TeamRocketBase_B3F (27,14) facing RIGHT; free to move
+        0         1         2         3
+        0123456789012345678901234567890
+    -1 ++++++++++++++++++++++++++++++++
+     0 +##############################+
+     1 +#.....#.##SSSS.#.............#+
+     2 +#..D..#.##.....#.N.........D.#+
+     3 +#.....#.N..###.#.............#+
+     4 +#.....#....###.#..##########.#+
+     5 +#.....#........#..#........#.#+
+     6 +#..D..#.#....#.#..#.######.#.#+
+     7 +#.....#.#....#.#..#........#.#+
+     8 +#.....#........#..#........#.#+
+     9 +#.....####SS####..#........#N#+
+    10 +#.............N#..#.#N####.#.#+
+    11 +################..#........#.#+
+    12 +#N#N####..........#........#.#+
+    13 +#.#.SSSS.###......###..#####.#+
+    14 +#.#......###...#...........@.#+
+    15 +#.#............#.............#+
+    16 +#..............#.............#+
+    17 +##############################+
+    18 ++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (1, 12) ITEM_BALL
+    (3, 12) ITEM_BALL
+    (28, 9) ITEM_BALL
+    (17, 2) ITEM_BALL
+    (14, 10) ITEM_BALL
+    (8, 3) EXECUTIVE_MAX
+    (21, 10) CLIPBOARD
+  doors/warps: (3,2)->TEAM_ROCKET_BASE_B2F; (27,2)->TEAM_ROCKET_BASE_B2F; (3,6)->TEAM_ROCKET_BASE_B2F; (27,14)->TEAM_ROCKET_BASE_B2F
+  signs/hidden: (10,9) (11,9) (10,1) (11,1) (12,1) (13,1) (4,13) (5,13) (6,13) (7,13)
+[TeamRocketBase_B3F (27,14) facing RIGHT; free to move]
+
+### 2026-12-23T14:43:08Z took 0.37s
+$ travel 8 4 | state | look
+> travel 8 4
+  no way found from (27, 14) to (8,4): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[TeamRocketBase_B3F (27,14) facing RIGHT; free to move]
+
+### 2026-12-23T14:43:12Z took 1.05s
+$ travel 27 2 | frames 90 | map
+> travel 27 2
+  went through a door or stairs: now in TeamRocketBase_B2F (27,2)
+> frames 90
+  frame=3536313
+> map
+  TeamRocketBase_B2F (27,2) facing RIGHT; free to move
+        0         1         2         3
+        0123456789012345678901234567890
+    -1 ++++++++++++++++++++++++++++++++
+     0 +##############################+
+     1 +#............................#+
+     2 +#..D..##################...@.#+
+     3 +#.....#................#.....#+
+     4 +##########..SSSSSS..####.....#+
+     5 +#.....#.....S####S.....#.....#+
+     6 +#..D..####..S####S..########.#+
+     7 +#.....#.....S####S.....###S#.#+
+     8 +#.########..S####S..######...#+
+     9 +#.....#.....SSSSSS.....#.....#+
+    10 +#..N..####..........##########+
+    11 +#.....#................#.....#+
+    12 +##############SS########.....#+
+    13 +#......................#.....#+
+    14 +#..D...................#...D.#+
+    15 +#.....###########....###.....#+
+    16 +#.....#......................#+
+    17 +##############################+
+    18 ++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (3, 10) ITEM_BALL
+  doors/warps: (3,14)->TEAM_ROCKET_BASE_B1F; (3,2)->TEAM_ROCKET_BASE_B3F; (27,2)->TEAM_ROCKET_BASE_B3F; (3,6)->TEAM_ROCKET_BASE_B3F; (27,14)->TEAM_ROCKET_BASE_B3F
+  signs/hidden: (14,12) (15,12) (12,9) (13,9) (14,9) (15,9) (16,9) (17,9) (12,4) (12,5) (12,6) (12,7) (12,8) (13,4) (14,4) (15,4) (16,4) (17,4) (17,5) (17,6) (17,7) (17,8) (26,7)
+[TeamRocketBase_B2F (27,2) facing RIGHT; free to move]
+
+### 2026-12-23T14:43:15Z took 0.89s
+$ travel 3 2 | travel 3 6 | frames 90 | map
+> travel 3 2
+  went through a door or stairs: now in TeamRocketBase_B3F (3,2)
+> travel 3 6
+  cannot walk now: a menu or scene, not the overworld (look at a shot) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[TeamRocketBase_B3F (3,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T14:43:17Z took 0.51s
+$ frames 90 | text 5 | look
+> frames 90
+  frame=3536688
+> text 5
+  -> free to move
+> look
+  TeamRocketBase_B3F (3,2) facing LEFT; free to move
+        0         1       
+        012345678901234567
+    -1 +++++++++++++++++++
+     0 +##################
+     1 +#.....#.##SSSS.#..
+     2 +#..@..#.##.....#.N
+     3 +#.....#.N..###.#..
+     4 +#.....#....###.#..
+     5 +#.....#........#..
+     6 +#..D..#.#....#.#..
+     7 +#.....#.#....#.#..
+     8 +#.....#........#..
+     9 +#.....####SS####..
+    10 +#.............N#..
+    11 +################..
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (1, 12) ITEM_BALL
+    (3, 12) ITEM_BALL
+    (28, 9) ITEM_BALL
+    (17, 2) ITEM_BALL
+    (14, 10) ITEM_BALL
+    (8, 3) EXECUTIVE_MAX
+    (21, 10) CLIPBOARD
+  doors/warps: (3,2)->TEAM_ROCKET_BASE_B2F; (27,2)->TEAM_ROCKET_BASE_B2F; (3,6)->TEAM_ROCKET_BASE_B2F; (27,14)->TEAM_ROCKET_BASE_B2F
+  signs/hidden: (10,9) (11,9) (10,1) (11,1) (12,1) (13,1) (4,13) (5,13) (6,13) (7,13)
+[TeamRocketBase_B3F (3,2) facing LEFT; free to move]
+
+### 2026-12-23T14:43:19Z took 0.97s
+$ travel 8 4 | frames 60 | look
+> travel 8 4
+  stopped at (8, 5): a script or conversation started (use text): MAX: …This is MAHOGANY. Calling GIOVANNI. BOSS, please answer. / We have the CHAMPION’s POKéMON. TEAM ROCKET is ready for you…
+> frames 60
+  frame=3537159
+> look
+  TeamRocketBase_B3F (8,5) facing UP; script or conversation running (use text)
+        0         1         2  
+        01234567890123456789012
+    -1 ++++++++++++++++++++++++
+     0 +#######################
+     1 +#.....#.##SSSS.#.......
+     2 +#..D..#.##.....#.N.....
+     3 +#.....#.N..###.#.......
+     4 +#.....#....###.#..#####
+     5 +#.....#.@......#..#....
+     6 +#..D..#.#....#.#..#.###
+     7 +#.....#.#....#.#..#....
+     8 +#.....#........#..#....
+     9 +#.....####SS####..#....
+    10 +#.............N#..#.#N#
+    11 +################..#....
+    12 +#N#N####..........#....
+    13 +#.#.SSSS.###......###..
+    14 +#.#......###...#.......
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (1, 12) ITEM_BALL
+    (3, 12) ITEM_BALL
+    (28, 9) ITEM_BALL
+    (17, 2) ITEM_BALL
+    (14, 10) ITEM_BALL
+    (8, 3) EXECUTIVE_MAX
+    (21, 10) CLIPBOARD
+  doors/warps: (3,2)->TEAM_ROCKET_BASE_B2F; (27,2)->TEAM_ROCKET_BASE_B2F; (3,6)->TEAM_ROCKET_BASE_B2F; (27,14)->TEAM_ROCKET_BASE_B2F
+  signs/hidden: (10,9) (11,9) (10,1) (11,1) (12,1) (13,1) (4,13) (5,13) (6,13) (7,13)
+  text: MAX: …This is MAHOGANY. Calling GIOVANNI. BOSS, please answer. / We have the CHAMPION’s POKéMON. TEAM ROCKET is ready for you…
+[TeamRocketBase_B3F (8,5) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T14:43:22Z took 1.24s
+$ text 80 | look
+> text 80
+  "MAX: …This is MAHOGANY. Calling GIOVANNI. BOSS, please answer. / We have the CHAMPION’s POKéMON. TEAM ROCKET is ready for you…"
+  "MAX: So you came all this way. / Look at them, CHAMPION. Your old team. They answer to me now. / Let’s see you beat the POKéMON that made you!"
+  -> a menu or scene opened (look at a shot)
+> look
+  TeamRocketBase_B3F (8,5) facing UP; a menu or scene, not the overworld (look at a shot)
+        0         1         2  
+        01234567890123456789012
+    -1 ++++++++++++++++++++++++
+     0 +#######################
+     1 +#.....#.##SSSS.#.......
+     2 +#..D..#.##.....#.N.....
+     3 +#.....#....###.#.......
+     4 +#.....#.N..###.#..#####
+     5 +#.....#.@......#..#....
+     6 +#..D..#.#....#.#..#.###
+     7 +#.....#.#....#.#..#....
+     8 +#.....#........#..#....
+     9 +#.....####SS####..#....
+    10 +#.............N#..#.#N#
+    11 +################..#....
+    12 +#N#N####..........#....
+    13 +#.#.SSSS.###......###..
+    14 +#.#......###...#.......
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (1, 12) ITEM_BALL
+    (3, 12) ITEM_BALL
+    (28, 9) ITEM_BALL
+    (17, 2) ITEM_BALL
+    (14, 10) ITEM_BALL
+    (8, 4) EXECUTIVE_MAX
+    (21, 10) CLIPBOARD
+  doors/warps: (3,2)->TEAM_ROCKET_BASE_B2F; (27,2)->TEAM_ROCKET_BASE_B2F; (3,6)->TEAM_ROCKET_BASE_B2F; (27,14)->TEAM_ROCKET_BASE_B2F
+  signs/hidden: (10,9) (11,9) (10,1) (11,1) (12,1) (13,1) (4,13) (5,13) (6,13) (7,13)
+  text: MAX: So you came all this way. / Look at them, CHAMPION. Your old team. They answer to me now. / Let’s see you beat the POKéMON that made you!
+[TeamRocketBase_B3F (8,5) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T14:43:25Z took 1.39s
+$ wait battle-menu 2000 | b
+> wait battle-menu 2000
+  battle-menu at frame 3538981
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv76 hp 241/247 
+    foe: LAPRAS lv70 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF (HM03) WATER pp 5 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: POLIWRATH lv76 241/247 
+    party 2: AMPHAROS lv66 216/216 
+    party 3: PILOSWINE lv66 229/229 
+    party 4: URSARING lv56 174/174 
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv71 215/215 
+    last text: What will POLIWRATH do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T14:43:29Z took 2.66s
+$ switch AMPHAROS | fight 2 | b
+> switch AMPHAROS
+  LAPRAS♂
+  POLIWRATH, that’s enough! Come back!
+  Go! AMPHAROS!
+  AMPHAROS♀
+  Foe LAPRAS used THUNDERBOLT!
+  It’s not very effective…
+  What will AMPHAROS do?
+  -> menu; out now: AMPHAROS 189/216
+> fight 2
+  AMPHAROS used THUNDER!
+  AMPHAROS’s attack missed!
+  Foe LAPRAS used CONFUSE RAY!
+  AMPHAROS became confused!
+  What will AMPHAROS do?
+  -> menu; you AMPHAROS 189/216 , foe: LAPRAS lv70 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv66 hp 189/216 
+    foe: LAPRAS lv70 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: THUNDER ELECTR pp 9 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+      move 3: THUNDER_PUNCH ELECTR pp 15 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: POLIWRATH lv76 241/247 
+    party 2: AMPHAROS lv66 189/216 
+    party 3: PILOSWINE lv66 229/229 
+    party 4: URSARING lv56 174/174 
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv71 215/215 
+    last text: What will AMPHAROS do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T14:43:32Z took 1.54s
+$ fight 3 | b
+> fight 3
+  AMPHAROS is confused!
+  It hurt itself in its confusion!
+  Foe LAPRAS used SURF!
+  -> menu; you AMPHAROS 91/216 , foe: LAPRAS lv70 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv66 hp 91/216 
+    foe: LAPRAS lv70 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: THUNDER ELECTR pp 9 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+      move 3: THUNDER_PUNCH ELECTR pp 15 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: POLIWRATH lv76 241/247 
+    party 2: AMPHAROS lv66 91/216 
+    party 3: PILOSWINE lv66 229/229 
+    party 4: URSARING lv56 174/174 
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv71 215/215 
+    last text: What will AMPHAROS do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T14:43:36Z took 1.90s
+$ use FULL_RESTORE AMPHAROS | b
+> use FULL_RESTORE AMPHAROS
+  chose party member 1: AMPHAROS lv66
+  Foe LAPRAS used ICE BEAM!
+  -> menu
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv66 hp 138/216 
+    foe: LAPRAS lv70 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: THUNDER ELECTR pp 9 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+      move 3: THUNDER_PUNCH ELECTR pp 15 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: POLIWRATH lv76 241/247 
+    party 2: AMPHAROS lv66 138/216 
+    party 3: PILOSWINE lv66 229/229 
+    party 4: URSARING lv56 174/174 
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv71 215/215 
+    last text: What will AMPHAROS do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T14:43:38Z took 1.96s
+$ fight 2 | b
+> fight 2
+  AMPHAROS used THUNDER!
+  It’s super effective!
+  Foe LAPRAS used SURF!
+  -> menu; you AMPHAROS 59/216 , foe: LAPRAS lv70 HP bar 9/48 
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv66 hp 59/216 
+    foe: LAPRAS lv70 HP bar 9/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: THUNDER ELECTR pp 8 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+      move 3: THUNDER_PUNCH ELECTR pp 15 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: POLIWRATH lv76 241/247 
+    party 2: AMPHAROS lv66 59/216 
+    party 3: PILOSWINE lv66 229/229 
+    party 4: URSARING lv56 174/174 
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv71 215/215 
+    last text: What will AMPHAROS do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T14:43:42Z took 1.68s
+$ fight 3
+> fight 3
+  TEAM ROCKET MAX used FULL RESTORE!
+  Foe LAPRAS’s FULL RESTORE restored health!
+  AMPHAROS used THUNDERPUNCH!
+  It’s super effective!
+  What will AMPHAROS do?
+  -> menu; you AMPHAROS 59/216 , foe: LAPRAS lv70 HP bar 21/48 
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T14:43:45Z took 1.71s
+$ fight 3 | b
+> fight 3
+  AMPHAROS used THUNDERPUNCH!
+  It’s super effective!
+  Foe LAPRAS fainted! /
+  POLIWRATH gained 820 EXP. Points! /
+  AMPHAROS gained 820 EXP. Points! /
+  TYPHLOSION gained 1642 EXP. Points! /
+  TEAM ROCKET MAX is about to use NIDOKING. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv66 hp 59/216 
+    foe: LAPRAS lv70 HP bar 0/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: THUNDER ELECTR pp 8 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+      move 3: THUNDER_PUNCH ELECTR pp 13 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: POLIWRATH lv76 241/247 
+    party 2: AMPHAROS lv66 59/216 
+    party 3: PILOSWINE lv66 229/229 
+    party 4: URSARING lv56 174/174 
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv71 215/215 
+    last text: TEAM ROCKET MAX is about to use NIDOKING. / Will DEBUG change POKéMON?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T14:43:49Z took 2.69s
+$ switch POLIWRATH | fight 3 | b
+> switch POLIWRATH
+  LAPRAS♂
+  AMPHAROS, good! Come back!
+  Go! POLIWRATH!
+  POLIWRATH♀
+  TEAM ROCKET MAX sent out NIDOKING!
+  NIDOKING♂
+  What will POLIWRATH do?
+  -> menu; out now: POLIWRATH 241/247
+> fight 3
+  POLIWRATH used SURF!
+  It’s super effective!
+  Foe NIDOKING used THUNDERBOLT!
+  It’s super effective!
+  -> menu; you POLIWRATH 157/247 , foe: NIDOKING lv68 HP bar 4/48 
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv76 hp 157/247 
+    foe: NIDOKING lv68 HP bar 4/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF (HM03) WATER pp 4 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: POLIWRATH lv76 157/247 
+    party 2: AMPHAROS lv66 59/216 
+    party 3: PILOSWINE lv66 229/229 
+    party 4: URSARING lv56 174/174 
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv71 215/215 
+    last text: What will POLIWRATH do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T14:43:52Z took 1.81s
+$ fight 1 | b
+> fight 1
+  POLIWRATH used WATERFALL!
+  It’s super effective!
+  Foe NIDOKING fainted! /
+  POLIWRATH gained 1420 EXP. Points! /
+  TYPHLOSION gained 1420 EXP. Points! /
+  TEAM ROCKET MAX is about to use JOLTEON. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv76 hp 157/247 
+    foe: NIDOKING lv68 HP bar 0/48 
+      move 1: WATERFALL (HM07) WATER pp 14 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF (HM03) WATER pp 4 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: POLIWRATH lv76 157/247 
+    party 2: AMPHAROS lv66 59/216 
+    party 3: PILOSWINE lv66 229/229 
+    party 4: URSARING lv56 174/174 
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv71 215/215 
+    last text: TEAM ROCKET MAX is about to use JOLTEON. / Will DEBUG change POKéMON?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T14:43:58Z took 4.05s
+$ switch PILOSWINE | fight 1 | b
+> switch PILOSWINE
+  NIDOKING♂
+  POLIWRATH, good! Come back!
+  Go! PILOSWINE!
+  PILOSWINE♂
+  TEAM ROCKET MAX sent out JOLTEON!
+  JOLTEON♂
+  -> menu; out now: PILOSWINE 229/229
+> fight 1
+  Foe JOLTEON used DOUBLE KICK!
+  It’s super effective!
+  Hit 2 time(s)!
+  PILOSWINE used EARTHQUAKE!
+  It’s super effective!
+  Foe JOLTEON fainted! /
+  PILOSWINE gained 1434 EXP. Points! /
+  TYPHLOSION gained 1434 EXP. Points! /
+  TEAM ROCKET MAX is about to use SNORLAX. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: PILOSWINE lv66 hp 178/229 
+    foe: JOLTEON lv68 HP bar 0/48 
+      move 1: EARTHQUAKE GROUND pp 9 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: TAKE_DOWN NORMAL pp 20 power 90 accuracy 85  A reckless, full- body charge attack that also hurts the user a little.
+      move 3: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 4: ROCK_SMASH (HM06) FIGHT pp 15 power 20 accuracy 100  An attack that may also cut DEFENSE. It can also smash cracked boulders.
+    party 1: POLIWRATH lv76 157/247 
+    party 2: AMPHAROS lv66 59/216 
+    party 3: PILOSWINE lv66 178/229 
+    party 4: URSARING lv56 174/174 
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv71 215/215 
+    last text: TEAM ROCKET MAX is about to use SNORLAX. / Will DEBUG change POKéMON?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T14:44:02Z took 1.80s
+$ fight 1 | b
+> fight 1
+  PILOSWINE used EARTHQUAKE!
+  Foe SNORLAX used BODY SLAM!
+  -> menu; you PILOSWINE 101/229 , foe: SNORLAX lv69 HP bar 31/48 
+> b
+  TRAINER battle; battle
+    you: PILOSWINE lv66 hp 101/229 
+    foe: SNORLAX lv69 HP bar 31/48 
+      move 1: EARTHQUAKE GROUND pp 8 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: TAKE_DOWN NORMAL pp 20 power 90 accuracy 85  A reckless, full- body charge attack that also hurts the user a little.
+      move 3: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 4: ROCK_SMASH (HM06) FIGHT pp 15 power 20 accuracy 100  An attack that may also cut DEFENSE. It can also smash cracked boulders.
+    party 1: POLIWRATH lv76 157/247 
+    party 2: AMPHAROS lv66 59/216 
+    party 3: PILOSWINE lv66 101/229 
+    party 4: URSARING lv56 174/174 
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv71 215/215 
+    last text: What will PILOSWINE do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T14:44:06Z took 1.94s
+$ fight 1 | b
+> fight 1
+  PILOSWINE used EARTHQUAKE!
+  Foe SNORLAX used HYPER BEAM!
+  PILOSWINE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: PILOSWINE lv66 hp 0/229 
+    foe: SNORLAX lv69 HP bar 16/48 
+      move 1: EARTHQUAKE GROUND pp 7 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: TAKE_DOWN NORMAL pp 20 power 90 accuracy 85  A reckless, full- body charge attack that also hurts the user a little.
+      move 3: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 4: ROCK_SMASH (HM06) FIGHT pp 15 power 20 accuracy 100  An attack that may also cut DEFENSE. It can also smash cracked boulders.
+    party 1: PILOSWINE lv66 0/229 FNT
+    party 2: AMPHAROS lv66 59/216 
+    party 3: POLIWRATH lv76 157/247 
+    party 4: URSARING lv56 174/174 
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv71 215/215 
+    last text: 
+[TeamRocketBase_B3F (8,5) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T14:44:10Z took 1.63s
+$ switch TYPHLOSION | fight 2 | b
+> switch TYPHLOSION
+  SNORLAX♂
+  Go for it, TYPHLOSION!
+  TYPHLOSION♂
+  What will TYPHLOSION do?
+  -> menu; out now: TYPHLOSION 215/215
+> fight 2
+  TYPHLOSION used STRENGTH!
+  Foe SNORLAX must recharge!
+  What will TYPHLOSION do?
+  -> menu; you TYPHLOSION 215/215 , foe: SNORLAX lv69 HP bar 7/48 
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv71 hp 215/215 
+    foe: SNORLAX lv69 HP bar 7/48 
+      move 1: FLAMETHROWER FIRE pp 15 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: STRENGTH (HM04) NORMAL pp 14 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: POLIWRATH lv76 157/247 
+    party 2: AMPHAROS lv66 59/216 
+    party 3: PILOSWINE lv66 0/229 FNT
+    party 4: URSARING lv56 174/174 
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv71 215/215 
+    last text: What will TYPHLOSION do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T14:44:13Z took 1.73s
+$ fight 1 | b
+> fight 1
+  TEAM ROCKET MAX used FULL RESTORE!
+  Foe SNORLAX’s FULL RESTORE restored health!
+  TYPHLOSION used FLAMETHROWER!
+  -> menu; you TYPHLOSION 215/215 , foe: SNORLAX lv69 HP bar 36/48 
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv71 hp 215/215 
+    foe: SNORLAX lv69 HP bar 36/48 
+      move 1: FLAMETHROWER FIRE pp 14 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: STRENGTH (HM04) NORMAL pp 14 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: POLIWRATH lv76 157/247 
+    party 2: AMPHAROS lv66 59/216 
+    party 3: PILOSWINE lv66 0/229 FNT
+    party 4: URSARING lv56 174/174 
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv71 215/215 
+    last text: What will TYPHLOSION do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T14:44:17Z took 1.73s
+$ fight 1 | b
+> fight 1
+  TYPHLOSION used FLAMETHROWER!
+  Foe SNORLAX used BODY SLAM!
+  TYPHLOSION is paralyzed! It may be unable to move!
+  -> menu; you TYPHLOSION 145/215 PAR, foe: SNORLAX lv69 HP bar 25/48 
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv71 hp 145/215 PAR
+    foe: SNORLAX lv69 HP bar 25/48 
+      move 1: FLAMETHROWER FIRE pp 13 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: STRENGTH (HM04) NORMAL pp 14 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: POLIWRATH lv76 157/247 
+    party 2: AMPHAROS lv66 59/216 
+    party 3: PILOSWINE lv66 0/229 FNT
+    party 4: URSARING lv56 174/174 
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv71 145/215 PAR
+    last text: What will TYPHLOSION do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T14:44:21Z took 2.68s
+$ fight 1 | fight 1 | b
+> fight 1
+  SNORLAX hesitated. It won’t attack DEBUG!
+  TYPHLOSION used FLAMETHROWER!
+  -> menu; you TYPHLOSION 145/215 PAR, foe: SNORLAX lv69 HP bar 12/48 
+> fight 1
+  Foe SNORLAX used REST!
+  Foe SNORLAX went to sleep!
+  Foe SNORLAX regained health!
+  TYPHLOSION is paralyzed! It can’t move!
+  -> menu; you TYPHLOSION 145/215 PAR, foe: SNORLAX lv69 HP bar 48/48 SLP
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv71 hp 145/215 PAR
+    foe: SNORLAX lv69 HP bar 48/48 SLP
+      move 1: FLAMETHROWER FIRE pp 12 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: STRENGTH (HM04) NORMAL pp 14 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: POLIWRATH lv76 157/247 
+    party 2: AMPHAROS lv66 59/216 
+    party 3: PILOSWINE lv66 0/229 FNT
+    party 4: URSARING lv56 174/174 
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv71 145/215 PAR
+    last text: What will TYPHLOSION do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T14:44:29Z took 4.15s
+$ switch URSARING | fight 4 | b
+> switch URSARING
+  SNORLAX♂
+  TYPHLOSION, that’s enough! Come back!
+  Go! URSARING!
+  URSARING♂
+  Foe SNORLAX is fast asleep.
+  What will URSARING do?
+  -> menu; out now: URSARING 174/174
+> fight 4
+  URSARING used THRASH!
+  Foe SNORLAX is fast asleep.
+  URSARING used THRASH!
+  A critical hit!
+  Foe SNORLAX woke up!
+  Foe SNORLAX used BODY SLAM!
+  A critical hit!
+  URSARING fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: URSARING lv56 hp 0/174 
+    foe: SNORLAX lv69 HP bar 12/48 
+      move 1: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 2: SLASH NORMAL pp 20 power 70 accuracy 100  The foe is slashed with claws, etc. It has a high critical-hit ratio.
+      move 3: SNORE NORMAL pp 15 power 40 accuracy 100  An attack that can be used only while asleep. It may cause flinching.
+      move 4: THRASH NORMAL pp 19 power 90 accuracy 100  The user rampages about for two to three turns, then becomes confused.
+    party 1: URSARING lv56 0/174 FNT
+    party 2: AMPHAROS lv66 59/216 
+    party 3: POLIWRATH lv76 157/247 
+    party 4: TYPHLOSION lv71 145/215 PAR
+    party 5: PIDGEOT lv57 179/179 
+    party 6: PILOSWINE lv66 0/229 FNT
+    last text: 
+[TeamRocketBase_B3F (8,5) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T14:44:33Z took 2.41s
+$ switch POLIWRATH | fight 4 | b
+> switch POLIWRATH
+  SNORLAX♂
+  Go for it, POLIWRATH!
+  POLIWRATH♀
+  -> menu; out now: POLIWRATH 157/247
+> fight 4
+  POLIWRATH used STRENGTH!
+  Foe SNORLAX used REST!
+  Foe SNORLAX went to sleep!
+  Foe SNORLAX regained health!
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 157/247 , foe: SNORLAX lv69 HP bar 48/48 SLP
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv76 hp 157/247 
+    foe: SNORLAX lv69 HP bar 48/48 SLP
+      move 1: WATERFALL (HM07) WATER pp 14 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF (HM03) WATER pp 4 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH (HM04) NORMAL pp 14 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: POLIWRATH lv76 157/247 
+    party 2: AMPHAROS lv66 59/216 
+    party 3: PILOSWINE lv66 0/229 FNT
+    party 4: URSARING lv56 0/174 FNT
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv71 145/215 PAR
+    last text: What will POLIWRATH do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T14:44:38Z took 2.24s
+$ fight 1 | fight 1 | b
+> fight 1
+  POLIWRATH used WATERFALL!
+  Foe SNORLAX is fast asleep.
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 157/247 , foe: SNORLAX lv69 HP bar 40/48 SLP
+> fight 1
+  POLIWRATH used WATERFALL!
+  Foe SNORLAX is fast asleep.
+  -> menu; you POLIWRATH 157/247 , foe: SNORLAX lv69 HP bar 31/48 SLP
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv76 hp 157/247 
+    foe: SNORLAX lv69 HP bar 31/48 SLP
+      move 1: WATERFALL (HM07) WATER pp 12 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF (HM03) WATER pp 4 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH (HM04) NORMAL pp 14 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: POLIWRATH lv76 157/247 
+    party 2: AMPHAROS lv66 59/216 
+    party 3: PILOSWINE lv66 0/229 FNT
+    party 4: URSARING lv56 0/174 FNT
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv71 145/215 PAR
+    last text: What will POLIWRATH do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T14:44:51Z took 1.62s
+$ use REVIVE PILOSWINE | b
+> use REVIVE PILOSWINE
+  chose party member 6: PILOSWINE lv66
+  Foe SNORLAX woke up!
+  SNORLAX hesitated. It won’t attack DEBUG!
+  -> menu
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv76 hp 157/247 
+    foe: SNORLAX lv69 HP bar 31/48 
+      move 1: WATERFALL (HM07) WATER pp 12 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF (HM03) WATER pp 4 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH (HM04) NORMAL pp 14 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: POLIWRATH lv76 157/247 
+    party 2: AMPHAROS lv66 59/216 
+    party 3: PILOSWINE lv66 114/229 
+    party 4: URSARING lv56 0/174 FNT
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv71 145/215 PAR
+    last text: What will POLIWRATH do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T14:44:54Z took 1.82s
+$ use FULL_RESTORE PILOSWINE | b
+> use FULL_RESTORE PILOSWINE
+  chose party member 6: PILOSWINE lv66
+  Foe SNORLAX used BODY SLAM!
+  POLIWRATH is paralyzed! It may be unable to move!
+  What will POLIWRATH do?
+  -> menu
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv76 hp 106/247 PAR
+    foe: SNORLAX lv69 HP bar 31/48 
+      move 1: WATERFALL (HM07) WATER pp 12 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF (HM03) WATER pp 4 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH (HM04) NORMAL pp 14 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: POLIWRATH lv76 106/247 PAR
+    party 2: AMPHAROS lv66 59/216 
+    party 3: PILOSWINE lv66 229/229 
+    party 4: URSARING lv56 0/174 FNT
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv71 145/215 PAR
+    last text: What will POLIWRATH do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T14:44:58Z took 2.93s
+$ switch PILOSWINE | fight 1 | b
+> switch PILOSWINE
+  SNORLAX♂
+  POLIWRATH, that’s enough! Come back!
+  Do it! PILOSWINE!
+  PILOSWINE♂
+  Foe SNORLAX used BODY SLAM!
+  What will PILOSWINE do?
+  -> menu; out now: PILOSWINE 162/229
+> fight 1
+  PILOSWINE used EARTHQUAKE!
+  Foe SNORLAX used BODY SLAM!
+  PILOSWINE is paralyzed! It may be unable to move!
+  -> menu; you PILOSWINE 95/229 PAR, foe: SNORLAX lv69 HP bar 14/48 
+> b
+  TRAINER battle; battle
+    you: PILOSWINE lv66 hp 95/229 PAR
+    foe: SNORLAX lv69 HP bar 14/48 
+      move 1: EARTHQUAKE GROUND pp 6 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: TAKE_DOWN NORMAL pp 20 power 90 accuracy 85  A reckless, full- body charge attack that also hurts the user a little.
+      move 3: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 4: ROCK_SMASH (HM06) FIGHT pp 15 power 20 accuracy 100  An attack that may also cut DEFENSE. It can also smash cracked boulders.
+    party 1: POLIWRATH lv76 106/247 PAR
+    party 2: AMPHAROS lv66 59/216 
+    party 3: PILOSWINE lv66 95/229 PAR
+    party 4: URSARING lv56 0/174 FNT
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv71 145/215 PAR
+    last text: What will PILOSWINE do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T14:45:02Z took 2.35s
+$ fight 1 | b
+> fight 1
+  SNORLAX hesitated. It won’t attack DEBUG!
+  PILOSWINE used EARTHQUAKE!
+  Foe SNORLAX fainted! /
+  POLIWRATH gained 379 EXP. Points! /
+  PILOSWINE gained 379 EXP. Points! /
+  TYPHLOSION gained 1518 EXP. Points! /
+  TEAM ROCKET MAX is about to use DRAGONITE. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: PILOSWINE lv66 hp 95/229 PAR
+    foe: SNORLAX lv69 HP bar 0/48 
+      move 1: EARTHQUAKE GROUND pp 5 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: TAKE_DOWN NORMAL pp 20 power 90 accuracy 85  A reckless, full- body charge attack that also hurts the user a little.
+      move 3: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 4: ROCK_SMASH (HM06) FIGHT pp 15 power 20 accuracy 100  An attack that may also cut DEFENSE. It can also smash cracked boulders.
+    party 1: POLIWRATH lv76 106/247 PAR
+    party 2: AMPHAROS lv66 59/216 
+    party 3: PILOSWINE lv66 95/229 PAR
+    party 4: URSARING lv56 0/174 FNT
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv71 145/215 PAR
+    last text: TEAM ROCKET MAX is about to use DRAGONITE. / Will DEBUG change POKéMON?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+

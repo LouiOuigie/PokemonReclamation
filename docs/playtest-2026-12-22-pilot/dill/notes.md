@@ -41,3 +41,6 @@ Known story: was Kanto Champion, lost team to Team Rocket, restarted in Johto, t
 - 83 min: reached them after ~4 min of maze trial and error: rival SILVER. Beat him (Haunter, Zubat, Bayleef, Magnemite) with Quilava alone.
 - 84 min: beasts fled, Eusine spoke, ladder led back to the entrance. Next: check Morty at the Gym.
 - 86-89 min: Gym is open. Invisible floor: wrong step = back to start. Safe so far: from 1st trainer's spot go RIGHT 3 (of him), then straight UP. Beat 2 trainers; 3 of 4 fainted to the second one (Curse + confusion). Heal.
+- 93 min: path found by falling: UP4, LEFT3, UP2 (trainer), RIGHT3, UP to Morty. 3 gym trainers, about 4 min of trial and error.
+- 94 min: 4th trainer beaten on the last stretch; from there LEFT1 then up to Morty.
+- 96 min: LOSS 1 to Morty (entered hurt-ish, no heal after 4th trainer: only Quilava/Drowzee/Pidgeotto). Haunter25, Stantler27 (Stomp, Astonish, sleep), Misdreavus26. Retry: Flaaffy leads, Quilava for Stantler.
