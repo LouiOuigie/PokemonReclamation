@@ -161,3 +161,14 @@ Prior knowledge of this particular game's story: nothing specific. It looks like
 - 321-327m: HESITATION, very big: Lighthouse climb. Reached 4F and 5F repeatedly via ladders/holes, never found 6F (Jasmine). Ladder pairs, pockets and floors look the same; floor banner only flashes on arrival. Wanted: a shortcut/lift once you have the medicine, or distinct landmarks per floor.
 - 327m: STOPPED as stuck, inside the Lighthouse (4F, room with the girl trainer and two ladders in a walled pocket). Pidgeotto35, Bayleef28, Graveler35, Poliwag9, Togepi6, all healthy. SECRETPOTION in Key Items. No losses (blackouts) this part. Last save: outside Olivine Center, 321m. Did not save inside, no reset.
 - Next idea: map 5F-6F ladder by ladder with the floor banner after each; or get STRENGTH (source unknown) and go back to CHUCK.
+
+## Part 14
+- 327m: Start Lighthouse 4F with the friend's route. Worked first time; at Jasmine by 327m, medicine handed over 328m. Right-side holes took me straight down and out. Fun to finally finish it.
+- 328-330m: Goal: Olivine Gym (assignment + Jasmine is its Leader). Read both player pages (FAQ confirms: Jasmine next; Strength from a sailor in the Olivine cafe). Saved in Olivine Center 329m. Found the Gym top left of town.
+- 331-334m: LOSS 1 to Jasmine (Magneton 39, Omastar 40, Steelix 42 seen). No potions in bag and I didn't check first: my mistake.
+- 335m: Money 43884. Bought 11 Hyper Potions (no Revive sold here). Saved in Gym.
+- 336-338m: LOSS 2. Found a 4th: Skarmory 39 (ground moves can't hit it). Graveler went 92 -> 1 and later fainted.
+- 339m: Saved beside Jasmine (before attempt 3).
+- 339-342m: LOSS 3. Mashing A picked Rollout by accident on turn 1 (still beat Magneton). Bayleef beat Omastar. Graveler fainted from 84/98 on the first Skarmory turn. Pidgeotto + potions could not outlast Steel Wing (~50 per hit).
+- 342m: STOPPED (three losses in a row). Standing healed in Olivine Pokemon Center. Graveler37, Pidgeotto35, Bayleef29, Poliwag9, Togepi6. About 3 Hyper Potions left. Did not save after loss 3, no reset.
+- Next idea: get a real Skarmory answer (Fire or Electric) or raise Bayleef/another by several levels; buy potions again first.

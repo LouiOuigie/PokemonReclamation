@@ -126,3 +126,7 @@ Known story: ex-KANTO Champion, restarted in JOHTO, eight badges, ROCKET driven 
 - 258-264: ICE PATH 1F. FAQ step 1 ice slides worked. "Walk right, up as far as you can, follow the floor back left" did not get me to the big sheet: from just under the wall below the top ice, every route looped back to the frozen ramp. Floor vs rock/wall hard to read; wild ZUBATs; no REPEL.
 - 264: STOPPED, stuck (believed). No WATERFALL, League not tried. No losses. Not saved, session intact. Screenshot bramble-70528.png.
 - Next idea: buy REPELs, re-enter the cave from ROUTE 44 and redo step 1, going further RIGHT before going up.
+
+## Part 11
+Known story: ex-KANTO Champion, team lost to TEAM ROCKET, restarted in JOHTO with ELM's POKeMON, all eight badges, ROCKET driven out of the RADIO TOWER. (I also know GSC generally: WATERFALL, New Bark -> Tohjo Falls -> Victory Road -> League. Hack may differ.)
+- Start (264): ICE PATH 1F. Goal from the assignment: HM07, then League. Following the friend's exact steps (assignment).

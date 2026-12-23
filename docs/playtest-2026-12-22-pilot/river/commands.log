@@ -144194,3 +144194,590 @@ $ fight 3 | fight 3 | fight 3 | fight 3 | text 60 | b | state
     GOLBAT       lv 27  hp 81/81       SUPERSONIC, BITE, WING_ATTACK, CONFUSE_RAY
 [CeruleanCave_1F (34,19) facing UP; battle]
 
+### 2026-12-23T22:50:51Z took 3.07s
+$ fight 3 | fight 3 | fight 3 | fight 3 | fight 3 | text 60 | b | state
+> fight 3
+  BLASTOISE is fast asleep.
+  Wild PARASECT used SLASH!
+  A critical hit!
+  -> menu; you BLASTOISE 137/201 SLP, foe: PARASECT lv49 HP bar 26/48 
+> fight 3
+  BLASTOISE is fast asleep.
+  Wild PARASECT used SPORE!
+  BLASTOISE is already asleep!
+  -> menu; you BLASTOISE 137/201 SLP, foe: PARASECT lv49 HP bar 26/48 
+> fight 3
+  BLASTOISE is fast asleep.
+  Wild PARASECT used SLASH!
+  -> menu; you BLASTOISE 121/201 SLP, foe: PARASECT lv49 HP bar 26/48 
+> fight 3
+  BLASTOISE woke up!
+  BLASTOISE used BITE!
+  Wild PARASECT flinched!
+  -> menu; you BLASTOISE 121/201 , foe: PARASECT lv49 HP bar 8/48 
+> fight 3
+  BLASTOISE used BITE!
+  Wild PARASECT fainted! /
+  PSYDUCK gained 448 EXP. Points! /
+  BLASTOISE gained 448 EXP. Points! /
+  -> battle over
+> text 60
+  -> free to move
+> b
+  not in a battle
+> state
+  frame 240233  overworld
+  map CeruleanCave_1F (1.72)  x 34 y 19  money 156
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    PSYDUCK      lv 32  hp 79/79       DISABLE, CONFUSION, SCREECH, PSYCH_UP
+    BLASTOISE    lv 66  hp 121/201     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    ZAPDOS       lv 78  hp 0/238       THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    GLOOM        lv 25  hp 70/70       POISON_POWDER, STUN_SPORE, SLEEP_POWDER, ACID
+    WEEPINBELL   lv 25  hp 72/72       SLEEP_POWDER, POISON_POWDER, STUN_SPORE, ACID
+    GOLBAT       lv 27  hp 81/81       SUPERSONIC, BITE, WING_ATTACK, CONFUSE_RAY
+[CeruleanCave_1F (34,19) facing UP; free to move]
+
+### 2026-12-23T22:50:54Z took 1.04s
+$ walk up 4 | walk down 6 | walk up 6 | walk down 6 | walk up 6 | walk down 6 | walk up 6 | walk down 6 | walk up 6 | walk down 6 | walk up 6 | wait battle-menu 1500 | b
+> walk up 4
+  at (34,15), moved 4 of 4
+> walk down 6
+  at (34,21), moved 6 of 6
+> walk up 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> wait battle-menu 1500
+  battle-menu at frame 241017
+> b
+  WILD battle; battle
+    you: PSYDUCK lv32 hp 79/79 
+    foe: MAGNETON lv49 HP bar 48/48 
+      move 1: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 2: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 3: SCREECH NORMAL pp 40 power - accuracy 85  An ear-splitting screech is emitted to sharply reduce the foe’s DEFENSE.
+      move 4: PSYCH_UP NORMAL pp 10 power - accuracy -  The user hypnotizes itself into copying any stat change made by the foe.
+    party 1: PSYDUCK lv32 79/79 
+    party 2: BLASTOISE lv66 121/201 
+    party 3: ZAPDOS lv78 0/238 FNT
+    party 4: GLOOM lv25 70/70 
+    party 5: WEEPINBELL lv25 72/72 
+    party 6: GOLBAT lv27 81/81 
+    last text: What will PSYDUCK do?
+[CeruleanCave_1F (34,20) facing UP; battle]
+
+### 2026-12-23T22:50:57Z took 2.08s
+$ switch BLASTOISE | fight 1 | fight 1 | fight 1 | text 60 | b | state
+> switch BLASTOISE
+  MAGNETON
+  PSYDUCK, that’s enough! Come back!
+  Go! BLASTOISE!
+  BLASTOISE♂
+  Wild MAGNETON used TRI ATTACK!
+  What will BLASTOISE do?
+  -> menu; out now: BLASTOISE 109/201
+> fight 1
+  BLASTOISE used WATERFALL!
+  Wild MAGNETON fainted! /
+  PSYDUCK gained 563 EXP. Points! /
+  BLASTOISE gained 563 EXP. Points! /
+  -> battle over
+> fight 1
+  -> battle over
+> fight 1
+  -> battle over
+> text 60
+  -> free to move
+> b
+  not in a battle
+> state
+  frame 243065  overworld
+  map CeruleanCave_1F (1.72)  x 34 y 20  money 156
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    PSYDUCK      lv 32  hp 79/79       DISABLE, CONFUSION, SCREECH, PSYCH_UP
+    BLASTOISE    lv 66  hp 109/201     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    ZAPDOS       lv 78  hp 0/238       THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    GLOOM        lv 25  hp 70/70       POISON_POWDER, STUN_SPORE, SLEEP_POWDER, ACID
+    WEEPINBELL   lv 25  hp 72/72       SLEEP_POWDER, POISON_POWDER, STUN_SPORE, ACID
+    GOLBAT       lv 27  hp 81/81       SUPERSONIC, BITE, WING_ATTACK, CONFUSE_RAY
+[CeruleanCave_1F (34,20) facing UP; free to move]
+
+### 2026-12-23T22:51:03Z took 3.57s
+$ walk up 5 | walk down 6 | walk up 6 | walk down 6 | walk up 6 | walk down 6 | walk up 6 | walk down 6 | walk up 6 | walk down 6 | walk up 6 | wait battle-menu 1500 | switch BLASTOISE | fight 1 | text 60 | b
+> walk up 5
+  at (34,15), moved 5 of 5
+> walk down 6
+  at (34,21), moved 6 of 6
+> walk up 6
+  at (34,15), moved 6 of 6
+> walk down 6
+  at (34,21), moved 6 of 6
+> walk up 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> wait battle-menu 1500
+  battle-menu at frame 244141
+> switch BLASTOISE
+  PRIMEAPE♂
+  PSYDUCK, that’s enough! Come back!
+  Go! BLASTOISE!
+  BLASTOISE♂
+  Wild PRIMEAPE used SWAGGER!
+  BLASTOISE’s ATTACK sharply rose!
+  BLASTOISE became confused!
+  What will BLASTOISE do?
+  -> menu; out now: BLASTOISE 109/201
+> fight 1
+  BLASTOISE is confused!
+  BLASTOISE used WATERFALL!
+  Wild PRIMEAPE used CROSS CHOP!
+  A critical hit!
+  -> menu; you BLASTOISE 30/201 , foe: PRIMEAPE lv52 HP bar 3/48 
+> text 60
+  -> a battle started (b shows it)
+> b
+  WILD battle; battle
+    you: BLASTOISE lv66 hp 30/201 
+    foe: PRIMEAPE lv52 HP bar 3/48 
+      move 1: WATERFALL (HM07) WATER pp 13 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 22 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: PSYDUCK lv32 79/79 
+    party 2: BLASTOISE lv66 30/201 
+    party 3: ZAPDOS lv78 0/238 FNT
+    party 4: GLOOM lv25 70/70 
+    party 5: WEEPINBELL lv25 72/72 
+    party 6: GOLBAT lv27 81/81 
+    last text: What will BLASTOISE do?
+[CeruleanCave_1F (34,18) facing UP; battle]
+
+### 2026-12-23T22:51:06Z took 1.30s
+$ fight 2 | text 60 | b | state
+> fight 2
+  BLASTOISE snapped out of confusion!
+  BLASTOISE used WATER PULSE!
+  Wild PRIMEAPE fainted! /
+  PSYDUCK gained 553 EXP. Points! /
+  PSYDUCK grew to LV. 33! /
+  BLASTOISE gained 553 EXP. Points! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> text 60
+  -> a battle started (b shows it)
+> b
+  WILD battle; battle (another screen: party, bag, summary)
+    you: BLASTOISE lv66 hp 30/201 
+    foe: PRIMEAPE lv52 HP bar 0/48 
+      move 1: WATERFALL (HM07) WATER pp 13 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WATER_PULSE WATER pp 19 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 22 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: PSYDUCK lv33 81/81 
+    party 2: BLASTOISE lv66 30/201 
+    party 3: ZAPDOS lv78 0/238 FNT
+    party 4: GLOOM lv25 70/70 
+    party 5: WEEPINBELL lv25 72/72 
+    party 6: GOLBAT lv27 81/81 
+    last text: BLASTOISE gained 553 EXP. Points! /
+> state
+  frame 248023  not in the overworld (menu, battle or script screen)
+  map CeruleanCave_1F (1.72)  x 34 y 18  money 156
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    PSYDUCK      lv 33  hp 81/81       DISABLE, CONFUSION, SCREECH, PSYCH_UP
+    BLASTOISE    lv 66  hp 30/201      WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    ZAPDOS       lv 78  hp 0/238       THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    GLOOM        lv 25  hp 70/70       POISON_POWDER, STUN_SPORE, SLEEP_POWDER, ACID
+    WEEPINBELL   lv 25  hp 72/72       SLEEP_POWDER, POISON_POWDER, STUN_SPORE, ACID
+    GOLBAT       lv 27  hp 81/81       SUPERSONIC, BITE, WING_ATTACK, CONFUSE_RAY
+[CeruleanCave_1F (34,18) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T22:51:10Z took 2.73s
+$ frames 2000 | press A | frames 600 | press A | frames 300 | press A | frames 200 | state | shot
+> frames 2000
+  frame=250023
+> press A
+  frame=250039
+> frames 600
+  frame=250639
+> press A
+  frame=250655
+> frames 300
+  frame=250955
+> press A
+  frame=250971
+> frames 200
+  frame=251171
+> state
+  frame 251171  overworld
+  map CeruleanCave_1F (1.72)  x 34 y 18  money 156
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    GOLDUCK      lv 33  hp 101/101     DISABLE, CONFUSION, SCREECH, PSYCH_UP
+    BLASTOISE    lv 66  hp 30/201      WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    ZAPDOS       lv 78  hp 0/238       THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    GLOOM        lv 25  hp 70/70       POISON_POWDER, STUN_SPORE, SLEEP_POWDER, ACID
+    WEEPINBELL   lv 25  hp 72/72       SLEEP_POWDER, POISON_POWDER, STUN_SPORE, ACID
+    GOLBAT       lv 27  hp 81/81       SUPERSONIC, BITE, WING_ATTACK, CONFUSE_RAY
+> shot
+  .reclamation/emu/river/shots/river-1798066270198.png
+[CeruleanCave_1F (34,18) facing UP; free to move]
+
+### 2026-12-23T22:51:24Z took 1.56s
+$ lead GOLBAT | walk up 3 | walk down 6 | walk up 6 | walk down 6 | walk up 6 | walk down 6 | walk up 6 | walk down 6 | walk up 6 | walk down 6 | walk up 6 | wait battle-menu 1500 | b
+> lead GOLBAT
+  party now: GOLBAT, BLASTOISE, ZAPDOS, GLOOM, WEEPINBELL, GOLDUCK
+> walk up 3
+  at (34,15), moved 3 of 3
+> walk down 6
+  at (34,21), moved 6 of 6
+> walk up 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> wait battle-menu 1500
+  battle-menu at frame 252627
+> b
+  WILD battle; battle
+    you: GOLBAT lv27 hp 81/81 
+    foe: PARASECT lv49 HP bar 48/48 
+      move 1: SUPERSONIC NORMAL pp 20 power - accuracy 55  The user generates odd sound waves. It may confuse the foe.
+      move 2: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 3: WING_ATTACK FLYING pp 35 power 60 accuracy 100  The foe is struck with large, imposing wings spread wide.
+      move 4: CONFUSE_RAY GHOST pp 10 power - accuracy 100  The foe is exposed to a sinister ray that triggers confusion.
+    party 1: GOLBAT lv27 81/81 
+    party 2: BLASTOISE lv66 30/201 
+    party 3: ZAPDOS lv78 0/238 FNT
+    party 4: GLOOM lv25 70/70 
+    party 5: WEEPINBELL lv25 72/72 
+    party 6: GOLDUCK lv33 101/101 
+    last text: What will GOLBAT do?
+[CeruleanCave_1F (34,20) facing UP; battle]
+
+### 2026-12-23T22:51:27Z took 1.13s
+$ run | walk up 5 | walk down 6 | walk up 6 | walk down 6 | walk up 6 | walk down 6 | walk up 6 | walk down 6 | walk up 6 | walk down 6 | walk up 6 | wait battle-menu 1500 | b
+> run
+  Got away safely! /
+  -> battle over
+> walk up 5
+  at (34,15), moved 5 of 5
+> walk down 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> wait battle-menu 1500
+  battle-menu at frame 253572
+> b
+  WILD battle; battle
+    you: GOLBAT lv27 hp 81/81 
+    foe: DITTO lv52 HP bar 48/48 
+      move 1: SUPERSONIC NORMAL pp 20 power - accuracy 55  The user generates odd sound waves. It may confuse the foe.
+      move 2: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 3: WING_ATTACK FLYING pp 35 power 60 accuracy 100  The foe is struck with large, imposing wings spread wide.
+      move 4: CONFUSE_RAY GHOST pp 10 power - accuracy 100  The foe is exposed to a sinister ray that triggers confusion.
+    party 1: GOLBAT lv27 81/81 
+    party 2: BLASTOISE lv66 30/201 
+    party 3: ZAPDOS lv78 0/238 FNT
+    party 4: GLOOM lv25 70/70 
+    party 5: WEEPINBELL lv25 72/72 
+    party 6: GOLDUCK lv33 101/101 
+    last text: What will GOLBAT do?
+[CeruleanCave_1F (34,20) facing DOWN; battle]
+
+### 2026-12-23T22:51:29Z took 0.74s
+$ run | walk up 5 | walk down 6 | walk up 6 | walk down 6 | walk up 6 | walk down 6 | walk up 6 | walk down 6 | walk up 6 | walk down 6 | walk up 6 | wait battle-menu 1500 | b
+> run
+  Can’t escape! /
+  Wild DITTO used TRANSFORM!
+  Wild DITTO transformed into GOLBAT!
+  What will GOLBAT do?
+  -> menu
+> walk up 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> wait battle-menu 1500
+  battle-menu at frame 254157
+> b
+  WILD battle; battle
+    you: GOLBAT lv27 hp 81/81 
+    foe: GOLBAT lv52 HP bar 48/48 
+      move 1: SUPERSONIC NORMAL pp 20 power - accuracy 55  The user generates odd sound waves. It may confuse the foe.
+      move 2: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 3: WING_ATTACK FLYING pp 35 power 60 accuracy 100  The foe is struck with large, imposing wings spread wide.
+      move 4: CONFUSE_RAY GHOST pp 10 power - accuracy 100  The foe is exposed to a sinister ray that triggers confusion.
+    party 1: GOLBAT lv27 81/81 
+    party 2: BLASTOISE lv66 30/201 
+    party 3: ZAPDOS lv78 0/238 FNT
+    party 4: GLOOM lv25 70/70 
+    party 5: WEEPINBELL lv25 72/72 
+    party 6: GOLDUCK lv33 101/101 
+    last text: What will GOLBAT do?
+[CeruleanCave_1F (34,20) facing DOWN; battle]
+
+### 2026-12-23T22:51:31Z took 0.47s
+$ run
+> run
+  Got away safely! /
+  -> battle over
+[CeruleanCave_1F (34,20) facing DOWN; free to move]
+
+### 2026-12-23T22:51:33Z took 0.94s
+$ walk up 5 | walk down 6 | walk up 6 | walk down 6 | walk up 6 | walk down 6 | walk up 6 | walk down 6 | walk up 6 | walk down 6 | walk up 6 | wait battle-menu 1500 | b
+> walk up 5
+  at (34,15), moved 5 of 5
+> walk down 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> wait battle-menu 1500
+  battle-menu at frame 255111
+> b
+  WILD battle; battle
+    you: GOLBAT lv27 hp 81/81 
+    foe: MACHOKE lv46 HP bar 48/48 
+      move 1: SUPERSONIC NORMAL pp 20 power - accuracy 55  The user generates odd sound waves. It may confuse the foe.
+      move 2: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 3: WING_ATTACK FLYING pp 35 power 60 accuracy 100  The foe is struck with large, imposing wings spread wide.
+      move 4: CONFUSE_RAY GHOST pp 10 power - accuracy 100  The foe is exposed to a sinister ray that triggers confusion.
+    party 1: GOLBAT lv27 81/81 
+    party 2: BLASTOISE lv66 30/201 
+    party 3: ZAPDOS lv78 0/238 FNT
+    party 4: GLOOM lv25 70/70 
+    party 5: WEEPINBELL lv25 72/72 
+    party 6: GOLDUCK lv33 101/101 
+    last text: What will GOLBAT do?
+[CeruleanCave_1F (34,19) facing DOWN; battle]
+
+### 2026-12-23T22:51:38Z took 2.71s
+$ fight 3 | ball ULTRA_BALL | b
+> fight 3
+  GOLBAT used WING ATTACK!
+  It’s super effective!
+  Wild MACHOKE used CROSS CHOP!
+  It’s not very effective…
+  -> menu; you GOLBAT 57/81 , foe: MACHOKE lv46 HP bar 36/48 
+> ball ULTRA_BALL
+  MACHOKE♂
+  RIVER used ULTRA BALL!
+  Gotcha! MACHOKE was caught! /
+  MACHOKE’s data was added to the POKéDEX. /
+  Give a nickname to the captured MACHOKE?
+  MACHOKE was transferred to BILL’S PC. / It was placed in BOX “BOX1.”
+  -> battle over
+> b
+  not in a battle
+[CeruleanCave_1F (34,19) facing DOWN; free to move]
+
+### 2026-12-23T22:51:49Z took 4.20s
+$ travel 33 20 | travel 33 21 | walk down 1 | frames 200 | travel 4 14 | walk right 1 | press A | frames 60 | press A | frames 60 | press A | frames 200 | travel 19 0 | walk up 1 | frames 60 | travel 7 25 | walk left 1 | travel 11 39 | walk down 1 | frames 60 | travel 22 20 | walk up 1 | frames 100 | state
+> travel 33 20
+  at (33,20)
+> travel 33 21
+  went through (walking DOWN): now in CeruleanCity (1,13)
+> walk down 1
+  at (1,14), moved 1 of 1
+> frames 200
+  frame=258169
+> travel 4 14
+  at (4,14)
+> walk right 1
+  at (5,14), moved 1 of 1
+> press A
+  frame=258776
+> frames 60
+  frame=258836
+> press A
+  frame=258852
+> frames 60
+  frame=258912
+> press A
+  frame=258928
+> frames 200
+  frame=259128
+> travel 19 0
+  at (19,0)
+> walk up 1
+  went through a warp to Route24 (7,39)
+> frames 60
+  frame=259480
+> travel 7 25
+  ran from TENTACOOL lv7: -> battle over
+  at (7,25)
+> walk left 1
+  at (6,25), moved 1 of 1
+> travel 11 39
+  at (11,39)
+> walk down 1
+  went through a warp to CeruleanCity (23,0)
+> frames 60
+  frame=260851
+> travel 22 20
+  at (22,20)
+> walk up 1
+  at (22,19), moved 1 of 1
+> frames 100
+  frame=261293
+> state
+  frame 261293  overworld
+  map CeruleanCity_PokemonCenter_1F (7.3)  x 7 y 8  money 156
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    GOLBAT       lv 27  hp 57/81       SUPERSONIC, BITE, WING_ATTACK, CONFUSE_RAY
+    BLASTOISE    lv 66  hp 30/201      WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    ZAPDOS       lv 78  hp 0/238       THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    GLOOM        lv 25  hp 70/70       POISON_POWDER, STUN_SPORE, SLEEP_POWDER, ACID
+    WEEPINBELL   lv 25  hp 72/72       SLEEP_POWDER, POISON_POWDER, STUN_SPORE, ACID
+    GOLDUCK      lv 33  hp 101/101     DISABLE, CONFUSION, SCREECH, PSYCH_UP
+[CeruleanCity_PokemonCenter_1F (7,8) facing UP; free to move]
+
+### 2026-12-23T22:51:55Z took 3.03s
+$ goto 7 4 | press UP | press A | text 60 | press A | text 60 | goto 11 2 | press UP | press A | text 30 | press A | text 30 | press A | frames 90 | press DOWN | press A | frames 150 | shot | state
+> goto 7 4
+  at (7,4)
+> press UP
+  frame=261374
+> press A
+  frame=261390
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=261778
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> goto 11 2
+  at (11,2)
+> press UP
+  frame=262779
+> press A
+  frame=262795
+> text 30
+  "RIVER booted up the PC."
+  "Which PC should be accessed?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=263073
+> text 30
+  "Accessed BILL’s PC."
+  "POKéMON Storage System opened."
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> press A
+  frame=264009
+> frames 90
+  frame=264099
+> press DOWN
+  frame=264115
+> press A
+  frame=264131
+> frames 150
+  frame=264281
+> shot
+  .reclamation/emu/river/shots/river-1798066315643.png
+> state
+  frame 264283  not in the overworld (menu, battle or script screen)
+  map CeruleanCity_PokemonCenter_1F (7.3)  x 11 y 2  money 156
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    GOLBAT       lv 27  hp 81/81       SUPERSONIC, BITE, WING_ATTACK, CONFUSE_RAY
+    BLASTOISE    lv 66  hp 201/201     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    ZAPDOS       lv 78  hp 238/238     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    GLOOM        lv 25  hp 70/70       POISON_POWDER, STUN_SPORE, SLEEP_POWDER, ACID
+    WEEPINBELL   lv 25  hp 72/72       SLEEP_POWDER, POISON_POWDER, STUN_SPORE, ACID
+    GOLDUCK      lv 33  hp 101/101     DISABLE, CONFUSION, SCREECH, PSYCH_UP
+[CeruleanCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
