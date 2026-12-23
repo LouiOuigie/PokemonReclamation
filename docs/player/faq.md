@@ -110,6 +110,24 @@ It is meant to be the hardest part of Johto. If you came straight from the last 
 
 </details>
 
+### The Farfetch'd in Ilex Forest keeps running in circles.
+
+Where it runs depends on which side of it you stand on when you talk to it. From the wrong side, it goes back to a place it has already been.
+
+<details>
+<summary>Show me the last step</summary>
+
+When it stops on the path along the bottom of the forest, near the building in the south-west, talk to it from its **right** side. It then runs home.
+
+</details>
+
+<details>
+<summary>Show me every step</summary>
+
+Stand on this side of it each time: below, below, above, left, above, right, below, above, right.
+
+</details>
+
 ### I'm stuck in the hideout under Mahogany Town.
 
 The locked doors need passwords, and the Rockets on the lowest floor know them. Battle them and listen to what they say afterwards. The diamond-shaped tiles on the floor take you between floors.
