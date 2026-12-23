@@ -150,3 +150,18 @@ Prior knowledge of this game's story: nothing
 - Party: QUILAVA 35 (starter; Flame Wheel/Aerial Ace, won the Jasmine fight), HARIYAMA "MUSCLE" 37 (Surf), HYPNO 32 (holds Exp. Share; Hypnosis mattered), SUDOWOODO 29 (Hard Stone, Strength), WEEPINBELL 24 (Cut, Sleep Powder, Acid), TOGEPI 5 (item-turn fodder only). Same team, no catches or drops.
 - Bag: 7 Super Potions, 4 Awakenings, 2 Revives, 1 Ether, 7 Poke Balls, 8 Great Balls, TM01/23/30/45/47, HM01/03/04.
 - Would do next: no next-Gym clue collected yet. Ask around Olivine; Route 42 / Lake of Rage (people mentioned a Gyarados swarm) is the likely way. Restock Hyper Potions at the Cianwood pharmacy if passing. Catch a Water type; train Quilava to 36 and Weepinbell.
+
+## Part 11 (from 130 min; stop at 170, next badge, 3 losses to one foe, or red flag)
+- [130-132m] Walked Olivine -> Route 39/38 -> Ecruteak -> Route 42 -> Mahogany. Clues: PC man "men in black at LAKE OF RAGE"; old man by the Gym "head north, check out LAKE OF RAGE".
+- [133-134m] Route 43 (toll gate takes ¥1000) -> Lake. Caught the red GYARADOS L42 with the last Great Ball (4 fainted on the way). LANCE: radio signal comes from MAHOGANY.
+- [136m] Gyarados into party, TOGEPI to PC BOX2; taught Surf. Mahogany shop stairs -> Rocket base.
+- Base route: B1F (3,14) stairs; B2F heal by Lance; B3F passwords from a grunt at (21,7) and one at (7,14); boss door (10,9); executive fight; Murkrow (7,2) says HAIL GIOVANNI; that opens the B2F generator door (14,12) (reach it via B3F (27,14)); faint the Electrodes (they Selfdestruct). Got HM09 Whirlpool.
+- [138m] QUILAVA -> TYPHLOSION (36). HYPNO learned PSYCHIC over Confusion.
+- [141-142m] Mahogany Gym: `goto 6 4` handles the ice. BEAT PRYCE first try -> GLACIERBADGE (7th Johto) + TM13 Ice Beam. No losses this part.
+- Harness: `auto N` loops 60 turns on a Disabled move; `text` at "Will you change POKeMON?" presses A into the party screen (press B twice).
+
+### Handoff (end of Part 11)
+- State: Mahogany Pokemon Center, party healed, SAVED after the badge. 7 Johto badges. Money 41448.
+- Party: TYPHLOSION 37, HARIYAMA "MUSCLE" 40 (Surf), GYARADOS 42 (female; Surf, Hydro Pump, Dragon Rage), HYPNO 37 (holds Exp. Share; Psychic), SUDOWOODO 29 (Hard Stone, Strength, Rock Slide), WEEPINBELL 25 (Cut, Sleep Powder). Why: Gyarados replaced Togepi as the Water type.
+- Bag: 8 Hyper Potions, 4 Revives, 4 Awakenings, 1 Ether, 7 Poke Balls, 1 Great Ball, TM01/13/23/30/45/47, HM01/03/04/09.
+- Would do next: the radio says TEAM ROCKET has taken over the RADIO TOWER in GOLDENROD CITY -> go there. Consider TM13 Ice Beam on Gyarados (over Dragon Rage). Train Sudowoodo and Weepinbell.

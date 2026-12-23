@@ -51076,3 +51076,142 @@ $ fight 3 | b
     last text: LEADER PRYCE is about to use SNEASEL. / Will DEBUG change POKéMON?
 [MahoganyGym (6,4) facing UP; battle]
 
+### 2026-12-23T04:04:52Z took 2.57s
+$ switch TYPHLOSION | fight 4 | b
+> switch TYPHLOSION
+  CLOYSTER♂
+  HYPNO, good! Come back!
+  Go! TYPHLOSION!
+  TYPHLOSION♂
+  TYPHLOSION is hurt by SPIKES!
+  LEADER PRYCE sent out SNEASEL!
+  SNEASEL♂
+  -> menu; out now: TYPHLOSION 85/107
+> fight 4
+  Foe SNEASEL used BRICK BREAK!
+  A critical hit!
+  TYPHLOSION used FLAME WHEEL!
+  It’s super effective!
+  Foe SNEASEL fainted! /
+  TYPHLOSION gained 607 EXP. Points! /
+  TYPHLOSION♂
+  TYPHLOSION grew to LV. 37! /
+  HYPNO gained 607 EXP. Points! /
+  Player defeated LEADER PRYCE! /
+  Ah, I am impressed by your prowess. / With your strong will, I know you will overcome all life’s obstacles. / You are worthy of this BADGE!
+  DEBUG got ¥4500 for winning! /
+  -> battle over; a script is running (use text): DEBUG received the GLACIERBADGE from PRYCE.
+> b
+  not in a battle
+[MahoganyGym (6,4) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T04:04:54Z took 1.14s
+$ text 80 | state | shot
+> text 80
+  "DEBUG received the GLACIERBADGE from PRYCE."
+  "That BADGE will raise the SPECIAL stats of POKéMON. / It also lets your POKéMON use WHIRLPOOL to get across real whirlpools. / And this… This is a gift from me!"
+  "DEBUG received TM13."
+  "DEBUG put the TM13 in the TM CASE."
+  "That TM contains ICE BEAM. / It inflicts damage and may freeze the target solid. / It demonstrates the harshness of winter."
+  -> free to move
+> state
+  frame 2247977  overworld
+  map MahoganyGym (43.86)  x 6 y 4  money 41448
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7]
+  party (6):
+    TYPHLOSION   lv 37  hp 25/110      QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 25  hp 71/71       VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HARIYAMA     lv 40  hp 66/172      FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    HYPNO        lv 37  hp 112/112   @EXP_SHARE  HYPNOSIS, DISABLE, PSYCHIC, HEADBUTT
+    SUDOWOODO    lv 29  hp 87/87     @HARD_STONE  STRENGTH (HM04), FLAIL, LOW_KICK, ROCK_SLIDE
+    GYARADOS     lv 42  hp 141/141     DRAGON_RAGE, SURF (HM03), TWISTER, HYDRO_PUMP
+> shot
+  .reclamation/emu/wren/shots/wren-1797998694260.png
+[MahoganyGym (6,4) facing UP; free to move]
+
+### 2026-12-23T04:04:57Z took 0.74s
+$ goto 5 17 | walk DOWN 1 | frames 60 | look
+> goto 5 17
+  went through (walking DOWN): now in MahoganyTown (6,13)
+> walk DOWN 1
+  at (6,14), moved 1 of 1
+> frames 60
+  frame=2248505
+> look
+  MahoganyTown (6,14) facing DOWN; script or conversation running (use text)
+        0         1         2
+        012345678901234567890
+     5 +.S..#vv.vv####..#### 
+     6 +..........####..#### 
+     7 +.........S#D##vv#D## 
+     8  ##....N.....N......N+
+     9  ##..................+
+    10  ##.#######...####### 
+    11  ###########.######## 
+    12  ##.#######...####### 
+    13  ##...#D#.S...##D#### 
+    14  ##....@...........## 
+    15  ##................## 
+    16  #################### 
+    17  #################### 
+    18 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (19, 8) FAT_MAN
+    (6, 8) OLD_MAN_1
+    (12, 8) LASS
+  doors/warps: (11,7)->MAHOGANY_TOWN_MART; (17,7)->MAHOGANY_TOWN_RED_GYARADOS_SPEECH_HOUSE; (15,13)->MAHOGANY_TOWN_POKEMON_CENTER_1F; (6,13)->MAHOGANY_GYM
+  signs/hidden: (1,5) (9,7) (9,13)
+  connections: left->ROUTE42; up->ROUTE43; right->ROUTE44
+  text: ...Crackle... Bzzt... / Every radio in MAHOGANY TOWN crackles at once... / This is TEAM ROCKET! We have taken over the RADIO TOWER in GOLDENROD CITY! / GIOVANNI! Can you hear us? Wherever you are, come back to us! / TEAM ROCKET is back! ...Bzzt...
+[MahoganyTown (6,14) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T04:05:01Z took 2.12s
+$ text 80 | goto 15 13 | text 80 | goto 7 4 | press UP | press A | text 60 | press A | text 80 | save | state | shot
+> text 80
+  "...Crackle... Bzzt... / Every radio in MAHOGANY TOWN crackles at once... / This is TEAM ROCKET! We have taken over the RADIO TOWER in GOLDENROD CITY! / GIOVANNI! Can you hear us? Wherever you are, come back to us! / TEAM ROCKET is back! ...Bzzt..."
+  -> free to move
+> goto 15 13
+  went through the door: now in MahoganyTown_PokemonCenter_1F (7,8)
+> text 80
+  "...Crackle... Bzzt... / Every radio in MAHOGANY TOWN crackles at once... / This is TEAM ROCKET! We have taken over the RADIO TOWER in GOLDENROD CITY! / GIOVANNI! Can you hear us? Wherever you are, come back to us! / TEAM ROCKET is back! ...Bzzt..."
+  -> free to move
+> goto 7 4
+  at (7,4)
+> press UP
+  frame=2249209
+> press A
+  frame=2249225
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=2249373
+> text 80
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> save
+  saved
+> state
+  frame 2250703  overworld
+  map MahoganyTown_PokemonCenter_1F (43.82)  x 7 y 4  money 41448
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7]
+  party (6):
+    TYPHLOSION   lv 37  hp 110/110     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 25  hp 71/71       VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HARIYAMA     lv 40  hp 172/172     FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    HYPNO        lv 37  hp 112/112   @EXP_SHARE  HYPNOSIS, DISABLE, PSYCHIC, HEADBUTT
+    SUDOWOODO    lv 29  hp 87/87     @HARD_STONE  STRENGTH (HM04), FLAIL, LOW_KICK, ROCK_SLIDE
+    GYARADOS     lv 42  hp 141/141     DRAGON_RAGE, SURF (HM03), TWISTER, HYDRO_PUMP
+> shot
+  .reclamation/emu/wren/shots/wren-1797998701330.png
+[MahoganyTown_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T04:05:08Z took 0.30s
+$ shot
+> shot
+  .reclamation/emu/wren/shots/wren-1797998708280.png
+[MahoganyTown_PokemonCenter_1F (7,4) facing UP; free to move]
+
