@@ -71,6 +71,19 @@ Kanto opens again at the end of the main story.
 
 Still stuck? It may be a bug. [Tell us where you are](../../../../issues/new/choose).
 
+### How do the switches under Goldenrod work?
+
+The **order** matters, not just which switches are on. Most shutters open and close out of sight. The Rockets down there talk about it, so listen to them after you beat them.
+
+If you lose track, turn all three switches **off**. That shuts everything, and you can start again.
+
+<details>
+<summary>Show me the order</summary>
+
+Start with all three off. Turn on **3**, then **2**, then **1**.
+
+</details>
+
 ### I'm lost in the Ice Path.
 
 On ice you slide until something stops you, so look for the rock that will stop you where you want to go. Look for ladders, not doors. Below the first floor you need **STRENGTH**.
