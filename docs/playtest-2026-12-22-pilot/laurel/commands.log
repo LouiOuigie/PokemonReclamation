@@ -93566,3 +93566,883 @@ $ buy REVIVE 2 | press B | text 10 | bag | state
     SUICUNE      lv 50  hp 163/163     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
 [EcruteakCity_Mart (4,3) facing LEFT; free to move]
 
+### 2026-12-23T08:20:08Z took 1.08s
+$ goto 4 7 | walk down 1 | frames 90 | press START | frames 40 | press A | frames 90 | press RIGHT | frames 10 | press DOWN | frames 10 | press DOWN | frames 10 | press A | frames 30 | shot
+> goto 4 7
+  went through (walking DOWN): now in EcruteakCity (30,21)
+> walk down 1
+  at (30,22), moved 1 of 1
+> frames 90
+  frame=3288034
+> press START
+  frame=3288050
+> frames 40
+  frame=3288090
+> press A
+  frame=3288106
+> frames 90
+  frame=3288196
+> press RIGHT
+  frame=3288212
+> frames 10
+  frame=3288222
+> press DOWN
+  frame=3288238
+> frames 10
+  frame=3288248
+> press DOWN
+  frame=3288264
+> frames 10
+  frame=3288274
+> press A
+  frame=3288290
+> frames 30
+  frame=3288320
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798014008012.png
+[EcruteakCity (30,22) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T08:20:11Z took 0.53s
+$ press UP | frames 10 | press A | frames 90 | shot
+> press UP
+  frame=3288338
+> frames 10
+  frame=3288348
+> press A
+  frame=3288364
+> frames 90
+  frame=3288454
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798014011194.png
+[EcruteakCity (30,22) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T08:20:15Z took 0.56s
+$ press B | frames 90 | press B | frames 90 | press START | frames 40 | shot
+> press B
+  frame=3288472
+> frames 90
+  frame=3288562
+> press B
+  frame=3288578
+> frames 90
+  frame=3288668
+> press START
+  frame=3288684
+> frames 40
+  frame=3288724
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798014014984.png
+[EcruteakCity (30,22) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T08:20:17Z took 0.41s
+$ press UP | frames 30 | shot
+> press UP
+  frame=3288742
+> frames 30
+  frame=3288772
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798014017780.png
+[EcruteakCity (30,22) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T08:20:20Z took 0.63s
+$ press A | frames 90 | press RIGHT | frames 10 | press DOWN | frames 10 | press DOWN | frames 10 | press A | frames 30 | shot
+> press A
+  frame=3288790
+> frames 90
+  frame=3288880
+> press RIGHT
+  frame=3288896
+> frames 10
+  frame=3288906
+> press DOWN
+  frame=3288922
+> frames 10
+  frame=3288932
+> press DOWN
+  frame=3288948
+> frames 10
+  frame=3288958
+> press A
+  frame=3288974
+> frames 30
+  frame=3289004
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798014020850.png
+[EcruteakCity (30,22) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T08:20:24Z took 0.68s
+$ press DOWN | frames 10 | press A | frames 120 | press RIGHT | frames 8 | press RIGHT | frames 8 | press RIGHT | frames 8 | press RIGHT | frames 8 | press RIGHT | frames 8 | shot
+> press DOWN
+  frame=3289022
+> frames 10
+  frame=3289032
+> press A
+  frame=3289048
+> frames 120
+  frame=3289168
+> press RIGHT
+  frame=3289184
+> frames 8
+  frame=3289192
+> press RIGHT
+  frame=3289208
+> frames 8
+  frame=3289216
+> press RIGHT
+  frame=3289232
+> frames 8
+  frame=3289240
+> press RIGHT
+  frame=3289256
+> frames 8
+  frame=3289264
+> press RIGHT
+  frame=3289280
+> frames 8
+  frame=3289288
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798014024204.png
+[EcruteakCity (30,22) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T08:20:29Z took 2.33s
+$ press A | frames 400 | text 10 | goto 11 7 | frames 90 | goto 4 3 | buy HYPER_POTION 5 | press B | text 10 | state
+> press A
+  frame=3289306
+> frames 400
+  frame=3289706
+> text 10
+  "Do what with this PKMN?"
+  -> free to move
+> goto 11 7
+  went through the door: now in MahoganyTown_Mart (4,7)
+> frames 90
+  frame=3290057
+> goto 4 3
+  at (4,3)
+> buy HYPER_POTION 5
+  error: no shop list opened: stand facing the clerk (`goto` him) and try again
+  (that failed: the rest of this call is skipped)
+[MahoganyTown_Mart (4,3) facing UP; free to move]
+
+### 2026-12-23T08:20:32Z took 1.36s
+$ walk left 1 | buy HYPER_POTION 5 | press B | text 10 | bag | state
+> walk left 1
+  at (4,3), moved 0 of 1 (blocked or turned)
+> buy HYPER_POTION 5
+  bought HYPER_POTION x5: spent 6000, money now 136
+> press B
+  frame=3292700
+> text 10
+  -> free to move
+> bag
+  ITEMS: X_ATTACK x1, AWAKENING x1, REVIVE x3, MOON_STONE x1, HYPER_POTION x6
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, VS_SEEKER x1, SQUIRTBOTTLE x1, GOOD_ROD x1, RED_SCALE x1, BASEMENT_KEY x1, KEYCARD x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: POKE_BALL x3, GREAT_BALL x2, ULTRA_BALL x1
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM05 x1, HM07 x1, HM09 x1, TM01 x1, TM23 x1, TM30 x1, TM35 x1, TM45 x1
+  BERRIES: -
+> state
+  frame 3292700  overworld
+  map MahoganyTown_Mart (43.80)  x 4 y 3  money 136
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 49  hp 168/168     WATERFALL (HM07), ICE_BEAM, HYDRO_PUMP, SURF (HM03)
+    MEGANIUM     lv 43  hp 135/135     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 36  hp 107/107     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    AMPHAROS     lv 48  hp 149/149     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, COTTON_SPORE
+    SUICUNE      lv 50  hp 163/163     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+[MahoganyTown_Mart (4,3) facing LEFT; free to move]
+
+### 2026-12-23T08:20:35Z took 0.68s
+$ goto 4 7 | walk down 1 | frames 90 | press START | frames 40 | shot
+> goto 4 7
+  went through (walking DOWN): now in MahoganyTown (11,7)
+> walk down 1
+  at (11,8), moved 1 of 1
+> frames 90
+  frame=3292984
+> press START
+  frame=3293000
+> frames 40
+  frame=3293040
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798014035408.png
+[MahoganyTown (11,8) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T08:20:39Z took 0.80s
+$ press A | frames 90 | press RIGHT | frames 10 | press DOWN | frames 10 | press DOWN | frames 10 | press A | frames 30 | press DOWN | frames 10 | press A | frames 120 | press RIGHT | frames 8 | press RIGHT | frames 8 | press RIGHT | frames 8 | press RIGHT | frames 8 | press DOWN | frames 8 | press DOWN | frames 8 | press DOWN | frames 8 | press DOWN | frames 8 | press DOWN | frames 8 | press DOWN | frames 8 | press DOWN | frames 8 | shot
+> press A
+  frame=3293058
+> frames 90
+  frame=3293148
+> press RIGHT
+  frame=3293164
+> frames 10
+  frame=3293174
+> press DOWN
+  frame=3293190
+> frames 10
+  frame=3293200
+> press DOWN
+  frame=3293216
+> frames 10
+  frame=3293226
+> press A
+  frame=3293242
+> frames 30
+  frame=3293272
+> press DOWN
+  frame=3293288
+> frames 10
+  frame=3293298
+> press A
+  frame=3293314
+> frames 120
+  frame=3293434
+> press RIGHT
+  frame=3293450
+> frames 8
+  frame=3293458
+> press RIGHT
+  frame=3293474
+> frames 8
+  frame=3293482
+> press RIGHT
+  frame=3293498
+> frames 8
+  frame=3293506
+> press RIGHT
+  frame=3293522
+> frames 8
+  frame=3293530
+> press DOWN
+  frame=3293546
+> frames 8
+  frame=3293554
+> press DOWN
+  frame=3293570
+> frames 8
+  frame=3293578
+> press DOWN
+  frame=3293594
+> frames 8
+  frame=3293602
+> press DOWN
+  frame=3293618
+> frames 8
+  frame=3293626
+> press DOWN
+  frame=3293642
+> frames 8
+  frame=3293650
+> press DOWN
+  frame=3293666
+> frames 8
+  frame=3293674
+> press DOWN
+  frame=3293690
+> frames 8
+  frame=3293698
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798014039483.png
+[MahoganyTown (11,8) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T08:20:50Z took 7.69s
+$ press A | frames 400 | text 10 | goto 19 9 | press A | text 10 | frames 100 | walk right 8 | frames 60 | travel 26 6 | walk up 1 | frames 90 | walk left 1 | press A | text 10 | frames 60 | travel 8 12 | press UP | frames 40 | press A | text 10 | frames 300 | travel 25 15 | frames 100 | look
+> press A
+  frame=3293716
+> frames 400
+  frame=3294116
+> text 10
+  "Do what with this PKMN?"
+  -> free to move
+> goto 19 9
+  at (19,9)
+> press A
+  frame=3294354
+> text 10
+  "The water is dyed a deep blue… Would you like to SURF?"
+  "GYARADOS used SURF!"
+  -> free to move
+> frames 100
+  frame=3294734
+> walk right 8
+  went through a warp to Route27 (0,7)
+> frames 60
+  frame=3294875
+> travel 26 6
+  ran from TENTACOOL lv38: -> battle over
+  at (26,6)
+> walk up 1
+  at (26,5), moved 1 of 1
+> frames 90
+  frame=3297421
+> walk left 1
+  at (12,15), moved 1 of 1
+> press A
+  frame=3297486
+> text 10
+  -> free to move
+> frames 60
+  frame=3297546
+> travel 8 12
+  ran from TENTACOOL lv38: -> battle over
+  at (8,12)
+> press UP
+  frame=3299040
+> frames 40
+  frame=3299080
+> press A
+  frame=3299096
+> text 10
+  "It’s a large waterfall. Would you like to use WATERFALL?"
+  "GYARADOS used WATERFALL."
+  -> still talking after 10 presses; `text` again
+> frames 300
+  frame=3299796
+> travel 25 15
+  ran from SLOWPOKE lv46: -> battle over
+  went through (walking DOWN): now in Route27 (36,6)
+> frames 100
+  frame=3301218
+> look
+  Route27 (36,6) facing DOWN; free to move
+               3         4         5
+       23456789012345678901234567890
+    -1 +++++++++++++++++++++++++++++
+     0 #############################
+     1 #############################
+     2 #############################
+     3 #############################
+     4 #########....#####~~~~~~..,,,
+     5 ####D#########D###~~~~~~..,,,
+     6 ~~....########@N..~~~~~~##,,,
+     7 ~~.S..####D###......~~~~##N,,
+     8 ~~......#.......####~~~~~~~~#
+     9 ~~......#vvvvv######~~~~....#
+    10 ..............######~~~~#####
+    11 ............########....#####
+    12 ..~~~~~~##################~~~
+    13 ##..~~~~##################~~~
+    14 #####~~~~~~~~~~~~~~~~~~~~~~~~
+    15 #####~~~~~~~~~~~~~~~~~~~~~~~~
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (48, 7) COOLTRAINER_M TRAINER sight 3
+    (58, 6) COOLTRAINER_M TRAINER sight 4
+    (72, 10) COOLTRAINER_F TRAINER sight 4
+    (37, 6) COOLTRAINER_F TRAINER sight 1
+    (65, 7) YOUNGSTER TRAINER sight 3
+    (58, 13) YOUNGSTER TRAINER sight 3
+    (60, 12) ITEM_BALL
+    (53, 12) ITEM_BALL
+    (21, 10) FISHER
+  doors/warps: (32,7)->ROUTE27_SANDSTORM_HOUSE; (26,5)->TOHJO_FALLS; (36,5)->TOHJO_FALLS
+  signs/hidden: (25,7)
+  connections: left->NEW_BARK_TOWN; right->ROUTE26
+[Route27 (36,6) facing DOWN; free to move]
+
+### 2026-12-23T08:20:54Z took 1.27s
+$ goto 48 8 | press UP | press A | text 20 | frames 200 | b | look
+> goto 48 8
+  at (48,8)
+> press UP
+  frame=3301729
+> press A
+  frame=3301745
+> text 20
+  -> a battle started (b shows it)
+> frames 200
+  frame=3302005
+> b
+  WILD battle; battle
+    you: GYARADOS lv49 hp 168/168 
+    foe: TENTACOOL lv38 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: GYARADOS lv49 168/168 
+    party 2: MEGANIUM lv43 135/135 
+    party 3: PILOSWINE lv49 166/166 
+    party 4: PIDGEOT lv36 107/107 
+    party 5: AMPHAROS lv48 149/149 
+    party 6: SUICUNE lv50 163/163 
+    last text: Wild TENTACOOL appeared! /
+> look
+  Route27 (48,8) facing UP SURFING; battle
+             4         5         6  
+       45678901234567890123456789012
+    -1 +++++++++++++++++++++++++++++
+     0 #############################
+     1 #############################
+     2 #############################
+     3 #############################
+     4 .#####~~~~~~..,,,,######~~~~~
+     5 ##D###~~~~~~..,,,,######~~~~~
+     6 ##.N..~~~~~~##,,,,,,,,..N....
+     7 ##......~~~~##N,,,,,,,.......
+     8 ....####~~~~~~@~####~~~~~~~~~
+     9 vv######~~~~....####.........
+    10 ..######~~~~#################
+    11 ########....#################
+    12 ##############~~~~.N####..N.~
+    13 ##############~~~~..####N...~
+    14 ~~~~~~~~~~~~~~~~~~##~~~~~~~~~
+    15 ~~~~~~~~~~~~~~~~~~##~~~~~~~~~
+    16 #############################
+    17 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~#
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (48, 7) COOLTRAINER_M TRAINER sight 3
+    (58, 6) COOLTRAINER_M TRAINER sight 4
+    (72, 10) COOLTRAINER_F TRAINER sight 4
+    (37, 6) COOLTRAINER_F TRAINER sight 1
+    (65, 7) YOUNGSTER TRAINER sight 3
+    (58, 13) YOUNGSTER TRAINER sight 3
+    (60, 12) ITEM_BALL
+    (53, 12) ITEM_BALL
+    (21, 10) FISHER
+  doors/warps: (32,7)->ROUTE27_SANDSTORM_HOUSE; (26,5)->TOHJO_FALLS; (36,5)->TOHJO_FALLS
+  signs/hidden: (25,7)
+  connections: left->NEW_BARK_TOWN; right->ROUTE26
+  text: GYARADOS used SURF!
+[Route27 (48,8) facing UP; battle]
+
+### 2026-12-23T08:20:57Z took 1.23s
+$ run | press UP | press A | text 20 | frames 200 | b
+> run
+  Got away safely! /
+  -> battle over
+> press UP
+  frame=3302641
+> press A
+  frame=3302657
+> text 20
+  -> free to move
+> frames 200
+  frame=3302857
+> b
+  not in a battle
+[Route27 (48,8) facing UP; free to move]
+
+### 2026-12-23T08:21:02Z took 0.39s
+$ press A | frames 60 | shot
+> press A
+  frame=3302873
+> frames 60
+  frame=3302933
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798014062904.png
+[Route27 (48,8) facing UP; free to move]
+
+### 2026-12-23T08:21:07Z took 1.05s
+$ goto 58 7 | press UP | press A | text 20 | frames 200 | b | look
+> goto 58 7
+  at (58,7)
+> press UP
+  frame=3303083
+> press A
+  frame=3303099
+> text 20
+  "Hm? You’re good, aren’t you?"
+  -> a menu or scene opened (look at a shot)
+> frames 200
+  frame=3303439
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv49 hp 168/168 
+    foe: SANDSLASH lv54 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: GYARADOS lv49 168/168 
+    party 2: MEGANIUM lv43 135/135 
+    party 3: PILOSWINE lv49 166/166 
+    party 4: PIDGEOT lv36 107/107 
+    party 5: AMPHAROS lv48 149/149 
+    party 6: SUICUNE lv50 163/163 
+    last text: SANDSLASH♂
+> look
+  Route27 (58,7) facing UP; battle
+             5         6         7  
+       45678901234567890123456789012
+    -1 +++++++++++++++++++++++++++++
+     0 #############################
+     1 #############################
+     2 #############################
+     3 #############################
+     4 ~~..,,,,######~~~~~~~~####...
+     5 ~~..,,,,######~~~~~~~~####vvv
+     6 ~~##,,,,,,,,..N..............
+     7 ~~##N,,,,,,,..@......N.......
+     8 ~~~~~~####~~~~~~~~~~~~~~~~~~.
+     9 ~~....####..........~~~~~~~~.
+    10 ~~###################~~~~~~~N
+    11 ..###################~~~~~~~.
+    12 ####~~~~.N####..N.~~#~~~~~~~~
+    13 ####~~~~..####N...~~##~~~~~~~
+    14 ~~~~~~~~##~~~~~~~~~~~###~~~~~
+    15 ~~~~~~~~##~~~~~~~~~~~#~######
+    16 ###################~~~~#~~~~~
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (48, 7) COOLTRAINER_M TRAINER sight 3
+    (58, 6) COOLTRAINER_M TRAINER sight 4
+    (72, 10) COOLTRAINER_F TRAINER sight 4
+    (37, 6) COOLTRAINER_F TRAINER sight 1
+    (65, 7) YOUNGSTER TRAINER sight 3
+    (58, 13) YOUNGSTER TRAINER sight 3
+    (60, 12) ITEM_BALL
+    (53, 12) ITEM_BALL
+    (21, 10) FISHER
+  doors/warps: (32,7)->ROUTE27_SANDSTORM_HOUSE; (26,5)->TOHJO_FALLS; (36,5)->TOHJO_FALLS
+  signs/hidden: (25,7)
+  connections: left->NEW_BARK_TOWN; right->ROUTE26
+  text: Hm? You’re good, aren’t you?
+[Route27 (58,7) facing UP; battle]
+
+### 2026-12-23T08:21:11Z took 3.25s
+$ switch SUICUNE | fight 1 | b
+> switch SUICUNE
+  SANDSLASH♂
+  GYARADOS, that’s enough! Come back!
+  Go! SUICUNE!
+  SUICUNE
+  Foe SANDSLASH used SLASH!
+  -> menu; out now: SUICUNE 145/163
+> fight 1
+  SUICUNE used SURF!
+  It’s super effective!
+  Foe SANDSLASH fainted! /
+  GYARADOS gained 942 EXP. Points! /
+  SUICUNE gained 942 EXP. Points! /
+  Player defeated COOLTRAINER BRIAN! /
+  Just as I thought!
+  DEBUG got ¥1944 for winning! /
+  -> battle over
+> b
+  not in a battle
+[Route27 (58,7) facing UP; free to move]
+
+### 2026-12-23T08:21:15Z took 1.68s
+$ lead PIDGEOT | goto 65 8 | press UP | press A | text 20 | frames 200 | b | look
+> lead PIDGEOT
+  party now: PIDGEOT, MEGANIUM, PILOSWINE, GYARADOS, AMPHAROS, SUICUNE
+> goto 65 8
+  at (65,8)
+> press UP
+  frame=3307033
+> press A
+  frame=3307049
+> text 20
+  -> free to move
+> frames 200
+  frame=3307249
+> b
+  not in a battle
+> look
+  Route27 (65,8) facing UP SURFING; free to move
+                6         7         
+       12345678901234567890123456789
+    -1 +++++++++++++++++++++++++++++
+     0 #############################
+     1 #############################
+     2 #############################
+     3 #############################
+     4 ,######~~~~~~~~####..........
+     5 ,######~~~~~~~~####vvvvvv####
+     6 ,,,,,..N.................####
+     7 ,,,,,.........N..........####
+     8 ###~~~~~~~~~~~@~~~~~~..~~~~~~
+     9 ###..........~~~~~~~~..~~~~~~
+    10 ##############~~~~~~~N.......
+    11 ##############~~~~~~~........
+    12 ~.N####..N.~~#~~~~~~~~~~~~~~~
+    13 ~..####N...~~##~~~~~~~~~~~~~~
+    14 ~##~~~~~~~~~~~###~~~~~~~~~###
+    15 ~##~~~~~~~~~~~#~###########~~
+    16 ############~~~~#~~~~~~~~~~~~
+    17 ~~~~~~~~~~~######~~~~~~~~~~~~
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (48, 7) COOLTRAINER_M TRAINER sight 3
+    (58, 6) COOLTRAINER_M TRAINER sight 4
+    (72, 10) COOLTRAINER_F TRAINER sight 4
+    (37, 6) COOLTRAINER_F TRAINER sight 1
+    (65, 7) YOUNGSTER TRAINER sight 3
+    (58, 13) YOUNGSTER TRAINER sight 3
+    (60, 12) ITEM_BALL
+    (53, 12) ITEM_BALL
+    (21, 10) FISHER
+  doors/warps: (32,7)->ROUTE27_SANDSTORM_HOUSE; (26,5)->TOHJO_FALLS; (36,5)->TOHJO_FALLS
+  signs/hidden: (25,7)
+  connections: left->NEW_BARK_TOWN; right->ROUTE26
+[Route27 (65,8) facing UP; free to move]
+
+### 2026-12-23T08:21:23Z took 5.49s
+$ travel 80 8 | walk right 1 | frames 60 | travel 7 6 | frames 100 | state
+> travel 80 8
+  ran from TENTACOOL lv38: -> battle over
+  ran from TENTACOOL lv38: -> battle over
+  went through a door or map edge: now in Route26 (0,98)
+> walk right 1
+  at (1,98), moved 1 of 1
+> frames 60
+  frame=3309275
+> travel 7 6
+  went through a door or stairs: now in VictoryRoadGate (8,10)
+> frames 100
+  frame=3310909
+> state
+  frame 3310909  overworld
+  map VictoryRoadGate (44.84)  x 8 y 10  money 2080
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    PIDGEOT      lv 36  hp 107/107     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    MEGANIUM     lv 43  hp 135/135     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    GYARADOS     lv 49  hp 168/168     WATERFALL (HM07), ICE_BEAM, HYDRO_PUMP, SURF (HM03)
+    AMPHAROS     lv 48  hp 149/149     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, COTTON_SPORE
+    SUICUNE      lv 50  hp 145/163     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+[VictoryRoadGate (8,10) facing UP; free to move]
+
+### 2026-12-23T08:21:33Z took 7.09s
+$ travel 8 1 | frames 100 | lead SUICUNE | save | travel 2 50 | frames 60 | travel 14 32 | frames 60 | look
+> travel 8 1
+  at (8,1)
+> frames 100
+  frame=3311130
+> lead SUICUNE
+  party now: SUICUNE, MEGANIUM, PILOSWINE, GYARADOS, AMPHAROS, PIDGEOT
+> save
+  saved
+> travel 2 50
+  ran from GRAVELER lv55: -> battle over
+  ran from DONPHAN lv50: -> battle over
+  ran from ONIX lv52: -> battle over
+  stopped at (2, 36): a script or conversation started (use text): DEBUG saved the game.
+> frames 60
+  frame=3315142
+> travel 14 32
+  ran from RHYHORN lv49: -> battle over
+  ran from GRAVELER lv52: -> battle over
+  stopped at (14, 18): a script or conversation started (use text): DEBUG saved the game.
+> frames 60
+  frame=3317077
+> look
+  VictoryRoad_Johto (14,18) facing UP; free to move
+       0         1         2  
+       01234567890123456789012
+     9 #######..####..#######+
+    10 ######....##....######+
+    11 #...N..##...........##+
+    12 #D....####...........#+
+    13 #...###############..#+
+    14 ##########........#..#+
+    15 ##......##....N...#..#+
+    16 ##......##..#####.#..#+
+    17 ##......##..#........#+
+    18 ####.#..##..#.@..#####+
+    19 ##...#......#####..###+
+    20 ##...##########...D###+
+    21 ###.......>.......####+
+    22 ####......>.....######+
+    23 ######################+
+    24 ######################+
+    25 ######################+
+    26 ######################+
+    27 ##...#################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 29) ITEM_BALL
+    (13, 49) ITEM_BALL
+    (19, 30) ITEM_BALL
+    (16, 49) ITEM_BALL
+    (8, 39) ITEM_BALL
+    (6, 58) COOLTRAINER_M TRAINER sight 1
+    (12, 54) COOLTRAINER_F TRAINER sight 4
+    (12, 29) BLACK_BELT TRAINER sight 2
+    (15, 37) YOUNGSTER TRAINER sight 3
+    (12, 40) COOLTRAINER_M TRAINER sight 3
+    (14, 15) COOLTRAINER_F TRAINER sight 3
+    (4, 11) HIKER TRAINER sight 1
+  doors/warps: (10,68)->VICTORY_ROAD_GATE; (2,50)->VICTORY_ROAD_JOHTO; (2,36)->VICTORY_ROAD_JOHTO; (14,32)->VICTORY_ROAD_JOHTO; (14,18)->VICTORY_ROAD_JOHTO; (18,34)->VICTORY_ROAD_JOHTO; (18,20)->VICTORY_ROAD_JOHTO; (1,12)->VICTORY_ROAD_JOHTO; (1,28)->VICTORY_ROAD_JOHTO; (14,6)->ROUTE23
+  signs/hidden: (4,30) (4,66)
+[VictoryRoad_Johto (14,18) facing UP; free to move]
+
+### 2026-12-23T08:21:36Z took 1.63s
+$ travel 14 9 | frames 60 | look
+> travel 14 9
+  ran from GOLBAT lv50: -> battle over
+  stopped at (14, 9): a script or conversation started (use text): GOLD: DEBUG! Hey! Wait up!
+> frames 60
+  frame=3318148
+> look
+  VictoryRoad_Johto (14,9) facing UP; script or conversation running (use text)
+       0         1         2  
+       01234567890123456789012
+     0 ######################+
+     1 ######################+
+     2 ######################+
+     3 ######################+
+     4 ######################+
+     5 ######################+
+     6 ##############D#######+
+     7 ############....######+
+     8 #############..#######+
+     9 #######..####.@#######+
+    10 ######....##....######+
+    11 #...N..##...........##+
+    12 #D....####....N......#+
+    13 #...###############..#+
+    14 ##########........#..#+
+    15 ##......##....N...#..#+
+    16 ##......##..#####.#..#+
+    17 ##......##..#........#+
+    18 ####.#..##..#.D..#####+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 29) ITEM_BALL
+    (13, 49) ITEM_BALL
+    (19, 30) ITEM_BALL
+    (16, 49) ITEM_BALL
+    (8, 39) ITEM_BALL
+    (6, 58) COOLTRAINER_M TRAINER sight 1
+    (12, 54) COOLTRAINER_F TRAINER sight 4
+    (12, 29) BLACK_BELT TRAINER sight 2
+    (15, 37) YOUNGSTER TRAINER sight 3
+    (12, 40) COOLTRAINER_M TRAINER sight 3
+    (14, 15) COOLTRAINER_F TRAINER sight 3
+    (4, 11) HIKER TRAINER sight 1
+    (14, 12) GOLD
+  doors/warps: (10,68)->VICTORY_ROAD_GATE; (2,50)->VICTORY_ROAD_JOHTO; (2,36)->VICTORY_ROAD_JOHTO; (14,32)->VICTORY_ROAD_JOHTO; (14,18)->VICTORY_ROAD_JOHTO; (18,34)->VICTORY_ROAD_JOHTO; (18,20)->VICTORY_ROAD_JOHTO; (1,12)->VICTORY_ROAD_JOHTO; (1,28)->VICTORY_ROAD_JOHTO; (14,6)->ROUTE23
+  signs/hidden: (4,30) (4,66)
+  text: GOLD: DEBUG! Hey! Wait up!
+[VictoryRoad_Johto (14,9) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T08:21:39Z took 1.04s
+$ text 40 | frames 200 | b
+> text 40
+  "GOLD: DEBUG! Hey! Wait up!"
+  "GOLD: I knew I’d catch you here! / Eight BADGES each, and the LEAGUE right through that door. / I’ve got a whole new team. AIPOM’s at home, keeping MOM company. / Before the ELITE FOUR, I want to know which of us is stronger. / One last time. Let’s go!"
+  -> a menu or scene opened (look at a shot)
+> frames 200
+  frame=3318808
+> b
+  TRAINER battle; battle
+    you: SUICUNE lv50 hp 145/163 
+    foe: UMBREON lv54 HP bar 48/48 
+      move 1: SURF (HM03) WATER pp 14 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: RAIN_DANCE WATER pp 5 power - accuracy -  A heavy rain falls for five turns, powering up WATER- type moves.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: AURORA_BEAM ICE pp 20 power 65 accuracy 100  A rainbow-colored attack beam. It may lower the foe’s ATTACK stat.
+    party 1: SUICUNE lv50 145/163 
+    party 2: MEGANIUM lv43 135/135 
+    party 3: PILOSWINE lv49 166/166 
+    party 4: GYARADOS lv49 168/168 
+    party 5: AMPHAROS lv48 149/149 
+    party 6: PIDGEOT lv36 107/107 
+    last text: UMBREON♂
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:21:45Z took 4.93s
+$ fight 2 | fight 1 | fight 1 | b
+> fight 2
+  SUICUNE used RAIN DANCE!
+  It started to rain!
+  Foe UMBREON used TOXIC!
+  SUICUNE is badly poisoned!
+  Rain continues to fall.
+  SUICUNE is hurt by poison!
+  -> menu; you SUICUNE 135/163 TOX, foe: UMBREON lv54 HP bar 48/48 
+> fight 1
+  SUICUNE used SURF!
+  Foe UMBREON used CONFUSE RAY!
+  SUICUNE became confused!
+  Rain continues to fall.
+  SUICUNE is hurt by poison!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu; you SUICUNE 115/163 TOX, foe: UMBREON lv54 HP bar 31/48 
+> fight 1
+  SUICUNE is confused!
+  It hurt itself in its confusion!
+  Foe UMBREON used FAINT ATTACK!
+  Rain continues to fall.
+  SUICUNE is hurt by poison!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  What will SUICUNE do?
+  -> menu; you SUICUNE 50/163 TOX, foe: UMBREON lv54 HP bar 34/48 
+> b
+  TRAINER battle; battle
+    you: SUICUNE lv50 hp 50/163 TOX
+    foe: UMBREON lv54 HP bar 34/48 
+      move 1: SURF (HM03) WATER pp 13 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: RAIN_DANCE WATER pp 4 power - accuracy -  A heavy rain falls for five turns, powering up WATER- type moves.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: AURORA_BEAM ICE pp 20 power 65 accuracy 100  A rainbow-colored attack beam. It may lower the foe’s ATTACK stat.
+    party 1: SUICUNE lv50 50/163 TOX
+    party 2: MEGANIUM lv43 135/135 
+    party 3: PILOSWINE lv49 166/166 
+    party 4: GYARADOS lv49 168/168 
+    party 5: AMPHAROS lv48 149/149 
+    party 6: PIDGEOT lv36 107/107 
+    last text: What will SUICUNE do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:21:54Z took 6.19s
+$ switch PILOSWINE | auto 2 | b
+> switch PILOSWINE
+  UMBREON♂
+  SUICUNE, come back!
+  Go! PILOSWINE!
+  PILOSWINE♂
+  Foe UMBREON used FAINT ATTACK!
+  Rain continues to fall.
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu; out now: PILOSWINE 126/166
+> auto 2
+  Foe UMBREON used CONFUSE RAY!
+  PILOSWINE became confused!
+  PILOSWINE is confused!
+  PILOSWINE used TAKE DOWN!
+  PILOSWINE is hit with recoil!
+  The rain stopped.
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu; you PILOSWINE 118/166 , foe: UMBREON lv54 HP bar 30/48 
+  Foe UMBREON used TOXIC!
+  PILOSWINE is badly poisoned!
+  PILOSWINE is confused!
+  PILOSWINE used TAKE DOWN!
+  PILOSWINE is hit with recoil!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  PILOSWINE is hurt by poison!
+  What will PILOSWINE do?
+  -> menu; you PILOSWINE 100/166 TOX, foe: UMBREON lv54 HP bar 24/48 
+  Foe UMBREON used FAINT ATTACK!
+  PILOSWINE snapped out of confusion!
+  PILOSWINE used TAKE DOWN!
+  PILOSWINE is hit with recoil!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  PILOSWINE is hurt by poison!
+  What will PILOSWINE do?
+  -> menu; you PILOSWINE 32/166 TOX, foe: UMBREON lv54 HP bar 17/48 
+  -> stopped: PILOSWINE is at 32/166 (at or below 25%)
+> b
+  TRAINER battle; battle
+    you: PILOSWINE lv49 hp 32/166 TOX
+    foe: UMBREON lv54 HP bar 17/48 
+      move 1: ENDURE NORMAL pp 10 power - accuracy -  The user endures any hit with 1 HP left. It may fail if used in succession.
+      move 2: TAKE_DOWN NORMAL pp 17 power 90 accuracy 85  A reckless, full- body charge attack that also hurts the user a little.
+      move 3: MIST ICE pp 30 power - accuracy -  The ally party is protected by a mist that prevents stat reductions.
+      move 4: BLIZZARD ICE pp 5 power 120 accuracy 70  The foe is blasted with a blizzard. It may freeze the foe solid.
+    party 1: SUICUNE lv50 50/163 TOX
+    party 2: MEGANIUM lv43 135/135 
+    party 3: PILOSWINE lv49 32/166 TOX
+    party 4: GYARADOS lv49 168/168 
+    party 5: AMPHAROS lv48 149/149 
+    party 6: PIDGEOT lv36 107/107 
+    last text: What will PILOSWINE do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+

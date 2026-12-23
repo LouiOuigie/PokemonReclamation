@@ -79679,3 +79679,933 @@ $ auto 4 | auto 4 | auto 4 | auto 4 | auto 4 | auto 4 | state
     ALAKAZAM     lv 42  hp 112/112     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
 [Route12 (9,39) facing DOWN; free to move]
 
+### 2026-12-23T08:20:09Z took 2.99s
+$ travel 15 47 | press RIGHT | press A | text 60 | wait battle-menu 1500 | b
+> travel 15 47
+  stopped at (12, 47): a script or conversation started (use text): The FISHING FOOL versus POKéMON KID!
+> press RIGHT
+  frame=3641901
+> press A
+  frame=3641917
+> text 60
+  "The FISHING FOOL versus POKéMON KID!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 3642935
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv38 hp 154/174 
+    foe: GOLDEEN lv27 HP bar 48/48 
+      move 1: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: BODY_SLAM NORMAL pp 15 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 4: EARTHQUAKE GROUND pp 5 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+    party 1: SNORLAX lv38 154/174 
+    party 2: FEAROW lv28 76/76 
+    party 3: ZAPDOS lv63 189/189 
+    party 4: DIGLETT lv21 36/36 
+    party 5: BLASTOISE lv58 176/176 
+    party 6: ALAKAZAM lv42 112/112 
+    last text: What will SNORLAX do?
+[Route12 (12,47) facing RIGHT; battle]
+
+### 2026-12-23T08:20:15Z took 5.22s
+$ auto 2 | auto 2 | auto 2 | auto 2 | auto 2 | auto 2 | state
+> auto 2
+  Foe GOLDEEN used SUPERSONIC!
+  SNORLAX became confused!
+  SNORLAX is confused!
+  SNORLAX used BODY SLAM!
+  Foe GOLDEEN fainted! /
+  SNORLAX gained 642 EXP. Points! /
+  Player defeated FISHERMAN HANK! /
+  Touch too much!
+  RIVER got ¥972 for winning! /
+  -> battle over
+> auto 2
+  not in a battle
+> auto 2
+  not in a battle
+> auto 2
+  not in a battle
+> auto 2
+  not in a battle
+> auto 2
+  not in a battle
+> state
+  frame 3647671  overworld
+  map Route12 (3.30)  x 12 y 47  money 28086
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    SNORLAX      lv 38  hp 154/174     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    ZAPDOS       lv 63  hp 189/189     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    BLASTOISE    lv 58  hp 176/176     SKULL_BASH, WATER_PULSE, BITE, SURF (HM03)
+    ALAKAZAM     lv 42  hp 112/112     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+[Route12 (12,47) facing RIGHT; free to move]
+
+### 2026-12-23T08:20:27Z took 9.81s
+$ travel 12 59 | press RIGHT | press A | text 60 | wait battle-menu 1500 | auto 2 | auto 2 | auto 2 | auto 2 | auto 2 | auto 2 | state
+> travel 12 59
+  at (12,59)
+> press RIGHT
+  frame=3648327
+> press A
+  frame=3648343
+> text 60
+  "I love fishing, don’t get me wrong. / But it’d be best if I also had more work."
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 3649645
+> auto 2
+  Foe POLIWAG used BUBBLE!
+  SNORLAX’s SPEED fell!
+  SNORLAX used BODY SLAM!
+  Foe POLIWAG fainted! /
+  SNORLAX gained 346 EXP. Points! /
+  FISHERMAN ELLIOT is about to use SHELLDER. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 2
+  FISHERMAN ELLIOT is about to use SHELLDER. / Will RIVER change POKéMON?
+  FISHERMAN ELLIOT is about to use SHELLDER. / Will RIVER change POKéMON?
+  FISHERMAN ELLIOT sent out SHELLDER!
+  SHELLDER♂
+  What will SNORLAX do?
+  SNORLAX used BODY SLAM!
+  Foe SHELLDER fainted! /
+  SNORLAX gained 436 EXP. Points! /
+  SNORLAX♂
+  SNORLAX grew to LV. 39! /
+  FISHERMAN ELLIOT is about to use GOLDEEN. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 2
+  FISHERMAN ELLIOT is about to use GOLDEEN. / Will RIVER change POKéMON?
+  FISHERMAN ELLIOT is about to use GOLDEEN. / Will RIVER change POKéMON?
+  FISHERMAN ELLIOT sent out GOLDEEN!
+  GOLDEEN♂
+  What will SNORLAX do?
+  Foe GOLDEEN used HORN ATTACK!
+  SNORLAX used BODY SLAM!
+  Foe GOLDEEN fainted! /
+  SNORLAX gained 499 EXP. Points! /
+  FISHERMAN ELLIOT is about to use HORSEA. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 2
+  FISHERMAN ELLIOT is about to use HORSEA. / Will RIVER change POKéMON?
+  FISHERMAN ELLIOT is about to use HORSEA. / Will RIVER change POKéMON?
+  FISHERMAN ELLIOT sent out HORSEA!
+  HORSEA♂
+  Foe HORSEA used BUBBLE!
+  SNORLAX’s SPEED fell!
+  SNORLAX used BODY SLAM!
+  Foe HORSEA fainted! /
+  SNORLAX gained 373 EXP. Points! /
+  Player defeated FISHERMAN ELLIOT! /
+  It’s not easy…
+  RIVER got ¥756 for winning! /
+  -> battle over
+> auto 2
+  not in a battle
+> auto 2
+  not in a battle
+> state
+  frame 3657419  overworld
+  map Route12 (3.30)  x 12 y 59  money 28842
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    SNORLAX      lv 39  hp 146/178     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    ZAPDOS       lv 63  hp 189/189     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    BLASTOISE    lv 58  hp 176/176     SKULL_BASH, WATER_PULSE, BITE, SURF (HM03)
+    ALAKAZAM     lv 42  hp 112/112     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+[Route12 (12,59) facing RIGHT; free to move]
+
+### 2026-12-23T08:20:32Z took 4.15s
+$ travel 13 91 | press DOWN | press A | text 60 | wait battle-menu 1500 | b
+> travel 13 91
+  stopped at (9, 89): a script or conversation started (use text): Electricity is my specialty. / I don’t know a thing about POKéMON of the sea, though.
+> press DOWN
+  frame=3660079
+> press A
+  frame=3660095
+> text 60
+  "Electricity is my specialty. / I don’t know a thing about POKéMON of the sea, though."
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 3661267
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv39 hp 146/178 
+    foe: VOLTORB lv29 HP bar 48/48 
+      move 1: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: BODY_SLAM NORMAL pp 10 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 4: EARTHQUAKE GROUND pp 5 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+    party 1: SNORLAX lv39 146/178 
+    party 2: FEAROW lv28 76/76 
+    party 3: ZAPDOS lv63 189/189 
+    party 4: DIGLETT lv21 36/36 
+    party 5: BLASTOISE lv58 176/176 
+    party 6: ALAKAZAM lv42 112/112 
+    last text: What will SNORLAX do?
+[Route12 (9,89) facing DOWN; battle]
+
+### 2026-12-23T08:20:39Z took 5.16s
+$ auto 4 | auto 4 | auto 4 | auto 4 | state
+> auto 4
+  Foe VOLTORB used SPARK!
+  SNORLAX used EARTHQUAKE!
+  It’s super effective!
+  Foe VOLTORB fainted! /
+  SNORLAX gained 639 EXP. Points! /
+  ROCKER LUCA is about to use ELECTRODE. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 4
+  ROCKER LUCA is about to use ELECTRODE. / Will RIVER change POKéMON?
+  ROCKER LUCA is about to use ELECTRODE. / Will RIVER change POKéMON?
+  ROCKER LUCA sent out ELECTRODE!
+  ELECTRODE
+  What will SNORLAX do?
+  Foe ELECTRODE used SPARK!
+  SNORLAX is paralyzed! It may be unable to move!
+  SNORLAX used EARTHQUAKE!
+  It’s super effective!
+  Foe ELECTRODE fainted! /
+  SNORLAX gained 931 EXP. Points! /
+  Player defeated ROCKER LUCA! /
+  Unplugged!
+  RIVER got ¥696 for winning! /
+  -> battle over
+> auto 4
+  not in a battle
+> auto 4
+  not in a battle
+> state
+  frame 3666097  overworld
+  map Route12 (3.30)  x 9 y 89  money 29538
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    SNORLAX      lv 39  hp 123/178     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    ZAPDOS       lv 63  hp 189/189     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    BLASTOISE    lv 58  hp 176/176     SKULL_BASH, WATER_PULSE, BITE, SURF (HM03)
+    ALAKAZAM     lv 42  hp 112/112     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+[Route12 (9,89) facing DOWN; free to move]
+
+### 2026-12-23T08:20:44Z took 3.03s
+$ travel 11 99 | press LEFT | press A | text 60 | wait battle-menu 1500 | b
+> travel 11 99
+  at (12,99), facing LEFT toward (11,99) (press A to talk or read)
+> press LEFT
+  frame=3667286
+> press A
+  frame=3667302
+> text 60
+  -> free to move
+> wait battle-menu 1500
+  error: no battle-menu within 1500 frames
+  (that failed: the rest of this call is skipped)
+[Route12 (12,99) facing LEFT; free to move]
+
+### 2026-12-23T08:20:48Z took 1.22s
+$ travel 12 100 | press LEFT | press A | text 20 | press A | text 20 | frames 100 | travel 10 100 | look
+> travel 12 100
+  at (12,100)
+> press LEFT
+  frame=3668885
+> press A
+  frame=3668901
+> text 20
+  "This tree looks like it can be CUT down! / Would you like to CUT it?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=3669169
+> text 20
+  "DIGLETT used CUT!"
+  -> free to move
+> frames 100
+  frame=3669549
+> travel 10 100
+  stopped at (10, 100): a script or conversation started (use text): DIGLETT used CUT!
+> look
+  Route12 (10,100) facing LEFT; script or conversation running (use text)
+        0         1         2    
+        0123456789012345678901234
+    91 +########..~~~~~~~~~~~##~+
+    92 +########..........~~##~~+
+    93 +########..........~~##~~+
+    94 +########~~~~~~..~~~~##~~+
+    95 +########~~~~~~..~~~~##~~+
+    96 +########~~~~~~..~~~##~~~+
+    97 +########~~~~~~..~~~##~~~+
+    98 +############~~..~~~~##~~+
+    99 +########..N#~~..~~~~##~~+
+   100 +########..@.....~~~~##~~+
+   101 +########.N#.....~~~~##~~+
+   102 +##########..~~......~~##+
+   103 +########....~~......~~##+
+   104 +########........~~~~~~##+
+   105 +########........~~~~~~##+
+   106 +########~~~~~~......~~##+
+   107 +########~~~~~~......~~##+
+   108 +########~~~~~~~~~~N.~~##+
+   109 +########~~~~~~~~~~..~~##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (17, 32) FISHER TRAINER sight 1
+    (9, 40) FISHER TRAINER sight 1
+    (13, 47) FISHER TRAINER sight 4
+    (13, 59) FISHER TRAINER sight 1
+    (14, 70) SNORLAX
+    (9, 90) ROCKER TRAINER sight 1
+    (10, 99) CAMPER TRAINER sight 1
+    (18, 108) FISHER TRAINER sight 1
+    (18, 36) ITEM_BALL
+    (9, 101) ITEM_BALL
+    (19, 64) BEAUTY TRAINER sight 0
+    (19, 63) MAN TRAINER sight 0
+    (12, 111) CUT_TREE
+  doors/warps: (12,86)->ROUTE12_FISHING_HOUSE; (14,15)->ROUTE12_NORTH_ENTRANCE_1F; (14,21)->ROUTE12_NORTH_ENTRANCE_1F
+  signs/hidden: (17,13) (15,69) (18,57) (14,70) (9,116)
+  connections: up->LAVENDER_TOWN; down->ROUTE13; left->ROUTE11
+  text: I’m searching for a MOON STONE. Have you found one?
+[Route12 (10,100) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T08:20:50Z took 1.28s
+$ text 40 | wait battle-menu 1500 | b
+> text 40
+  "I’m searching for a MOON STONE. Have you found one?"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 3670786
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv39 hp 123/178 PAR
+    foe: NIDORAN_M lv29 HP bar 48/48 
+      move 1: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: BODY_SLAM NORMAL pp 10 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 4: EARTHQUAKE GROUND pp 3 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+    party 1: SNORLAX lv39 123/178 PAR
+    party 2: FEAROW lv28 76/76 
+    party 3: ZAPDOS lv63 189/189 
+    party 4: DIGLETT lv21 36/36 
+    party 5: BLASTOISE lv58 176/176 
+    party 6: ALAKAZAM lv42 112/112 
+    last text: What will SNORLAX do?
+[Route12 (10,100) facing LEFT; battle]
+
+### 2026-12-23T08:20:59Z took 7.77s
+$ auto 4 | auto 4 | auto 4 | auto 2 | auto 2 | state
+> auto 4
+  Foe NIDORAN♂ used POISON STING!
+  SNORLAX used EARTHQUAKE!
+  It’s super effective!
+  Foe NIDORAN♂ fainted! /
+  SNORLAX gained 372 EXP. Points! /
+  CAMPER JUSTIN is about to use NIDORINO. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 4
+  CAMPER JUSTIN is about to use NIDORINO. / Will RIVER change POKéMON?
+  CAMPER JUSTIN is about to use NIDORINO. / Will RIVER change POKéMON?
+  CAMPER JUSTIN sent out NIDORINO!
+  NIDORINO♂
+  Foe NIDORINO used HORN ATTACK!
+  SNORLAX is paralyzed! It can’t move!
+  -> menu; you SNORLAX 107/178 PAR, foe: NIDORINO lv29 HP bar 48/48 
+  Foe NIDORINO used DOUBLE KICK!
+  It’s super effective!
+  Hit 2 time(s)!
+  SNORLAX is paralyzed! It can’t move!
+  -> menu; you SNORLAX 83/178 PAR, foe: NIDORINO lv29 HP bar 48/48 
+  Foe NIDORINO used DOUBLE KICK!
+  A critical hit!
+  It’s super effective!
+  Hit 2 time(s)!
+  SNORLAX used EARTHQUAKE!
+  It’s super effective!
+  Foe NIDORINO fainted! /
+  SNORLAX gained 732 EXP. Points! /
+  Player defeated CAMPER JUSTIN! /
+  Oww!
+  RIVER got ¥580 for winning! /
+  -> battle over
+> auto 4
+  not in a battle
+> auto 2
+  not in a battle
+> auto 2
+  not in a battle
+> state
+  frame 3677736  overworld
+  map Route12 (3.30)  x 10 y 100  money 30118
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    SNORLAX      lv 39  hp 46/178      STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    ZAPDOS       lv 63  hp 189/189     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    BLASTOISE    lv 58  hp 176/176     SKULL_BASH, WATER_PULSE, BITE, SURF (HM03)
+    ALAKAZAM     lv 42  hp 112/112     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+[Route12 (10,100) facing LEFT; free to move]
+
+### 2026-12-23T08:21:05Z took 2.24s
+$ travel 18 107 | press DOWN | press A | text 60 | wait battle-menu 1500 | b
+> travel 18 107
+  at (18,107)
+> press DOWN
+  frame=3678416
+> press A
+  frame=3678432
+> text 60
+  "What’s catching? / You never know what you could catch!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 3679644
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv39 hp 46/178 PAR
+    foe: MAGIKARP lv24 HP bar 48/48 
+      move 1: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: BODY_SLAM NORMAL pp 10 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 4: EARTHQUAKE GROUND pp 1 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+    party 1: SNORLAX lv39 46/178 PAR
+    party 2: FEAROW lv28 76/76 
+    party 3: ZAPDOS lv63 189/189 
+    party 4: DIGLETT lv21 36/36 
+    party 5: BLASTOISE lv58 176/176 
+    party 6: ALAKAZAM lv42 112/112 
+    last text: What will SNORLAX do?
+[Route12 (18,107) facing DOWN; battle]
+
+### 2026-12-23T08:21:07Z took 0.80s
+$ fight 3 | auto 2 | auto 2 | auto 2 | auto 2 | auto 2 | auto 2 | state
+> fight 3
+  Foe MAGIKARP used TACKLE!
+  SNORLAX is paralyzed! It can’t move!
+  -> menu; you SNORLAX 44/178 PAR, foe: MAGIKARP lv24 HP bar 48/48 
+> auto 2
+  -> stopped: SNORLAX is at 44/178 (at or below 25%)
+> auto 2
+  -> stopped: SNORLAX is at 44/178 (at or below 25%)
+> auto 2
+  -> stopped: SNORLAX is at 44/178 (at or below 25%)
+> auto 2
+  -> stopped: SNORLAX is at 44/178 (at or below 25%)
+> auto 2
+  -> stopped: SNORLAX is at 44/178 (at or below 25%)
+> auto 2
+  -> stopped: SNORLAX is at 44/178 (at or below 25%)
+> state
+  frame 3680112  not in the overworld (menu, battle or script screen)
+  map Route12 (3.30)  x 18 y 107  money 30118
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    SNORLAX      lv 39  hp 44/178      STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    ZAPDOS       lv 63  hp 189/189     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    BLASTOISE    lv 58  hp 176/176     SKULL_BASH, WATER_PULSE, BITE, SURF (HM03)
+    ALAKAZAM     lv 42  hp 112/112     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+[Route12 (18,107) facing DOWN; battle]
+
+### 2026-12-23T08:21:09Z took 0.81s
+$ fight 3 | b
+> fight 3
+  Foe MAGIKARP used TACKLE!
+  SNORLAX is paralyzed! It can’t move!
+  -> menu; you SNORLAX 42/178 PAR, foe: MAGIKARP lv24 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv39 hp 42/178 PAR
+    foe: MAGIKARP lv24 HP bar 48/48 
+      move 1: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: BODY_SLAM NORMAL pp 10 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 4: EARTHQUAKE GROUND pp 1 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+    party 1: SNORLAX lv39 42/178 PAR
+    party 2: FEAROW lv28 76/76 
+    party 3: ZAPDOS lv63 189/189 
+    party 4: DIGLETT lv21 36/36 
+    party 5: BLASTOISE lv58 176/176 
+    party 6: ALAKAZAM lv42 112/112 
+    last text: What will SNORLAX do?
+[Route12 (18,107) facing DOWN; battle]
+
+### 2026-12-23T08:21:12Z took 1.90s
+$ fight 3 | fight 3 | b
+> fight 3
+  Foe MAGIKARP used SPLASH!
+  But nothing happened!
+  SNORLAX used REST!
+  SNORLAX slept and became healthy!
+  SNORLAX regained health!
+  What will SNORLAX do?
+  -> menu; you SNORLAX 178/178 SLP, foe: MAGIKARP lv24 HP bar 48/48 
+> fight 3
+  Foe MAGIKARP used TACKLE!
+  SNORLAX is fast asleep.
+  What will SNORLAX do?
+  -> menu; you SNORLAX 176/178 SLP, foe: MAGIKARP lv24 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv39 hp 176/178 SLP
+    foe: MAGIKARP lv24 HP bar 48/48 
+      move 1: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: BODY_SLAM NORMAL pp 10 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: REST PSYCHC pp 9 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 4: EARTHQUAKE GROUND pp 1 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+    party 1: SNORLAX lv39 176/178 SLP
+    party 2: FEAROW lv28 76/76 
+    party 3: ZAPDOS lv63 189/189 
+    party 4: DIGLETT lv21 36/36 
+    party 5: BLASTOISE lv58 176/176 
+    party 6: ALAKAZAM lv42 112/112 
+    last text: What will SNORLAX do?
+[Route12 (18,107) facing DOWN; battle]
+
+### 2026-12-23T08:21:20Z took 6.84s
+$ auto 2 | auto 2 | auto 2 | auto 2 | auto 2 | auto 2 | auto 2 | auto 2 | state
+> auto 2
+  Foe MAGIKARP used TACKLE!
+  SNORLAX is fast asleep.
+  -> menu; you SNORLAX 173/178 SLP, foe: MAGIKARP lv24 HP bar 48/48 
+  Foe MAGIKARP used SPLASH!
+  But nothing happened!
+  SNORLAX woke up!
+  SNORLAX used BODY SLAM!
+  A critical hit!
+  Foe MAGIKARP fainted! /
+  SNORLAX gained 102 EXP. Points! /
+  FISHERMAN ANDREW is about to use MAGIKARP. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 2
+  FISHERMAN ANDREW is about to use MAGIKARP. / Will RIVER change POKéMON?
+  FISHERMAN ANDREW is about to use MAGIKARP. / Will RIVER change POKéMON?
+  FISHERMAN ANDREW sent out MAGIKARP!
+  MAGIKARP♂
+  Foe MAGIKARP used TACKLE!
+  SNORLAX used BODY SLAM!
+  Foe MAGIKARP fainted! /
+  SNORLAX gained 102 EXP. Points! /
+  Player defeated FISHERMAN ANDREW! /
+  Lost it!
+  RIVER got ¥864 for winning! /
+  -> battle over
+> auto 2
+  not in a battle
+> auto 2
+  not in a battle
+> auto 2
+  not in a battle
+> auto 2
+  not in a battle
+> auto 2
+  not in a battle
+> auto 2
+  not in a battle
+> state
+  frame 3689222  overworld
+  map Route12 (3.30)  x 18 y 107  money 30982
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    SNORLAX      lv 39  hp 171/178     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    ZAPDOS       lv 63  hp 189/189     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    BLASTOISE    lv 58  hp 176/176     SKULL_BASH, WATER_PULSE, BITE, SURF (HM03)
+    ALAKAZAM     lv 42  hp 112/112     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+[Route12 (18,107) facing DOWN; free to move]
+
+### 2026-12-23T08:21:23Z took 0.38s
+$ press START | frames 40 | shot
+> press START
+  frame=3689238
+> frames 40
+  frame=3689278
+> shot
+  .reclamation/emu/river/shots/river-1798014083709.png
+[Route12 (18,107) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T08:21:26Z took 0.65s
+$ press UP | press UP | press UP | press A | frames 90 | press RIGHT | press A | frames 40 | press DOWN | press A | frames 150 | shot
+> press UP
+  frame=3689296
+> press UP
+  frame=3689312
+> press UP
+  frame=3689328
+> press A
+  frame=3689344
+> frames 90
+  frame=3689434
+> press RIGHT
+  frame=3689450
+> press A
+  frame=3689466
+> frames 40
+  frame=3689506
+> press DOWN
+  frame=3689522
+> press A
+  frame=3689538
+> frames 150
+  frame=3689688
+> shot
+  .reclamation/emu/river/shots/river-1798014086760.png
+[Route12 (18,107) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T08:21:30Z took 0.67s
+$ press UP | press UP | press UP | press UP | press UP | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | frames 90 | shot
+> press UP
+  frame=3689706
+> press UP
+  frame=3689722
+> press UP
+  frame=3689738
+> press UP
+  frame=3689754
+> press UP
+  frame=3689770
+> press LEFT
+  frame=3689786
+> press LEFT
+  frame=3689802
+> press LEFT
+  frame=3689818
+> press LEFT
+  frame=3689834
+> press LEFT
+  frame=3689850
+> press LEFT
+  frame=3689866
+> frames 90
+  frame=3689956
+> shot
+  .reclamation/emu/river/shots/river-1798014090425.png
+[Route12 (18,107) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T08:21:33Z took 0.51s
+$ press LEFT | frames 60 | shot
+> press LEFT
+  frame=3689974
+> frames 60
+  frame=3690034
+> shot
+  .reclamation/emu/river/shots/river-1798014093368.png
+[Route12 (18,107) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T08:21:38Z took 1.08s
+$ press A | frames 400 | text 20 | map
+> press A
+  frame=3690052
+> frames 400
+  frame=3690452
+> text 20
+  "Do what with this PKMN?"
+  -> free to move
+> map
+  CeladonCity (48,12) facing DOWN; free to move
+        0         1         2         3         4         5         6
+        0123456789012345678901234567890123456789012345678901234567890
+    -1 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+     0 +############################################################+
+     1 +############################################################+
+     2 +####....................................................####+
+     3 +####.N..................................................####+
+     4 +####.....................####.D.######..##############..####+
+     5 +#########.........####################..##############..####+
+     6 +#########################..#######..................##..####+
+     7 +#########################..#######..................##..####+
+     8 +#########################..########################.##..####+
+     9 +#########################..########################.##..####+
+    10  #########################N.########################.######## 
+    11  #########################.S###D#################D##.######## 
+    12  ####.....#########..............................@...........+
+    13  ####.....#########..........................................+
+    14  ####.....##D###D##S.................N.N.....................+
+    15  ####........................................................+
+    16  ####.............................S..................######## 
+    17  ####...................##################...........######## 
+    18  ####.......N..........S##################...################ 
+    19  ####........###........#..N...###########...################ 
+    20  ####........###........#......#########D#...##########.S#### 
+    21  ####...................#~~~~~~####D####.#...##########..#### 
+    22 +..................N....#~~~~~~#.....................N...#### 
+    23 +.......................#~~~~~~###S####S##...#S########..#### 
+    24 +..............................N.....................##..#### 
+    25  ########............................................##..#### 
+    26  ########........####............######################..#### 
+    27  ########################........######################..#### 
+    28  ########################........######################..#### 
+    29  ########################........#####D###D#######D####..#### 
+    30 +####.....N#D#.......####................................####+
+    31 +####............S...####................................####+
+    32 +####................####................................####+
+    33 +####vvvvvv..vvvvvvvv####................................####+
+    34 +####................####################.##########.....####+
+    35 +####....................################N##########.....####+
+    36 +####......................................##..........######+
+    37 +####......................................##################+
+    38 +############################################################+
+    39 +############################################################+
+    40 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (38, 14) FAT_MAN
+    (36, 14) POLIWRATH
+    (11, 18) LITTLE_GIRL
+    (18, 22) WOMAN_2
+    (30, 24) OLD_MAN_1
+    (26, 19) OLD_MAN_2
+    (9, 30) OLD_MAN_1
+    (52, 22) CUT_TREE
+    (40, 35) CUT_TREE
+    (25, 10) BOY
+    (5, 3) ITEM_BALL
+  doors/warps: (34,21)->CELADON_CITY_GAME_CORNER; (11,14)->CELADON_CITY_DEPARTMENT_STORE_1F; (15,14)->CELADON_CITY_DEPARTMENT_STORE_1F; (30,11)->CELADON_CITY_CONDOMINIUMS_1F; (48,11)->CELADON_CITY_POKEMON_CENTER_1F; (39,20)->CELADON_CITY_GAME_CORNER_PRIZE_ROOM; (11,30)->CELADON_CITY_GYM; (37,29)->CELADON_CITY_RESTAURANT; (41,29)->CELADON_CITY_HOUSE1; (49,29)->CELADON_CITY_HOTEL; (30,4)->CELADON_CITY_CONDOMINIUMS_1F
+  signs/hidden: (45,23) (38,23) (33,23) (22,18) (26,11) (33,16) (18,14) (16,31) (55,20)
+  connections: left->ROUTE16; right->ROUTE7
+[CeladonCity (48,12) facing DOWN; free to move]
+
+### 2026-12-23T08:21:43Z took 3.37s
+$ walk up 1 | frames 200 | goto 7 4 | press UP | press A | text 30 | press A | text 30 | save | walk down 3 | goto 7 8 | walk down 1 | state
+> walk up 1
+  at (48,11), moved 1 of 1
+> frames 200
+  frame=3690754
+> goto 7 4
+  at (7,4)
+> press UP
+  frame=3690835
+> press A
+  frame=3690851
+> text 30
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=3691239
+> text 30
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> save
+  saved
+> walk down 3
+  at (7,7), moved 3 of 3
+> goto 7 8
+  went through (walking DOWN): now in CeladonCity (48,11)
+> walk down 1
+  at (48,12), moved 1 of 1
+> state
+  frame 3693503  overworld
+  map CeladonCity (3.6)  x 48 y 12  money 30982
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    SNORLAX      lv 39  hp 178/178     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    ZAPDOS       lv 63  hp 189/189     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    BLASTOISE    lv 58  hp 176/176     SKULL_BASH, WATER_PULSE, BITE, SURF (HM03)
+    ALAKAZAM     lv 42  hp 112/112     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+[CeladonCity (48,12) facing DOWN; free to move]
+
+### 2026-12-23T08:21:46Z took 1.41s
+$ travel 0 23 | walk left 2 | map
+> travel 0 23
+  at (0,23)
+> walk left 2
+  went through a warp to Route16 (47,13)
+> map
+  Route16 (47,13) facing LEFT; free to move
+        0         1         2         3         4        
+        0123456789012345678901234567890123456789012345678
+    -1 +++++++++++++++++++++++++++++++++++++++++++++++++ 
+     0 +~~############################################## 
+     1 +~~############################################## 
+     2 +~~############################################## 
+     3 +~.#######.....################################## 
+     4 +~############################################### 
+     5 +~#.......#D###.......######...N..,,,,,,,,,###### 
+     6 +~#..................D######D.....,,,,,,,,,###### 
+     7 +~#...................######......,,,,,,,,,###### 
+     8 +~#...................######...............###### 
+     9 +~#...................######...............###### 
+    10 +~#############################............###### 
+    11 +~#...................######..####S#######N###### 
+    12 +~#......N...N...N....######...###...............+
+    13 +~#..................D#....#D...S...............@+
+    14 +~#....N...N...N......######...###...............+
+    15 +~#.............################################# 
+    16 +~#.............################################# 
+    17 +~#....S........################################# 
+    18 +~#.............################################# 
+    19 +~#.............################################# 
+    20 ++ +++++++++++++         ++++++++++++++++++++++++ 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (16, 12) BIKER TRAINER sight 1
+    (14, 14) BIKER TRAINER sight 1
+    (12, 12) BIKER TRAINER sight 1
+    (8, 12) BIKER TRAINER sight 1
+    (10, 14) BIKER TRAINER sight 1
+    (6, 14) BIKER TRAINER sight 1
+    (41, 11) CUT_TREE
+    (30, 5) BEAUTY TRAINER sight 1
+    (57, 20) MAN TRAINER sight 1
+  doors/warps: (10,5)->ROUTE16_HOUSE; (20,6)->ROUTE16_NORTH_ENTRANCE_1F; (27,6)->ROUTE16_NORTH_ENTRANCE_1F; (20,13)->ROUTE16_NORTH_ENTRANCE_1F; (27,13)->ROUTE16_NORTH_ENTRANCE_1F
+  signs/hidden: (6,17) (33,11) (31,13)
+  connections: down->ROUTE17; right->CELADON_CITY
+[Route16 (47,13) facing LEFT; free to move]
+
+### 2026-12-23T08:21:49Z took 0.75s
+$ goto 27 13 | goto 1 6 | look
+> goto 27 13
+  went through (walking LEFT): now in Route16_NorthEntrance_1F (11,12)
+> goto 1 6
+  no way found from (11, 12) to (1,6): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[Route16_NorthEntrance_1F (11,12) facing LEFT; free to move]
+
+### 2026-12-23T08:21:50Z took 0.31s
+$ look
+> look
+  Route16_NorthEntrance_1F (11,12) facing LEFT; free to move
+        0         1   
+        01234567890123
+     3 +#D.........D#+
+     4 +#......N....#+
+     5 +#...........#+
+     6 +#############+
+     7 +#############+
+     8 +#.....N.....#+
+     9 +#############+
+    10 +#...........#+
+    11 +#...........#+
+    12 +#D.........@#+
+    13 +#...........#+
+    14 +#...........#+
+    15 +########..###+
+    16 +#......#.D###+
+    17 +#......#..###+
+    18 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 8) POLICEMAN
+    (7, 4) OLD_MAN_1
+  doors/warps: (1,3)->ROUTE16; (11,3)->ROUTE16; (1,12)->ROUTE16; (11,12)->ROUTE16; (9,16)->ROUTE16_NORTH_ENTRANCE_2F
+[Route16_NorthEntrance_1F (11,12) facing LEFT; free to move]
+
+### 2026-12-23T08:21:52Z took 0.70s
+$ goto 1 12 | look
+> goto 1 12
+  went through (walking LEFT): now in Route16 (20,13)
+> look
+  Route16 (20,13) facing LEFT; free to move
+           1         2         3    
+       67890123456789012345678901234
+     4 #############################
+     5 ...#D###.......######...NN.,,
+     6 ..............D######D.....,,
+     7 ...............######......,,
+     8 ...............######........
+     9 ...............######........
+    10 ########################.....
+    11 ...............######..####S#
+    12 ..N...N...N....######...###..
+    13 ..............@#....#D...S...
+    14 N...N...N......######...###..
+    15 .........####################
+    16 .........####################
+    17 S........####################
+    18 .........####################
+    19 .........####################
+    20 +++++++++         +++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (16, 12) BIKER TRAINER sight 1
+    (14, 14) BIKER TRAINER sight 1
+    (12, 12) BIKER TRAINER sight 1
+    (8, 12) BIKER TRAINER sight 1
+    (10, 14) BIKER TRAINER sight 1
+    (6, 14) BIKER TRAINER sight 1
+    (41, 11) CUT_TREE
+    (30, 5) BEAUTY TRAINER sight 1
+    (31, 5) MAN TRAINER sight 1
+  doors/warps: (10,5)->ROUTE16_HOUSE; (20,6)->ROUTE16_NORTH_ENTRANCE_1F; (27,6)->ROUTE16_NORTH_ENTRANCE_1F; (20,13)->ROUTE16_NORTH_ENTRANCE_1F; (27,13)->ROUTE16_NORTH_ENTRANCE_1F
+  signs/hidden: (6,17) (33,11) (31,13)
+  connections: down->ROUTE17; right->CELADON_CITY
+[Route16 (20,13) facing LEFT; free to move]
+
+### 2026-12-23T08:21:56Z took 1.87s
+$ travel 16 13 | press UP | press A | text 60 | wait battle-menu 1500 | b
+> travel 16 13
+  at (16,13)
+> press UP
+  frame=3694605
+> press A
+  frame=3694621
+> text 60
+  "We like just hanging here. What’s it to you?"
+  -> free to move
+> wait battle-menu 1500
+  error: no battle-menu within 1500 frames
+  (that failed: the rest of this call is skipped)
+[Route16 (16,13) facing UP; free to move]
+
+### 2026-12-23T08:21:58Z took 0.64s
+$ travel 14 13 | press DOWN | press A | text 60 | state
+> travel 14 13
+  at (14,13)
+> press DOWN
+  frame=3696363
+> press A
+  frame=3696379
+> text 60
+  "Forget it, who needs your BIKE!"
+  -> free to move
+> state
+  frame 3696539  overworld
+  map Route16 (3.34)  x 14 y 13  money 30982
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    SNORLAX      lv 39  hp 178/178     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    ZAPDOS       lv 63  hp 189/189     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    BLASTOISE    lv 58  hp 176/176     SKULL_BASH, WATER_PULSE, BITE, SURF (HM03)
+    ALAKAZAM     lv 42  hp 112/112     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+[Route16 (14,13) facing DOWN; free to move]
+
+### 2026-12-23T08:22:01Z took 0.91s
+$ use BICYCLE | travel 10 19 | walk down 2 | map
+> use BICYCLE
+  BICYCLE: no party screen opened (this item may not need a target; look at a shot)
+> travel 10 19
+  cannot walk now: a menu or scene, not the overworld (look at a shot) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[Route16 (14,13) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T08:22:02Z took 0.57s
+$ press B | frames 40 | press B | frames 40 | press B | frames 60 | shot
+> press B
+  frame=3697167
+> frames 40
+  frame=3697207
+> press B
+  frame=3697223
+> frames 40
+  frame=3697263
+> press B
+  frame=3697279
+> frames 60
+  frame=3697339
+> shot
+  .reclamation/emu/river/shots/river-1798014122775.png
+[Route16 (14,13) facing DOWN; script or conversation running (use text)]
+
