@@ -21,4 +21,7 @@ Known of the story: from the brief: ex-KANTO champion, lost team to Rocket, 6 JO
 - 23-26 min: locked corridor door says "needs a password" with no prompt even holding both. No clue what next. Saw an orange door in B3F side room, no way to it from below. Wandered research floor maze (lost several minutes). Found unused diamond top-right -> machines and Voltorb/Electrode room.
 - 27 min: warp maze in Electrode room led to Silver (lost to "guy in cape", bothered by "you don't love and trust your mons") - good scene. His door = boss door.
 - 28 min: "entered the two passwords. The door opened!" Very satisfying.
+- 28 min: GIOVANNI's office; executive beaten (Victreebel put Typhlosion to sleep; no losses). MURKROW: "The password is... HAIL GIOVANNI." Great payoff, clear next step: the corridor locked door on B2F.
+- 31 min: HAIL GIOVANNI opened door. Executive(s) ambush, LANCE joined with Dragonite - exciting. Typhlosion fainted to Wobbuffet counter (not a battle loss). Lance: make all the ELECTRODE faint. Next: the Voltorb-like objects by generators.
+- 32-34 min: ELECTRODE fights (Rollout hurt: Pidgeot, Poliwrath fainted). Signal stopped, HM WHIRLPOOL from LANCE, "your old team is out there". STOP at 34 min: trouble settled. Game not saved or reset; standing in the generator room.
 - Hint from supervisor: on B2F, from arrival diamond go corridor all the way east, past locked door; gap in wall below, go down, round end of wall along bottom to other diamond.
