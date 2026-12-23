@@ -11,9 +11,11 @@ Route30_Text_RouteSign::
     .string "ROUTE 30\n"
     .string "VIOLET CITY - CHERRYGROVE CITY$"
 
+@ Crystal's says STRAIGHT AHEAD, but trees stand behind the sign and three of four blind playtesters
+@ took the wide path on the left (issue 77, 2026-12-22).
 Route30_Text_DirectionsSign::
     .string "MR. POKéMON'S HOUSE\n"
-    .string "STRAIGHT AHEAD!$"
+    .string "UP THE PATH TO THE RIGHT!$"
 
 Route30_Text_MrPokemonsHouseSign::
     .string "MR. POKéMON'S HOUSE$"

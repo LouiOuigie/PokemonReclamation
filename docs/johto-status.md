@@ -661,6 +661,7 @@ Its place in the story is the project owner's (2026-12-09): the Rocket hideout u
 - (Done 2026-12-22.) Crystal's rival battle in MT. MOON is LEAF's: `docs/masters-league-plan.md`, "LEAF".
 - Route 46's trainers were raised to Clair's range when Route 45 was built (2026-12-07, ADR 0004).
 - Day and night, planned for version 2.
+- (Done 2026-12-22.) ROUTE 30's sign to MR. POKéMON's house says UP THE PATH TO THE RIGHT, not Crystal's STRAIGHT AHEAD: three of four blind playtesters missed the gap beside it (issue #77).
 - (Done 2026-12-22, for the first release.) **The version** is on the main menu, at the right of CONTINUE (issue #115): `gText_ReclamationVersion` in `game/src/strings.c`; `release.yml` refuses a tag that differs. A game with no save goes straight to NEW GAME, as FireRed does, so it shows once there is a save.
 - (Done 2026-12-22.) **A research note** lies on the lower bench of the laboratory in TEAM ROCKET's hideout, B3F: the subjects behave oddly near their original TRAINER (issue #67; the agent's choice of this hint alone, and lines).
 - (Done 2026-12-22.) **Beating MAX in the SLOWPOKE WELL** (issue #48): KURT, who saw it, gives five LUXURY BALLs, and MAX mentions it in the RADIO TOWER. The gift and lines are the agent's. Check for this and the note: `tools/tests/check_early_win.py`.
