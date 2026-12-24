@@ -40,7 +40,7 @@ New to this? Follow the [getting started guide](https://github.com/LouiOuigie/Po
 
 Back up your save before you patch or update. Use the game's own SAVE, not emulator save states.
 
-<!-- The first three rows come from tools/tests/check_release.py and check_saves.py, run on the normal game of 32b55beb4 in our own emulator tool. Run both again if the release build changes. -->
+<!-- The first three rows come from tools/tests/check_release.py and check_saves.py, run on the normal game of ac44b1066 in our own emulator tool. Run both again if the release build changes. -->
 | Save | Result |
 |---|---|
 | New game in v1.0.0 | Works |
