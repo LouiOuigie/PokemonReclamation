@@ -40,7 +40,7 @@ New to this? Follow the [getting started guide](https://github.com/LouiOuigie/Po
 
 Back up your save before you patch or update. Use the game's own SAVE, not emulator save states.
 
-<!-- The first three rows come from tools/tests/check_release.py and check_saves.py, run on the normal game of 36a7da7ee in our own emulator tool. Run both again if the release build changes. -->
+<!-- The first three rows come from tools/tests/check_release.py and check_saves.py, run on the normal game of 645cddd6a in our own emulator tool. Run both again if the release build changes. -->
 | Save | Result |
 |---|---|
 | New game in v1.0.0 | Works |
@@ -75,7 +75,7 @@ It is built on the work of others:
 - **[pret/pokecrystal](https://github.com/pret/pokecrystal)**, the reference for Johto's maps, story and music.
 - **[pret/pokegold](https://github.com/pret/pokegold)**, a second reference for Johto.
 - **[pret/pokered](https://github.com/pret/pokered)**, the source for one piece of music.
-- **[pret/pokeemerald](https://github.com/pret/pokeemerald)**, the source for some character sprites.
+- **[pret/pokeemerald](https://github.com/pret/pokeemerald)**, the source for some character sprites and one battle theme.
 - **[pret/agbcc](https://github.com/pret/agbcc)**, the compiler.
 - **[Bulbagarden Archives](https://archives.bulbagarden.net/)**, where we found the HeartGold and SoulSilver portraits used for some Johto characters.
 - **[mGBA](https://mgba.io/)**, used for testing, and **[Floating IPS](https://github.com/Sir-Walrus/Flips)**, used to make the patch.
