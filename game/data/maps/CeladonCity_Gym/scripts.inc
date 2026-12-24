@@ -7,6 +7,7 @@ CeladonCity_Gym_MapScripts::
 CeladonCity_Gym_OnTransition::
 	setflag FLAG_TEMP_2
 	goto_if_lt VAR_MASTERS_LEAGUE, 2, CeladonCity_Gym_EventScript_End
+	setflag FLAG_TEMP_12	@ the middle tree: see CeladonCity_EventScript_ClearWayToGym
 	goto_if_defeated TRAINER_BRENDAN_MASTERS_BULBASAUR, CeladonCity_Gym_EventScript_End
 	goto_if_defeated TRAINER_BRENDAN_MASTERS_SQUIRTLE, CeladonCity_Gym_EventScript_End
 	goto_if_defeated TRAINER_BRENDAN_MASTERS_CHARMANDER, CeladonCity_Gym_EventScript_End

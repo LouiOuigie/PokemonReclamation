@@ -6,8 +6,15 @@ CeladonCity_MapScripts::
 CeladonCity_OnTransition::
 	setflag FLAG_TEMP_2
 	call_if_eq VAR_MASTERS_RIVAL_PLACE, MASTERS_PLACE_CELADON, CeladonCity_EventScript_GoldWaits
+	call_if_ge VAR_MASTERS_LEAGUE, 2, CeladonCity_EventScript_ClearWayToGym
 	setworldmapflag FLAG_WORLD_MAP_CELADON_CITY
 	end
+
+@ Pokémon Reclamation, the Masters League: no tree on the way to ERIKA, so nobody needs a POKéMON with CUT in the team
+@ that battles her. The one inside the GYM is gone too.
+CeladonCity_EventScript_ClearWayToGym::
+	setflag FLAG_TEMP_13
+	return
 
 CeladonCity_EventScript_LittleGirl::
 	msgbox CeladonCity_Text_GotMyKoffingInCinnabar, MSGBOX_NPC
