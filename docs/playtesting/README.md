@@ -44,6 +44,12 @@ Start with these shares over several waves. Each segment counts once.
 
 Rebalance hourly. Shift time away from repeated results toward untried choices, new fixes and unresolved blockers. If a full journey dominates, pause at a checkpoint and resume later. Keep the separate [release check](https://github.com/LouiOuigie/PokemonTBD/issues/102) on one normal save using the actual patched candidate.
 
+## Getting past wild battles
+
+For assisted play or a supervisor checking a route, use `tools/reclamation.py py tools/play.py NAME run` to choose RUN in a wild battle. Check the result because escape can fail. To walk to a tile and attempt to flee along the way, use `tools/reclamation.py py tools/play.py NAME "travel X Y"`. Replace `NAME` with the session name and `X Y` with the destination coordinates.
+
+The helper sets the battle menu cursor directly. Keep blind players on normal controls. Try the shortcut on a copy if you need to investigate their route.
+
 ## Respond to red flags
 
 - **Crash, freeze, apparent softlock or unexpected loss of progress.** Stop that player immediately. Preserve the last good session and evidence of the failure. Reproduce on a copy before trying a workaround.
