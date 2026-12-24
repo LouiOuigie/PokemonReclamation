@@ -208,6 +208,7 @@ u16 BufferMastersLeadersLeft(void)
 {
     static const u8 sText_Comma[] = _(", ");
     static const u8 sText_CommaNewLine[] = _(",\n");
+    static const u8 sText_CommaScroll[] = _(",\l");  // the box holds two lines: the third scrolls in
     static const u8 sText_End[] = _(".");
     u32 i, count = 0;
 
@@ -217,7 +218,7 @@ u16 BufferMastersLeadersLeft(void)
         if (HasTrainerBeenFought(sMastersLeaders[i]) || (sMastersLeaders[i] == TRAINER_LEADER_GIOVANNI_MASTERS && count != 0))
             continue;
         if (count != 0)
-            StringAppend(gStringVar4, count % 3 == 0 ? sText_CommaNewLine : sText_Comma);
+            StringAppend(gStringVar4, count == 3 ? sText_CommaNewLine : count == 6 ? sText_CommaScroll : sText_Comma);
         StringAppend(gStringVar4, gTrainers[sMastersLeaders[i]].trainerName);
         count++;
     }

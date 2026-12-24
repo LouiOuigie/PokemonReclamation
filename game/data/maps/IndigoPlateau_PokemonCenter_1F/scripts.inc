@@ -132,6 +132,7 @@ IndigoPlateau_PokemonCenter_1F_EventScript_LanceMasters::
 	msgbox IndigoPlateau_PokemonCenter_1F_Text_LanceMastersLeft
 	specialvar VAR_RESULT, BufferMastersLeadersLeft
 	msgbox gStringVar4
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_LanceMastersGiovanniLast
 	release
 	end
 

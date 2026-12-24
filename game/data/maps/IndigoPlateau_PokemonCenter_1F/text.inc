@@ -117,6 +117,11 @@ IndigoPlateau_PokemonCenter_1F_Text_LanceMastersLeft::
     .string "These are ready and waiting for\n"
     .string "you, {PLAYER}:$"
 
+IndigoPlateau_PokemonCenter_1F_Text_LanceMastersGiovanniLast::
+    .string "GIOVANNI is the eighth, and he comes\n"
+    .string "last. He'll be in VIRIDIAN GYM once\l"
+    .string "the other seven have fallen.$"
+
 IndigoPlateau_PokemonCenter_1F_Text_LanceMastersGiovanni::
     .string "LANCE: Seven LEADERS have fallen.\n"
     .string "Only one is left.\p"

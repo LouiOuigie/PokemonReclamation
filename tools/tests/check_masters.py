@@ -8,7 +8,7 @@ ROXANNE stands before BROCK (who waits for her to be beaten). BROCK has the proj
 MT. MOON fossil the player did not take once (check_other_fossil.py takes it from there), and battles again when asked.
 """
 import re, sys
-from reclamation import GAME, defines, emu_run_line, flag_address, open_target, read
+from reclamation import GAME, decode_text, defines, emu_run_line, flag_address, open_target, read
 
 CONST = defines('include/constants/flags.h', 'include/constants/items.h', 'include/constants/species.h',
                 'include/constants/moves.h', 'include/constants/opponents.h', 'include/constants/vars.h')
@@ -55,6 +55,20 @@ with emu:
     run('setflag TRAINER_PICNICKER_CLAIRE', 'warp IndigoPlateau_Exterior 11 7', 'frames 200', 'mash B 330 20', 'frames 200')
     check('the summit ends when the player lands by the door', emu.var(CONST['VAR_MASTERS_LEAGUE']) == 2)
     check('LIAM wants another battle', not beaten('CAMPER_LIAM'))
+    run('warp IndigoPlateau_PokemonCenter_1F 4 8', 'frames 60', 'press UP')
+    said, hidden = '', False
+    for _ in range(16):
+        if 'seven have fallen' in said:
+            break
+        run('press A 4 100', 'shot')
+        text = emu.read('gStringVar4', 200).split(b'\xff')[0]
+        said += ' '.join(decode_text(text).split()) + ' '
+        # The box holds two lines: a second line break (0xFE) needs a scroll (0xFA) or a new page (0xFB) before it.
+        hidden |= any(part.count(0xFE) > 1 for part in text.replace(b'\xfb', b'\xfa').split(b'\xfa'))
+    check('no line of his is drawn below the box', not hidden)
+    check('LANCE names all eight Leaders', all(name in said for name in ('BROCK', 'MISTY', 'SURGE', 'ERIKA', 'KOGA', 'SABRINA', 'BLAINE', 'GIOVANNI is the eighth')), said)
+    run('mash B 20 20')
+    check('LANCE lets the player go', emu.in_overworld())
     talk('PewterCity_Gym 3 9', 'UP', 14)
     want = LEVEL['CAMPER_LIAM']
     check('LIAM has grown up', foes(2) == [('GOLEM', want - 1), ('SANDSLASH', want)], foes(2))
