@@ -30,7 +30,8 @@ def check(what: str, ok: bool, seen: object = '') -> None:
 def clock(hour: int, minute: int = 0) -> None:
     """No play time is 10:00, and 5 seconds of it are a minute."""
     sb2 = emu.r32('gSaveBlock2Ptr')
-    run(f'w32 {sb2 + 0xE:#x} {minute // 12 << 16 | minute % 12 * 5 << 24:#x}', f'w8 {sb2 + 0x9A:#x} {(hour - 10) % 24}', 'frames 3')
+    run(f'w16 {sb2 + 0xE:#x} 0', f'w8 {sb2 + 0x10:#x} {minute // 12}', f'w8 {sb2 + 0x11:#x} {minute % 12 * 5}',
+        f'w8 {sb2 + 0x9A:#x} {(hour - 10) % 24}', 'frames 3')
 
 
 def tint(color: int, by: tuple[int, int, int]) -> int:
@@ -59,6 +60,10 @@ with emu:
         night = wrong(NIGHT)
         run(f'shot .reclamation/tint-{name.split()[0]}-night.png')
         check(f'{name.split()[0]}: day, evening and night', (day, dusk, night) == (0, 0, 0) and evening[0] > evening[1] > 20, (day, dusk, night, evening))
+    clock(19, 30)
+    between = tuple(emu.read('sTint', 3))
+    check('halfway from evening to night the colors are halfway too', between == (24, 22, 24), between)
+    clock(22)
     run('press START 4 40', 'shot .reclamation/tint-menu.png')
     check('the START menu keeps its colors at night', wrong(NIGHT) == 0, wrong(NIGHT))
     run('mash B 3 30')
