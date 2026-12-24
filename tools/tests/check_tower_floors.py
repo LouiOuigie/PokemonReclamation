@@ -4,6 +4,7 @@ Run: tools/reclamation.py build-playtest reclamation, then
   tools/reclamation.py py tools/tests/check_tower_floors.py [ROM]
 Players kept losing their way in all three (blind playtests, #77). Each floor is entered from the one below (or above) by
 its real stairs, and a picture of its sign goes to .reclamation/floors/ to look at. No scene may start over the sign.
+So does the Goldenrod Department Store's, which said "GOLDENROD CITY 1F" until 2026-12-23; now "GOLDENROD DEPT. 1F".
 """
 import os
 import sys
@@ -50,4 +51,10 @@ with emu:
             ok = arrived and shown and not busy
             bad += not ok
             print('ok    ' if ok else 'FAILED', f'{rec.name}: by the stairs {arrived}, floor shown {shown}, scene {busy}')
+    city, store = find_map('GoldenrodCity'), find_map('GoldenrodCity_DepartmentStore_1F')
+    door = next(w for w in city.json['warp_events'] if w['dest_map'] == store.id)
+    run(f'warp GoldenrodCity {door["x"]} {door["y"] + 1}', 'frames 200', 'press UP 20 120', f'shot .reclamation/floors/{store.name}.png')
+    ok = here() == (store.group, store.num)
+    bad += not ok
+    print('ok    ' if ok else 'FAILED', f'{store.name}: by the front door {ok}')
 sys.exit(bool(bad))

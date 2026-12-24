@@ -422,6 +422,7 @@ enum
     HELP_TERM_SOUND,
     HELP_TERM_BUTTON_MODE,
     HELP_TERM_FRAME,
+    HELP_TERM_TIME,
     HELP_TERM_CANCEL,
     HELP_TERM_TM,
     HELP_TERM_HM,
@@ -469,6 +470,7 @@ static const u8 *const sHelpSystemTermTextPtrs[] = {
     [HELP_TERM_SOUND]          = Help_Text_Sound,
     [HELP_TERM_BUTTON_MODE]    = Help_Text_ButtonMode,
     [HELP_TERM_FRAME]          = Help_Text_Frame,
+    [HELP_TERM_TIME]           = Help_Text_Time,
     [HELP_TERM_CANCEL]         = Help_Text_Cancel2,
     [HELP_TERM_TM]             = Help_Text_TM,
     [HELP_TERM_HM]             = Help_Text_HM,
@@ -516,6 +518,7 @@ static const u8 *const sHelpSystemTermDefinitionsTextPtrs[] = {
     [HELP_TERM_SOUND]          = Help_Text_DefineSound,
     [HELP_TERM_BUTTON_MODE]    = Help_Text_DefineButtonMode,
     [HELP_TERM_FRAME]          = Help_Text_DefineFrame,
+    [HELP_TERM_TIME]           = Help_Text_DefineTime,
     [HELP_TERM_CANCEL]         = Help_Text_DefineCancel2,
     [HELP_TERM_TM]             = Help_Text_DefineTM,
     [HELP_TERM_HM]             = Help_Text_DefineHM,
@@ -813,6 +816,7 @@ static const u8 sTerms_Options[] = {
     HELP_TERM_SOUND, 
     HELP_TERM_BUTTON_MODE, 
     HELP_TERM_FRAME, 
+    HELP_TERM_TIME, 
     HELP_TERM_CANCEL, 
     HELP_END
 };
@@ -2188,6 +2192,7 @@ static bool8 IsHelpSystemSubmenuEnabled(u8 id)
         case HELP_TERM_SOUND:
         case HELP_TERM_BUTTON_MODE:
         case HELP_TERM_FRAME:
+        case HELP_TERM_TIME:
         case HELP_TERM_CANCEL:
         case HELP_TERM_TM:
         case HELP_TERM_EVOLUTION:

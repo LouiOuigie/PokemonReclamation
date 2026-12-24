@@ -16,6 +16,7 @@ static void MapNamePopupPrintMapNameOnWindow(u16 windowId);
 static u8 *MapNamePopupAppendFloorNum(u8 *dest, s8 flags);
 
 static const u8 sText_RadioTower[] = _("RADIO TOWER");
+static const u8 sText_GoldenrodDept[] = _("GOLDENROD DEPT.");
 
 #define tState              data[0]
 #define tTimer              data[1]
@@ -195,11 +196,16 @@ static void MapNamePopupPrintMapNameOnWindow(u16 windowId)
     u32 maxWidth = 112;
     u32 xpos;
     u8 *ptr = GetMapName(mapName, gMapHeader.regionMapSectionId, 0);
-    // The Radio Tower is part of GOLDENROD CITY on the map; without this its sign would say "GOLDENROD CITY 3F".
+    // The Radio Tower and the Department Store are part of GOLDENROD CITY on the map; without this their signs
+    // would say "GOLDENROD CITY 3F".
     if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_RADIO_TOWER_1F)
      && gSaveBlock1Ptr->location.mapNum >= MAP_NUM(MAP_RADIO_TOWER_1F)
      && gSaveBlock1Ptr->location.mapNum <= MAP_NUM(MAP_RADIO_TOWER_5F))
         ptr = StringCopy(mapName, sText_RadioTower);
+    if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_GOLDENROD_CITY_DEPARTMENT_STORE_1F)
+     && gSaveBlock1Ptr->location.mapNum >= MAP_NUM(MAP_GOLDENROD_CITY_DEPARTMENT_STORE_1F)
+     && gSaveBlock1Ptr->location.mapNum <= MAP_NUM(MAP_GOLDENROD_CITY_DEPARTMENT_STORE_ELEVATOR))
+        ptr = StringCopy(mapName, sText_GoldenrodDept); // as FireRed's CELADON DEPT.
     if (gMapHeader.floorNum != 0)
     {
         ptr = MapNamePopupAppendFloorNum(ptr, gMapHeader.floorNum);

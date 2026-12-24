@@ -1159,6 +1159,9 @@ Help_Text_ButtonMode::
 Help_Text_Frame::
 	.string "FRAME$"
 
+Help_Text_Time::
+	.string "TIME$"
+
 Help_Text_Cancel2::
 	.string "CANCEL$"
 
@@ -1427,6 +1430,12 @@ Help_Text_DefineFrame::
 	.string "You may choose the design of the frame\n"
 	.string "around certain menus. Try them out and\l"
 	.string "see what you like.$"
+
+Help_Text_DefineTime::
+	.string "The time of day. It runs as you play,\n"
+	.string "and a full day takes two hours. Press\l"
+	.string "Left or Right to move the clock. The\l"
+	.string "colors outdoors change with the time.$"
 
 Help_Text_DefineCancel2::
 	.string "The settings will be changed to the\n"
