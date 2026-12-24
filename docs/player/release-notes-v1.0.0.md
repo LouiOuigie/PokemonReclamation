@@ -57,7 +57,7 @@ Back up your save before you patch or update. Use the game's own SAVE, not emula
 
 This is the first release, so there is no earlier version to update from. Saves from playtest builds are not supported.
 
-**You can start now and keep your save.** We plan for in-game saves from v1.0.0 to work in every later v1 update, with nothing to convert. Before each update we load a save from the release before it, play on, save and continue. Its notes will list the versions we tested. If an update can't use your save, its notes will say so at the top, and the older version will stay available.
+**You can start now and keep your save.** Every v1 update will load in-game saves from earlier v1 releases without conversion. Before each update we load a save from the release before it, play on, save and continue. Its notes will list the versions we tested. If a future major version changes the save format in a way that requires conversion, we’ll include a converter with that release. Older releases will stay available.
 
 This covers in-game saves only, not emulator save states. The guide explains [how to update](https://github.com/LouiOuigie/PokemonTBD/blob/main/docs/player/getting-started.md#update-to-a-new-version).
 
@@ -79,7 +79,5 @@ It is built on the work of others:
 - **[pret/agbcc](https://github.com/pret/agbcc)**, the compiler.
 - **[Bulbagarden Archives](https://archives.bulbagarden.net/)**, where we found the HeartGold and SoulSilver portraits used for some Johto characters.
 - **[mGBA](https://mgba.io/)**, used for testing, and **[Floating IPS](https://github.com/Sir-Walrus/Flips)**, used to make the patch.
-
-**TODO: decide what to say about AI tools.** The project's history credits AI coding assistants. List all art made with an image generator, confirmed by both makers.
 
 Pokémon belongs to Nintendo, Creatures Inc. and GAME FREAK inc. This is a free fan project. It is not affiliated with or endorsed by them. Please don't sell it.

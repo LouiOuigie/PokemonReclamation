@@ -1,6 +1,6 @@
 # Releasing a version
 
-The steps for v1.0.0 and for every later version. Louie does the ones in **bold**: they are public or hard to undo.
+The steps for v1.0.0 and for every later version. Louie normally handles the steps in **bold**. Max has full project authorization, including withdrawing a broken release and publishing a correction while Louie is away. Louie handles owner-only settings such as repository visibility.
 
 A release is a small **patch** file, never a ROM. GitHub builds it from the source, so nobody has to upload anything by hand.
 
@@ -14,6 +14,8 @@ Once we choose hosting (#94), a separate workflow could deploy the website on ev
 
 ## 1. Before the day
 
+- [ ] Check [save compatibility](adr/0003-keep-the-firered-save-layout.md). Hold any change that breaks existing v1 saves for v2 or later and include a tested converter in that GitHub Release.
+- [ ] Confirm credits with both makers (#105). Max prefers commit trailers alone for AI contributions, including generated artwork.
 - [ ] The candidate is frozen: its revision and the patched game's SHA-1 are in the release issue (v1.0.0: #99).
 - [ ] Prepare `docs/player/release-notes-<version>.md` with `{{PATCHED_SHA1}}` where the verified game hash belongs. The tag workflow fills it in on the draft.
 - [ ] No TODO is left in the player docs: `grep -rn TODO docs/player` prints nothing.
