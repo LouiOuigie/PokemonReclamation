@@ -1215,7 +1215,7 @@
 #define TRAINER_SUPER_NERD_HUGH                  1150  // MT. MORTAR 2F: MARKUS's lost partner
 // LEAF, KANTO's Champion while the player was in JOHTO: two battles the player may take or leave
 #define TRAINER_LEAF_MT_MOON                     1151
-#define TRAINER_LEAF_DARK_CAVE                   1152
+#define TRAINER_LEAF_VICTORY_ROAD                1152
 // Hoenn's ELITE FOUR and STEVEN, the Masters League's guests: battles the player may take or leave
 #define TRAINER_ELITE_FOUR_SIDNEY_MASTERS        1153
 #define TRAINER_ELITE_FOUR_PHOEBE_MASTERS        1154

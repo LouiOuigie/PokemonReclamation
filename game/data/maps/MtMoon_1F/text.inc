@@ -124,6 +124,6 @@ MtMoon_1F_Text_LeafGoodbye::
     .string "LEAF: Don't look at me like that!\n"
     .string "Finders keepers.\p"
     .string "I hear there's something shiny in\n"
-    .string "JOHTO's DARK CAVE, by VIOLET CITY.\p"
+    .string "VICTORY ROAD, near the way out.\p"
     .string "If you get there before me, leave\n"
     .string "me some. Bye-bye!$"

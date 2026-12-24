@@ -285,12 +285,12 @@ BRENDAN and MAY use the Ruby and Sapphire art already in FireRed.
 The project owner's character (2026-12-22), in place of Crystal's rival battle in MT. MOON (SILVER is JOHTO's Champion here and fights on MT. SILVER). She took the seat of KANTO's Champion while the player was away in JOHTO. Her manner is Green's from the POKéMON ADVENTURES comics: a cunning, street-smart trickster who grows into a clever, protective heroine. The team is the owner's (DRAGONITE's AERIAL ACE in WING ATTACK's place, the owner, 2026-12-22); levels, places, gifts and lines are the agent's.
 
 - **The summit:** LANCE names her after SILVER has spoken; she has kept the player's seat warm and spent a little of the prize money. After his rules: the seat belongs to nobody now, so finders keepers. She stands beside SILVER and leaves with everyone else when the screen fades.
-- **MT. MOON, 1F, by the ROUTE 4 mouth** (10,35), from the summit on: she is picking up MOON STONES to sell. She asks; NO costs nothing and she stays. Beaten, she hands over a MOON STONE she "found" and leaves for JOHTO's DARK CAVE.
-- **DARK CAVE, the VIOLET entrance, by the pool** (10,2), once she is beaten in MT. MOON: she has trained instead of collecting, no tricks. Beaten, she gives the NUGGET she came for, wants to earn the next seat, and stands up for the player. Then she is gone.
+- **MT. MOON, 1F, by the ROUTE 4 mouth** (10,35), from the summit on: she is picking up MOON STONES to sell. She asks; NO costs nothing and she stays. Beaten, she hands over a MOON STONE she "found" and leaves for VICTORY ROAD.
+- **VICTORY ROAD, 2F, by the way out to the INDIGO PLATEAU** (46,9), once she is beaten in MT. MOON: she has trained instead of collecting, no tricks. Beaten, she gives the NUGGET she came for, wants to earn the next seat, and stands up for the player. Then she is gone. (The owner moved her here from the DARK CAVE, 2026-12-24; the spot is the agent's.)
 - Both battles are optional and fought once; a loss is a normal whiteout and she waits. Nothing depends on them.
 - IV 31, EV 85 in every stat, two FULL RESTOREs, as the other rivals. Each Pokémon a level below the next, in the spreadsheet's order.
 
-| Pokémon | MT. MOON | DARK CAVE | Item | Moves |
+| Pokémon | MT. MOON | VICTORY ROAD | Item | Moves |
 |---|---|---|---|---|
 | Machamp | 70 | 77 | Black Belt | Rock Slide, Bulk Up, Cross Chop, Brick Break |
 | Dragonite | 71 | 78 | Leftovers | Thunderbolt, Aerial Ace, Flamethrower, Dragon Claw |
@@ -299,7 +299,7 @@ The project owner's character (2026-12-22), in place of Crystal's rival battle i
 | Gengar | 74 | 81 | Leftovers | Confuse Ray, Sludge Bomb, Shadow Ball, Psychic |
 | Tyranitar | 75 | 82 | BlackGlasses | Crunch, Rock Slide, Earthquake, Aerial Ace |
 
-Levels: 75 sits among the three rivals met in KANTO (72, 74, 76); 82 is where the ELITE FOUR's teams begin (82 to 92), so the DARK CAVE battle is a rehearsal for the League.
+Levels: 75 sits among the three rivals met in KANTO (72, 74, 76); 82 is where the ELITE FOUR's teams begin (82 to 92), so the VICTORY ROAD battle is a rehearsal for the League.
 
 Open: a girl player looks like LEAF (FireRed's girl is LEAF). Not checked in play: her battles won without the one-hit cheat.
 
@@ -384,7 +384,7 @@ TATE & LIZA and FLANNERY are built (2026-12-19). The teams are the agent's draft
 
 The project owner's (2026-12-24): battles the player may take or leave, from the summit on. The places are the owner's; the teams, levels, items, moves, spots and words are the agent's, seen by the owner beforehand (teams and places) or listed for review (words). Emerald's teams, grown up: SHARPEDO is SIDNEY's from Ruby and Sapphire; GLACIA's two SEALEO became WALREIN and DEWGONG; DRAKE's SHELGON became a second SALAMENCE; SHEDINJA, CLOYSTER and GYARADOS are the sixth.
 
-- **Where:** SIDNEY in the DARK CAVE's BLACKTHORN side (LEAF has the VIOLET side), PHOEBE at the top of the POKéMON TOWER, GLACIA in the ICE PATH's 1F past the great sheet of ice, DRAKE on the DRAGON'S DEN's north shore, STEVEN by the fossils in MT. MOON B2F.
+- **Where:** SIDNEY in the DARK CAVE's BLACKTHORN side, PHOEBE at the top of the POKéMON TOWER, GLACIA in the ICE PATH's 1F past the great sheet of ice, DRAKE on the DRAGON'S DEN's north shore, STEVEN by the fossils in MT. MOON B2F.
 - **Order:** the four in any order; each, beaten, says where the next unbeaten one is. STEVEN comes once all four are beaten. ROXANNE, beaten, says where SIDNEY is.
 - They ask first (NO costs nothing), stay, and battle again without limit. Nothing depends on them. No gift but the prize money.
 - IV 31, EV 85 in every stat, two FULL RESTOREs. Levels 73 to 84 bridge GIOVANNI (77) and LORELEI (82 to 86).

@@ -16882,7 +16882,7 @@ static const struct TrainerMonItemCustomMoves sParty_LeafMtMoon[] = {
     },
 };
 
-static const struct TrainerMonItemCustomMoves sParty_LeafDarkCave[] = {
+static const struct TrainerMonItemCustomMoves sParty_LeafVictoryRoad[] = {
     {
         .iv = 255,
         .lvl = 77,

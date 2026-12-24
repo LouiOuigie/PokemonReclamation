@@ -56,3 +56,36 @@ VictoryRoad_2F_Text_GregoryPostBattle::
 VictoryRoad_2F_Text_Gyaoo::
     .string "ギヤーオ！$"
 
+VictoryRoad_2F_Text_LeafChallenge::
+    .string "LEAF: {PLAYER}! I knew you'd come\n"
+    .string "this way sooner or later.\p"
+    .string "I haven't picked up a single stone\n"
+    .string "since MT. MOON. I've been training.\p"
+    .string "No tricks this time. Battle me?$"
+
+VictoryRoad_2F_Text_LeafDeclined::
+    .string "LEAF: Then come back when you're\n"
+    .string "ready. I'm not going anywhere.$"
+
+VictoryRoad_2F_Text_LeafAccepted::
+    .string "LEAF: Here I come, {PLAYER}!$"
+
+VictoryRoad_2F_Text_LeafDefeat::
+    .string "…Heh. I really can't trick my way\n"
+    .string "past you, can I?$"
+
+VictoryRoad_2F_Text_LeafAfter::
+    .string "LEAF: I took that seat because it\n"
+    .string "was empty. Easy pickings.\p"
+    .string "After battling you… I want to earn\n"
+    .string "the next one.\p"
+    .string "Here. It's the something shiny.\n"
+    .string "You got to me before I got to it.$"
+
+VictoryRoad_2F_Text_LeafGoodbye::
+    .string "LEAF: Go and win the MASTERS\n"
+    .string "LEAGUE, {PLAYER}.\p"
+    .string "Whoever beat me had better be the\n"
+    .string "best there is! And if anyone gives\l"
+    .string "you trouble, they answer to me.\p"
+    .string "See you at the top!$"

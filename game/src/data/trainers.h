@@ -10962,7 +10962,7 @@ const struct Trainer gTrainers[] = {
         .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE | AI_SCRIPT_TRY_TO_FAINT | AI_SCRIPT_CHECK_VIABILITY,
         .party = ITEM_CUSTOM_MOVES(sParty_LeafMtMoon),
     },
-    [TRAINER_LEAF_DARK_CAVE] = {
+    [TRAINER_LEAF_VICTORY_ROAD] = {
         .trainerClass = TRAINER_CLASS_PKMN_TRAINER,
         .encounterMusic_gender = F_TRAINER_FEMALE | TRAINER_ENCOUNTER_MUSIC_FEMALE,
         .trainerPic = TRAINER_PIC_LEAF,
@@ -10970,7 +10970,7 @@ const struct Trainer gTrainers[] = {
         .items = {ITEM_FULL_RESTORE, ITEM_FULL_RESTORE},
         .doubleBattle = FALSE,
         .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE | AI_SCRIPT_TRY_TO_FAINT | AI_SCRIPT_CHECK_VIABILITY,
-        .party = ITEM_CUSTOM_MOVES(sParty_LeafDarkCave),
+        .party = ITEM_CUSTOM_MOVES(sParty_LeafVictoryRoad),
     },
     [TRAINER_ELITE_FOUR_SIDNEY_MASTERS] = {
         .trainerClass = TRAINER_CLASS_ELITE_FOUR,

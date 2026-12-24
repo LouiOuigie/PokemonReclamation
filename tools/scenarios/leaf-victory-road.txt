@@ -1,0 +1,26 @@
+# LEAF's second battle, in KANTO's VICTORY ROAD, after the story with her first one won.
+# Run: tools/reclamation.py build-playtest masters, then
+#   tools/reclamation.py emu run playtest --script tools/scenarios/leaf-victory-road.txt --no-save --sheet --video
+# Expected (2026-12-24): nobody shuts the cave door below the PLATEAU (its guard is there only during the Lockout, so
+# not from a Lockout start such as route27); she is a few steps inside; the battle starts with MACHAMP 77.
+# The whole battle and her gift: tools/tests/check_leaf.py.
+frames 300
+setflag FLAG_CHEAT_REPEL
+setvar VAR_MASTERS_LEAGUE 2
+setflag TRAINER_LEAF_MT_MOON
+warp Route23 18 31
+frames 60
+clip
+shot
+walk up 4
+frames 120
+walk up 2
+walk left 2
+press UP
+shot
+press A 4 150
+shot
+mash A 10 130
+wait battle-menu 4000
+shot
+clip end

@@ -1,5 +1,6 @@
 VictoryRoad_2F_MapScripts::
 	map_script MAP_SCRIPT_ON_LOAD, VictoryRoad_2F_OnLoad
+	map_script MAP_SCRIPT_ON_TRANSITION, VictoryRoad_2F_OnTransition
 	.byte 0
 
 VictoryRoad_2F_OnLoad::
@@ -74,4 +75,46 @@ VictoryRoad_2F_EventScript_Gregory::
 VictoryRoad_2F_EventScript_Vincent::
 	trainerbattle_single TRAINER_TAMER_VINCENT, VictoryRoad_2F_Text_VincentIntro, VictoryRoad_2F_Text_VincentDefeat
 	msgbox VictoryRoad_2F_Text_VincentPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+@ LEAF is here once she has been beaten in MT. MOON, until she is beaten here.
+VictoryRoad_2F_OnTransition::
+	call_if_not_defeated TRAINER_LEAF_MT_MOON, VictoryRoad_2F_EventScript_HideLeaf
+	call_if_defeated TRAINER_LEAF_VICTORY_ROAD, VictoryRoad_2F_EventScript_HideLeaf
+	end
+
+VictoryRoad_2F_EventScript_HideLeaf::
+	setflag FLAG_TEMP_5
+	return
+
+@ Pokémon Reclamation: LEAF's second battle, by the way out to the INDIGO PLATEAU (the project owner, 2026-12-24; it was
+@ in the DARK CAVE), stronger, as freely taken or left.
+VictoryRoad_2F_EventScript_Leaf::
+	lock
+	faceplayer
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox VictoryRoad_2F_Text_LeafChallenge, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, VictoryRoad_2F_EventScript_LeafDeclined
+	msgbox VictoryRoad_2F_Text_LeafAccepted
+	trainerbattle_no_intro TRAINER_LEAF_VICTORY_ROAD, VictoryRoad_2F_Text_LeafDefeat
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox VictoryRoad_2F_Text_LeafAfter
+	checkitemspace ITEM_NUGGET
+	call_if_eq VAR_RESULT, TRUE, VictoryRoad_2F_EventScript_LeafGift
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox VictoryRoad_2F_Text_LeafGoodbye
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_VICTORY_ROAD_2F_LEAF
+	fadescreen FADE_FROM_BLACK
+	release
+	end
+
+VictoryRoad_2F_EventScript_LeafGift::
+	giveitem ITEM_NUGGET
+	return
+
+VictoryRoad_2F_EventScript_LeafDeclined::
+	msgbox VictoryRoad_2F_Text_LeafDeclined
+	release
 	end

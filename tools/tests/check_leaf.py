@@ -6,7 +6,7 @@ Run: tools/reclamation.py build-playtest route27, then
 2. The aide in AZALEA's POKeMON CENTER gives the EXP. SHARE, once.
 3. LEAF is at the summit, which still runs to its end.
 4. LEAF in MT. MOON: not there before the summit; refusing is free; her team, levels and items; the MOON
-   STONE; then she is gone. In the DARK CAVE: only after MT. MOON; her stronger team; the NUGGET.
+   STONE; then she is gone. In VICTORY ROAD: only after MT. MOON; her stronger team; the NUGGET.
 Pictures: .reclamation/shots/leaf/.
 """
 import os
@@ -136,8 +136,8 @@ with emu:
     check('and everyone, LEAF too, has left when the screen comes back', len(left) == 1, left)
 
     # 4. Her battles
-    run('warp DarkCave_VioletEntrance 10 3', 'frames 40', 'press UP 2 30', 'press A 4 90')
-    check('LEAF is not in the DARK CAVE before MT. MOON', not emu.r8('sLockFieldControls'))
+    run('warp VictoryRoad_2F 46 10', 'frames 40', 'press UP 2 30', 'press A 4 90')
+    check('LEAF is not in VICTORY ROAD before MT. MOON', not emu.r8('sLockFieldControls'))
     run('warp MtMoon_1F 10 36', 'frames 40', 'press UP 2 30', f'shot {SHOTS}/mt-moon.png', 'press A 4 60')
     for _ in range(60):                         # B through her words: B at the question is NO
         if emu.in_overworld() and not emu.r8('sLockFieldControls'):
@@ -145,7 +145,7 @@ with emu:
         run('press B 4 30')
     check('refusing her costs nothing', not in_battle(emu) and not flagged('TRAINER_LEAF_MT_MOON'))
     leaf_battle('warp MtMoon_1F 10 36', 'TRAINER_LEAF_MT_MOON', 75, 'ITEM_MOON_STONE', 'mt-moon')
-    run('warp DarkCave_VioletEntrance 10 3', 'frames 40', f'shot {SHOTS}/dark-cave.png')
-    leaf_battle('warp DarkCave_VioletEntrance 10 3', 'TRAINER_LEAF_DARK_CAVE', 82, 'ITEM_NUGGET', 'dark-cave')
+    run('warp VictoryRoad_2F 46 10', 'frames 40', f'shot {SHOTS}/victory-road.png')
+    leaf_battle('warp VictoryRoad_2F 46 10', 'TRAINER_LEAF_VICTORY_ROAD', 82, 'ITEM_NUGGET', 'victory-road')
 print(f'{bad} failed')
 raise SystemExit(bool(bad))

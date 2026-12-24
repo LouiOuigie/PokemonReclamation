@@ -2,7 +2,7 @@
 # Run: tools/reclamation.py build-playtest route27, then
 #   tools/reclamation.py emu run playtest --script tools/scenarios/leaf-mt-moon.txt --no-save --video
 # Expected (2026-12-22): she is by the ROUTE 4 mouth; NO to her question ends it; YES starts the battle
-# (MACHAMP 70 first). The whole battle, her gift and the DARK CAVE: tools/tests/check_leaf.py.
+# (MACHAMP 70 first). The whole battle, her gift and VICTORY ROAD: tools/tests/check_leaf.py.
 frames 300
 setflag FLAG_CHEAT_REPEL
 setvar VAR_MASTERS_LEAGUE 2
