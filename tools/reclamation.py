@@ -927,6 +927,7 @@ LINT_INTENDED = [
     ('SaffronCity_Gym', r'from warp 20 no other exit', "FireRed's own teleport pads: SABRINA's room is entered and left by its one pad"),
     ('PokemonLeague_(Lorelei|Bruno)sRoom', r'the row under the floor', "FireRed's own rooms: their scene walks the player in from the entry"),
     ('SeafoamIslands_B4F', r"floor at the map's edge", "FireRed's own map"),
+    ('MtMoon_B2F', r'from warp 2 no other exit|light patch at \(12, 12\)', "FireRed's own map: the walled hall you come down into and leave by the same ladder, and its rock"),
     ('FuchsiaCity', r'from warp 8 no other exit', "FireRed's own map: the yard behind the fishing guru's house, entered only through it"),
     ('PalletTown', r'trigger VAR_TEMP_2 at \[\(13, 2\)\]', "FireRed's own: the sign lady's trigger beside the road north, not a gate"),
     ('BlackthornCity', r'cut tree at \((18|19|20|21), -1\)', "the Dragon's Den mound against the top edge: the border's trees stand whole behind it"),

@@ -317,7 +317,7 @@ The HOENN LEAGUE, which sent BRENDAN and MAY, also lends its Leaders to the Kant
 | SABRINA, SAFFRON | TATE & LIZA, a double battle | Psychic | 68 |
 | BLAINE, CINNABAR | FLANNERY | Fire | 69 |
 
-ERIKA, KOGA and GIOVANNI have none: Hoenn has no Grass, Poison or Ground gym. Hoenn's Elite Four are left out here (some may stand among MT. SILVER's strong trainers).
+ERIKA, KOGA and GIOVANNI have none: Hoenn has no Grass, Poison or Ground gym. Hoenn's Elite Four have places of their own (below).
 
 Art: the battle pictures are already in FireRed. The walking sprites come from pokeemerald, each recoloured to the nearest of FireRed's four shared palettes (ROXANNE white, WATTSON blue, the others pink), so they never need a palette of their own; in `graphics/object_events/pics/people/`. Emerald's Leaders stand and turn but never walk (three frames, WALLACE apart); they get walking frames from `tools/gen/walk_frames.py`, since trainers walk up to the player.
 
@@ -379,6 +379,73 @@ TATE & LIZA and FLANNERY are built (2026-12-19). The teams are the agent's draft
 | Magcargo | 67 | White Herb | Overheat, Rock Slide, Light Screen, Earthquake |
 | Camerupt | 68 | White Herb | Overheat, Sunny Day, Earthquake, Rock Slide |
 | Torkoal | 69 | White Herb | Overheat, Sunny Day, Explosion, Body Slam |
+
+## Hoenn's Elite Four and STEVEN
+
+The project owner's (2026-12-24): battles the player may take or leave, from the summit on. The places are the owner's; the teams, levels, items, moves, spots and words are the agent's, seen by the owner beforehand (teams and places) or listed for review (words). Emerald's teams, grown up: SHARPEDO is SIDNEY's from Ruby and Sapphire; GLACIA's two SEALEO became WALREIN and DEWGONG; DRAKE's SHELGON became a second SALAMENCE; SHEDINJA, CLOYSTER and GYARADOS are the sixth.
+
+- **Where:** SIDNEY in the DARK CAVE's BLACKTHORN side (LEAF has the VIOLET side), PHOEBE at the top of the POKéMON TOWER, GLACIA in the ICE PATH's 1F past the great sheet of ice, DRAKE on the DRAGON'S DEN's north shore, STEVEN by the fossils in MT. MOON B2F.
+- **Order:** the four in any order; each, beaten, says where the next unbeaten one is. STEVEN comes once all four are beaten. ROXANNE, beaten, says where SIDNEY is.
+- They ask first (NO costs nothing), stay, and battle again without limit. Nothing depends on them. No gift but the prize money.
+- IV 31, EV 85 in every stat, two FULL RESTOREs. Levels 73 to 84 bridge GIOVANNI (77) and LORELEI (82 to 86).
+- Walking sprites: pokeemerald's, on FireRed's shared palettes.
+- Music: STEVEN has Emerald's Champion theme with its own instruments (`MUS_VS_HOENN_CHAMPION`; the owner's choice over the rival theme Emerald plays for his METEOR FALLS battle). The other four have FireRed's Gym Leader theme.
+- Checks: `tools/tests/check_hoenn_guests.py`, `tools/scenarios/hoenn-guests.txt`.
+
+**Sidney**
+
+| Pokémon | Level | Item | Moves |
+|---|---|---|---|
+| Mightyena | 73 | Silk Scarf | Crunch, Double-Edge, Shadow Ball, Sand-Attack |
+| Shiftry | 74 | Miracle Seed | Extrasensory, Giga Drain, Shadow Ball, Double Team |
+| Cacturne | 75 | Leftovers | Needle Arm, Faint Attack, Leech Seed, Spikes |
+| Sharpedo | 76 | Mystic Water | Surf, Crunch, Ice Beam, Earthquake |
+| Crawdaunt | 77 | Mystic Water | Surf, Swords Dance, Brick Break, Aerial Ace |
+| Absol | 78 | Scope Lens | Swords Dance, Slash, Aerial Ace, Rock Slide |
+
+**Phoebe**
+
+| Pokémon | Level | Item | Moves |
+|---|---|---|---|
+| Dusclops | 74 | Leftovers | Shadow Punch, Confuse Ray, Will-O-Wisp, Protect |
+| Banette | 75 | Spell Tag | Shadow Ball, Grudge, Will-O-Wisp, Faint Attack |
+| Shedinja | 76 | Focus Band | Shadow Ball, Confuse Ray, Dig, Aerial Ace |
+| Sableye | 77 | BlackGlasses | Shadow Ball, Night Shade, Faint Attack, Double Team |
+| Banette | 78 | TwistedSpoon | Shadow Ball, Psychic, Thunderbolt, Facade |
+| Dusclops | 79 | Sitrus Berry | Shadow Ball, Ice Beam, Rock Slide, Earthquake |
+
+**Glacia**
+
+| Pokémon | Level | Item | Moves |
+|---|---|---|---|
+| Glalie | 75 | NeverMeltIce | Light Screen, Crunch, Icy Wind, Ice Beam |
+| Dewgong | 76 | Leftovers | Encore, Body Slam, Hail, Ice Beam |
+| Cloyster | 77 | Mystic Water | Spikes, Surf, Ice Beam, Explosion |
+| Walrein | 78 | NeverMeltIce | Blizzard, Body Slam, Hail, Earthquake |
+| Glalie | 79 | NeverMeltIce | Shadow Ball, Explosion, Hail, Ice Beam |
+| Walrein | 80 | Sitrus Berry | Surf, Body Slam, Ice Beam, Sheer Cold |
+
+**Drake**
+
+| Pokémon | Level | Item | Moves |
+|---|---|---|---|
+| Salamence | 76 | Sharp Beak | Dragon Dance, Double-Edge, Rock Slide, Aerial Ace |
+| Altaria | 77 | Leftovers | Dragon Dance, Double-Edge, Aerial Ace, Earthquake |
+| Gyarados | 78 | Mystic Water | Dragon Dance, Double-Edge, Surf, Earthquake |
+| Kingdra | 79 | Mystic Water | Dragon Dance, Surf, Body Slam, Ice Beam |
+| Flygon | 80 | Soft Sand | Earthquake, Flamethrower, Crunch, Dragon Claw |
+| Salamence | 81 | Sitrus Berry | Flamethrower, Dragon Claw, Rock Slide, Crunch |
+
+**Steven**
+
+| Pokémon | Level | Item | Moves |
+|---|---|---|---|
+| Skarmory | 79 | Leftovers | Toxic, Spikes, Aerial Ace, Steel Wing |
+| Claydol | 80 | Soft Sand | Reflect, Light Screen, Psychic, Earthquake |
+| Aggron | 81 | Metal Coat | Iron Tail, Earthquake, Thunderbolt, Dragon Claw |
+| Cradily | 82 | Miracle Seed | Giga Drain, AncientPower, Ingrain, Confuse Ray |
+| Armaldo | 83 | Hard Stone | Water Pulse, AncientPower, Aerial Ace, Slash |
+| Metagross | 84 | Sitrus Berry | Meteor Mash, Earthquake, Psychic, Shadow Ball |
 
 ## Scenes along the way
 

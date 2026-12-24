@@ -1,0 +1,60 @@
+# Hoenn's ELITE FOUR and STEVEN, the Masters League's guests: each one's greeting and the start of the battle.
+# tools/reclamation.py build-playtest masters, then:
+# tools/reclamation.py emu run playtest --script tools/scenarios/hoenn-guests.txt --no-save --sheet --video
+# STEVEN comes once the other four are beaten: their flags are set here. The battles: tools/tests/check_hoenn_guests.py.
+frames 300
+setflag FLAG_CHEAT_REPEL
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+setvar VAR_MASTERS_LEAGUE 3
+warp DarkCave_BlackthornEntrance 20 7
+frames 60
+clip
+walk up 1
+press A 4 150
+shot
+mash A 10 130
+wait battle-menu 4000
+shot
+clip end
+win 60000
+mash B 40 30
+warp PokemonTower_7F 11 5
+frames 60
+clip
+walk up 1
+press A 4 150
+shot
+clip end
+mash B 30 40
+warp IcePath_1F 27 5
+frames 60
+clip
+walk up 1
+press A 4 150
+shot
+clip end
+mash B 30 40
+warp DragonsDen_B1F 25 5
+frames 60
+clip
+walk right 1
+press UP
+press A 4 150
+shot
+clip end
+mash B 30 40
+setflag TRAINER_ELITE_FOUR_PHOEBE_MASTERS
+setflag TRAINER_ELITE_FOUR_GLACIA_MASTERS
+setflag TRAINER_ELITE_FOUR_DRAKE_MASTERS
+warp MtMoon_B2F 16 11
+frames 60
+clip
+walk up 1
+press A 4 150
+shot
+mash A 16 130
+wait battle-menu 4000
+shot
+frames 1500
+clip end

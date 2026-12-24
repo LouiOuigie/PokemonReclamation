@@ -1216,7 +1216,13 @@
 // LEAF, KANTO's Champion while the player was in JOHTO: two battles the player may take or leave
 #define TRAINER_LEAF_MT_MOON                     1151
 #define TRAINER_LEAF_DARK_CAVE                   1152
-#define NUM_TRAINERS                             1153
+// Hoenn's ELITE FOUR and STEVEN, the Masters League's guests: battles the player may take or leave
+#define TRAINER_ELITE_FOUR_SIDNEY_MASTERS        1153
+#define TRAINER_ELITE_FOUR_PHOEBE_MASTERS        1154
+#define TRAINER_ELITE_FOUR_GLACIA_MASTERS        1155
+#define TRAINER_ELITE_FOUR_DRAKE_MASTERS         1156
+#define TRAINER_CHAMPION_STEVEN_MASTERS          1157
+#define NUM_TRAINERS                             1158
 #define MAX_TRAINERS_COUNT                       768  // trainers that use the original event flags
 #define EXTRA_TRAINER_FLAG_BYTES                  64   // room for 512 more trainers: ids up to 1279
 #define TRAINERS_LIMIT                           1280 // MAX_TRAINERS_COUNT + EXTRA_TRAINER_FLAG_BYTES * 8; TRAINER_SECRET_BASE sits here

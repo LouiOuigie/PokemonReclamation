@@ -55,6 +55,9 @@ def gen_dark_cave(argv: Sequence[str] = ()) -> None:
         if layout == VIOLET:              # LEAF's second battle (scripts.inc); hidden by the map's script until it is due
             objects.append(obj('GREEN_NORMAL', *LEAF, f'{layout}_EventScript_Leaf', 'LOOK_AROUND', flag='FLAG_TEMP_5')
                            | {"local_id": "LOCALID_DARK_CAVE_LEAF"})
+        else:                             # the Masters League: SIDNEY, from HOENN
+            objects.append({"local_id": "LOCALID_HOENN_SIDNEY"}
+                           | obj('SIDNEY', 20, 5, f'{layout}_EventScript_Sidney', flag='FLAG_TEMP_5'))
         for o in objects:
             assert (o['x'], o['y']) in ground, ('object in rock', o['x'], o['y'], o['script'])
         hidden = [{"type": "hidden_item", "x": x, "y": y, "elevation": 3, "item": 'ITEM_' + name, "flag": flag,

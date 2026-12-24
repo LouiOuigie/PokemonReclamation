@@ -98,3 +98,65 @@ MastersLeague_Text_GoldAfter::
     .string "you'll have to pass.\p"
     .string "Don't lose to anyone before then,\n"
     .string "{PLAYER}!$"
+
+@ HOENN's ELITE FOUR and STEVEN. Each of the four, beaten, says where the next one is; the last one, where STEVEN is.
+MastersLeague_EventScript_HoennWhoIsNext::
+	goto_if_not_defeated TRAINER_ELITE_FOUR_SIDNEY_MASTERS, MastersLeague_EventScript_SidneyIsNext
+	goto_if_not_defeated TRAINER_ELITE_FOUR_PHOEBE_MASTERS, MastersLeague_EventScript_PhoebeIsNext
+	goto_if_not_defeated TRAINER_ELITE_FOUR_GLACIA_MASTERS, MastersLeague_EventScript_GlaciaIsNext
+	goto_if_not_defeated TRAINER_ELITE_FOUR_DRAKE_MASTERS, MastersLeague_EventScript_DrakeIsNext
+	goto_if_not_defeated TRAINER_CHAMPION_STEVEN_MASTERS, MastersLeague_EventScript_StevenIsNext
+	release
+	end
+
+MastersLeague_EventScript_SidneyIsNext::
+	msgbox MastersLeague_Text_SidneyIsNext
+	release
+	end
+
+MastersLeague_EventScript_PhoebeIsNext::
+	msgbox MastersLeague_Text_PhoebeIsNext
+	release
+	end
+
+MastersLeague_EventScript_GlaciaIsNext::
+	msgbox MastersLeague_Text_GlaciaIsNext
+	release
+	end
+
+MastersLeague_EventScript_DrakeIsNext::
+	msgbox MastersLeague_Text_DrakeIsNext
+	release
+	end
+
+MastersLeague_EventScript_StevenIsNext::
+	msgbox MastersLeague_Text_StevenIsNext
+	release
+	end
+
+MastersLeague_Text_SidneyIsNext::
+    .string "SIDNEY said he'd wait in the DARK\n"
+    .string "CAVE, on the side near BLACKTHORN\l"
+    .string "CITY.$"
+
+MastersLeague_Text_PhoebeIsNext::
+    .string "PHOEBE went to LAVENDER TOWN.\n"
+    .string "She'll be at the very top of the\l"
+    .string "POKéMON TOWER.$"
+
+MastersLeague_Text_GlaciaIsNext::
+    .string "GLACIA is in JOHTO's ICE PATH, past\n"
+    .string "the great sheet of ice on the side\l"
+    .string "near MAHOGANY TOWN.$"
+
+MastersLeague_Text_DrakeIsNext::
+    .string "DRAKE set off for the DRAGON'S DEN\n"
+    .string "in BLACKTHORN CITY.$"
+
+MastersLeague_Text_StevenIsNext::
+    .string "You've beaten all four of us!\n"
+    .string "There's someone else who came with\l"
+    .string "us.\p"
+    .string "STEVEN, who was our CHAMPION, is\n"
+    .string "deep in MT. MOON, by the place\l"
+    .string "where they dig up fossils.$"

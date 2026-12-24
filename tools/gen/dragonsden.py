@@ -51,6 +51,7 @@ def objects(layout: str) -> list[dict]:
         # the Masters League: LANCE trains here once he is no longer Champion (the map's script shows him)
         out.append(obj('OBJ_EVENT_GFX_LANCE', 21, 30, 'DragonsDen_B1F_EventScript_Lance', 'FLAG_TEMP_3',
                        local='LOCALID_DRAGONS_DEN_LANCE', wander=1))
+        out.append(obj('OBJ_EVENT_GFX_DRAKE', 26, 4, 'DragonsDen_B1F_EventScript_Drake', 'FLAG_TEMP_4', local='LOCALID_HOENN_DRAKE'))
     if layout == SHRINE:                    # the elders; Clair comes in during the test
         out += [obj('OBJ_EVENT_GFX_OLD_MAN_1', 5, 1, 'DragonShrine_EventScript_Elder1', local='LOCALID_DRAGON_SHRINE_ELDER'),
                 obj('OBJ_EVENT_GFX_OLD_MAN_1', 2, 4, 'DragonShrine_EventScript_Elder2', move='MOVEMENT_TYPE_FACE_RIGHT'),

@@ -3,6 +3,7 @@ MtMoon_B2F_MapScripts::
 	.byte 0
 
 MtMoon_B2F_OnTransition::
+	call MtMoon_B2F_EventScript_CheckSteven
 	call_if_unset FLAG_GOT_FOSSIL_FROM_MT_MOON, MtMoon_B2F_EventScript_ShowFossils
 	end
 
@@ -133,4 +134,43 @@ MtMoon_B2F_EventScript_Grunt3::
 MtMoon_B2F_EventScript_Grunt4::
 	trainerbattle_single TRAINER_TEAM_ROCKET_GRUNT_4, MtMoon_B2F_Text_Grunt4Intro, MtMoon_B2F_Text_Grunt4Defeat
 	msgbox MtMoon_B2F_Text_Grunt4PostBattle, MSGBOX_AUTOCLOSE
+	end
+
+@ Pokémon Reclamation, the Masters League: STEVEN, from HOENN (the project owner, 2026-12-24). The player may take the
+@ battle or leave it, as often as they like.
+@ STEVEN comes once HOENN's ELITE FOUR are beaten.
+MtMoon_B2F_EventScript_CheckSteven::
+	goto_if_not_defeated TRAINER_ELITE_FOUR_SIDNEY_MASTERS, MtMoon_B2F_EventScript_HideSteven
+	goto_if_not_defeated TRAINER_ELITE_FOUR_PHOEBE_MASTERS, MtMoon_B2F_EventScript_HideSteven
+	goto_if_not_defeated TRAINER_ELITE_FOUR_GLACIA_MASTERS, MtMoon_B2F_EventScript_HideSteven
+	goto_if_not_defeated TRAINER_ELITE_FOUR_DRAKE_MASTERS, MtMoon_B2F_EventScript_HideSteven
+	return
+
+MtMoon_B2F_EventScript_HideSteven::
+	setflag FLAG_TEMP_5
+	return
+
+MtMoon_B2F_EventScript_Steven::
+	lock
+	faceplayer
+	goto_if_defeated TRAINER_CHAMPION_STEVEN_MASTERS, MtMoon_B2F_EventScript_StevenAgain
+	msgbox MtMoon_B2F_Text_StevenChallenge, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, MtMoon_B2F_EventScript_StevenDeclined
+	goto MtMoon_B2F_EventScript_StevenBattle
+
+MtMoon_B2F_EventScript_StevenAgain::
+	msgbox MtMoon_B2F_Text_StevenAgain, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, MtMoon_B2F_EventScript_StevenNotAgain
+MtMoon_B2F_EventScript_StevenBattle::
+	msgbox MtMoon_B2F_Text_StevenAccepted
+	trainerbattle_no_intro TRAINER_CHAMPION_STEVEN_MASTERS, MtMoon_B2F_Text_StevenDefeat
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox MtMoon_B2F_Text_StevenAfter
+MtMoon_B2F_EventScript_StevenNotAgain::
+	release
+	end
+
+MtMoon_B2F_EventScript_StevenDeclined::
+	msgbox MtMoon_B2F_Text_StevenDeclined
+	release
 	end

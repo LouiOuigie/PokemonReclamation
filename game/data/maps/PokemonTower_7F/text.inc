@@ -48,3 +48,34 @@ PokemonTower_7F_Text_MrFujiThankYouFollowMe::
     .string "Follow me to my home, POKéMON\n"
     .string "HOUSE, at the foot of this tower.$"
 
+@ Pokémon Reclamation: PHOEBE (the agent's words, after Emerald's)
+PokemonTower_7F_Text_PhoebeChallenge::
+    .string "PHOEBE: Ahahaha! You walked all\n"
+    .string "the way up here without being\l"
+    .string "scared?\p"
+    .string "I'm PHOEBE, of HOENN's ELITE FOUR.\n"
+    .string "I trained on MT. PYRE, where our\l"
+    .string "POKéMON rest.\p"
+    .string "The spirits in this TOWER are\n"
+    .string "kind. They want to see us battle.\l"
+    .string "Will you?$"
+
+PokemonTower_7F_Text_PhoebeAccepted::
+    .string "PHOEBE: Then let me show you the\n"
+    .string "bond between my POKéMON and me!$"
+
+PokemonTower_7F_Text_PhoebeDeclined::
+    .string "PHOEBE: That's all right. I'll\n"
+    .string "keep them company a while longer.$"
+
+PokemonTower_7F_Text_PhoebeDefeat::
+    .string "Oh, darn. I've gone and lost.$"
+
+PokemonTower_7F_Text_PhoebeAfter::
+    .string "PHOEBE: There's a bond between you\n"
+    .string "and your POKéMON too. Even the\l"
+    .string "spirits could see it.$"
+
+PokemonTower_7F_Text_PhoebeAgain::
+    .string "PHOEBE: Ahahaha! The spirits asked\n"
+    .string "if you'd be back. Another battle?$"

@@ -85,3 +85,34 @@ DragonsDen_B1F_Text_LanceReady::
     .string "Go to the PLATEAU. I'll be in my\n"
     .string "room before you reach it.\l"
     .string "DRAGONITE is fast!$"
+
+@ Pokémon Reclamation: DRAKE (the agent's words, after Emerald's)
+DragonsDen_B1F_Text_DrakeChallenge::
+    .string "DRAKE: I am DRAKE, the DRAGON\n"
+    .string "master of HOENN's ELITE FOUR.\p"
+    .string "I sailed a long way to see this\n"
+    .string "DEN. LANCE's clan raised its first\l"
+    .string "DRAGONS in this water.\p"
+    .string "For us to battle alongside them, a\n"
+    .string "TRAINER needs a virtuous heart.\l"
+    .string "Will you show me yours?$"
+
+DragonsDen_B1F_Text_DrakeAccepted::
+    .string "DRAKE: Then come at me with all\n"
+    .string "you have!$"
+
+DragonsDen_B1F_Text_DrakeDeclined::
+    .string "DRAKE: A good sailor waits for the\n"
+    .string "wind. So can I.$"
+
+DragonsDen_B1F_Text_DrakeDefeat::
+    .string "Superb, it should be said.$"
+
+DragonsDen_B1F_Text_DrakeAfter::
+    .string "DRAKE: You have the heart that\n"
+    .string "DRAGONS look for. Never let it go\l"
+    .string "to rust.$"
+
+DragonsDen_B1F_Text_DrakeAgain::
+    .string "DRAKE: The wind is up again. Will\n"
+    .string "you battle me once more?$"

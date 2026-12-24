@@ -8,6 +8,7 @@ DragonsDen_B1F_MapScripts::
 @ at Mt. Moon; here every day, like the weekday siblings). He doesn't battle. FLAG_TEMP_1 hides him,
 @ FLAG_TEMP_2 marks that he has spoken on this visit.
 DragonsDen_B1F_OnTransition::
+	call_if_lt VAR_MASTERS_LEAGUE, 2, DragonsDen_B1F_EventScript_HideDrake
 	call_if_lt VAR_MASTERS_LEAGUE, 2, DragonsDen_B1F_EventScript_HideLance
 	call_if_defeated TRAINER_ELITE_FOUR_LANCE_MASTERS, DragonsDen_B1F_EventScript_HideLance
 	call DragonsDen_B1F_EventScript_CheckLance
@@ -104,5 +105,35 @@ DragonsDen_B1F_EventScript_Lance::
 	playmoncry SPECIES_RAYQUAZA, CRY_MODE_ENCOUNTER
 	waitmoncry
 	msgbox DragonsDen_B1F_Text_LanceReady
+	release
+	end
+
+@ Pokémon Reclamation, the Masters League: DRAKE, from HOENN (the project owner, 2026-12-24). The player may take the
+@ battle or leave it, as often as they like.
+DragonsDen_B1F_EventScript_HideDrake::
+	setflag FLAG_TEMP_4
+	return
+
+DragonsDen_B1F_EventScript_Drake::
+	lock
+	faceplayer
+	goto_if_defeated TRAINER_ELITE_FOUR_DRAKE_MASTERS, DragonsDen_B1F_EventScript_DrakeAgain
+	msgbox DragonsDen_B1F_Text_DrakeChallenge, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, DragonsDen_B1F_EventScript_DrakeDeclined
+	goto DragonsDen_B1F_EventScript_DrakeBattle
+
+DragonsDen_B1F_EventScript_DrakeAgain::
+	msgbox DragonsDen_B1F_Text_DrakeAgain, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, DragonsDen_B1F_EventScript_DrakeNotAgain
+DragonsDen_B1F_EventScript_DrakeBattle::
+	msgbox DragonsDen_B1F_Text_DrakeAccepted
+	trainerbattle_no_intro TRAINER_ELITE_FOUR_DRAKE_MASTERS, DragonsDen_B1F_Text_DrakeDefeat
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox DragonsDen_B1F_Text_DrakeAfter
+DragonsDen_B1F_EventScript_DrakeNotAgain::
+	goto MastersLeague_EventScript_HoennWhoIsNext
+
+DragonsDen_B1F_EventScript_DrakeDeclined::
+	msgbox DragonsDen_B1F_Text_DrakeDeclined
 	release
 	end

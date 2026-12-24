@@ -362,15 +362,6 @@ static const TransitionStateFunc sMugshot_Funcs[] =
     Mugshot_End,
 };
 
-static const u8 sMugshotsTrainerPicIDsTable[MUGSHOTS_COUNT] =
-{
-    [MUGSHOT_LORELEI] = TRAINER_PIC_ELITE_FOUR_LORELEI,
-    [MUGSHOT_BRUNO]   = TRAINER_PIC_ELITE_FOUR_BRUNO,
-    [MUGSHOT_AGATHA]  = TRAINER_PIC_ELITE_FOUR_AGATHA,
-    [MUGSHOT_LANCE]   = TRAINER_PIC_ELITE_FOUR_LANCE,
-    [MUGSHOT_BLUE]    = TRAINER_PIC_CHAMPION_RIVAL,
-};
-
 static const s16 sMugshotsOpponentRotationScales[MUGSHOTS_COUNT][2] =
 {
     [MUGSHOT_LORELEI] = {0x200, 0x200},
@@ -2158,9 +2149,8 @@ static void Mugshots_CreateTrainerPics(struct Task *task)
 
     gReservedSpritePaletteCount = 10;
     mugshotId = task->tMugshotId;
-    // Pokémon Reclamation: the Johto League's five borrow Kanto's mugshot transitions with their own portraits
-    task->tOpponentSpriteId = CreateTrainerSprite((gTrainerBattleOpponent_A >= TRAINER_ELITE_FOUR_WILL && gTrainerBattleOpponent_A <= TRAINER_CHAMPION_SILVER_BLAZIKEN_REMATCH)
-                                                  ? gTrainers[gTrainerBattleOpponent_A].trainerPic : sMugshotsTrainerPicIDsTable[mugshotId],
+    // Pokémon Reclamation: every opponent shows their own portrait (FireRed had a table of its five)
+    task->tOpponentSpriteId = CreateTrainerSprite(gTrainers[gTrainerBattleOpponent_A].trainerPic,
                                                   sMugshotsOpponentCoords[mugshotId][0] - 32,
                                                   sMugshotsOpponentCoords[mugshotId][1] + 42,
                                                   0, gDecompressionBuffer);

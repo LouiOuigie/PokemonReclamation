@@ -72,6 +72,8 @@ def objects(layout: str, ground: set[tuple[int, int]]) -> list[dict]:
         return ({"local_id": local} | o) if local else o
     out = [obj('OBJ_EVENT_GFX_ITEM_BALL', x, y, item_script(layout, item), item_flag(layout, item))
            for x, y, item in ITEMS.get(layout, [])]
+    if layout == 'IcePath_1F':       # the Masters League: GLACIA, from HOENN
+        out.append(obj('OBJ_EVENT_GFX_GLACIA', 26, 2, 'IcePath_1F_EventScript_Glacia', 'FLAG_TEMP_1', local='LOCALID_HOENN_GLACIA'))
     if layout == 'IcePath_B1F':      # trainer_type: the flag that, cleared, shows the twin on B2F
         out += [obj('OBJ_EVENT_GFX_PUSHABLE_BOULDER', x, y, 'EventScript_StrengthBoulder',
                     f'FLAG_HIDE_ICE_PATH_B1F_BOULDER_{i + 1}', boulder_flag(i),

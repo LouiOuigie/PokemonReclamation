@@ -381,6 +381,7 @@
 #define MUS_VS_OAK                 373 // Crystal: Champion battle (Lance, Red), on Game Boy voices (OAK's last battle)
 #define MUS_VS_BLUE_LAST           374 // Red and Blue: the last battle, on Game Boy voices (BLUE on MT. SILVER)
 #define MUS_VS_KANTO_GYM_LEADER    375 // Crystal: Kanto gym leader battle, FireRed instruments
+#define MUS_VS_HOENN_CHAMPION      376 // Emerald: Champion battle, with its own instruments (STEVEN)
 
 #define MUS_NONE                    0xFFFF
 

@@ -82,3 +82,39 @@ MtMoon_B2F_Text_ObtainedHelixFossil::
 MtMoon_B2F_Text_ObtainedDomeFossil::
     .string "Obtained the DOME FOSSIL!$"
 
+@ Pokémon Reclamation: STEVEN (the agent's words, after Emerald's)
+MtMoon_B2F_Text_StevenChallenge::
+    .string "STEVEN: Oh, hello. I was looking\n"
+    .string "at the stones. They say these ones\l"
+    .string "fell from the moon.\p"
+    .string "I'm STEVEN. I was the CHAMPION of\n"
+    .string "HOENN, and I collect rare stones.\p"
+    .string "So you've beaten SIDNEY, PHOEBE,\n"
+    .string "GLACIA and DRAKE. They haven't\l"
+    .string "stopped talking about you.\p"
+    .string "I'd like to see it for myself.\n"
+    .string "Will you battle me?$"
+
+MtMoon_B2F_Text_StevenAccepted::
+    .string "STEVEN: Then hold nothing back. I\n"
+    .string "won't, either!$"
+
+MtMoon_B2F_Text_StevenDeclined::
+    .string "STEVEN: I'll be here. There are a\n"
+    .string "great many stones in this cave.$"
+
+MtMoon_B2F_Text_StevenDefeat::
+    .string "I, the CHAMPION, fall in defeat…\n"
+    .string "Congratulations, {PLAYER}!$"
+
+MtMoon_B2F_Text_StevenAfter::
+    .string "STEVEN: You and your POKéMON shine\n"
+    .string "brighter than any stone I've ever\l"
+    .string "found.\p"
+    .string "HOENN will hear of this, {PLAYER}.\n"
+    .string "Come and see us one day.$"
+
+MtMoon_B2F_Text_StevenAgain::
+    .string "STEVEN: {PLAYER}! I found a fine\n"
+    .string "stone since you left. But I would\l"
+    .string "rather battle. Shall we?$"

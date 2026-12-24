@@ -199,6 +199,16 @@ static void DebugSetUpKantoChampion(void)
     FlagSet(FLAG_HIDE_SAFFRON_ROCKETS);
     FlagClear(FLAG_HIDE_SAFFRON_CIVILIANS);
 
+    // MT. MOON's two fossils taken (the player has the DOME FOSSIL), MR. FUJI and the Rockets gone from the tower
+    FlagSet(FLAG_GOT_DOME_FOSSIL);
+    FlagSet(FLAG_GOT_FOSSIL_FROM_MT_MOON);
+    FlagSet(FLAG_HIDE_DOME_FOSSIL);
+    FlagSet(FLAG_HIDE_HELIX_FOSSIL);
+    FlagSet(FLAG_HIDE_TOWER_FUJI);
+    FlagSet(FLAG_HIDE_TOWER_ROCKET_1);
+    FlagSet(FLAG_HIDE_TOWER_ROCKET_2);
+    FlagSet(FLAG_HIDE_TOWER_ROCKET_3);
+
     // Pallet Town and Oak's lab as they are after the National Dex scene
     VarSet(VAR_MAP_SCENE_PALLET_TOWN_OAK, 3);
     VarSet(VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 9);

@@ -16927,6 +16927,236 @@ static const struct TrainerMonItemCustomMoves sParty_LeafDarkCave[] = {
     },
 };
 
+// The Masters League: SIDNEY, from Hoenn: the Emerald team, grown up (docs/masters-league-plan.md).
+static const struct TrainerMonItemCustomMoves sParty_EliteFourSidneyMasters[] = {
+    {
+        .iv = 255,
+        .lvl = 73,
+        .species = SPECIES_MIGHTYENA,
+        .heldItem = ITEM_SILK_SCARF,
+        .moves = {MOVE_CRUNCH, MOVE_DOUBLE_EDGE, MOVE_SHADOW_BALL, MOVE_SAND_ATTACK},
+    },
+    {
+        .iv = 255,
+        .lvl = 74,
+        .species = SPECIES_SHIFTRY,
+        .heldItem = ITEM_MIRACLE_SEED,
+        .moves = {MOVE_EXTRASENSORY, MOVE_GIGA_DRAIN, MOVE_SHADOW_BALL, MOVE_DOUBLE_TEAM},
+    },
+    {
+        .iv = 255,
+        .lvl = 75,
+        .species = SPECIES_CACTURNE,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_NEEDLE_ARM, MOVE_FAINT_ATTACK, MOVE_LEECH_SEED, MOVE_SPIKES},
+    },
+    {
+        .iv = 255,
+        .lvl = 76,
+        .species = SPECIES_SHARPEDO,
+        .heldItem = ITEM_MYSTIC_WATER,
+        .moves = {MOVE_SURF, MOVE_CRUNCH, MOVE_ICE_BEAM, MOVE_EARTHQUAKE},
+    },
+    {
+        .iv = 255,
+        .lvl = 77,
+        .species = SPECIES_CRAWDAUNT,
+        .heldItem = ITEM_MYSTIC_WATER,
+        .moves = {MOVE_SURF, MOVE_SWORDS_DANCE, MOVE_BRICK_BREAK, MOVE_AERIAL_ACE},
+    },
+    {
+        .iv = 255,
+        .lvl = 78,
+        .species = SPECIES_ABSOL,
+        .heldItem = ITEM_SCOPE_LENS,
+        .moves = {MOVE_SWORDS_DANCE, MOVE_SLASH, MOVE_AERIAL_ACE, MOVE_ROCK_SLIDE},
+    },
+};
+
+// The Masters League: PHOEBE, from Hoenn: the Emerald team, grown up (docs/masters-league-plan.md).
+static const struct TrainerMonItemCustomMoves sParty_EliteFourPhoebeMasters[] = {
+    {
+        .iv = 255,
+        .lvl = 74,
+        .species = SPECIES_DUSCLOPS,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_SHADOW_PUNCH, MOVE_CONFUSE_RAY, MOVE_WILL_O_WISP, MOVE_PROTECT},
+    },
+    {
+        .iv = 255,
+        .lvl = 75,
+        .species = SPECIES_BANETTE,
+        .heldItem = ITEM_SPELL_TAG,
+        .moves = {MOVE_SHADOW_BALL, MOVE_GRUDGE, MOVE_WILL_O_WISP, MOVE_FAINT_ATTACK},
+    },
+    {
+        .iv = 255,
+        .lvl = 76,
+        .species = SPECIES_SHEDINJA,
+        .heldItem = ITEM_FOCUS_BAND,
+        .moves = {MOVE_SHADOW_BALL, MOVE_CONFUSE_RAY, MOVE_DIG, MOVE_AERIAL_ACE},
+    },
+    {
+        .iv = 255,
+        .lvl = 77,
+        .species = SPECIES_SABLEYE,
+        .heldItem = ITEM_BLACK_GLASSES,
+        .moves = {MOVE_SHADOW_BALL, MOVE_NIGHT_SHADE, MOVE_FAINT_ATTACK, MOVE_DOUBLE_TEAM},
+    },
+    {
+        .iv = 255,
+        .lvl = 78,
+        .species = SPECIES_BANETTE,
+        .heldItem = ITEM_TWISTED_SPOON,
+        .moves = {MOVE_SHADOW_BALL, MOVE_PSYCHIC, MOVE_THUNDERBOLT, MOVE_FACADE},
+    },
+    {
+        .iv = 255,
+        .lvl = 79,
+        .species = SPECIES_DUSCLOPS,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_SHADOW_BALL, MOVE_ICE_BEAM, MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE},
+    },
+};
+
+// The Masters League: GLACIA, from Hoenn: the Emerald team, grown up (docs/masters-league-plan.md).
+static const struct TrainerMonItemCustomMoves sParty_EliteFourGlaciaMasters[] = {
+    {
+        .iv = 255,
+        .lvl = 75,
+        .species = SPECIES_GLALIE,
+        .heldItem = ITEM_NEVER_MELT_ICE,
+        .moves = {MOVE_LIGHT_SCREEN, MOVE_CRUNCH, MOVE_ICY_WIND, MOVE_ICE_BEAM},
+    },
+    {
+        .iv = 255,
+        .lvl = 76,
+        .species = SPECIES_DEWGONG,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_ENCORE, MOVE_BODY_SLAM, MOVE_HAIL, MOVE_ICE_BEAM},
+    },
+    {
+        .iv = 255,
+        .lvl = 77,
+        .species = SPECIES_CLOYSTER,
+        .heldItem = ITEM_MYSTIC_WATER,
+        .moves = {MOVE_SPIKES, MOVE_SURF, MOVE_ICE_BEAM, MOVE_EXPLOSION},
+    },
+    {
+        .iv = 255,
+        .lvl = 78,
+        .species = SPECIES_WALREIN,
+        .heldItem = ITEM_NEVER_MELT_ICE,
+        .moves = {MOVE_BLIZZARD, MOVE_BODY_SLAM, MOVE_HAIL, MOVE_EARTHQUAKE},
+    },
+    {
+        .iv = 255,
+        .lvl = 79,
+        .species = SPECIES_GLALIE,
+        .heldItem = ITEM_NEVER_MELT_ICE,
+        .moves = {MOVE_SHADOW_BALL, MOVE_EXPLOSION, MOVE_HAIL, MOVE_ICE_BEAM},
+    },
+    {
+        .iv = 255,
+        .lvl = 80,
+        .species = SPECIES_WALREIN,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_SURF, MOVE_BODY_SLAM, MOVE_ICE_BEAM, MOVE_SHEER_COLD},
+    },
+};
+
+// The Masters League: DRAKE, from Hoenn: the Emerald team, grown up (docs/masters-league-plan.md).
+static const struct TrainerMonItemCustomMoves sParty_EliteFourDrakeMasters[] = {
+    {
+        .iv = 255,
+        .lvl = 76,
+        .species = SPECIES_SALAMENCE,
+        .heldItem = ITEM_SHARP_BEAK,
+        .moves = {MOVE_DRAGON_DANCE, MOVE_DOUBLE_EDGE, MOVE_ROCK_SLIDE, MOVE_AERIAL_ACE},
+    },
+    {
+        .iv = 255,
+        .lvl = 77,
+        .species = SPECIES_ALTARIA,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_DRAGON_DANCE, MOVE_DOUBLE_EDGE, MOVE_AERIAL_ACE, MOVE_EARTHQUAKE},
+    },
+    {
+        .iv = 255,
+        .lvl = 78,
+        .species = SPECIES_GYARADOS,
+        .heldItem = ITEM_MYSTIC_WATER,
+        .moves = {MOVE_DRAGON_DANCE, MOVE_DOUBLE_EDGE, MOVE_SURF, MOVE_EARTHQUAKE},
+    },
+    {
+        .iv = 255,
+        .lvl = 79,
+        .species = SPECIES_KINGDRA,
+        .heldItem = ITEM_MYSTIC_WATER,
+        .moves = {MOVE_DRAGON_DANCE, MOVE_SURF, MOVE_BODY_SLAM, MOVE_ICE_BEAM},
+    },
+    {
+        .iv = 255,
+        .lvl = 80,
+        .species = SPECIES_FLYGON,
+        .heldItem = ITEM_SOFT_SAND,
+        .moves = {MOVE_EARTHQUAKE, MOVE_FLAMETHROWER, MOVE_CRUNCH, MOVE_DRAGON_CLAW},
+    },
+    {
+        .iv = 255,
+        .lvl = 81,
+        .species = SPECIES_SALAMENCE,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_FLAMETHROWER, MOVE_DRAGON_CLAW, MOVE_ROCK_SLIDE, MOVE_CRUNCH},
+    },
+};
+
+// The Masters League: STEVEN, from Hoenn: the Emerald team, grown up (docs/masters-league-plan.md).
+static const struct TrainerMonItemCustomMoves sParty_ChampionStevenMasters[] = {
+    {
+        .iv = 255,
+        .lvl = 79,
+        .species = SPECIES_SKARMORY,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_TOXIC, MOVE_SPIKES, MOVE_AERIAL_ACE, MOVE_STEEL_WING},
+    },
+    {
+        .iv = 255,
+        .lvl = 80,
+        .species = SPECIES_CLAYDOL,
+        .heldItem = ITEM_SOFT_SAND,
+        .moves = {MOVE_REFLECT, MOVE_LIGHT_SCREEN, MOVE_PSYCHIC, MOVE_EARTHQUAKE},
+    },
+    {
+        .iv = 255,
+        .lvl = 81,
+        .species = SPECIES_AGGRON,
+        .heldItem = ITEM_METAL_COAT,
+        .moves = {MOVE_IRON_TAIL, MOVE_EARTHQUAKE, MOVE_THUNDERBOLT, MOVE_DRAGON_CLAW},
+    },
+    {
+        .iv = 255,
+        .lvl = 82,
+        .species = SPECIES_CRADILY,
+        .heldItem = ITEM_MIRACLE_SEED,
+        .moves = {MOVE_GIGA_DRAIN, MOVE_ANCIENT_POWER, MOVE_INGRAIN, MOVE_CONFUSE_RAY},
+    },
+    {
+        .iv = 255,
+        .lvl = 83,
+        .species = SPECIES_ARMALDO,
+        .heldItem = ITEM_HARD_STONE,
+        .moves = {MOVE_WATER_PULSE, MOVE_ANCIENT_POWER, MOVE_AERIAL_ACE, MOVE_SLASH},
+    },
+    {
+        .iv = 255,
+        .lvl = 84,
+        .species = SPECIES_METAGROSS,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_METEOR_MASH, MOVE_EARTHQUAKE, MOVE_PSYCHIC, MOVE_SHADOW_BALL},
+    },
+};
+
 static const struct TrainerMonNoItemCustomMoves sParty_SuperNerdHugh[] = {
     {
         .iv = 100,

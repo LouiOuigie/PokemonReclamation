@@ -1,5 +1,10 @@
 DarkCave_BlackthornEntrance_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, DarkCave_BlackthornEntrance_OnTransition
 	.byte 0
+
+DarkCave_BlackthornEntrance_OnTransition::
+	call_if_lt VAR_MASTERS_LEAGUE, 2, DarkCave_BlackthornEntrance_EventScript_HideSidney
+	end
 
 @ Crystal's man in BLACKGLASSES: he gives a pair, once, so the player forgets seeing him.
 DarkCave_BlackthornEntrance_EventScript_Pharmacist::
@@ -18,5 +23,35 @@ DarkCave_BlackthornEntrance_EventScript_GotBlackglasses::
 
 DarkCave_BlackthornEntrance_EventScript_BagFull::
 	msgbox Text_BagIsFull
+	release
+	end
+
+@ Pokémon Reclamation, the Masters League: SIDNEY, from HOENN (the project owner, 2026-12-24). The player may take the
+@ battle or leave it, as often as they like.
+DarkCave_BlackthornEntrance_EventScript_HideSidney::
+	setflag FLAG_TEMP_5
+	return
+
+DarkCave_BlackthornEntrance_EventScript_Sidney::
+	lock
+	faceplayer
+	goto_if_defeated TRAINER_ELITE_FOUR_SIDNEY_MASTERS, DarkCave_BlackthornEntrance_EventScript_SidneyAgain
+	msgbox DarkCave_BlackthornEntrance_Text_SidneyChallenge, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, DarkCave_BlackthornEntrance_EventScript_SidneyDeclined
+	goto DarkCave_BlackthornEntrance_EventScript_SidneyBattle
+
+DarkCave_BlackthornEntrance_EventScript_SidneyAgain::
+	msgbox DarkCave_BlackthornEntrance_Text_SidneyAgain, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, DarkCave_BlackthornEntrance_EventScript_SidneyNotAgain
+DarkCave_BlackthornEntrance_EventScript_SidneyBattle::
+	msgbox DarkCave_BlackthornEntrance_Text_SidneyAccepted
+	trainerbattle_no_intro TRAINER_ELITE_FOUR_SIDNEY_MASTERS, DarkCave_BlackthornEntrance_Text_SidneyDefeat
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox DarkCave_BlackthornEntrance_Text_SidneyAfter
+DarkCave_BlackthornEntrance_EventScript_SidneyNotAgain::
+	goto MastersLeague_EventScript_HoennWhoIsNext
+
+DarkCave_BlackthornEntrance_EventScript_SidneyDeclined::
+	msgbox DarkCave_BlackthornEntrance_Text_SidneyDeclined
 	release
 	end

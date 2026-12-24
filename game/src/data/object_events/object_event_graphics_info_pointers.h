@@ -175,6 +175,11 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Louie;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Roxanne;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Wattson;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Flannery;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Drake;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Glacia;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Phoebe;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Sidney;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Steven;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Tate;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Liza;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Wallace;
@@ -365,4 +370,9 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_DRATINI]                  = &gObjectEventGraphicsInfo_Dratini,
     [OBJ_EVENT_GFX_DORI]                     = &gObjectEventGraphicsInfo_Dori,
     [OBJ_EVENT_GFX_ANDREW]                   = &gObjectEventGraphicsInfo_Andrew,
+    [OBJ_EVENT_GFX_DRAKE]             = &gObjectEventGraphicsInfo_Drake,
+    [OBJ_EVENT_GFX_GLACIA]            = &gObjectEventGraphicsInfo_Glacia,
+    [OBJ_EVENT_GFX_PHOEBE]            = &gObjectEventGraphicsInfo_Phoebe,
+    [OBJ_EVENT_GFX_SIDNEY]            = &gObjectEventGraphicsInfo_Sidney,
+    [OBJ_EVENT_GFX_STEVEN]            = &gObjectEventGraphicsInfo_Steven,
 };

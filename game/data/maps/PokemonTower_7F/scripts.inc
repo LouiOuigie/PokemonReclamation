@@ -1,5 +1,10 @@
 PokemonTower_7F_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, PokemonTower_7F_OnTransition
 	.byte 0
+
+PokemonTower_7F_OnTransition::
+	call_if_lt VAR_MASTERS_LEAGUE, 2, PokemonTower_7F_EventScript_HidePhoebe
+	end
 
 PokemonTower_7F_EventScript_MrFuji::
 	lock
@@ -229,3 +234,33 @@ PokemonTower_7F_Movement_Grunt3ExitLeft::
 	walk_down
 	walk_down
 	step_end
+
+@ Pokémon Reclamation, the Masters League: PHOEBE, from HOENN (the project owner, 2026-12-24). The player may take the
+@ battle or leave it, as often as they like.
+PokemonTower_7F_EventScript_HidePhoebe::
+	setflag FLAG_TEMP_1
+	return
+
+PokemonTower_7F_EventScript_Phoebe::
+	lock
+	faceplayer
+	goto_if_defeated TRAINER_ELITE_FOUR_PHOEBE_MASTERS, PokemonTower_7F_EventScript_PhoebeAgain
+	msgbox PokemonTower_7F_Text_PhoebeChallenge, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, PokemonTower_7F_EventScript_PhoebeDeclined
+	goto PokemonTower_7F_EventScript_PhoebeBattle
+
+PokemonTower_7F_EventScript_PhoebeAgain::
+	msgbox PokemonTower_7F_Text_PhoebeAgain, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, PokemonTower_7F_EventScript_PhoebeNotAgain
+PokemonTower_7F_EventScript_PhoebeBattle::
+	msgbox PokemonTower_7F_Text_PhoebeAccepted
+	trainerbattle_no_intro TRAINER_ELITE_FOUR_PHOEBE_MASTERS, PokemonTower_7F_Text_PhoebeDefeat
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox PokemonTower_7F_Text_PhoebeAfter
+PokemonTower_7F_EventScript_PhoebeNotAgain::
+	goto MastersLeague_EventScript_HoennWhoIsNext
+
+PokemonTower_7F_EventScript_PhoebeDeclined::
+	msgbox PokemonTower_7F_Text_PhoebeDeclined
+	release
+	end

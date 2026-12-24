@@ -191,7 +191,14 @@
 
 #define OBJ_EVENT_GFX_BUTTERFREE 181 // Pokémon Reclamation: the Route 34 gate's
 
-#define NUM_OBJ_EVENT_GFX     182
+// Pokémon Reclamation: Hoenn's ELITE FOUR and STEVEN, the Masters League's guests
+#define OBJ_EVENT_GFX_DRAKE 182
+#define OBJ_EVENT_GFX_GLACIA 183
+#define OBJ_EVENT_GFX_PHOEBE 184
+#define OBJ_EVENT_GFX_SIDNEY 185
+#define OBJ_EVENT_GFX_STEVEN 186
+
+#define NUM_OBJ_EVENT_GFX     187
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

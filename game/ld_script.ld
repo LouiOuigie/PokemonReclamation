@@ -1010,6 +1010,7 @@ SECTIONS {
         sound/songs/midi/mus_vs_oak.o(.rodata);
         sound/songs/midi/mus_vs_blue_last.o(.rodata);
         sound/songs/midi/mus_vs_kanto_gym_leader.o(.rodata);
+        sound/songs/midi/mus_vs_hoenn_champion.o(.rodata);
     } > ROM =0
 
     lib_rodata :
