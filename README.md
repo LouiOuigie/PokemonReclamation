@@ -65,7 +65,7 @@ sudo apt install build-essential git binutils-arm-none-eabi pkg-config cmake lib
 Use the commands below in place of the upstream checkout and build steps.
 
 ```sh
-git clone --recurse-submodules https://github.com/LouiOuigie/PokemonTBD.git PokemonReclamation
+git clone --recurse-submodules https://github.com/LouiOuigie/PokemonReclamation.git
 cd PokemonReclamation
 git clone https://github.com/pret/agbcc
 (cd agbcc && ./build.sh && ./install.sh ../game)

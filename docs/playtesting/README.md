@@ -30,7 +30,7 @@ Copy the matching brief into each assignment. Ask each player to report after 30
 
 Use this pair to check the setup and collect observations. Two different players can make different battle choices. To isolate the effect of supplies, repeat from the same checkpoint with the same strategy.
 
-At each report, keep the current session available. Resume it, fork a paused save using the copy steps below, or give the slot to a fresh player. Let unaffected players continue. At one hour, report time spent, distinct outcomes, blockers and the next assignments in [#77](https://github.com/LouiOuigie/PokemonTBD/issues/77). If calls queue or usage limits interrupt players, reduce concurrency. Increase it only when the extra player adds useful coverage per hour.
+At each report, keep the current session available. Resume it, fork a paused save using the copy steps below, or give the slot to a fresh player. Let unaffected players continue. At one hour, report time spent, distinct outcomes, blockers and the next assignments in [#77](https://github.com/LouiOuigie/PokemonReclamation/issues/77). If calls queue or usage limits interrupt players, reduce concurrency. Increase it only when the extra player adds useful coverage per hour.
 
 ## Allocate time across the campaign
 
@@ -42,7 +42,7 @@ Start with these shares over several waves. Each segment counts once.
 - **30% Johto journeys.** Start at Oak’s Summons and play forward. Vary Johto starters and playstyles. The debug start repeats the same Kanto team. Use different naturally earned saves to test attachment to different teams.
 - **60% focused checks.** Branch before decisions. Change one factor such as a route, purchase or party member. Include fresh puzzle attempts and different team matchups.
 
-Rebalance hourly. Shift time away from repeated results toward untried choices, new fixes and unresolved blockers. If a full journey dominates, pause at a checkpoint and resume later. Keep the separate [release check](https://github.com/LouiOuigie/PokemonTBD/issues/102) on one normal save using the actual patched candidate.
+Rebalance hourly. Shift time away from repeated results toward untried choices, new fixes and unresolved blockers. If a full journey dominates, pause at a checkpoint and resume later. Keep the separate [release check](https://github.com/LouiOuigie/PokemonReclamation/issues/102) on one normal save using the actual patched candidate.
 
 ## Getting past wild battles
 

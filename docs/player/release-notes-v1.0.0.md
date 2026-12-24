@@ -1,6 +1,6 @@
 <!--
 DRAFT for the v1.0.0 GitHub Release (#105).
-Before publishing: fill in every TODO, check the links after the rename (#110), and delete these comments.
+Before publishing: fill in every TODO, check the links, and delete these comments.
 Links are full addresses because relative links don't work reliably in a Release.
 -->
 # Pokémon Reclamation v1.0.0
@@ -17,7 +17,7 @@ Download **`PokemonReclamation-v1.0.0.bps`** below. It is a patch, not a game. Y
 - FireRed 1.1 will not work.
 - SHA-1 after patching: `{{PATCHED_SHA1}}`
 
-New to this? Follow the [getting started guide](https://github.com/LouiOuigie/PokemonTBD/blob/main/docs/player/getting-started.md). For questions, see the [FAQ](https://github.com/LouiOuigie/PokemonTBD/blob/main/docs/player/faq.md).
+New to this? Follow the [getting started guide](https://github.com/LouiOuigie/PokemonReclamation/blob/main/docs/player/getting-started.md). For questions, see the [FAQ](https://github.com/LouiOuigie/PokemonReclamation/blob/main/docs/player/faq.md).
 
 ## What you can play
 
@@ -59,11 +59,11 @@ This is the first release, so there is no earlier version to update from. Saves 
 
 **You can start now and keep your save.** Every v1 update will load in-game saves from earlier v1 releases without conversion. Before each update we load a save from the release before it, play on, save and continue. Its notes will list the versions we tested. If a future major version changes the save format in a way that requires conversion, we’ll include a converter with that release. Older releases will stay available.
 
-This covers in-game saves only, not emulator save states. The guide explains [how to update](https://github.com/LouiOuigie/PokemonTBD/blob/main/docs/player/getting-started.md#update-to-a-new-version).
+This covers in-game saves only, not emulator save states. The guide explains [how to update](https://github.com/LouiOuigie/PokemonReclamation/blob/main/docs/player/getting-started.md#update-to-a-new-version).
 
 ## Found a bug?
 
-[Report it here](https://github.com/LouiOuigie/PokemonTBD/issues/new/choose). Please look through the [known bugs](https://github.com/LouiOuigie/PokemonTBD/issues?q=is%3Aissue%20label%3Abug) first. Don't attach your ROM or your save.
+[Report it here](https://github.com/LouiOuigie/PokemonReclamation/issues/new/choose). Please look through the [known bugs](https://github.com/LouiOuigie/PokemonReclamation/issues?q=is%3Aissue%20label%3Abug) first. Don't attach your ROM or your save.
 
 ## Credits
 

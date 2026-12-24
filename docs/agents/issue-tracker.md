@@ -4,7 +4,7 @@ Issues and specs for this repo live as GitHub issues. Use the `gh` CLI for all o
 
 ## This repo
 
-Use `--repo LouiOuigie/PokemonTBD` for all game and tooling issues. The source under
+Use `--repo LouiOuigie/PokemonReclamation` for all game and tooling issues. The source under
 `game/` belongs to this repository. Commit related changes together and use
 `Closes #N` in the pull request.
 
@@ -18,7 +18,7 @@ Use `--repo LouiOuigie/PokemonTBD` for all game and tooling issues. The source u
 - **Apply / remove labels**: `gh issue edit <number> --add-label "..."` / `--remove-label "..."`
 - **Close**: `gh issue close <number> --comment "..."`
 
-Use the repo named in **This repo** above (`--repo LouiOuigie/PokemonTBD`); don't rely on `gh` inferring it from `git remote -v`.
+Use the repo named in **This repo** above (`--repo LouiOuigie/PokemonReclamation`); don't rely on `gh` inferring it from `git remote -v`.
 
 ## Pull requests as a triage surface
 

@@ -70,7 +70,7 @@ When both apply, settle the player experience with the owner first, then choose 
 
 ### Issue tracker
 
-Issues live in GitHub Issues on LouiOuigie/PokemonTBD (the top-level repo), including issues about the game in `game/`. See `docs/agents/issue-tracker.md`.
+Issues live in GitHub Issues on LouiOuigie/PokemonReclamation (the top-level repo), including issues about the game in `game/`. See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 
