@@ -67,7 +67,7 @@ This covers in-game saves only, not emulator save states. The guide explains [ho
 
 ## Credits
 
-**Pokémon Reclamation** is made by LouiOuigie and vegerot. **TODO: confirm how each person wants to be named, and list the playtesters.**
+**Pokémon Reclamation** is made by [Louie](https://github.com/LouiOuigie) and [Max](https://github.com/vegerot).
 
 It is built on the work of others:
 
