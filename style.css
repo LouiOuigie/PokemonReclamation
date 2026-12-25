@@ -1,0 +1,951 @@
+@font-face {
+	font-family: "Dela Gothic One";
+	src: url("fonts/dela-gothic-one.woff2") format("woff2");
+	font-display: swap;
+}
+@font-face {
+	font-family: "Zen Maru Gothic";
+	font-weight: 500;
+	src: url("fonts/zen-maru-gothic-latin-500-normal.woff2") format("woff2");
+	font-display: swap;
+}
+@font-face {
+	font-family: "Zen Maru Gothic";
+	font-weight: 700;
+	src: url("fonts/zen-maru-gothic-latin-700-normal.woff2") format("woff2");
+	font-display: swap;
+}
+
+:root {
+	color-scheme: light;
+
+	/* One pixel of the game, and one 16-pixel tile of its maps. Everything drawn from tiles uses these, so it lines up. */
+	--pixel: 0.125rem;
+	--tile: calc(var(--pixel) * 16);
+
+	--gutter: clamp(1.25rem, 5vw, 4rem);
+	--column: 75rem;
+
+	/* Taken from the game's own pixels. */
+	--sea: oklch(50.9% 0.141 260);
+	--grass: oklch(78.3% 0.107 163);
+	--purple: oklch(39.6% 0.144 291);
+	--gold: oklch(88.6% 0.167 93);
+	--window-edge: oklch(84.7% 0.056 221);
+	--ink: oklch(22% 0.045 265);
+
+	/* What the game's night leaves of red, green and blue (game/src/field_tint.c), so it is written as those shares. */
+	--night: color(srgb calc(18 / 32) calc(20 / 32) calc(27 / 32));
+	--hour-tint: white;
+
+	/* Layers inside a section */
+	--tint-layer: 0;
+	--content-layer: 1;
+
+	/* Where the sea's tiles start, so that Vermilion always sits on the same grid as its water */
+	--sea-x: 0px;
+
+	--sea-tile: url("media/sea-deep-still.webp");
+	--shore-tile: url("media/shore-still.webp");
+	--vermilion: url("media/vermilion-still.webp");
+	--olivine: url("media/olivine-still.webp");
+
+	@media (min-width: 110rem) {
+		--pixel: 0.1875rem;
+	}
+
+	@media (max-width: 60rem) {
+		--sea-x: calc(50% + var(--tile) / 2);
+	}
+
+	@media (prefers-reduced-motion: no-preference) {
+		&:not([data-motion="off"]) {
+			--sea-tile: url("media/sea-deep.webp");
+			--shore-tile: url("media/shore.webp");
+			--vermilion: url("media/vermilion.webp");
+			--olivine: url("media/olivine.webp");
+		}
+	}
+
+	/* Someone who asked for less motion can still press Play motion. */
+	&[data-motion="on"] {
+		--sea-tile: url("media/sea-deep.webp");
+		--shore-tile: url("media/shore.webp");
+		--vermilion: url("media/vermilion.webp");
+		--olivine: url("media/olivine.webp");
+	}
+}
+
+*,
+::before,
+::after {
+	box-sizing: border-box;
+}
+
+html {
+	scroll-padding-top: 1.5rem;
+
+	@media (prefers-reduced-motion: no-preference) {
+		scroll-behavior: smooth;
+	}
+}
+
+/* The whole page floats on Vermilion's sea; sections cover it where there is land. */
+body {
+	margin: 0;
+	overflow-x: clip;
+
+	font: 500 1.125rem/1.6 "Zen Maru Gothic", "Hiragino Maru Gothic ProN", ui-rounded, system-ui, sans-serif;
+	color: var(--ink);
+
+	background: var(--sea) var(--sea-tile) var(--sea-x) 0 / var(--tile);
+	image-rendering: pixelated;
+}
+
+h1,
+h2,
+h3,
+.hook,
+.makers {
+	margin: 0;
+
+	font-family: "Dela Gothic One", system-ui, sans-serif;
+	font-weight: 400;
+	line-height: 1.12;
+	text-wrap: balance;
+}
+
+h2 {
+	font-size: clamp(2rem, 1.2rem + 2.8vw, 3.5rem);
+}
+
+h3 {
+	font-size: 1.375rem;
+	line-height: 1.25;
+}
+
+p {
+	margin: 0;
+
+	text-wrap: pretty;
+}
+
+a {
+	color: inherit;
+	text-underline-offset: 0.2em;
+}
+
+:focus-visible {
+	outline: 0.1875rem solid currentColor;
+	outline-offset: 0.1875rem;
+}
+
+img,
+video,
+canvas {
+	display: block;
+	max-inline-size: 100%;
+	block-size: auto;
+}
+
+.skip {
+	position: absolute;
+	inset: 0 auto auto 0;
+	z-index: 2;
+	padding: 0.75rem 1.25rem;
+
+	background: white;
+
+	&:not(:focus) {
+		transform: translateY(-100%);
+	}
+}
+
+.button {
+	justify-self: start;
+	align-self: start;
+	display: inline-block;
+	min-block-size: 3rem;
+	padding: 0.75rem 1.5rem;
+
+	font-family: inherit;
+	font-size: 1.125rem;
+	font-weight: 700;
+	line-height: 1.3;
+	color: black;
+	text-decoration: none;
+
+	background: var(--gold);
+	border: 0.1875rem solid black;
+	border-radius: 0.5rem;
+	box-shadow: 0 0.25rem 0 black;
+
+	transition: translate 0.1s, box-shadow 0.1s;
+	cursor: pointer;
+
+	&:active {
+		translate: 0 0.25rem;
+
+		box-shadow: 0 0 0 black;
+	}
+
+	&:focus-visible {
+		outline-color: white;
+		box-shadow: 0 0 0 0.375rem black;
+	}
+
+	&:disabled {
+		color: oklch(45% 0.02 265);
+
+		background: oklch(90% 0.01 265);
+		border-color: oklch(65% 0.02 265);
+		box-shadow: none;
+
+		cursor: not-allowed;
+	}
+}
+
+.words {
+	display: grid;
+	gap: 1rem;
+	align-content: start;
+	max-inline-size: 38rem;
+}
+
+/* A game screen, at a whole number of screen pixels per game pixel where there's room. */
+.screen {
+	inline-size: min(100%, 45rem);
+	margin: 0;
+
+	video {
+		inline-size: 100%;
+		aspect-ratio: 3 / 2;
+
+		background: black;
+		border: 0.25rem solid black;
+		border-radius: 0.5rem;
+	}
+
+	figcaption {
+		margin-block-start: 0.75rem;
+
+		font-size: 1rem;
+	}
+}
+
+/* ---- Night, Vermilion Harbor ---- */
+
+.hero,
+.theft {
+	position: relative;
+	isolation: isolate;
+
+	color: white;
+
+	&::before {
+		content: "";
+		position: absolute;
+		inset: 0;
+		z-index: var(--tint-layer);
+
+		background: var(--night);
+		mix-blend-mode: multiply;
+	}
+
+	> * {
+		position: relative;
+		z-index: var(--content-layer);
+	}
+}
+
+/* Blending has to see the sea itself, so these two paint it again, lined up with the body's. */
+.hero {
+	display: grid;
+	align-content: start;
+	gap: 1rem;
+	/* The first screen, in whole tiles, so the sea below carries on without a seam */
+	min-block-size: calc(var(--tile) * 28);
+	min-block-size: round(up, clamp(var(--tile) * 20, 100svh, var(--tile) * 28), var(--tile));
+	padding: 1rem var(--gutter) 3rem;
+
+	background:
+		var(--vermilion) calc(var(--tile) * 17) calc(var(--tile) * -12) / calc(var(--pixel) * 752) no-repeat,
+		var(--sea-tile) var(--sea-x) 0 / var(--tile);
+
+	> :not(nav) {
+		max-inline-size: 32rem;
+	}
+
+	h1 {
+		margin-block-start: clamp(0.5rem, 10vh - 2.5rem, 6rem);
+
+		font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem);
+		color: var(--gold);
+	}
+
+	.hook {
+		font-size: clamp(1.625rem, min(0.9rem + 3.6vw, 8vh), 3.375rem);
+		text-shadow: 0.0625em 0.0625em 0 oklch(24% 0.09 265);
+
+		@media (min-width: 110rem) {
+			max-inline-size: 38rem;
+
+			font-size: min(8vh, 4rem);
+		}
+	}
+
+	@media (max-width: 60rem) {
+		/* The pier and its two lighthouses, above the words */
+		gap: 0.875rem;
+
+		background:
+			var(--vermilion) calc(50% + var(--tile) * 1.5) calc(var(--tile) * -30) / calc(var(--pixel) * 752) no-repeat,
+			var(--sea-tile) var(--sea-x) 0 / var(--tile);
+
+		h1 {
+			margin-block-start: calc(var(--tile) * 7.5);
+		}
+
+		nav ul {
+			column-gap: 1rem;
+		}
+
+		/* Out over the water beside the pier, so the words can start higher */
+		#motion {
+			position: absolute;
+			inset: calc(100% + var(--tile) * 3) 0 auto auto;
+		}
+	}
+}
+
+nav {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 0.5rem 1.5rem;
+
+	font-weight: 700;
+
+	ul {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0 1.5rem;
+		margin: 0;
+		padding: 0;
+
+		list-style: none;
+	}
+
+	a {
+		display: block;
+		padding-block: 0.5rem;
+
+		text-decoration: none;
+		text-shadow: 0.0625rem 0.0625rem 0 oklch(24% 0.09 265);
+
+		&:hover {
+			text-decoration: underline;
+		}
+	}
+
+	button {
+		min-block-size: 2.75rem;
+		padding: 0.25rem 1rem;
+
+		font: inherit;
+		color: var(--ink);
+
+		background: white;
+		border: 0.1875rem solid var(--window-edge);
+		border-radius: 0.625rem;
+
+		cursor: pointer;
+	}
+}
+
+/* ---- The Theft ---- */
+
+.theft {
+	display: grid;
+	grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+	gap: 3rem clamp(2rem, 4vw, 4rem);
+	padding: 5rem max(var(--gutter), (100% - var(--column)) / 2) 6rem;
+
+	background: var(--sea-tile) var(--sea-x) 0 / var(--tile);
+
+	> .screen {
+		order: -1;
+	}
+
+	.posters,
+	.maker {
+		grid-column: 1 / -1;
+	}
+
+	@media (max-width: 60rem) {
+		grid-template-columns: minmax(0, 1fr);
+		padding-block-start: 3rem;
+
+		> .screen {
+			order: 0;
+		}
+	}
+}
+
+.posters {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(10.5rem, 40vw), 1fr));
+	gap: 1.25rem;
+	margin: 1rem 0 0;
+	padding: 0;
+
+	list-style: none;
+}
+
+.poster {
+	display: grid;
+	align-content: start;
+	justify-items: center;
+	gap: 0.25rem;
+	padding: 0.875rem;
+
+	line-height: 1.4;
+	color: black;
+	text-align: center;
+
+	background: white;
+	box-shadow: 0.375rem 0.375rem 0 oklch(24% 0.09 265);
+
+	&:nth-child(3n + 1) {
+		rotate: -1.2deg;
+	}
+	&:nth-child(3n) {
+		rotate: 1deg;
+	}
+
+	container-type: inline-size;
+
+	h3 {
+		font-size: 21cqi;
+		line-height: 1.1;
+	}
+
+	img {
+		inline-size: 100%;
+		margin-block: 0.25rem 0.5rem;
+
+		border: 0.125rem solid black;
+	}
+
+	strong {
+		font: 400 1.5rem/1.2 "Dela Gothic One", system-ui, sans-serif;
+	}
+
+	span {
+		font-size: 0.9375rem;
+		font-weight: 700;
+	}
+
+	p {
+		font-size: 0.9375rem;
+		text-wrap: balance;
+	}
+}
+
+.maker {
+	display: grid;
+	grid-template-columns: minmax(0, 2fr) minmax(0, 2fr) minmax(5rem, 1fr) minmax(0, 20rem);
+	gap: 1rem 1.25rem;
+	align-content: start;
+	margin-block-start: 1.5rem;
+
+	> h3 {
+		grid-column: 1 / 4;
+
+		font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.25rem);
+	}
+	> p,
+	> .wide,
+	> output {
+		grid-column: 1 / 4;
+	}
+	> output:empty {
+		display: none;
+	}
+	> .button {
+		grid-column: 1 / 3;
+	}
+
+	canvas {
+		grid-area: 1 / 4 / span 8;
+		inline-size: 100%;
+
+		box-shadow: 0.375rem 0.375rem 0 oklch(24% 0.09 265);
+	}
+
+	label {
+		display: grid;
+		gap: 0.25rem;
+		align-content: start;
+
+		font-weight: 700;
+	}
+
+	input,
+	textarea {
+		inline-size: 100%;
+		min-block-size: 2.75rem;
+		padding: 0.5rem 0.75rem;
+
+		font-family: inherit;
+		font-size: 1.0625rem;
+		font-weight: 500;
+		line-height: 1.4;
+		color: var(--ink);
+
+		background: white;
+		border: 0.1875rem solid var(--window-edge);
+		border-radius: 0.625rem;
+
+		resize: vertical;
+	}
+
+	::placeholder {
+		color: oklch(52% 0.02 265);
+	}
+
+	@media (max-width: 60rem) {
+		grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 5.5rem;
+
+		> h3,
+		> p,
+		> .wide,
+		> output,
+		> .button {
+			grid-column: 1 / -1;
+		}
+
+		canvas {
+			grid-area: auto / 1 / auto / -1;
+			max-inline-size: 20rem;
+		}
+	}
+}
+
+/* ---- Morning, Johto ---- */
+
+.johto,
+.clock {
+	position: relative;
+	isolation: isolate;
+
+	/* The ground takes the hour you set; what stands on it doesn't. */
+	&::after {
+		content: "";
+		position: absolute;
+		inset: 0;
+		z-index: var(--tint-layer);
+
+		background: var(--hour-tint);
+		mix-blend-mode: multiply;
+		pointer-events: none;
+	}
+
+	> * {
+		position: relative;
+		z-index: var(--content-layer);
+	}
+}
+
+.johto {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+	gap: 3rem clamp(2rem, 4vw, 4rem);
+	align-items: center;
+	padding: calc(var(--tile) * 3 + 4rem) max(var(--gutter), (100% - var(--column)) / 2) 5rem;
+
+	color: black;
+
+	background:
+		var(--shore-tile) 0 0 / var(--tile) repeat-x,
+		var(--grass) url("media/grass.webp") 0 calc(var(--tile) * 3) / calc(var(--tile) * 2);
+
+	dl,
+	.places {
+		grid-column: 1 / -1;
+	}
+
+	dl {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+		gap: 2rem clamp(2rem, 4vw, 4rem);
+		margin: 0;
+	}
+
+	dt {
+		font: 400 1.375rem/1.25 "Dela Gothic One", system-ui, sans-serif;
+	}
+
+	dd {
+		max-inline-size: 34rem;
+		margin: 0.375rem 0 0;
+	}
+
+	@media (max-width: 60rem) {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
+.places {
+	display: flex;
+	gap: 1.25rem;
+	margin: 1rem calc(50% - 50vw) 0;
+	padding: 0.5rem var(--gutter) 1rem;
+	overflow-x: auto;
+
+	list-style: none;
+
+	scroll-snap-type: x proximity;
+	scroll-padding-inline: var(--gutter);
+
+	li {
+		flex: none;
+		inline-size: min(30rem, 80vw);
+
+		scroll-snap-align: start;
+	}
+
+	figure {
+		margin: 0;
+	}
+
+	img {
+		inline-size: 100%;
+
+		border: 0.25rem solid black;
+		border-radius: 0.5rem;
+	}
+
+	figcaption {
+		margin-block-start: 0.5rem;
+
+		font-weight: 700;
+	}
+}
+
+/* ---- The clock, over Olivine ---- */
+
+.clock {
+	/* Where the town starts, below the clock's window. An even number keeps its trees in step with the border's. */
+	--town: calc(var(--tile) * 14);
+	--town-x: 50%;
+
+	display: grid;
+	justify-items: center;
+	align-content: start;
+	min-block-size: calc(var(--town) + var(--tile) * 33);
+
+	background:
+		url("media/treeline.webp") calc(50% + var(--tile)) 0 / calc(var(--tile) * 2) repeat-x,
+		var(--olivine) var(--town-x) var(--town) / calc(var(--pixel) * 640) no-repeat,
+		url("media/trees.webp") calc(50% + var(--tile)) 0 / calc(var(--tile) * 2);
+
+	form {
+		display: grid;
+		gap: 0.75rem;
+		inline-size: min(100% - var(--gutter) * 2, 44rem);
+		margin-block-start: calc(var(--tile) * 2.5);
+		padding: 1.5rem clamp(1.25rem, 4vw, 2.25rem);
+
+		/* The game's text box. Its windows keep their colors at night, and so does this one. */
+		background: white;
+		border: 0.25rem solid var(--window-edge);
+		border-radius: 1.25rem;
+		outline: 0.125rem solid oklch(54.7% 0.091 254);
+	}
+
+	label {
+		font-weight: 700;
+	}
+
+	output {
+		font-size: 1.25rem;
+		font-weight: 700;
+	}
+
+	.town {
+		position: absolute;
+		inset: var(--town) 0 calc(var(--tile) * 4);
+	}
+
+	@media (max-width: 40rem) {
+		--town: calc(var(--tile) * 16);
+		/* Slides the town over so the Lighthouse is in view */
+		--town-x: calc(50% - var(--tile) * 10);
+	}
+}
+
+input[type="range"] {
+	--thumb: 2rem;
+
+	inline-size: 100%;
+	block-size: 2.75rem;
+	margin: 0;
+
+	background: transparent;
+	appearance: none;
+
+	cursor: grab;
+
+	&:active {
+		cursor: grabbing;
+	}
+
+	/* The track shows the day it moves through: night, dawn, day, evening, night. */
+	&::-webkit-slider-runnable-track {
+		block-size: 1rem;
+
+		background: linear-gradient(to right, oklch(40% 0.11 265) 17%, oklch(80% 0.1 60) 21%, oklch(84% 0.12 220) 26%, oklch(84% 0.12 220) 70%, oklch(74% 0.16 50) 76%, oklch(40% 0.11 265) 83%);
+		border: 0.125rem solid var(--ink);
+		border-radius: 0.5rem;
+	}
+	&::-moz-range-track {
+		block-size: 0.75rem;
+
+		background: linear-gradient(to right, oklch(40% 0.11 265) 17%, oklch(80% 0.1 60) 21%, oklch(84% 0.12 220) 26%, oklch(84% 0.12 220) 70%, oklch(74% 0.16 50) 76%, oklch(40% 0.11 265) 83%);
+		border: 0.125rem solid var(--ink);
+		border-radius: 0.5rem;
+	}
+
+	&::-webkit-slider-thumb {
+		inline-size: var(--thumb);
+		block-size: var(--thumb);
+		margin-block-start: -0.625rem;
+
+		background: var(--gold);
+		border: 0.1875rem solid black;
+		border-radius: 50%;
+		appearance: none;
+	}
+	&::-moz-range-thumb {
+		inline-size: var(--thumb);
+		block-size: var(--thumb);
+
+		background: var(--gold);
+		border: 0.1875rem solid black;
+		border-radius: 50%;
+	}
+}
+
+/* ---- Executive Max: the title screen's purple between its gold bars ---- */
+
+.max {
+	position: relative;
+	z-index: 1;
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 3rem clamp(2rem, 4vw, 4rem);
+	align-items: center;
+	padding: 6rem max(var(--gutter), (100% - var(--column)) / 2);
+
+	color: white;
+
+	background: var(--purple);
+	border-block: 0.5rem solid var(--gold);
+	box-shadow: 0 -1.25rem black, 0 1.25rem black;
+
+	> :first-child {
+		order: 1;
+	}
+
+	h2 {
+		font-size: clamp(2.5rem, 1.4rem + 4vw, 4.5rem);
+	}
+
+	.after {
+		grid-column: 1 / -1;
+		order: 2;
+		margin-block-start: 2rem;
+
+		h3 {
+			font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.25rem);
+		}
+	}
+
+	.small {
+		order: 3;
+	}
+
+	@media (max-width: 60rem) {
+		grid-template-columns: minmax(0, 1fr);
+
+		> :first-child {
+			order: 0;
+		}
+	}
+}
+
+/* ---- Play ---- */
+
+.play,
+.questions {
+	position: relative;
+	display: grid;
+	gap: 1.5rem;
+	padding: 6rem max(var(--gutter), (100% - var(--column)) / 2);
+
+	background: white;
+
+	> p {
+		max-inline-size: 44rem;
+	}
+}
+
+.play {
+	/* clears the black bar of the section above */
+	margin-block-start: 1.25rem;
+
+	ol {
+		display: grid;
+		grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 1fr);
+		gap: 1.25rem;
+		margin: 0;
+		padding: 0;
+
+		list-style: none;
+		counter-reset: step;
+	}
+
+	li {
+		display: flex;
+		flex-direction: column;
+		gap: 0.75rem;
+		padding: 1.5rem;
+
+		border: 0.25rem solid var(--window-edge);
+		border-radius: 1.25rem;
+		outline: 0.125rem solid oklch(54.7% 0.091 254);
+
+		counter-increment: step;
+
+		h3::before {
+			content: counter(step) ". ";
+		}
+
+		.button,
+		.drop {
+			margin-block-start: auto;
+		}
+	}
+
+	@media (max-width: 60rem) {
+		ol {
+			grid-template-columns: minmax(0, 1fr);
+		}
+	}
+}
+
+.drop {
+	display: grid;
+	gap: 0.5rem;
+	padding: 1.25rem;
+
+	font-weight: 700;
+
+	background: oklch(96% 0.02 221);
+	border: 0.1875rem dashed oklch(54.7% 0.091 254);
+	border-radius: 0.625rem;
+
+	transition: background-color 0.15s;
+
+	&.over {
+		background: var(--window-edge);
+	}
+
+	input {
+		inline-size: 100%;
+
+		font: inherit;
+		font-size: 1rem;
+	}
+
+	::file-selector-button {
+		min-block-size: 2.75rem;
+		margin-inline-end: 0.75rem;
+		padding-inline: 1rem;
+
+		font: inherit;
+		color: black;
+
+		background: var(--gold);
+		border: 0.1875rem solid black;
+		border-radius: 0.5rem;
+
+		cursor: pointer;
+	}
+}
+
+#rom-status {
+	font-weight: 700;
+
+	&:empty {
+		display: none;
+	}
+	&[data-mood="good"] {
+		color: oklch(45% 0.13 150);
+	}
+	&[data-mood="bad"] {
+		color: oklch(48% 0.18 28);
+	}
+}
+
+/* ---- Questions ---- */
+
+.questions {
+	padding-block-start: 0;
+
+	details {
+		max-inline-size: 48rem;
+
+		border-block-end: 0.1875rem solid var(--window-edge);
+	}
+
+	summary {
+		padding-block: 0.875rem;
+
+		font-size: 1.25rem;
+		font-weight: 700;
+
+		cursor: pointer;
+
+		&:hover {
+			color: oklch(49.3% 0.195 267);
+		}
+	}
+
+	details p {
+		padding-block-end: 1.25rem;
+	}
+}
+
+/* ---- Back at sea ---- */
+
+footer {
+	position: relative;
+	display: grid;
+	gap: 1rem;
+	padding: 5rem max(var(--gutter), (100% - var(--column)) / 2);
+
+	color: white;
+
+	background: oklch(33% 0.09 268);
+
+	p {
+		max-inline-size: 48rem;
+	}
+
+	.makers {
+		font-size: 1.75rem;
+	}
+}

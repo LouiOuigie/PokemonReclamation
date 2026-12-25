@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Pokémon Reclamation</title>
+	<meta name="claude:search" content="The website for Pokémon Reclamation, a free FireRed ROM hack. Read the story, watch clips from the game, turn a clock over a town map, make a missing-Pokémon poster and patch your own FireRed in the browser. Pixel-art maps of sea, grass and trees run the full width of the page.">
+	<meta name="description" content="A free FireRed ROM hack. You beat Kanto, sailed for Johto, and lost your whole team on the way. Go and get them back.">
+	<meta property="og:title" content="Pokémon Reclamation">
+	<meta property="og:description" content="A Champion with no Pokémon is just a kid on a boat. A free FireRed ROM hack that starts where Kanto ends.">
+	<meta property="og:type" content="website">
+	<meta property="og:url" content="https://louiouigie.github.io/PokemonReclamation/">
+	<meta property="og:image" content="https://louiouigie.github.io/PokemonReclamation/media/share.png">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="theme-color" content="oklch(33% 0.09 268)">
+	<link rel="icon" href="media/icon.png">
+	<link rel="preload" href="fonts/dela-gothic-one.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="preload" href="media/vermilion.webp" as="image" media="(prefers-reduced-motion: no-preference)" fetchpriority="high">
+	<link rel="stylesheet" href="style.css">
+	<script type="module" src="site.js"></script>
+	<script type="module" src="posters.js"></script>
+	<script type="module" src="patcher.js"></script>
+</head>
+<body>
+	<a class="skip" href="#story">Skip to the story</a>
+
+	<header class="hero">
+		<nav aria-label="Sections">
+			<ul>
+				<li><a href="#story">Story</a></li>
+				<li><a href="#johto">Johto</a></li>
+				<li><a href="#clock">Clock</a></li>
+				<li><a href="#play">Play</a></li>
+				<li><a href="#questions">Questions</a></li>
+			</ul>
+			<button type="button" id="motion">Pause motion</button>
+		</nav>
+		<h1>Pokémon Reclamation</h1>
+		<p class="hook">A Champion with no Pokémon is just a kid on a boat.</p>
+		<p>You beat Kanto. You sailed for Johto. By morning, somebody else had your whole team.</p>
+		<p>A free FireRed ROM hack, out Dec 29.</p>
+		<a class="button" href="#play">Patch your FireRed</a>
+	</header>
+
+	<main>
+		<section class="theft" id="story" aria-labelledby="story-title">
+			<div class="words">
+				<h2 id="story-title">The ship sailed west through the night</h2>
+				<p>You did everything FireRed asked. You won the League twice, crossed the Sevii Islands and caught 80 kinds of Pokémon. Professor Oak finally had somewhere new to send you.</p>
+				<p>Then the engines went quiet. Team Rocket took your party, your boxes, your items and nearly all your money, and put you over the side.</p>
+				<p>The six they take are your six: whichever team you brought aboard.</p>
+			</div>
+			<figure class="screen">
+				<video src="media/theft.mp4" aria-label="Clip: Team Rocket corners you in your cabin" poster="media/theft.webp" width="480" height="320" muted loop playsinline preload="none" aria-describedby="theft-lines"></video>
+				<figcaption id="theft-lines">Executive Max, in your cabin: “Your PC boxes are locked. Every Pokémon you ever caught is ours.”</figcaption>
+			</figure>
+
+			<ul class="posters" aria-label="The team from our screenshots, reported missing">
+				<li class="poster">
+					<h3>Missing</h3>
+					<img src="media/missing-blaze.webp" alt="Charizard, wings spread" width="76" height="64" loading="lazy">
+					<strong>Blaze</strong>
+					<span>Charizard, level 75</span>
+					<p>Last seen leaving Vermilion Harbor. Afraid of nothing except running out of Flamethrower.</p>
+				</li>
+				<li class="poster">
+					<h3>Missing</h3>
+					<img src="media/missing-nessie.webp" alt="Lapras, looking up" width="76" height="64" loading="lazy">
+					<strong>Nessie</strong>
+					<span>Lapras, level 70</span>
+					<p>Has carried me across every sea in Kanto. May try to carry you.</p>
+				</li>
+				<li class="poster">
+					<h3>Missing</h3>
+					<img src="media/missing-lazlo.webp" alt="Snorlax, asleep on its back" width="76" height="64" loading="lazy">
+					<strong>Lazlo</strong>
+					<span>Snorlax, level 69</span>
+					<p>May not have noticed yet.</p>
+				</li>
+				<li class="poster">
+					<h3>Missing</h3>
+					<img src="media/missing-sparky.webp" alt="Jolteon, bristling" width="76" height="64" loading="lazy">
+					<strong>Sparky</strong>
+					<span>Jolteon, level 68</span>
+					<p>Do not pet from the front. Or the back.</p>
+				</li>
+				<li class="poster">
+					<h3>Missing</h3>
+					<img src="media/missing-rex.webp" alt="Nidoking, ready to charge" width="76" height="64" loading="lazy">
+					<strong>Rex</strong>
+					<span>Nidoking, level 68</span>
+					<p>Answers to Rex, or to the sound of a lunchbox opening.</p>
+				</li>
+				<li class="poster">
+					<h3>Missing</h3>
+					<img src="media/missing-sky.webp" alt="Dragonite, waving" width="76" height="64" loading="lazy">
+					<strong>Sky</strong>
+					<span>Dragonite, level 66</span>
+					<p>If you find a very large mailbag, please look up.</p>
+				</li>
+			</ul>
+
+			<form class="maker" id="maker">
+				<h3>Who did they take from you?</h3>
+				<p>Make a poster for one of yours and send it to someone who’d remember them.</p>
+				<label>Nickname <input type="text" id="poster-name" name="name" maxlength="12" required placeholder="Blaze" autocomplete="off"></label>
+				<label>Species <input type="text" id="poster-species" name="species" maxlength="14" required placeholder="Charizard" autocomplete="off"></label>
+				<label>Level <input id="poster-level" name="level" type="number" inputmode="numeric" min="1" max="100" required placeholder="75"></label>
+				<label class="wide">What should people know? <textarea id="poster-memory" name="memory" maxlength="110" rows="2" placeholder="Afraid of nothing except running out of Flamethrower."></textarea></label>
+				<label class="wide">A screenshot or photo, if you have one <input id="poster-photo" name="photo" type="file" accept="image/*"></label>
+				<button type="submit" class="button">Save the poster</button>
+				<output id="poster-status"></output>
+				<canvas id="poster-preview" width="1080" height="1350" role="img" aria-label="Preview of your missing poster"></canvas>
+			</form>
+		</section>
+
+		<section class="johto" id="johto" aria-labelledby="johto-title">
+			<div class="words">
+				<h2 id="johto-title">You wash up in New Bark Town with nothing</h2>
+				<p>Professor Elm has three Pokémon on a table, meant for new Trainers. You need one more than anyone.</p>
+			</div>
+			<figure class="screen">
+				<video src="media/starter.mp4" aria-label="Clip: choosing a first Pokémon in Professor Elm’s lab" poster="media/starter.webp" width="480" height="320" muted loop playsinline preload="none" aria-describedby="starter-lines"></video>
+				<figcaption id="starter-lines">Choosing Cyndaquil in Professor Elm’s lab.</figcaption>
+			</figure>
+			<dl>
+				<div>
+					<dt>Eight Gyms that push back</dt>
+					<dd>There are no tutorials here. Johto is built for people who have already finished FireRed, and its Leaders are meant to be walls.</dd>
+				</div>
+				<div>
+					<dt>Two rivals</dt>
+					<dd>Gold gets his first Pokémon the same day you start over, and wants to be your friend. Silver steals his, and doesn’t.</dd>
+				</div>
+				<div>
+					<dt>A League you haven’t met</dt>
+					<dd>Will and Karen are waiting at the Indigo Plateau. So are Dori and Andrew, who are new to this game.</dd>
+				</div>
+				<div>
+					<dt>All of the first 251</dt>
+					<dd>Haunter, Onix and the rest evolve without a trade. By our count, one save can fill the whole Pokédex.</dd>
+				</div>
+			</dl>
+			<ul class="places" tabindex="0" aria-label="Places in Johto, scrolls sideways">
+				<li><figure><img src="media/new-bark.webp" alt="Red-roofed houses beside the sea" width="240" height="160" loading="lazy"><figcaption>New Bark Town</figcaption></figure></li>
+				<li><figure><img src="media/ilex-forest.webp" alt="A path through dense round trees" width="240" height="160" loading="lazy"><figcaption>Ilex Forest</figcaption></figure></li>
+				<li><figure><img src="media/goldenrod.webp" alt="Outside the doors of a tall purple department store" width="240" height="160" loading="lazy"><figcaption>Goldenrod City</figcaption></figure></li>
+				<li><figure><img src="media/burned-tower.webp" alt="Charred floorboards with gaps over a dark drop" width="240" height="160" loading="lazy"><figcaption>Burned Tower</figcaption></figure></li>
+				<li><figure><img src="media/lake-of-rage.webp" alt="A small house by a lake shore" width="240" height="160" loading="lazy"><figcaption>Lake of Rage</figcaption></figure></li>
+				<li><figure><img src="media/ice-path.webp" alt="Pale blue ice between boulders in a frozen cave" width="240" height="160" loading="lazy"><figcaption>Ice Path</figcaption></figure></li>
+				<li><figure><img src="media/indigo-plateau.webp" alt="Stone statues leading to a grand doorway" width="240" height="160" loading="lazy"><figcaption>Indigo Plateau</figcaption></figure></li>
+			</ul>
+		</section>
+
+		<section class="clock" id="clock" aria-labelledby="clock-title">
+			<form>
+				<h2 id="clock-title">Johto keeps its own time</h2>
+				<p>A full day takes two hours of play. Drag the clock and watch Olivine City change, in the same colors the game uses.</p>
+				<label for="hour">Time of day</label>
+				<input id="hour" name="hour" type="range" min="0" max="1439" step="10" value="720">
+				<output for="hour" id="hour-text">12:00 PM, day. Eevee would become Espeon.</output>
+			</form>
+			<div class="town" role="img" aria-label="Olivine City from above: the Lighthouse, the harbor and the houses around it"></div>
+		</section>
+
+		<section class="max" id="max" aria-labelledby="max-title">
+			<div class="words">
+				<h2 id="max-title">“It takes orders from me now.”</h2>
+				<p>That’s Executive Max, about whoever led your team. You find him down in Slowpoke Well, and he sends out the Pokémon you raised.</p>
+				<p>They’re as strong as the night you lost them. You have whatever you’ve caught since New Bark Town.</p>
+			</div>
+			<figure class="screen">
+				<video src="media/max.mp4" aria-label="Clip: Max sends out your Charizard against you in Slowpoke Well" poster="media/max.webp" width="480" height="320" muted loop playsinline preload="none" aria-describedby="max-lines"></video>
+				<figcaption id="max-lines">“Crawling down a well after us, with a team of little Johto Pokémon. How the mighty fall.”</figcaption>
+			</figure>
+			<div class="after words">
+				<h3>After the story, the Leaders come back stronger</h3>
+				<p>Kanto’s Gym Leaders bring the teams they really use, and Johto’s eight will battle you again as often as you ask. Hoenn’s Elite Four come visiting, with Steven and May. All of it is optional, and all of it is hard. It’s in the first release, though we’ve tested it less than the story.</p>
+			</div>
+			<figure class="screen small">
+				<video src="media/steven.mp4" aria-label="Clip: a battle with Steven begins" poster="media/steven.webp" width="480" height="320" muted loop playsinline preload="none"></video>
+				<figcaption>Steven, looking at the stones in Mt. Moon</figcaption>
+			</figure>
+			<figure class="screen small">
+				<video src="media/may.mp4" aria-label="Clip: a battle with May begins" poster="media/may.webp" width="480" height="320" muted loop playsinline preload="none"></video>
+				<figcaption>May, outside Saffron’s Gym</figcaption>
+			</figure>
+		</section>
+
+		<section class="play" id="play" aria-labelledby="play-title">
+			<h2 id="play-title">Turn your FireRed into Reclamation</h2>
+			<p>You need your own copy of <strong>Pokémon FireRed (USA), version 1.0</strong>, saved as a <code>.gba</code> file. We only give out the changes, never the game, so please don’t ask us for one.</p>
+			<form id="patcher">
+				<ol>
+					<li>
+						<h3>Choose your FireRed</h3>
+						<p>It stays on your device. This page does the work itself and uploads nothing.</p>
+						<label class="drop" id="drop">
+							<span>Choose a file, or drop it here</span>
+							<input id="rom" name="rom" type="file" accept=".gba,application/octet-stream">
+						</label>
+						<output id="rom-status" for="rom"></output>
+					</li>
+					<li>
+						<h3>Save your new game</h3>
+						<p>Keep the original file too. You’ll patch it again when there’s an update.</p>
+						<button type="submit" class="button" id="save" disabled>Save Pokémon Reclamation</button>
+					</li>
+					<li>
+						<h3>Open it in an emulator</h3>
+						<p>Use <a href="https://mgba.io/downloads.html">mGBA</a> on a computer or <a href="https://deltaemulator.com">Delta</a> on an iPhone or iPad. Start a new game, or bring your FireRed save with you.</p>
+					</li>
+				</ol>
+			</form>
+			<p>Prefer to patch it by hand, or stuck on a step? Follow the <a href="https://github.com/LouiOuigie/PokemonReclamation/blob/main/docs/player/getting-started.md">full guide</a>.</p>
+		</section>
+
+		<section class="questions" id="questions" aria-labelledby="questions-title">
+			<h2 id="questions-title">Questions</h2>
+			<details>
+				<summary>How do I get to Johto?</summary>
+				<p>Finish FireRed’s story: beat the Elite Four, finish the Sevii Islands, then beat the Elite Four again. With 80 species in your Pokédex, Professor Oak will come and find you. There’s no shortcut, so catch things as you go.</p>
+			</details>
+			<details>
+				<summary>Can I use my old FireRed save?</summary>
+				<p>Yes, if it comes from FireRed (USA) 1.0. Save inside the game, not with a save state, and keep a copy. If you had already won the Elite Four rematch, win it once more so Oak knows.</p>
+			</details>
+			<details>
+				<summary>My file was refused. What now?</summary>
+				<p>The patch fits one version only. FireRed 1.1 looks identical when you play it but won’t work, and neither will LeafGreen, other languages, or a file that’s already been patched. If yours is inside a <code>.zip</code>, take it out first.</p>
+			</details>
+			<details>
+				<summary>Can I go back to Kanto?</summary>
+				<p>Not until the end of the main story. Finish anything you want to do there before you sail.</p>
+			</details>
+			<details>
+				<summary>Is it finished?</summary>
+				<p>The main story is complete, from Pallet Town to its ending. Day and night change the colors outdoors and how Eevee evolves, but not which wild Pokémon you meet. The battles after the ending still need more real players.</p>
+			</details>
+			<details>
+				<summary>I’m stuck somewhere.</summary>
+				<p>The <a href="https://github.com/LouiOuigie/PokemonReclamation/blob/main/docs/player/faq.md">game guide</a> has hints for every cave, tower and locked door. It hides the answers until you ask.</p>
+			</details>
+			<details>
+				<summary>I found a bug.</summary>
+				<p>Max reads every report. <a href="https://github.com/LouiOuigie/PokemonReclamation/issues/new/choose">Tell us what happened</a>, and please don’t attach your game or your save.</p>
+			</details>
+		</section>
+	</main>
+
+	<footer>
+		<p class="makers">Made by Louie and Max</p>
+		<p>Built on the work of <a href="https://github.com/pret/pokefirered">pret’s FireRed</a>, <a href="https://github.com/pret/pokecrystal">Crystal</a>, <a href="https://github.com/pret/pokegold">Gold</a>, <a href="https://github.com/pret/pokered">Red</a> and <a href="https://github.com/pret/pokeemerald">Emerald</a> projects, with portraits found at <a href="https://archives.bulbagarden.net/">Bulbagarden Archives</a>. Tested with <a href="https://mgba.io/">mGBA</a>.</p>
+		<p>This is a free, unofficial fan project. It isn’t affiliated with or endorsed by Nintendo, Creatures Inc., GAME FREAK inc. or The Pokémon Company, who own Pokémon. Please don’t sell it.</p>
+		<p><a href="https://github.com/LouiOuigie/PokemonReclamation">See how the game is made on GitHub</a></p>
+	</footer>
+</body>
+</html>
