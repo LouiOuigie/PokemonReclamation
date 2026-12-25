@@ -6,6 +6,10 @@ Pokémon Reclamation is a hack of Pokémon FireRed that picks up where the origi
 
 It is made for players who have already beaten FireRed. There are no tutorials in Johto, and its Gym Leaders are meant to be real walls.
 
+<p align="center">
+  <img src="docs/images/whitney.gif" width="480" alt="Whitney's Miltank takes Quilava down to 2 HP with Stomp and finishes it with Rollout">
+</p>
+
 ## Play
 
 The first public release is planned for **December 29, 2026**.
@@ -24,6 +28,22 @@ You need your own copy of Pokémon FireRed (USA) 1.0. We only share the patch, n
 - **The whole Johto story**, from your arrival to its ending.
 - **A post-game** beyond that ending. It is playable, but less tested and still being polished.
 
+### Around Johto
+
+| Ilex Forest | Goldenrod City | Burned Tower |
+|:---:|:---:|:---:|
+| <img src="docs/images/ilex-forest.png" width="270" alt="Walking through Ilex Forest"> | <img src="docs/images/goldenrod.png" width="270" alt="A street in Goldenrod City"> | <img src="docs/images/burned-tower.png" width="270" alt="Inside the Burned Tower"> |
+| **Lake of Rage** | **Ice Path** | **Indigo Plateau** |
+| <img src="docs/images/lake-of-rage.png" width="270" alt="By the Lake of Rage"> | <img src="docs/images/ice-path.png" width="270" alt="Beside a frozen pool in the Ice Path"> | <img src="docs/images/indigo-plateau.png" width="270" alt="In front of the League at the Indigo Plateau"> |
+
+### Johto keeps its own time
+
+A full day takes two hours of play. Here is New Bark Town as it goes by.
+
+| Day | Evening | Night |
+|:---:|:---:|:---:|
+| <img src="docs/images/new-bark-day.png" width="270" alt="New Bark Town by day"> | <img src="docs/images/new-bark-evening.png" width="270" alt="New Bark Town in the evening"> | <img src="docs/images/new-bark-night.png" width="270" alt="New Bark Town at night"> |
+
 ## What isn't finished
 
 - **Day and night:** the game has a clock, evening and night colors outdoors, and Eevee becomes Espeon or Umbreon by it. The wild Pokémon are the same at every hour.
@@ -38,13 +58,9 @@ You need your own copy of Pokémon FireRed (USA) 1.0. We only share the patch, n
 
 Pokémon Reclamation is a FireRed hack in which the Kanto Champion, robbed of their team by Team Rocket, rebuilds from nothing across Crystal's Johto to defeat their own stolen champion team, then returns home to a Kanto that finally fights for real, all the way to level 100.
 
-### Version 1: the comeback
-
-Pokémon Reclamation is a FireRed hack in which the Kanto Champion, robbed of their team by Team Rocket, rebuilds from nothing across Crystal's Johto and proves themselves by defeating their own stolen champion team. It is made for players who have already beaten FireRed: Johto is played under FireRed's rules and level curve, without tutorials, and its leaders are meant to be real walls. Crystal's towns, rivals and story are the stage, and they bend to serve the comeback. Getting the old team back is a reward, not the point. The point is that the new team, built by hand from a single Johto starter, turns out to be every bit as strong.
-
-### Version 2: the challenge that never runs out
-
-In FireRed the hardest opponents stop in the seventies, so a well-raised team runs out of reasons to grow long before level 100, and the game goes quiet just when the player is strongest. Version 2 exists so that never happens. Once the old team is back, Kanto's Gym Leaders, the Elite Four and the Champion reveal that the battles that won the player their badges were held back, and they ask for rematches with the teams they really fight with. Each step of that climb is stronger than the last, until the final opponents stand at the very top of the level range. The ethos is simple: every level a player earns should matter, there should always be someone worth beating, and raising a team to 100 should be the way to win, not a pastime after the game is over.
+| The night on the ship | Starting over |
+|:---:|:---:|
+| <img src="docs/images/theft.gif" width="400" alt="Executive Max of Team Rocket takes everything the player owns"> | <img src="docs/images/starter.gif" width="400" alt="Professor Elm gives the player a Cyndaquil"> |
 
 </details>
 
