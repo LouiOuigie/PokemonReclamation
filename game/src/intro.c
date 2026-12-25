@@ -20,6 +20,7 @@
 /*
     The intro is grouped into the following scenes
     - Copyright screen
+    - Reclamation credit screen (tools/reclamation.py gen startup_credit)
     - GF Logo
     Scene 1. Brief close up shot of grass
     Scene 2. A panning wide shot followed by a close-up of Gengar/Nidorino
@@ -249,6 +250,8 @@ extern const u32 gMultiBootProgram_PokemonColosseum_End[];
 static const u16 sCopyright_Pal[] = INCBIN_U16("graphics/intro/copyright.gbapal");
 static const u8 sCopyright_Gfx[]  = INCBIN_U8( "graphics/intro/copyright.4bpp.lz");
 static const u8 sCopyright_Map[]  = INCBIN_U8( "graphics/intro/copyright.bin.lz");
+static const u8 sReclamationCredit_Gfx[] = INCBIN_U8("graphics/intro/reclamation_credit.4bpp.lz");
+static const u8 sReclamationCredit_Map[] = INCBIN_U8("graphics/intro/reclamation_credit.bin.lz");
 
 // Game Freak
 static const u16 sGameFreakBg_Pal[]   = INCBIN_U16("graphics/intro/game_freak/bg.gbapal");
@@ -901,6 +904,34 @@ static void CB2_WaitFadeBeforeSetUpIntro(void)
         SetMainCallback2(CB2_SetUpIntro);
 }
 
+// Pokémon Reclamation: who made it, on a screen of its own after the copyright screen, whose palette and
+// background it uses. A or START skips it.
+#define CREDIT_SCREEN_FRAMES 150
+
+static void CB2_ReclamationCreditScreen(void)
+{
+    bool8 fading = UpdatePaletteFade();
+
+    if (gMain.state == 0)
+    {
+        if (fading) // the copyright screen, on its way out
+            return;
+        LZ77UnCompVram(sReclamationCredit_Gfx, (void *)BG_VRAM);
+        LZ77UnCompVram(sReclamationCredit_Map, (void *)BG_VRAM + 7 * BG_SCREEN_SIZE);
+        BeginNormalPaletteFade(PALETTES_ALL, 0, 16, 0, RGB_BLACK);
+        gMain.state++;
+    }
+    else if (gMain.state < CREDIT_SCREEN_FRAMES && !(!fading && JOY_NEW(A_BUTTON | START_BUTTON)))
+    {
+        gMain.state++;
+    }
+    else
+    {
+        BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 16, RGB_BLACK);
+        SetMainCallback2(CB2_WaitFadeBeforeSetUpIntro);
+    }
+}
+
 static void LoadCopyrightGraphics(u16 charBase, u16 screenBase, u16 palOffset)
 {
     LZ77UnCompVram(sCopyright_Gfx, (void *)BG_VRAM + charBase);
@@ -991,7 +1022,7 @@ static bool8 SetUpCopyrightScreen(void)
         break;
     case 142:
         ResetSerial();
-        SetMainCallback2(CB2_WaitFadeBeforeSetUpIntro);
+        SetMainCallback2(CB2_ReclamationCreditScreen);
         break;
     }
     return TRUE;

@@ -123,9 +123,14 @@ with emu:
               emu.var(CONST['VAR_BUG_CONTEST']) == 1 and party() == before[:1], (emu.var(CONST['VAR_BUG_CONTEST']), party()))
         run('clearflag FLAG_CHEAT_REPEL')
         meet_a_bug()
-        run('setflag FLAG_CHEAT_REPEL', 'w16 gBattleMons+0x80 1', 'w32 gBattleMons+0xA4 3',     # 1 HP and asleep: a sure catch
-            'press RIGHT 2 10', 'press A 4 10', 'frames 600', 'mash B 16 40', 'frames 60')
+        run('setflag FLAG_CHEAT_REPEL')
         base = emu.addr('sContest')
+        met = NAME[emu.party('gEnemyParty', count=1)[0]['species']]
+        throws = 0
+        while in_battle(emu) and throws < 15:       # a BUTTERFREE or SCYTHER can break out, even at 1 HP and asleep
+            run('w16 gBattleMons+0x80 1', 'w32 gBattleMons+0xA4 3', 'press RIGHT 2 10', 'press A 4 10', 'frames 600', 'mash B 16 40', 'frames 60')
+            throws += 1
+        print(f'       {met}: {throws} PARK BALL(s)')
         caught = emu.r8(base + HAS_CAUGHT)
         if who:
             emu.raw(f'w16 {base + CONTESTANTS} {sum(1 << c for c in who)}')
