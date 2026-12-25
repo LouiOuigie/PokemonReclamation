@@ -97,6 +97,8 @@ VictoryRoad_2F_EventScript_Leaf::
 	goto_if_eq VAR_RESULT, NO, VictoryRoad_2F_EventScript_LeafDeclined
 	msgbox VictoryRoad_2F_Text_LeafAccepted
 	trainerbattle_no_intro TRAINER_LEAF_VICTORY_ROAD, VictoryRoad_2F_Text_LeafDefeat
+	lock
+	faceplayer @ again: the battle let her go, and she would look around while talking
 	textcolor NPC_TEXT_COLOR_FEMALE
 	msgbox VictoryRoad_2F_Text_LeafAfter
 	checkitemspace ITEM_NUGGET

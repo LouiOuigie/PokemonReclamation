@@ -6,7 +6,7 @@ Run: tools/reclamation.py build-playtest route27, then
 2. The aide in AZALEA's POKeMON CENTER gives the EXP. SHARE, once.
 3. LEAF is at the summit, which still runs to its end.
 4. LEAF in MT. MOON: not there before the summit; refusing is free; her team, levels and items; the MOON
-   STONE; then she is gone. In VICTORY ROAD: only after MT. MOON; her stronger team; the NUGGET.
+   STONE; then she is gone. She faces the player while she talks after the battle. In VICTORY ROAD: only after MT. MOON; her stronger team; the NUGGET.
 Pictures: .reclamation/shots/leaf/.
 """
 import os
@@ -67,6 +67,7 @@ def drop_sixth() -> None:
 
 def leaf_battle(where: str, trainer: str, top: int, gift: str, name: str) -> None:
     had = bag(gift)
+    x, y = map(int, where.split()[2:])
     run(where, 'frames 40', 'press UP 2 30', 'press A 4 60')
     for _ in range(80):                         # A through her words and the YES of her question
         if in_battle(emu):
@@ -78,7 +79,13 @@ def leaf_battle(where: str, trainer: str, top: int, gift: str, name: str) -> Non
     foes = [(SPECIES[m['species']], m['level'], ITEM[m['item']]) for m in enemy]
     check(f'{name}: DRAGONITE has AERIAL ACE, not WING ATTACK', MOVES['MOVE_AERIAL_ACE'] in enemy[1]['moves'] and MOVES['MOVE_WING_ATTACK'] not in enemy[1]['moves'], enemy[1]['moves'])
     check(f'{name}: her team, levels {top - 5} to {top}', foes == [(s, top - 5 + i, it) for i, (s, it) in enumerate(TEAM)], foes)
-    run(f'shot {SHOTS}/{name}-battle.png', 'win 60000')
+    run(f'shot {SHOTS}/{name}-battle.png', 'win 60000', 'frames 60', f'shot {SHOTS}/{name}-after.png')
+    faces = set()
+    for _ in range(60):
+        run('frames 10')
+        faces |= {emu.r8(at + 0x18) & 15 for at in [emu.addr('gObjectEvents') + 0x24 * i for i in range(1, 16)]
+                  if emu.r8(at) & 1 and (emu.r16(at + 0x10) - 7, emu.r16(at + 0x12) - 7) == (x, y - 1)}
+    check(f'{name}: she keeps facing the player, below her, while talking after the battle', faces == {1}, faces)
     talk_out()
     check(f'{name}: beaten, and she gives the {gift[5:]}', flagged(trainer) and bag(gift) == had + 1, (flagged(trainer), had, bag(gift)))
     run(where, 'frames 40', 'press UP 2 30', 'press A 4 90')
@@ -124,7 +131,7 @@ with emu:
         check(what, bag('ITEM_EXP_SHARE') == had + 1 and flagged('FLAG_GOT_EXP_SHARE_IN_AZALEA'), bag('ITEM_EXP_SHARE'))
 
     # 3. The summit
-    run('setvar VAR_MASTERS_LEAGUE 1', 'warp MtMoon_1F 10 36', 'frames 40', 'press UP 2 30', 'press A 4 90')
+    run('setvar VAR_MASTERS_LEAGUE 1', 'warp MtMoon_1F 7 6', 'frames 40', 'press UP 2 30', 'press A 4 90')
     check('before the summit LEAF is not in MT. MOON', not emu.r8('sLockFieldControls'))
     run('setvar VAR_RECLAMATION_SCENE 7')       # the summit is held once the player is home from JOHTO
     run('warp IndigoPlateau_Exterior 11 18', 'frames 60', 'walk up 5', 'frames 120', f'shot {SHOTS}/summit.png')
@@ -138,13 +145,13 @@ with emu:
     # 4. Her battles
     run('warp VictoryRoad_2F 46 10', 'frames 40', 'press UP 2 30', 'press A 4 90')
     check('LEAF is not in VICTORY ROAD before MT. MOON', not emu.r8('sLockFieldControls'))
-    run('warp MtMoon_1F 10 36', 'frames 40', 'press UP 2 30', f'shot {SHOTS}/mt-moon.png', 'press A 4 60')
+    run('warp MtMoon_1F 7 6', 'frames 40', 'press UP 2 30', f'shot {SHOTS}/mt-moon.png', 'press A 4 60')
     for _ in range(60):                         # B through her words: B at the question is NO
         if emu.in_overworld() and not emu.r8('sLockFieldControls'):
             break
         run('press B 4 30')
     check('refusing her costs nothing', not in_battle(emu) and not flagged('TRAINER_LEAF_MT_MOON'))
-    leaf_battle('warp MtMoon_1F 10 36', 'TRAINER_LEAF_MT_MOON', 75, 'ITEM_MOON_STONE', 'mt-moon')
+    leaf_battle('warp MtMoon_1F 7 6', 'TRAINER_LEAF_MT_MOON', 75, 'ITEM_MOON_STONE', 'mt-moon')
     run('warp VictoryRoad_2F 46 10', 'frames 40', f'shot {SHOTS}/victory-road.png')
     leaf_battle('warp VictoryRoad_2F 46 10', 'TRAINER_LEAF_VICTORY_ROAD', 82, 'ITEM_NUGGET', 'victory-road')
 print(f'{bad} failed')

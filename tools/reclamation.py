@@ -1184,6 +1184,10 @@ def lint_map(rec: MapRecord, by_id: dict[str, MapRecord]) -> list[str]:
         fights = talk and re.search(r'\btrainerbattle_(?:single|double) (TRAINER_\w+)', talk[1])
         if fights and 'ShouldTryRematchBattle' not in talk[1] and re.search(rf'\{{\s*{fights[1]}\b', read(game('src/vs_seeker.c'))):
             problems.append(f'{what} at {p} answers the VS SEEKER but their script never starts the rematch')
+        # The battle's end lets everyone go again: someone who looks around or wanders does so while still talking.
+        after = talk and re.search(r'\btrainerbattle_no_intro .*\n(?!\s*lock\n\s*faceplayer\b)', talk[1])
+        if after and not re.fullmatch('MOVEMENT_TYPE_(NONE|INVISIBLE|FACE_(UP|DOWN|LEFT|RIGHT))', o.get('movement_type', '')):
+            problems.append(f'{what} at {p} turns away while talking after the battle: lock and faceplayer again after trainerbattle_no_intro')
         if o.get('script') in (None, '0x0', '0', 'NULL') or not anywhere:
             continue
         near = {(p[0] + dx * k, p[1] + dy * k) for dx, dy in STEPS for k in (1, 2)

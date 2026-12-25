@@ -13,8 +13,8 @@ MtMoon_1F_EventScript_HideLeaf::
 	return
 
 @ Pokémon Reclamation: LEAF's first battle, where Crystal has the rival's (the project owner, 2026-12-22). She is
-@ here from the summit on, hunting MOON STONES near the ROUTE 4 mouth; the player may take the battle
-@ or leave it. Beaten, she hands one over and goes on to VICTORY ROAD.
+@ here from the summit on, hunting MOON STONES by the ladder that leads on through the cave; the player may
+@ take the battle or leave it. Beaten, she hands one over and goes on to VICTORY ROAD.
 MtMoon_1F_EventScript_Leaf::
 	lock
 	faceplayer
@@ -23,6 +23,8 @@ MtMoon_1F_EventScript_Leaf::
 	goto_if_eq VAR_RESULT, NO, MtMoon_1F_EventScript_LeafDeclined
 	msgbox MtMoon_1F_Text_LeafAccepted
 	trainerbattle_no_intro TRAINER_LEAF_MT_MOON, MtMoon_1F_Text_LeafDefeat
+	lock
+	faceplayer @ again: the battle let her go, and she would look around while talking
 	textcolor NPC_TEXT_COLOR_FEMALE
 	msgbox MtMoon_1F_Text_LeafAfter
 	checkitemspace ITEM_MOON_STONE

@@ -1,12 +1,12 @@
 # LEAF's first battle, in MT. MOON, from the ROUTE 27 scenario with the summit over.
 # Run: tools/reclamation.py build-playtest route27, then
 #   tools/reclamation.py emu run playtest --script tools/scenarios/leaf-mt-moon.txt --no-save --video
-# Expected (2026-12-22): she is by the ROUTE 4 mouth; NO to her question ends it; YES starts the battle
+# Expected (2026-12-22): she is beside the northwest ladder; NO to her question ends it; YES starts the battle
 # (MACHAMP 70 first). The whole battle, her gift and VICTORY ROAD: tools/tests/check_leaf.py.
 frames 300
 setflag FLAG_CHEAT_REPEL
 setvar VAR_MASTERS_LEAGUE 2
-warp MtMoon_1F 10 37
+warp MtMoon_1F 7 7
 frames 60
 clip
 walk up 1
