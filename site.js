@@ -22,7 +22,7 @@ function playVisibleClips() {
 function setMoving(/** @type {boolean} */ value) {
 	moving = value;
 	document.documentElement.dataset.motion = moving ? 'on' : 'off';
-	motionButton.textContent = moving ? 'Pause motion' : 'Play motion';
+	motionButton.title = motionButton.ariaLabel = moving ? 'Pause motion' : 'Play motion';
 	for (const clip of clips) clip.controls = !moving;
 	playVisibleClips();
 }
@@ -59,6 +59,11 @@ function tintAt(/** @type {number} */ minute) {
 	const [to, ...b] = TINTS[next];
 	const part = (minute - from) / (to - from);
 	return a.map((value, i) => (value + (b[i] - value) * part) / 32);
+}
+
+for (const time of document.querySelectorAll('.places time')) {
+	const [hour, minute] = time.dateTime.split(':').map(Number);
+	time.closest('figure').style.setProperty('--place-tint', `color(srgb ${tintAt(hour * 60 + minute).join(' ')})`);
 }
 
 function partOfDay(/** @type {number} */ minute) {

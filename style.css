@@ -299,28 +299,27 @@ canvas {
 		gap: 0.875rem;
 
 		background:
-			var(--vermilion) calc(50% + var(--tile) * 1.5) calc(var(--tile) * -30) / calc(var(--pixel) * 752) no-repeat,
+			var(--vermilion) calc(50% + var(--tile) * 1.5) calc(var(--tile) * -33) / calc(var(--pixel) * 752) no-repeat,
 			var(--sea-tile) var(--sea-x) 0 / var(--tile);
 
 		h1 {
-			margin-block-start: calc(var(--tile) * 7.5);
+			margin-block-start: calc(var(--tile) * 6);
 		}
 
-		nav ul {
-			column-gap: 1rem;
-		}
+		nav {
+			gap: 0.25rem;
 
-		/* Out over the water beside the pier, so the words can start higher */
-		#motion {
-			position: absolute;
-			inset: calc(100% + var(--tile) * 3) 0 auto auto;
+			ul {
+				column-gap: clamp(0.5rem, 3vw, 1rem);
+				font-size: clamp(0.875rem, 4vw, 1rem);
+			}
 		}
 	}
 }
 
 nav {
-	display: flex;
-	flex-wrap: wrap;
+	display: grid;
+	grid-template-columns: 1fr auto;
 	align-items: center;
 	justify-content: space-between;
 	gap: 0.5rem 1.5rem;
@@ -350,17 +349,28 @@ nav {
 	}
 
 	button {
-		min-block-size: 2.75rem;
-		padding: 0.25rem 1rem;
+		display: grid;
+		place-items: center;
+		inline-size: 2.75rem;
+		block-size: 2.75rem;
+		padding: 0;
 
-		font: inherit;
-		color: var(--ink);
+		color: white;
 
-		background: white;
-		border: 0.1875rem solid var(--window-edge);
-		border-radius: 0.625rem;
+		background: oklch(20% 0.08 265 / 45%);
+		border: none;
+		border-radius: 50%;
 
 		cursor: pointer;
+
+		&:hover {
+			background: var(--ink);
+		}
+
+		:root[data-motion="off"] & .pause,
+		:root:not([data-motion="off"]) & .play {
+			display: none;
+		}
 	}
 }
 
@@ -617,10 +627,22 @@ nav {
 	}
 
 	figure {
+		display: grid;
 		margin: 0;
+		isolation: isolate;
+
+		&::after {
+			content: "";
+			grid-area: 1 / 1;
+			border-radius: 0.5rem;
+			background: var(--place-tint, white);
+			mix-blend-mode: multiply;
+			pointer-events: none;
+		}
 	}
 
 	img {
+		grid-area: 1 / 1;
 		inline-size: 100%;
 
 		border: 0.25rem solid black;

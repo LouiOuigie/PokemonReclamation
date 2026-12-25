@@ -33,7 +33,12 @@
 				<li><a href="#play">Play</a></li>
 				<li><a href="#questions">Questions</a></li>
 			</ul>
-			<button type="button" id="motion">Pause motion</button>
+			<button type="button" id="motion" aria-label="Pause motion" title="Pause motion">
+				<svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+					<path class="pause" d="M3 2h4v12H3zm6 0h4v12H9z"/>
+					<path class="play" d="M3 1l12 7-12 7z"/>
+				</svg>
+			</button>
 		</nav>
 		<h1>Pokémon Reclamation</h1>
 		<p class="hook">A Champion with no Pokémon is just a kid on a boat.</p>
@@ -142,13 +147,13 @@
 				</div>
 			</dl>
 			<ul class="places" tabindex="0" aria-label="Places in Johto, scrolls sideways">
-				<li><figure><img src="media/new-bark.webp" alt="Red-roofed houses beside the sea" width="240" height="160" loading="lazy"><figcaption>New Bark Town</figcaption></figure></li>
-				<li><figure><img src="media/ilex-forest.webp" alt="A path through dense round trees" width="240" height="160" loading="lazy"><figcaption>Ilex Forest</figcaption></figure></li>
-				<li><figure><img src="media/goldenrod.webp" alt="Outside the doors of a tall purple department store" width="240" height="160" loading="lazy"><figcaption>Goldenrod City</figcaption></figure></li>
+				<li><figure><img src="media/new-bark.webp" alt="Red-roofed houses beside the sea" width="240" height="160" loading="lazy"><figcaption>New Bark Town · <time datetime="05:00">05:00</time></figcaption></figure></li>
+				<li><figure><img src="media/ilex-forest.webp" alt="A path through dense round trees" width="240" height="160" loading="lazy"><figcaption>Ilex Forest · <time datetime="12:00">12:00</time></figcaption></figure></li>
+				<li><figure><img src="media/goldenrod.webp" alt="Outside the doors of a tall purple department store" width="240" height="160" loading="lazy"><figcaption>Goldenrod City · <time datetime="18:00">18:00</time></figcaption></figure></li>
 				<li><figure><img src="media/burned-tower.webp" alt="Charred floorboards with gaps over a dark drop" width="240" height="160" loading="lazy"><figcaption>Burned Tower</figcaption></figure></li>
-				<li><figure><img src="media/lake-of-rage.webp" alt="A small house by a lake shore" width="240" height="160" loading="lazy"><figcaption>Lake of Rage</figcaption></figure></li>
+				<li><figure><img src="media/lake-of-rage.webp" alt="A small house by a lake shore" width="240" height="160" loading="lazy"><figcaption>Lake of Rage · <time datetime="22:00">22:00</time></figcaption></figure></li>
 				<li><figure><img src="media/ice-path.webp" alt="Pale blue ice between boulders in a frozen cave" width="240" height="160" loading="lazy"><figcaption>Ice Path</figcaption></figure></li>
-				<li><figure><img src="media/indigo-plateau.webp" alt="Stone statues leading to a grand doorway" width="240" height="160" loading="lazy"><figcaption>Indigo Plateau</figcaption></figure></li>
+				<li><figure><img src="media/indigo-plateau.webp" alt="Stone statues leading to a grand doorway" width="240" height="160" loading="lazy"><figcaption>Indigo Plateau · <time datetime="04:30">04:30</time></figcaption></figure></li>
 			</ul>
 		</section>
 
