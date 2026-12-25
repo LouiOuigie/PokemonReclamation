@@ -113,6 +113,12 @@ DragonsDen_B1F_Text_DrakeAfter::
     .string "DRAGONS look for. Never let it go\l"
     .string "to rust.$"
 
+DragonsDen_B1F_Text_DrakePrize::
+    .string "DRAKE: Take this TRAPINCH with you.\p"
+    .string "It lives in the sand and dreams of\n"
+    .string "the sky. Raise it well, and it\l"
+    .string "will fly.$"
+
 DragonsDen_B1F_Text_DrakeAgain::
     .string "DRAKE: The wind is up again. Will\n"
     .string "you battle me once more?$"

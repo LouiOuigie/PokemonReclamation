@@ -99,6 +99,42 @@ MastersLeague_Text_GoldAfter::
     .string "Don't lose to anyone before then,\n"
     .string "{PLAYER}!$"
 
+@ Gives VAR_TEMP_1 (species) at level 30, to the party or a box. VAR_TEMP_2: FALSE if there was no room at all.
+MastersLeague_EventScript_GivePrizeMon::
+	givemon VAR_TEMP_1, 30
+	copyvar VAR_TEMP_2, VAR_RESULT  @ 0 party, 1 box, 2 no room; the nickname question changes VAR_RESULT
+	goto_if_eq VAR_TEMP_2, 2, MastersLeague_EventScript_NoRoomForPrizeMon
+	bufferspeciesname STR_VAR_1, VAR_TEMP_1
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	playfanfare MUS_LEVEL_UP
+	message Text_PlayerObtainedTheMon
+	waitmessage
+	waitfanfare
+	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
+	goto_if_eq VAR_TEMP_2, 1, MastersLeague_EventScript_PrizeMonInBox
+	call_if_eq VAR_RESULT, YES, MastersLeague_EventScript_NamePartyPrizeMon
+	goto MastersLeague_EventScript_GavePrizeMon
+
+MastersLeague_EventScript_NamePartyPrizeMon::
+	call EventScript_GetGiftMonPartySlot
+	call EventScript_ChangePokemonNickname
+	return
+
+MastersLeague_EventScript_PrizeMonInBox::
+	call_if_eq VAR_RESULT, YES, EventScript_NameReceivedBoxMon
+	call EventScript_TransferredToPC
+MastersLeague_EventScript_GavePrizeMon::
+	call EventScript_RestorePrevTextColor
+	setvar VAR_TEMP_2, TRUE
+	return
+
+MastersLeague_EventScript_NoRoomForPrizeMon::
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	msgbox Text_NoMoreRoomForPokemon
+	call EventScript_RestorePrevTextColor
+	setvar VAR_TEMP_2, FALSE
+	return
+
 @ HOENN's ELITE FOUR and STEVEN. Each of the four, beaten, says where the next one is; the last one, where STEVEN is.
 MastersLeague_EventScript_HoennWhoIsNext::
 	goto_if_not_defeated TRAINER_ELITE_FOUR_SIDNEY_MASTERS, MastersLeague_EventScript_SidneyIsNext

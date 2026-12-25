@@ -159,6 +159,7 @@ MtMoon_B2F_EventScript_Steven::
 	goto MtMoon_B2F_EventScript_StevenBattle
 
 MtMoon_B2F_EventScript_StevenAgain::
+	goto_if_unset FLAG_GOT_FOSSIL_MON_FROM_STEVEN, MtMoon_B2F_EventScript_StevenPrize
 	msgbox MtMoon_B2F_Text_StevenAgain, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, MtMoon_B2F_EventScript_StevenNotAgain
 MtMoon_B2F_EventScript_StevenBattle::
@@ -166,7 +167,36 @@ MtMoon_B2F_EventScript_StevenBattle::
 	trainerbattle_no_intro TRAINER_CHAMPION_STEVEN_MASTERS, MtMoon_B2F_Text_StevenDefeat
 	textcolor NPC_TEXT_COLOR_MALE
 	msgbox MtMoon_B2F_Text_StevenAfter
+	goto_if_set FLAG_GOT_FOSSIL_MON_FROM_STEVEN, MtMoon_B2F_EventScript_StevenNotAgain
+@ Once, when beaten; later, to a player who could not decide, had no room, or beat him before there was a prize.
+MtMoon_B2F_EventScript_StevenPrize::
+	msgbox MtMoon_B2F_Text_StevenPrize
+MtMoon_B2F_EventScript_StevenChoose::
+	message MtMoon_B2F_Text_StevenChoose
+	waitmessage
+	multichoice 18, 6, MULTICHOICE_LILEEP_ANORITH, FALSE
+	setvar VAR_TEMP_1, SPECIES_LILEEP
+	call_if_eq VAR_RESULT, 1, MtMoon_B2F_EventScript_StevenPickAnorith
+	goto_if_eq VAR_RESULT, SCR_MENU_CANCEL, MtMoon_B2F_EventScript_StevenLater
+	bufferspeciesname STR_VAR_1, VAR_TEMP_1
+	showmonpic VAR_TEMP_1, 10, 3
+	msgbox MtMoon_B2F_Text_StevenSure, MSGBOX_YESNO
+	hidemonpic
+	goto_if_eq VAR_RESULT, NO, MtMoon_B2F_EventScript_StevenChoose
+	call MastersLeague_EventScript_GivePrizeMon
+	goto_if_eq VAR_TEMP_2, FALSE, MtMoon_B2F_EventScript_StevenNotAgain
+	setflag FLAG_GOT_FOSSIL_MON_FROM_STEVEN
+	msgbox MtMoon_B2F_Text_StevenGave
 MtMoon_B2F_EventScript_StevenNotAgain::
+	release
+	end
+
+MtMoon_B2F_EventScript_StevenPickAnorith::
+	setvar VAR_TEMP_1, SPECIES_ANORITH
+	return
+
+MtMoon_B2F_EventScript_StevenLater::
+	msgbox MtMoon_B2F_Text_StevenLater
 	release
 	end
 

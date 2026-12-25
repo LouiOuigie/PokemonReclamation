@@ -78,6 +78,7 @@
 #define MULTICHOICE_DRAGON_QUIZ_5                           71  // Pokémon Reclamation: the Dragon Shrine
 
 #define MULTICHOICE_JOHTO_KANTO                             72  // Pokémon Reclamation: the League door's attendant
+#define MULTICHOICE_LILEEP_ANORITH                          73  // Pokémon Reclamation: STEVEN's prize
 #define MULTICHOICE_NONE                                      255
 
 #define LISTMENU_BADGES                    0

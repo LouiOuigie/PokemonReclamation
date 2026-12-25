@@ -26,6 +26,12 @@ IcePath_1F_Text_GlaciaAfter::
     .string "overwhelms. It is no surprise that\l"
     .string "my ice failed to harm you.$"
 
+IcePath_1F_Text_GlaciaPrize::
+    .string "GLACIA: I would like you to have\n"
+    .string "this SPHEAL.\p"
+    .string "It will grow strong beside a\n"
+    .string "spirit that burns like yours.$"
+
 IcePath_1F_Text_GlaciaAgain::
     .string "GLACIA: My ice has hardened again\n"
     .string "since you left. Shall we?$"

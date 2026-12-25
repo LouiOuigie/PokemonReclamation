@@ -114,6 +114,28 @@ MtMoon_B2F_Text_StevenAfter::
     .string "HOENN will hear of this, {PLAYER}.\n"
     .string "Come and see us one day.$"
 
+MtMoon_B2F_Text_StevenPrize::
+    .string "STEVEN: I have something for you.\p"
+    .string "I found two fossils in HOENN and\n"
+    .string "had them brought back to life.\p"
+    .string "I'd like one of them to go with\n"
+    .string "you.$"
+
+MtMoon_B2F_Text_StevenChoose::
+    .string "STEVEN: Which will it be, LILEEP\n"
+    .string "or ANORITH?$"
+
+MtMoon_B2F_Text_StevenSure::
+    .string "STEVEN: So, you'd like {STR_VAR_1}?$"
+
+MtMoon_B2F_Text_StevenLater::
+    .string "STEVEN: Take your time. They have\n"
+    .string "waited a hundred million years.$"
+
+MtMoon_B2F_Text_StevenGave::
+    .string "STEVEN: I'm glad. Show it how much\n"
+    .string "the world has changed.$"
+
 MtMoon_B2F_Text_StevenAgain::
     .string "STEVEN: {PLAYER}! I found a fine\n"
     .string "stone since you left. But I would\l"

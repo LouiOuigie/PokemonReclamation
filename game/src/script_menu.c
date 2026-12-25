@@ -10,9 +10,11 @@
 #include "strings.h"
 #include "field_effect.h"
 #include "event_scripts.h"
+#include "data.h"
 #include "constants/songs.h"
 #include "constants/seagallop.h"
 #include "constants/menu.h"
+#include "constants/species.h"
 
 #define GFXTAG_FOSSIL 7000
 
@@ -539,6 +541,11 @@ static const struct MenuAction sMultichoiceList_JohtoKanto[] = {
     { sText_LeagueKanto },
 };
 
+static const struct MenuAction sMultichoiceList_LileepAnorith[] = {
+    { gSpeciesNames[SPECIES_LILEEP] },
+    { gSpeciesNames[SPECIES_ANORITH] },
+};
+
 static const struct MenuAction sMultichoiceList_DragonQuiz1[] = {
     { sText_DragonQuiz1_0 },
     { sText_DragonQuiz1_1 },
@@ -655,6 +662,7 @@ static const struct MultichoiceListStruct sMultichoiceLists[] = {
     [MULTICHOICE_DRAGON_QUIZ_4]                              = MULTICHOICE(sMultichoiceList_DragonQuiz4),
     [MULTICHOICE_DRAGON_QUIZ_5]                              = MULTICHOICE(sMultichoiceList_DragonQuiz5),
     [MULTICHOICE_JOHTO_KANTO]                                = MULTICHOICE(sMultichoiceList_JohtoKanto),
+    [MULTICHOICE_LILEEP_ANORITH]                             = MULTICHOICE(sMultichoiceList_LileepAnorith),
 };
 
 // From Cool to Berries goes unused

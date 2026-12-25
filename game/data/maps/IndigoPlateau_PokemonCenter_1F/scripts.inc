@@ -31,13 +31,20 @@ IndigoPlateau_PokemonCenter_1F_EventScript_MastersTransition::
 @ of the HALL OF FAME at (4,4) (VAR_TEMP_2 1), and waits for one who comes later.
 IndigoPlateau_PokemonCenter_1F_EventScript_MtSilverTransition::
 	goto_if_lt VAR_MASTERS_LEAGUE, 4, IndigoPlateau_PokemonCenter_1F_EventScript_End
-	goto_if_set FLAG_LANCE_TOLD_OF_MT_SILVER, IndigoPlateau_PokemonCenter_1F_EventScript_End
+	goto_if_set FLAG_LANCE_TOLD_OF_MT_SILVER, IndigoPlateau_PokemonCenter_1F_EventScript_HoennTransition
 	clearflag FLAG_HIDE_INDIGO_PLATEAU_LANCE
 	getplayerxy VAR_0x8004, VAR_0x8005
 	goto_if_ne VAR_0x8004, 4, IndigoPlateau_PokemonCenter_1F_EventScript_End
 	goto_if_ne VAR_0x8005, 4, IndigoPlateau_PokemonCenter_1F_EventScript_End
 	setvar VAR_TEMP_2, 1
 IndigoPlateau_PokemonCenter_1F_EventScript_End::
+	end
+
+@ He has told it: he stays while any of HOENN's ELITE FOUR is still to beat, to say where they are.
+IndigoPlateau_PokemonCenter_1F_EventScript_HoennTransition::
+	call IndigoPlateau_PokemonCenter_1F_EventScript_CountHoennLeft
+	goto_if_eq VAR_0x8004, 0, IndigoPlateau_PokemonCenter_1F_EventScript_End
+	clearflag FLAG_HIDE_INDIGO_PLATEAU_LANCE
 	end
 
 IndigoPlateau_PokemonCenter_1F_EventScript_CheckBlockDoor::
@@ -96,12 +103,6 @@ IndigoPlateau_PokemonCenter_1F_EventScript_LanceFoundRival::
 	releaseall
 	end
 
-IndigoPlateau_PokemonCenter_1F_EventScript_LanceMtSilver::
-	setflag FLAG_LANCE_TOLD_OF_MT_SILVER
-	msgbox IndigoPlateau_PokemonCenter_1F_Text_LanceFoundRival
-	release
-	end
-
 IndigoPlateau_PokemonCenter_1F_Movement_LanceToPlayer::
 	walk_up
 	walk_up
@@ -126,15 +127,60 @@ IndigoPlateau_PokemonCenter_1F_EventScript_LanceOffer::
 
 @ He says which Leaders are still to beat.
 IndigoPlateau_PokemonCenter_1F_EventScript_LanceMasters::
-	goto_if_ge VAR_MASTERS_LEAGUE, 4, IndigoPlateau_PokemonCenter_1F_EventScript_LanceMtSilver
+	goto_if_ge VAR_MASTERS_LEAGUE, 4, IndigoPlateau_PokemonCenter_1F_EventScript_LanceHoenn
 	specialvar VAR_RESULT, CountBeatenMastersLeaders
 	goto_if_eq VAR_RESULT, 7, IndigoPlateau_PokemonCenter_1F_EventScript_LanceMastersGiovanni
 	msgbox IndigoPlateau_PokemonCenter_1F_Text_LanceMastersLeft
 	specialvar VAR_RESULT, BufferMastersLeadersLeft
 	msgbox gStringVar4
 	msgbox IndigoPlateau_PokemonCenter_1F_Text_LanceMastersGiovanniLast
+@ Then he says where HOENN's ELITE FOUR are, those still to beat (#130).
+IndigoPlateau_PokemonCenter_1F_EventScript_LanceHoenn::
+	call_if_eq VAR_MASTERS_LEAGUE, 4, IndigoPlateau_PokemonCenter_1F_EventScript_LanceRival
+	call IndigoPlateau_PokemonCenter_1F_EventScript_CountHoennLeft
+	goto_if_eq VAR_0x8004, 0, IndigoPlateau_PokemonCenter_1F_EventScript_LanceDone
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_LanceHoenn
+	call_if_not_defeated TRAINER_ELITE_FOUR_SIDNEY_MASTERS, IndigoPlateau_PokemonCenter_1F_EventScript_LanceSaysSidney
+	call_if_not_defeated TRAINER_ELITE_FOUR_PHOEBE_MASTERS, IndigoPlateau_PokemonCenter_1F_EventScript_LanceSaysPhoebe
+	call_if_not_defeated TRAINER_ELITE_FOUR_GLACIA_MASTERS, IndigoPlateau_PokemonCenter_1F_EventScript_LanceSaysGlacia
+	call_if_not_defeated TRAINER_ELITE_FOUR_DRAKE_MASTERS, IndigoPlateau_PokemonCenter_1F_EventScript_LanceSaysDrake
+IndigoPlateau_PokemonCenter_1F_EventScript_LanceDone::
 	release
 	end
+
+IndigoPlateau_PokemonCenter_1F_EventScript_LanceRival::
+	setflag FLAG_LANCE_TOLD_OF_MT_SILVER
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_LanceFoundRival
+	return
+
+IndigoPlateau_PokemonCenter_1F_EventScript_LanceSaysSidney::
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_LanceSidney
+	return
+
+IndigoPlateau_PokemonCenter_1F_EventScript_LanceSaysPhoebe::
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_LancePhoebe
+	return
+
+IndigoPlateau_PokemonCenter_1F_EventScript_LanceSaysGlacia::
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_LanceGlacia
+	return
+
+IndigoPlateau_PokemonCenter_1F_EventScript_LanceSaysDrake::
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_LanceDrake
+	return
+
+@ VAR_0x8004: how many of HOENN's ELITE FOUR are still to beat.
+IndigoPlateau_PokemonCenter_1F_EventScript_CountHoennLeft::
+	setvar VAR_0x8004, 0
+	call_if_not_defeated TRAINER_ELITE_FOUR_SIDNEY_MASTERS, IndigoPlateau_PokemonCenter_1F_EventScript_OneMoreHoenn
+	call_if_not_defeated TRAINER_ELITE_FOUR_PHOEBE_MASTERS, IndigoPlateau_PokemonCenter_1F_EventScript_OneMoreHoenn
+	call_if_not_defeated TRAINER_ELITE_FOUR_GLACIA_MASTERS, IndigoPlateau_PokemonCenter_1F_EventScript_OneMoreHoenn
+	call_if_not_defeated TRAINER_ELITE_FOUR_DRAKE_MASTERS, IndigoPlateau_PokemonCenter_1F_EventScript_OneMoreHoenn
+	return
+
+IndigoPlateau_PokemonCenter_1F_EventScript_OneMoreHoenn::
+	addvar VAR_0x8004, 1
+	return
 
 IndigoPlateau_PokemonCenter_1F_EventScript_LanceWaits::
 	msgbox IndigoPlateau_PokemonCenter_1F_Text_LanceWaits
@@ -263,8 +309,7 @@ IndigoPlateau_PokemonCenter_1F_EventScript_NoQuestion::
 
 IndigoPlateau_PokemonCenter_1F_EventScript_LanceMastersGiovanni::
 	msgbox IndigoPlateau_PokemonCenter_1F_Text_LanceMastersGiovanni
-	release
-	end
+	goto IndigoPlateau_PokemonCenter_1F_EventScript_LanceHoenn
 
 IndigoPlateau_PokemonCenter_1F_EventScript_WelcomeMaster::
 	msgbox IndigoPlateau_PokemonCenter_1F_Text_WelcomeMaster

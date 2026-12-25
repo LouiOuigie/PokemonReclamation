@@ -250,6 +250,7 @@ PokemonTower_7F_EventScript_Phoebe::
 	goto PokemonTower_7F_EventScript_PhoebeBattle
 
 PokemonTower_7F_EventScript_PhoebeAgain::
+	goto_if_unset FLAG_GOT_DUSKULL_FROM_PHOEBE, PokemonTower_7F_EventScript_PhoebePrize
 	msgbox PokemonTower_7F_Text_PhoebeAgain, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, PokemonTower_7F_EventScript_PhoebeNotAgain
 PokemonTower_7F_EventScript_PhoebeBattle::
@@ -257,6 +258,14 @@ PokemonTower_7F_EventScript_PhoebeBattle::
 	trainerbattle_no_intro TRAINER_ELITE_FOUR_PHOEBE_MASTERS, PokemonTower_7F_Text_PhoebeDefeat
 	textcolor NPC_TEXT_COLOR_FEMALE
 	msgbox PokemonTower_7F_Text_PhoebeAfter
+	goto_if_set FLAG_GOT_DUSKULL_FROM_PHOEBE, PokemonTower_7F_EventScript_PhoebeNotAgain
+@ Once, when beaten; later, to a player who had no room for it, or who beat PHOEBE before there was a prize.
+PokemonTower_7F_EventScript_PhoebePrize::
+	msgbox PokemonTower_7F_Text_PhoebePrize
+	setvar VAR_TEMP_1, SPECIES_DUSKULL
+	call MastersLeague_EventScript_GivePrizeMon
+	goto_if_eq VAR_TEMP_2, FALSE, PokemonTower_7F_EventScript_PhoebeNotAgain
+	setflag FLAG_GOT_DUSKULL_FROM_PHOEBE
 PokemonTower_7F_EventScript_PhoebeNotAgain::
 	goto MastersLeague_EventScript_HoennWhoIsNext
 

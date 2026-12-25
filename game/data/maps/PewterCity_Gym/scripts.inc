@@ -144,16 +144,18 @@ PewterCity_Gym_EventScript_BrockRoxanneFirst::
 
 @ ROXANNE, the HOENN LEAGUE's Leader of RUSTBORO, stands before BROCK. Beaten, she battles again when asked.
 PewterCity_Gym_EventScript_Roxanne::
-	trainerbattle_single TRAINER_LEADER_ROXANNE_MASTERS, PewterCity_Gym_Text_RoxanneIntro, PewterCity_Gym_Text_RoxanneDefeat
+	trainerbattle_single TRAINER_LEADER_ROXANNE_MASTERS, PewterCity_Gym_Text_RoxanneIntro, PewterCity_Gym_Text_RoxanneDefeat, PewterCity_Gym_EventScript_RoxannePostBattle
 	msgbox PewterCity_Gym_Text_RoxanneAgain, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, PewterCity_Gym_EventScript_RoxanneNotNow
+	goto_if_eq VAR_RESULT, NO, PewterCity_Gym_EventScript_RoxannePostBattle
 	msgbox PewterCity_Gym_Text_RoxanneReady
 	trainerbattle_no_intro TRAINER_LEADER_ROXANNE_MASTERS, PewterCity_Gym_Text_RoxanneDefeat
+@ She says it as soon as she is beaten too: it is how the player first hears of HOENN's ELITE FOUR (#130).
+PewterCity_Gym_EventScript_RoxannePostBattle::
 	msgbox PewterCity_Gym_Text_RoxannePostBattle
+	call_if_not_defeated TRAINER_ELITE_FOUR_SIDNEY_MASTERS, PewterCity_Gym_EventScript_RoxanneHoenn
 	release
 	end
 
-PewterCity_Gym_EventScript_RoxanneNotNow::
-	msgbox PewterCity_Gym_Text_RoxannePostBattle
-	release
-	end
+PewterCity_Gym_EventScript_RoxanneHoenn::
+	msgbox PewterCity_Gym_Text_RoxanneHoenn
+	return

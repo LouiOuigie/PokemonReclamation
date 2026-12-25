@@ -41,6 +41,7 @@ DarkCave_BlackthornEntrance_EventScript_Sidney::
 	goto DarkCave_BlackthornEntrance_EventScript_SidneyBattle
 
 DarkCave_BlackthornEntrance_EventScript_SidneyAgain::
+	goto_if_unset FLAG_GOT_ABSOL_FROM_SIDNEY, DarkCave_BlackthornEntrance_EventScript_SidneyPrize
 	msgbox DarkCave_BlackthornEntrance_Text_SidneyAgain, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, DarkCave_BlackthornEntrance_EventScript_SidneyNotAgain
 DarkCave_BlackthornEntrance_EventScript_SidneyBattle::
@@ -48,6 +49,14 @@ DarkCave_BlackthornEntrance_EventScript_SidneyBattle::
 	trainerbattle_no_intro TRAINER_ELITE_FOUR_SIDNEY_MASTERS, DarkCave_BlackthornEntrance_Text_SidneyDefeat
 	textcolor NPC_TEXT_COLOR_MALE
 	msgbox DarkCave_BlackthornEntrance_Text_SidneyAfter
+	goto_if_set FLAG_GOT_ABSOL_FROM_SIDNEY, DarkCave_BlackthornEntrance_EventScript_SidneyNotAgain
+@ Once, when beaten; later, to a player who had no room for it, or who beat SIDNEY before there was a prize.
+DarkCave_BlackthornEntrance_EventScript_SidneyPrize::
+	msgbox DarkCave_BlackthornEntrance_Text_SidneyPrize
+	setvar VAR_TEMP_1, SPECIES_ABSOL
+	call MastersLeague_EventScript_GivePrizeMon
+	goto_if_eq VAR_TEMP_2, FALSE, DarkCave_BlackthornEntrance_EventScript_SidneyNotAgain
+	setflag FLAG_GOT_ABSOL_FROM_SIDNEY
 DarkCave_BlackthornEntrance_EventScript_SidneyNotAgain::
 	goto MastersLeague_EventScript_HoennWhoIsNext
 

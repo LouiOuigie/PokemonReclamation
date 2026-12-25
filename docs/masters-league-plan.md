@@ -395,12 +395,13 @@ TATE & LIZA and FLANNERY are built (2026-12-19). The teams are the agent's draft
 The project owner's (2026-12-24): battles the player may take or leave, from the summit on. The places are the owner's; the teams, levels, items, moves, spots and words are the agent's, seen by the owner beforehand (teams and places) or listed for review (words). Emerald's teams, grown up: SHARPEDO is SIDNEY's from Ruby and Sapphire; GLACIA's two SEALEO became WALREIN and DEWGONG; DRAKE's SHELGON became a second SALAMENCE; SHEDINJA, CLOYSTER and GYARADOS are the sixth.
 
 - **Where:** SIDNEY in the DARK CAVE's BLACKTHORN side, PHOEBE at the top of the POKéMON TOWER, GLACIA in the ICE PATH's 1F past the great sheet of ice, DRAKE on the DRAGON'S DEN's north shore, STEVEN by the fossils in MT. MOON B2F.
-- **Order:** the four in any order; each, beaten, says where the next unbeaten one is. STEVEN comes once all four are beaten. ROXANNE, beaten, says where SIDNEY is.
-- They ask first (NO costs nothing), stay, and battle again without limit. Nothing depends on them. No gift but the prize money.
+- **Order:** the four in any order; each, beaten, says where the next unbeaten one is. STEVEN comes once all four are beaten. ROXANNE, beaten, says where SIDNEY is; LANCE, at the Indigo Plateau, says where each of the four still to beat is (#130).
+- They ask first (NO costs nothing), stay, and battle again without limit. Nothing depends on them.
+- **Prizes** (the owner's choice, 2026-12-25), once each, at level 30: SIDNEY gives ABSOL, PHOEBE DUSKULL, GLACIA SPHEAL, DRAKE TRAPINCH, and STEVEN the player's choice of LILEEP or ANORITH. Nothing else in the game gives these six. The level and the words are the agent's: 30 is what the DRAGON SHRINE's DRATINI has, and below every one's evolution. They come right after the battle, or at the next talk for somebody beaten before the prizes existed. A full party sends them to a box; with the boxes full too, the prize waits.
 - IV 31, EV 85 in every stat, two FULL RESTOREs. Levels 73 to 84 bridge GIOVANNI (77) and LORELEI (82 to 86).
 - Walking sprites: pokeemerald's, on FireRed's shared palettes.
 - Music: STEVEN has Emerald's Champion theme with its own instruments (`MUS_VS_HOENN_CHAMPION`; the owner's choice over the rival theme Emerald plays for his METEOR FALLS battle). The other four have FireRed's Gym Leader theme.
-- Checks: `tools/tests/check_hoenn_guests.py`, `tools/scenarios/hoenn-guests.txt`.
+- Checks: `tools/tests/check_hoenn_guests.py`, `check_hoenn_hints.py`, `check_hoenn_prizes.py`; scenarios `hoenn-guests.txt`, `hoenn-hints.txt`, `hoenn-prizes.txt`.
 
 **Sidney**
 

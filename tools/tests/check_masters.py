@@ -67,7 +67,7 @@ with emu:
         hidden |= any(part.count(0xFE) > 1 for part in text.replace(b'\xfb', b'\xfa').split(b'\xfa'))
     check('no line of his is drawn below the box', not hidden)
     check('LANCE names all eight Leaders', all(name in said for name in ('BROCK', 'MISTY', 'SURGE', 'ERIKA', 'KOGA', 'SABRINA', 'BLAINE', 'GIOVANNI is the eighth')), said)
-    run('mash B 20 20')
+    run('mash B 40 40')
     check('LANCE lets the player go', emu.in_overworld())
     talk('PewterCity_Gym 3 9', 'UP', 14)
     want = LEVEL['CAMPER_LIAM']

@@ -1,0 +1,32 @@
+# The prizes of Hoenn's guests: SIDNEY's ABSOL, then STEVEN's choice of LILEEP or ANORITH.
+#   tools/reclamation.py build-playtest masters
+#   tools/reclamation.py emu run playtest --script tools/scenarios/hoenn-prizes.txt --no-save --video
+# Both are beaten already here (flags), so the prize comes at the first talk. Expect both sent to a box: the party is full.
+frames 300
+setvar VAR_MASTERS_LEAGUE 3
+setflag TRAINER_ELITE_FOUR_SIDNEY_MASTERS
+setflag TRAINER_ELITE_FOUR_PHOEBE_MASTERS
+setflag TRAINER_ELITE_FOUR_GLACIA_MASTERS
+setflag TRAINER_ELITE_FOUR_DRAKE_MASTERS
+setflag TRAINER_CHAMPION_STEVEN_MASTERS
+warp DarkCave_BlackthornEntrance 20 6
+frames 60
+press UP 2 30
+clip
+press A 4 60
+mash B 14 130
+warp MtMoon_B2F 16 10
+frames 60
+press UP 2 30
+press A 4 300
+mash B 3 300
+frames 300
+shot
+press DOWN 4 60
+press A 4 260
+shot
+press A 4 300
+mash B 9 200
+shot
+clip end
+mash B 20 40

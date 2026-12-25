@@ -76,6 +76,12 @@ PokemonTower_7F_Text_PhoebeAfter::
     .string "and your POKéMON too. Even the\l"
     .string "spirits could see it.$"
 
+PokemonTower_7F_Text_PhoebePrize::
+    .string "PHOEBE: Look who followed me all\n"
+    .string "the way from MT. PYRE!\p"
+    .string "This DUSKULL has taken a liking to\n"
+    .string "you. Will you look after it?$"
+
 PokemonTower_7F_Text_PhoebeAgain::
     .string "PHOEBE: Ahahaha! The spirits asked\n"
     .string "if you'd be back. Another battle?$"

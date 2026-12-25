@@ -46,6 +46,11 @@ DarkCave_BlackthornEntrance_Text_SidneyAfter::
     .string "Being strong is one thing. Making\l"
     .string "it fun is another!$"
 
+DarkCave_BlackthornEntrance_Text_SidneyPrize::
+    .string "SIDNEY: I've got something for you.\p"
+    .string "This ABSOL likes a good fight as\n"
+    .string "much as I do. Show it some fun!$"
+
 DarkCave_BlackthornEntrance_Text_SidneyAgain::
     .string "SIDNEY: Back for more? I was\n"
     .string "hoping you'd say that. Another\l"

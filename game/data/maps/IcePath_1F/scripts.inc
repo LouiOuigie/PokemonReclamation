@@ -30,6 +30,7 @@ IcePath_1F_EventScript_Glacia::
 	goto IcePath_1F_EventScript_GlaciaBattle
 
 IcePath_1F_EventScript_GlaciaAgain::
+	goto_if_unset FLAG_GOT_SPHEAL_FROM_GLACIA, IcePath_1F_EventScript_GlaciaPrize
 	msgbox IcePath_1F_Text_GlaciaAgain, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, IcePath_1F_EventScript_GlaciaNotAgain
 IcePath_1F_EventScript_GlaciaBattle::
@@ -37,6 +38,14 @@ IcePath_1F_EventScript_GlaciaBattle::
 	trainerbattle_no_intro TRAINER_ELITE_FOUR_GLACIA_MASTERS, IcePath_1F_Text_GlaciaDefeat
 	textcolor NPC_TEXT_COLOR_FEMALE
 	msgbox IcePath_1F_Text_GlaciaAfter
+	goto_if_set FLAG_GOT_SPHEAL_FROM_GLACIA, IcePath_1F_EventScript_GlaciaNotAgain
+@ Once, when beaten; later, to a player who had no room for it, or who beat GLACIA before there was a prize.
+IcePath_1F_EventScript_GlaciaPrize::
+	msgbox IcePath_1F_Text_GlaciaPrize
+	setvar VAR_TEMP_1, SPECIES_SPHEAL
+	call MastersLeague_EventScript_GivePrizeMon
+	goto_if_eq VAR_TEMP_2, FALSE, IcePath_1F_EventScript_GlaciaNotAgain
+	setflag FLAG_GOT_SPHEAL_FROM_GLACIA
 IcePath_1F_EventScript_GlaciaNotAgain::
 	goto MastersLeague_EventScript_HoennWhoIsNext
 

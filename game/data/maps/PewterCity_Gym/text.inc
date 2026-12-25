@@ -200,8 +200,11 @@ PewterCity_Gym_Text_RoxanneReady::
 
 PewterCity_Gym_Text_RoxannePostBattle::
     .string "ROXANNE: BROCK is waiting. He has\n"
-    .string "been looking forward to this.\p"
+    .string "been looking forward to this.$"
+
+PewterCity_Gym_Text_RoxanneHoenn::
     .string "HOENN's ELITE FOUR came across\n"
-    .string "with me, by the way. SIDNEY went\l"
-    .string "to JOHTO's DARK CAVE, near\l"
-    .string "BLACKTHORN CITY.$"
+    .string "with me, by the way. All four hope\l"
+    .string "to battle you.\p"
+    .string "SIDNEY went to JOHTO's DARK CAVE,\n"
+    .string "near BLACKTHORN CITY.$"

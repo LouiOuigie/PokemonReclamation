@@ -656,7 +656,7 @@
 #define FLAG_DID_SEELOR_TRADE                            0x276
 #define FLAG_HEARD_KANTO_LEAGUE_OPENS 0x277 // Pokémon Reclamation: the Plateau's attendant has said that all eight Leaders are beaten
 #define FLAG_GOT_HITMON_FROM_DOJO                        0x278
-#define FLAG_0x279                                       0x279
+#define FLAG_GOT_ABSOL_FROM_SIDNEY 0x279 // Pokémon Reclamation: SIDNEY's prize
 #define FLAG_SILPH_2F_DOOR_1                             0x27A
 #define FLAG_SILPH_2F_DOOR_2                             0x27B
 #define FLAG_SILPH_3F_DOOR_1                             0x27C
@@ -677,8 +677,8 @@
 #define FLAG_SILPH_9F_DOOR_4                             0x28B
 #define FLAG_SILPH_10F_DOOR                              0x28C
 #define FLAG_SILPH_11F_DOOR                              0x28D
-#define FLAG_0x28E                                       0x28E
-#define FLAG_0x28F                                       0x28F
+#define FLAG_GOT_DUSKULL_FROM_PHOEBE 0x28E // Pokémon Reclamation: PHOEBE's prize
+#define FLAG_GOT_SPHEAL_FROM_GLACIA 0x28F // Pokémon Reclamation: GLACIA's prize
 #define FLAG_MET_STICKER_MAN                             0x290
 #define FLAG_PALLET_LADY_NOT_BLOCKING_SIGN               0x291
 #define FLAG_GOT_VS_SEEKER                               0x292
@@ -688,7 +688,7 @@
 #define FLAG_GOT_TM16_FROM_THIRSTY_GIRL                  0x296
 #define FLAG_GOT_TM03_FROM_MISTY                         0x297
 #define FLAG_GOT_TM26_FROM_GIOVANNI                      0x298
-#define FLAG_0x299                                       0x299
+#define FLAG_GOT_TRAPINCH_FROM_DRAKE 0x299 // Pokémon Reclamation: DRAKE's prize
 #define FLAG_GOT_TM04_FROM_SABRINA                       0x29A
 #define FLAG_GOT_FAME_CHECKER                            0x29B
 #define FLAG_GOT_RECORD_SETTING_MAGIKARP                 0x29C
@@ -699,7 +699,7 @@
 #define FLAG_SEVII_DETOUR_FINISHED                       0x2A1
 #define FLAG_VISITED_TWO_ISLAND                          0x2A2
 #define FLAG_RESCUED_LOSTELLE                            0x2A3
-#define FLAG_0x2A4                                       0x2A4
+#define FLAG_GOT_FOSSIL_MON_FROM_STEVEN 0x2A4 // Pokémon Reclamation: STEVEN's prize, LILEEP or ANORITH
 #define FLAG_CAN_USE_ROCKET_HIDEOUT_LIFT                 0x2A5
 #define FLAG_GOT_TEA                                     0x2A6
 #define FLAG_RECEIVED_AURORA_TICKET                      0x2A7

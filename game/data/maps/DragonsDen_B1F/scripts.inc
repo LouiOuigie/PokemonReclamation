@@ -123,6 +123,7 @@ DragonsDen_B1F_EventScript_Drake::
 	goto DragonsDen_B1F_EventScript_DrakeBattle
 
 DragonsDen_B1F_EventScript_DrakeAgain::
+	goto_if_unset FLAG_GOT_TRAPINCH_FROM_DRAKE, DragonsDen_B1F_EventScript_DrakePrize
 	msgbox DragonsDen_B1F_Text_DrakeAgain, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, DragonsDen_B1F_EventScript_DrakeNotAgain
 DragonsDen_B1F_EventScript_DrakeBattle::
@@ -130,6 +131,14 @@ DragonsDen_B1F_EventScript_DrakeBattle::
 	trainerbattle_no_intro TRAINER_ELITE_FOUR_DRAKE_MASTERS, DragonsDen_B1F_Text_DrakeDefeat
 	textcolor NPC_TEXT_COLOR_MALE
 	msgbox DragonsDen_B1F_Text_DrakeAfter
+	goto_if_set FLAG_GOT_TRAPINCH_FROM_DRAKE, DragonsDen_B1F_EventScript_DrakeNotAgain
+@ Once, when beaten; later, to a player who had no room for it, or who beat DRAKE before there was a prize.
+DragonsDen_B1F_EventScript_DrakePrize::
+	msgbox DragonsDen_B1F_Text_DrakePrize
+	setvar VAR_TEMP_1, SPECIES_TRAPINCH
+	call MastersLeague_EventScript_GivePrizeMon
+	goto_if_eq VAR_TEMP_2, FALSE, DragonsDen_B1F_EventScript_DrakeNotAgain
+	setflag FLAG_GOT_TRAPINCH_FROM_DRAKE
 DragonsDen_B1F_EventScript_DrakeNotAgain::
 	goto MastersLeague_EventScript_HoennWhoIsNext
 

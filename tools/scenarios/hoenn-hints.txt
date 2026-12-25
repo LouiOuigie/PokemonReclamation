@@ -1,0 +1,25 @@
+# ROXANNE, just beaten, and LANCE at the Indigo Plateau say where Hoenn's ELITE FOUR are (#130).
+#   tools/reclamation.py build-playtest masters
+#   tools/reclamation.py emu run playtest --script tools/scenarios/hoenn-hints.txt --no-save --video
+# Expect: HOENN's ELITE FOUR in her words after the battle, unasked; then LANCE names all four places.
+frames 300
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+setvar VAR_MASTERS_LEAGUE 3
+warp PewterCity_Gym 5 6
+frames 60
+walk right 1
+frames 200
+mash A 14 60
+wait battle-menu 3000
+win 60000 move 2
+clip
+mash B 12 150
+mash B 10 40
+warp IndigoPlateau_PokemonCenter_1F 4 8
+frames 60
+press UP
+press A 4 60
+mash B 28 130
+clip end
+mash B 20 40

@@ -129,6 +129,28 @@ IndigoPlateau_PokemonCenter_1F_Text_LanceMastersGiovanni::
     .string "He has been waiting for this, I\l"
     .string "think, for a long time.$"
 
+IndigoPlateau_PokemonCenter_1F_Text_LanceHoenn::
+    .string "LANCE: And HOENN's ELITE FOUR have\n"
+    .string "come to see who beat us all. They\l"
+    .string "are waiting to battle you.$"
+
+IndigoPlateau_PokemonCenter_1F_Text_LanceSidney::
+    .string "SIDNEY is in the DARK CAVE, on the\n"
+    .string "side near BLACKTHORN CITY.$"
+
+IndigoPlateau_PokemonCenter_1F_Text_LancePhoebe::
+    .string "PHOEBE is at the top of the\n"
+    .string "POKéMON TOWER in LAVENDER TOWN.$"
+
+IndigoPlateau_PokemonCenter_1F_Text_LanceGlacia::
+    .string "GLACIA is in the ICE PATH, past the\n"
+    .string "great sheet of ice on the side near\l"
+    .string "MAHOGANY TOWN.$"
+
+IndigoPlateau_PokemonCenter_1F_Text_LanceDrake::
+    .string "DRAKE is in the DRAGON'S DEN,\n"
+    .string "behind BLACKTHORN's GYM.$"
+
 IndigoPlateau_PokemonCenter_1F_Text_KantoOpens::
     .string "{PLAYER}! You've beaten all eight\n"
     .string "LEADERS of the MASTERS LEAGUE!\p"
