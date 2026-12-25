@@ -121,3 +121,37 @@ GoldenrodCity_Gym_Text_GymGuyWon::
 GoldenrodCity_Gym_Text_GymStatue::
     .string "GOLDENROD CITY POKéMON GYM\n"
     .string "LEADER: WHITNEY$"
+
+@ Pokémon Reclamation, the Masters League: WHITNEY's optional battle (the agent's words)
+GoldenrodCity_Gym_Text_WhitneyMastersChallenge::
+    .string "{PLAYER}! You battled LANCE and\n"
+    .string "everybody, and you didn't invite\l"
+    .string "me? You're mean!\p"
+    .string "I didn't cry about it, though! I\n"
+    .string "trained instead. Really hard!\p"
+    .string "My super-cute team is super-strong\n"
+    .string "now. Want to see?$"
+
+GoldenrodCity_Gym_Text_WhitneyMastersAccepted::
+    .string "Yay! And I'm not going to cry this\n"
+    .string "time, no matter what!$"
+
+GoldenrodCity_Gym_Text_WhitneyMastersDeclined::
+    .string "Aww! Fine, but you'd better come\n"
+    .string "back!$"
+
+GoldenrodCity_Gym_Text_WhitneyMastersDefeat::
+    .string "Sob… I'm not… I'm not crying!\n"
+    .string "…Waaaaaaah!$"
+
+GoldenrodCity_Gym_Text_WhitneyMastersAfter::
+    .string "Sniff… Okay. I'm okay! That was\n"
+    .string "actually a lot of fun.\p"
+    .string "Next time you'll be the one who\n"
+    .string "cries!$"
+
+GoldenrodCity_Gym_Text_WhitneyMastersAgain::
+    .string "Oh, it's you! MILTANK and I have\n"
+    .string "been practicing our ROLLOUT.\p"
+    .string "You want to battle us again, don't\n"
+    .string "you?$"

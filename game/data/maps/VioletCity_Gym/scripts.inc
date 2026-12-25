@@ -4,6 +4,7 @@ VioletCity_Gym_MapScripts::
 VioletCity_Gym_EventScript_Falkner::
 	trainerbattle_single TRAINER_LEADER_FALKNER, VioletCity_Gym_Text_FalknerIntro, VioletCity_Gym_Text_FalknerDefeat, VioletCity_Gym_EventScript_DefeatedFalkner, NO_MUSIC
 	goto_if_unset FLAG_GOT_TM_FROM_FALKNER, VioletCity_Gym_EventScript_GiveFalknersTM
+	goto_if_ge VAR_MASTERS_LEAGUE, 2, VioletCity_Gym_EventScript_FalknerMasters
 	msgbox VioletCity_Gym_Text_FalknerPostBattle
 	release
 	end
@@ -57,4 +58,28 @@ VioletCity_Gym_EventScript_Rod::
 VioletCity_Gym_EventScript_Abe::
 	trainerbattle_single TRAINER_BIRD_KEEPER_ABE, VioletCity_Gym_Text_AbeIntro, VioletCity_Gym_Text_AbeDefeat
 	msgbox VioletCity_Gym_Text_AbePostBattle, MSGBOX_AUTOCLOSE
+	end
+
+@ Pokémon Reclamation, the Masters League: FALKNER's full team (the project owner's, 2026-12-24), from the summit on.
+@ The player may take the battle or leave it, as often as they like.
+VioletCity_Gym_EventScript_FalknerMasters::
+	goto_if_defeated TRAINER_LEADER_FALKNER_MASTERS, VioletCity_Gym_EventScript_FalknerMastersAgain
+	msgbox VioletCity_Gym_Text_FalknerMastersChallenge, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, VioletCity_Gym_EventScript_FalknerMastersDeclined
+	goto VioletCity_Gym_EventScript_FalknerMastersBattle
+
+VioletCity_Gym_EventScript_FalknerMastersAgain::
+	msgbox VioletCity_Gym_Text_FalknerMastersAgain, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, VioletCity_Gym_EventScript_FalknerMastersDeclined
+VioletCity_Gym_EventScript_FalknerMastersBattle::
+	msgbox VioletCity_Gym_Text_FalknerMastersAccepted
+	trainerbattle_no_intro TRAINER_LEADER_FALKNER_MASTERS, VioletCity_Gym_Text_FalknerMastersDefeat
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox VioletCity_Gym_Text_FalknerMastersAfter
+	release
+	end
+
+VioletCity_Gym_EventScript_FalknerMastersDeclined::
+	msgbox VioletCity_Gym_Text_FalknerMastersDeclined
+	release
 	end

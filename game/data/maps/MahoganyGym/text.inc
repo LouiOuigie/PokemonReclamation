@@ -128,3 +128,34 @@ MahoganyGym_Text_IceBeamSpeech::
 MahoganyGym_Text_NoRoom::
     .string "Your BAG is full. Make some room,\n"
     .string "and come back for my gift.$"
+
+@ Pokémon Reclamation, the Masters League: PRYCE's optional battle (the agent's words)
+MahoganyGym_Text_PryceMastersChallenge::
+    .string "So, {PLAYER}. You have come back\n"
+    .string "to the cold.\p"
+    .string "I have seen many winters. Few of\n"
+    .string "them had a trainer like you.\p"
+    .string "Before this one ends, will you test\n"
+    .string "an old man's full strength?$"
+
+MahoganyGym_Text_PryceMastersAccepted::
+    .string "Good. Then feel the winter I have\n"
+    .string "known!$"
+
+MahoganyGym_Text_PryceMastersDeclined::
+    .string "There is no hurry. Ice keeps.$"
+
+MahoganyGym_Text_PryceMastersDefeat::
+    .string "Even the thickest ice gives way to\n"
+    .string "spring…$"
+
+MahoganyGym_Text_PryceMastersAfter::
+    .string "I believed I had nothing left to\n"
+    .string "learn. You have proven me wrong.\p"
+    .string "I thank you for that. Visit again\n"
+    .string "before the snow melts.$"
+
+MahoganyGym_Text_PryceMastersAgain::
+    .string "You return, {PLAYER}. The cold does\n"
+    .string "not trouble you, I see.\p"
+    .string "Shall we have another battle?$"

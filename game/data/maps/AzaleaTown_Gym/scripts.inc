@@ -40,6 +40,7 @@ AzaleaTown_Gym_EventScript_Josh::
 AzaleaTown_Gym_EventScript_Bugsy::
 	trainerbattle_single TRAINER_LEADER_BUGSY, AzaleaTown_Gym_Text_BugsyIntro, AzaleaTown_Gym_Text_BugsyDefeat, AzaleaTown_Gym_EventScript_DefeatedBugsy, NO_MUSIC
 	goto_if_unset FLAG_GOT_TM_FROM_BUGSY, AzaleaTown_Gym_EventScript_GiveBugsysTM
+	goto_if_ge VAR_MASTERS_LEAGUE, 2, AzaleaTown_Gym_EventScript_BugsyMasters
 	msgbox AzaleaTown_Gym_Text_BugsyPostBattle
 	release
 	end
@@ -72,5 +73,29 @@ AzaleaTown_Gym_EventScript_GiveBugsysTM::
 
 AzaleaTown_Gym_EventScript_NoRoomForBugsysTM::
 	msgbox AzaleaTown_Gym_Text_BugsyNoRoom
+	release
+	end
+
+@ Pokémon Reclamation, the Masters League: BUGSY's full team (the project owner's, 2026-12-24), from the summit on.
+@ The player may take the battle or leave it, as often as they like.
+AzaleaTown_Gym_EventScript_BugsyMasters::
+	goto_if_defeated TRAINER_LEADER_BUGSY_MASTERS, AzaleaTown_Gym_EventScript_BugsyMastersAgain
+	msgbox AzaleaTown_Gym_Text_BugsyMastersChallenge, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, AzaleaTown_Gym_EventScript_BugsyMastersDeclined
+	goto AzaleaTown_Gym_EventScript_BugsyMastersBattle
+
+AzaleaTown_Gym_EventScript_BugsyMastersAgain::
+	msgbox AzaleaTown_Gym_Text_BugsyMastersAgain, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, AzaleaTown_Gym_EventScript_BugsyMastersDeclined
+AzaleaTown_Gym_EventScript_BugsyMastersBattle::
+	msgbox AzaleaTown_Gym_Text_BugsyMastersAccepted
+	trainerbattle_no_intro TRAINER_LEADER_BUGSY_MASTERS, AzaleaTown_Gym_Text_BugsyMastersDefeat
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox AzaleaTown_Gym_Text_BugsyMastersAfter
+	release
+	end
+
+AzaleaTown_Gym_EventScript_BugsyMastersDeclined::
+	msgbox AzaleaTown_Gym_Text_BugsyMastersDeclined
 	release
 	end

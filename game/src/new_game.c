@@ -402,6 +402,30 @@ static void DebugSetUpReclamation(enum DebugScenario scenario)
         SetLastHealLocationWarp(HEAL_LOCATION_GOLDENROD_CITY);
         SetWarpDestination(MAP_GROUP(MAP_GOLDENROD_CITY), MAP_NUM(MAP_GOLDENROD_CITY), WARP_ID_NONE, 15, 31);
     }
+    if (scenario >= DEBUG_SCENARIO_MASTERS_LEAGUE)
+    {
+        // JOHTO's Leaders beaten and their TMs given, as in every real game by now: they offer battles again
+        static const u16 sJohtoLeaders[][2] = {
+            {TRAINER_LEADER_FALKNER, FLAG_GOT_TM_FROM_FALKNER},
+            {TRAINER_LEADER_BUGSY, FLAG_GOT_TM_FROM_BUGSY},
+            {TRAINER_LEADER_WHITNEY, FLAG_GOT_TM45_FROM_WHITNEY},
+            {TRAINER_LEADER_MORTY, FLAG_GOT_TM30_FROM_MORTY},
+            {TRAINER_LEADER_CHUCK, FLAG_GOT_TM01_FROM_CHUCK},
+            {TRAINER_LEADER_JASMINE, FLAG_GOT_TM23_FROM_JASMINE},
+            {TRAINER_LEADER_PRYCE, FLAG_GOT_TM13_FROM_PRYCE},
+            {TRAINER_LEADER_CLAIR, FLAG_GOT_TM02_FROM_CLAIR},
+        };
+
+        for (i = 0; i < ARRAY_COUNT(sJohtoLeaders); i++)
+        {
+            SetTrainerFlag(sJohtoLeaders[i][0]);
+            FlagSet(sJohtoLeaders[i][1]);
+        }
+        VarSet(VAR_MAP_SCENE_GOLDENROD_GYM, 2);
+        FlagSet(FLAG_HIDE_CIANWOOD_GYM_BOULDER);
+        FlagClear(FLAG_HIDE_OLIVINE_GYM_JASMINE);
+        FlagSet(FLAG_HIDE_OLIVINE_LIGHTHOUSE_JASMINE);
+    }
     if (scenario == DEBUG_SCENARIO_MASTERS_LEAGUE)
     {
         SetLastHealLocationWarp(HEAL_LOCATION_PALLET_TOWN);

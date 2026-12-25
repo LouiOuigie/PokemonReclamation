@@ -447,6 +447,98 @@ The project owner's (2026-12-24): battles the player may take or leave, from the
 | Armaldo | 83 | Hard Stone | Water Pulse, AncientPower, Aerial Ace, Slash |
 | Metagross | 84 | Sitrus Berry | Meteor Mash, Earthquake, Psychic, Shadow Ball |
 
+## Johto's Leaders
+
+From the summit on, each of Johto's eight Leaders offers a battle in their own GYM, for whoever wants it: nothing depends on them, they give no gift, and they battle as often as the player asks. The Pokémon are the owner's (2026-12-24), kept as given after the agent suggested seven changes; the levels, items, moves and words are the agent's. Levels and IVs follow Kanto's eight Leaders in BADGE order (strongest 70 to 77, IVs 17 to 31), EVs 85 in every stat, two FULL RESTOREs. **Built 2026-12-24.** Check: `tools/tests/check_johto_leaders.py`; clip: `tools/scenarios/johto-leaders.txt`.
+
+**Falkner**, VIOLET CITY (IV 17)
+
+| Pokémon | Level | Item | Moves |
+|---|---|---|---|
+| Murkrow | 65 | Sharp Beak | Drill Peck, Shadow Ball, Faint Attack, Confuse Ray |
+| Dodrio | 66 | Silk Scarf | Drill Peck, Body Slam, Steel Wing, Quick Attack |
+| Pidgeot | 67 | Sharp Beak | Aerial Ace, Double-Edge, Steel Wing, Quick Attack |
+| Skarmory | 68 | Metal Coat | Drill Peck, Steel Wing, Rock Slide, Sand-Attack |
+| Xatu | 69 | TwistedSpoon | Psychic, Calm Mind, Giga Drain, Confuse Ray |
+| Pelipper | 70 | Mystic Water | Surf, Ice Beam, Shock Wave, Aerial Ace |
+
+**Bugsy**, AZALEA TOWN (IV 19)
+
+| Pokémon | Level | Item | Moves |
+|---|---|---|---|
+| Butterfree | 66 | TwistedSpoon | Sleep Powder, Psychic, Giga Drain, Silver Wind |
+| Forretress | 67 | Leftovers | Spikes, Earthquake, Rock Slide, Explosion |
+| Masquerain | 68 | NeverMeltIce | Ice Beam, Giga Drain, Hydro Pump, Stun Spore |
+| Venomoth | 69 | Poison Barb | Sludge Bomb, Psychic, Giga Drain, Supersonic |
+| Parasect | 70 | Miracle Seed | Spore, Giga Drain, Sludge Bomb, Body Slam |
+| Scyther | 71 | Sharp Beak | Swords Dance, Aerial Ace, Silver Wind, Steel Wing |
+
+**Whitney**, GOLDENROD CITY (IV 21)
+
+| Pokémon | Level | Item | Moves |
+|---|---|---|---|
+| Clefable | 67 | Leftovers | Calm Mind, Ice Beam, Thunderbolt, Moonlight |
+| Porygon2 | 68 | Silk Scarf | Tri Attack, Thunderbolt, Ice Beam, Recover |
+| Snorlax | 69 | Chesto Berry | Body Slam, Earthquake, Shadow Ball, Rest |
+| Ursaring | 70 | Scope Lens | Swords Dance, Slash, Earthquake, Rock Slide |
+| Blissey | 71 | Leftovers | Softboiled, Ice Beam, Thunderbolt, Toxic |
+| Miltank | 72 | Sitrus Berry | Body Slam, Earthquake, Rollout, Milk Drink |
+
+**Morty**, ECRUTEAK CITY (IV 23)
+
+| Pokémon | Level | Item | Moves |
+|---|---|---|---|
+| Gengar | 68 | Poison Barb | Sludge Bomb, Psychic, Confuse Ray, Destiny Bond |
+| Banette | 69 | Spell Tag | Shadow Ball, Will-O-Wisp, Curse, Destiny Bond |
+| Shedinja | 70 | Lum Berry | Shadow Ball, Silver Wind, Toxic, Protect |
+| Misdreavus | 71 | Leftovers | Calm Mind, Psychic, Thunderbolt, Confuse Ray |
+| Stantler | 72 | Silk Scarf | Hypnosis, Body Slam, Earthquake, Shadow Ball |
+| Gengar | 73 | Spell Tag | Hypnosis, Dream Eater, Shadow Ball, Thunderbolt |
+
+**Chuck**, CIANWOOD CITY (IV 25)
+
+| Pokémon | Level | Item | Moves |
+|---|---|---|---|
+| Hitmonlee | 69 | Black Belt | Hi Jump Kick, Rock Slide, Earthquake, Body Slam |
+| Hitmonchan | 70 | Black Belt | Sky Uppercut, Rock Slide, Earthquake, Mach Punch |
+| Hariyama | 71 | Leftovers | Cross Chop, Earthquake, Rock Slide, Fake Out |
+| Hitmontop | 72 | Soft Sand | Bulk Up, Brick Break, Earthquake, Rock Slide |
+| Breloom | 73 | Black Belt | Spore, Focus Punch, Sky Uppercut, Sludge Bomb |
+| Poliwrath | 74 | Mystic Water | Hypnosis, Brick Break, Surf, Earthquake |
+
+**Jasmine**, OLIVINE CITY (IV 27)
+
+| Pokémon | Level | Item | Moves |
+|---|---|---|---|
+| Magneton | 70 | Magnet | Thunderbolt, Thunder Wave, Tri Attack, Reflect |
+| Scizor | 71 | Metal Coat | Swords Dance, Steel Wing, Silver Wind, Aerial Ace |
+| Skarmory | 72 | Leftovers | Spikes, Toxic, Drill Peck, Steel Wing |
+| Mawile | 73 | Black Belt | Swords Dance, Brick Break, Body Slam, Rock Slide |
+| Steelix | 74 | Soft Sand | Iron Tail, Earthquake, Rock Slide, Explosion |
+| Registeel | 75 | Leftovers | Metal Claw, Earthquake, Thunderbolt, Toxic |
+
+**Pryce**, MAHOGANY TOWN (IV 29)
+
+| Pokémon | Level | Item | Moves |
+|---|---|---|---|
+| Dewgong | 71 | Chesto Berry | Ice Beam, Surf, Signal Beam, Rest |
+| Glalie | 72 | NeverMeltIce | Ice Beam, Crunch, Earthquake, Explosion |
+| Delibird | 73 | Focus Band | Ice Beam, Aerial Ace, Body Slam, Quick Attack |
+| Cloyster | 74 | Mystic Water | Spikes, Surf, Ice Beam, Explosion |
+| Sneasel | 75 | Scope Lens | Swords Dance, Shadow Ball, Brick Break, Aerial Ace |
+| Piloswine | 76 | Soft Sand | Earthquake, Ice Beam, Rock Slide, Body Slam |
+
+**Clair**, BLACKTHORN CITY (IV 31)
+
+| Pokémon | Level | Item | Moves |
+|---|---|---|---|
+| Gyarados | 72 | Leftovers | Dragon Dance, Earthquake, Double-Edge, Hydro Pump |
+| Altaria | 73 | Dragon Fang | Dragon Claw, Ice Beam, Flamethrower, Sing |
+| Dragonite | 74 | Lum Berry | Thunder Wave, Dragon Claw, Ice Beam, Earthquake |
+| Milotic | 75 | Leftovers | Surf, Ice Beam, Recover, Toxic |
+| Kingdra | 76 | Mystic Water | Dragon Dance, Body Slam, Surf, Ice Beam |
+| Kingdra | 77 | Dragon Fang | Surf, DragonBreath, Ice Beam, SmokeScreen |
+
 ## Scenes along the way
 
 Between the summit and their battles, some of the Masters League's trainers can be met where their new ace lives, looking for it or training. Each stands there with a few words until the player has beaten them. Built with the Leader or Elite Four member's own part.

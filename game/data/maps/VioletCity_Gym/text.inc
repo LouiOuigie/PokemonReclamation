@@ -87,3 +87,36 @@ VioletCity_Gym_Text_FalknerPostBattle::
     .string "There are POKéMON GYMS in cities\n"
     .string "and towns ahead. You should test\l"
     .string "your skills at them.$"
+
+@ Pokémon Reclamation, the Masters League: FALKNER's optional battle (the agent's words)
+VioletCity_Gym_Text_FalknerMastersChallenge::
+    .string "{PLAYER}! Word of the summit has\n"
+    .string "reached even our perch up here.\p"
+    .string "Your first JOHTO BADGE was mine.\n"
+    .string "My birds were still learning to fly\l"
+    .string "then.\p"
+    .string "They have all left the nest now.\n"
+    .string "Will you face them at full wing?$"
+
+VioletCity_Gym_Text_FalknerMastersAccepted::
+    .string "Then look up! The sky has no\n"
+    .string "ceiling for bird POKéMON!$"
+
+VioletCity_Gym_Text_FalknerMastersDeclined::
+    .string "The wind will hold. Come when you\n"
+    .string "are ready.$"
+
+VioletCity_Gym_Text_FalknerMastersDefeat::
+    .string "Even at full wing, you soar above\n"
+    .string "us…$"
+
+VioletCity_Gym_Text_FalknerMastersAfter::
+    .string "My dad would have loved to see\n"
+    .string "that battle.\p"
+    .string "We'll fly higher yet. Our perch is\n"
+    .string "always open to you.$"
+
+VioletCity_Gym_Text_FalknerMastersAgain::
+    .string "Back again, {PLAYER}? My birds have\n"
+    .string "been circling, waiting for you.\p"
+    .string "Shall we take to the sky?$"

@@ -51,6 +51,7 @@ MahoganyGym_EventScript_GymGuideWon::
 MahoganyGym_EventScript_Pryce::
 	trainerbattle_single TRAINER_LEADER_PRYCE, MahoganyGym_Text_Intro, MahoganyGym_Text_Defeat, MahoganyGym_EventScript_PryceDefeated, NO_MUSIC
 	goto_if_unset FLAG_GOT_TM13_FROM_PRYCE, MahoganyGym_EventScript_PryceGiveTM
+	goto_if_ge VAR_MASTERS_LEAGUE, 2, MahoganyGym_EventScript_PryceMasters
 	msgbox MahoganyGym_Text_After
 	release
 	end
@@ -81,5 +82,29 @@ MahoganyGym_EventScript_PryceGiveTM::
 
 MahoganyGym_EventScript_PryceNoRoom::
 	msgbox MahoganyGym_Text_NoRoom
+	release
+	end
+
+@ Pokémon Reclamation, the Masters League: PRYCE's full team (the project owner's, 2026-12-24), from the summit on.
+@ The player may take the battle or leave it, as often as they like.
+MahoganyGym_EventScript_PryceMasters::
+	goto_if_defeated TRAINER_LEADER_PRYCE_MASTERS, MahoganyGym_EventScript_PryceMastersAgain
+	msgbox MahoganyGym_Text_PryceMastersChallenge, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, MahoganyGym_EventScript_PryceMastersDeclined
+	goto MahoganyGym_EventScript_PryceMastersBattle
+
+MahoganyGym_EventScript_PryceMastersAgain::
+	msgbox MahoganyGym_Text_PryceMastersAgain, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, MahoganyGym_EventScript_PryceMastersDeclined
+MahoganyGym_EventScript_PryceMastersBattle::
+	msgbox MahoganyGym_Text_PryceMastersAccepted
+	trainerbattle_no_intro TRAINER_LEADER_PRYCE_MASTERS, MahoganyGym_Text_PryceMastersDefeat
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox MahoganyGym_Text_PryceMastersAfter
+	release
+	end
+
+MahoganyGym_EventScript_PryceMastersDeclined::
+	msgbox MahoganyGym_Text_PryceMastersDeclined
 	release
 	end

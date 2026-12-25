@@ -9,6 +9,7 @@ GoldenrodCity_Gym_EventScript_Whitney::
 	goto_if_eq VAR_MAP_SCENE_GOLDENROD_GYM, 1, GoldenrodCity_Gym_EventScript_WhitneyStillCrying
 	goto_if_unset FLAG_JOHTO_BADGE03_GET, GoldenrodCity_Gym_EventScript_GivePlainBadge
 	goto_if_unset FLAG_GOT_TM45_FROM_WHITNEY, GoldenrodCity_Gym_EventScript_GiveAttract
+	goto_if_ge VAR_MASTERS_LEAGUE, 2, GoldenrodCity_Gym_EventScript_WhitneyMasters
 	msgbox GoldenrodCity_Gym_Text_WhitneyGoodCry
 	release
 	end
@@ -110,4 +111,28 @@ GoldenrodCity_Gym_EventScript_GymGuyWon::
 
 GoldenrodCity_Gym_EventScript_GymStatue::
 	msgbox GoldenrodCity_Gym_Text_GymStatue, MSGBOX_SIGN
+	end
+
+@ Pokémon Reclamation, the Masters League: WHITNEY's full team (the project owner's, 2026-12-24), from the summit on.
+@ The player may take the battle or leave it, as often as they like.
+GoldenrodCity_Gym_EventScript_WhitneyMasters::
+	goto_if_defeated TRAINER_LEADER_WHITNEY_MASTERS, GoldenrodCity_Gym_EventScript_WhitneyMastersAgain
+	msgbox GoldenrodCity_Gym_Text_WhitneyMastersChallenge, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, GoldenrodCity_Gym_EventScript_WhitneyMastersDeclined
+	goto GoldenrodCity_Gym_EventScript_WhitneyMastersBattle
+
+GoldenrodCity_Gym_EventScript_WhitneyMastersAgain::
+	msgbox GoldenrodCity_Gym_Text_WhitneyMastersAgain, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, GoldenrodCity_Gym_EventScript_WhitneyMastersDeclined
+GoldenrodCity_Gym_EventScript_WhitneyMastersBattle::
+	msgbox GoldenrodCity_Gym_Text_WhitneyMastersAccepted
+	trainerbattle_no_intro TRAINER_LEADER_WHITNEY_MASTERS, GoldenrodCity_Gym_Text_WhitneyMastersDefeat
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox GoldenrodCity_Gym_Text_WhitneyMastersAfter
+	release
+	end
+
+GoldenrodCity_Gym_EventScript_WhitneyMastersDeclined::
+	msgbox GoldenrodCity_Gym_Text_WhitneyMastersDeclined
+	release
 	end

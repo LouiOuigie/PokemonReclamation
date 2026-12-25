@@ -32,6 +32,7 @@ OlivineCity_Gym_EventScript_StatueWon::
 OlivineCity_Gym_EventScript_Jasmine::
 	trainerbattle_single TRAINER_LEADER_JASMINE, OlivineCity_Gym_Text_Intro, OlivineCity_Gym_Text_Defeat, OlivineCity_Gym_EventScript_JasmineDefeated, NO_MUSIC
 	goto_if_unset FLAG_GOT_TM23_FROM_JASMINE, OlivineCity_Gym_EventScript_JasmineGiveTM
+	goto_if_ge VAR_MASTERS_LEAGUE, 2, OlivineCity_Gym_EventScript_JasmineMasters
 	msgbox OlivineCity_Gym_Text_GoodLuck
 	release
 	end
@@ -56,5 +57,29 @@ OlivineCity_Gym_EventScript_JasmineGiveTM::
 
 OlivineCity_Gym_EventScript_JasmineNoRoom::
 	msgbox OlivineCity_Gym_Text_NoRoom
+	release
+	end
+
+@ Pokémon Reclamation, the Masters League: JASMINE's full team (the project owner's, 2026-12-24), from the summit on.
+@ The player may take the battle or leave it, as often as they like.
+OlivineCity_Gym_EventScript_JasmineMasters::
+	goto_if_defeated TRAINER_LEADER_JASMINE_MASTERS, OlivineCity_Gym_EventScript_JasmineMastersAgain
+	msgbox OlivineCity_Gym_Text_JasmineMastersChallenge, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, OlivineCity_Gym_EventScript_JasmineMastersDeclined
+	goto OlivineCity_Gym_EventScript_JasmineMastersBattle
+
+OlivineCity_Gym_EventScript_JasmineMastersAgain::
+	msgbox OlivineCity_Gym_Text_JasmineMastersAgain, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, OlivineCity_Gym_EventScript_JasmineMastersDeclined
+OlivineCity_Gym_EventScript_JasmineMastersBattle::
+	msgbox OlivineCity_Gym_Text_JasmineMastersAccepted
+	trainerbattle_no_intro TRAINER_LEADER_JASMINE_MASTERS, OlivineCity_Gym_Text_JasmineMastersDefeat
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox OlivineCity_Gym_Text_JasmineMastersAfter
+	release
+	end
+
+OlivineCity_Gym_EventScript_JasmineMastersDeclined::
+	msgbox OlivineCity_Gym_Text_JasmineMastersDeclined
 	release
 	end

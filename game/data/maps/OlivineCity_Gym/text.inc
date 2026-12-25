@@ -67,3 +67,33 @@ OlivineCity_Gym_Text_ReceivedTM::
 OlivineCity_Gym_Text_NoRoom::
     .string "...Um... Your BAG is full. Please\n"
     .string "make some room, and come back...$"
+
+@ Pokémon Reclamation, the Masters League: JASMINE's optional battle (the agent's words)
+OlivineCity_Gym_Text_JasmineMastersChallenge::
+    .string "…Oh, {PLAYER}. It's good to see\n"
+    .string "you. AMPHY is doing well…\p"
+    .string "…Um… The steel-type has so much\n"
+    .string "more to it than I showed you.\p"
+    .string "If you don't mind… would you let\n"
+    .string "me show you the rest?$"
+
+OlivineCity_Gym_Text_JasmineMastersAccepted::
+    .string "…Thank you. Then I won't hold\n"
+    .string "back.$"
+
+OlivineCity_Gym_Text_JasmineMastersDeclined::
+    .string "…That's all right. We'll be here.$"
+
+OlivineCity_Gym_Text_JasmineMastersDefeat::
+    .string "…You shine brighter than polished\n"
+    .string "steel.$"
+
+OlivineCity_Gym_Text_JasmineMastersAfter::
+    .string "…That was a wonderful battle. My\n"
+    .string "POKéMON think so, too.\p"
+    .string "…Um… Please come again.$"
+
+OlivineCity_Gym_Text_JasmineMastersAgain::
+    .string "…You came back. I'm glad…\p"
+    .string "Would you like to battle us once\n"
+    .string "more?$"

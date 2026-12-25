@@ -103,3 +103,34 @@ CianwoodCity_Gym_Text_ExplainTM::
 CianwoodCity_Gym_Text_NoRoom::
     .string "WAHAHAH! Your BAG is full! Make\n"
     .string "some room and come back!$"
+
+@ Pokémon Reclamation, the Masters League: CHUCK's optional battle (the agent's words)
+CianwoodCity_Gym_Text_ChuckMastersChallenge::
+    .string "WAHAHAH! {PLAYER}! I told you I'd\n"
+    .string "train 24 hours a day!\p"
+    .string "My wife says I should sleep. My\n"
+    .string "POKéMON say one more round!\p"
+    .string "So how about it? Do you want to see\n"
+    .string "what all that training did?$"
+
+CianwoodCity_Gym_Text_ChuckMastersAccepted::
+    .string "WAHAHAH! That's what I like to\n"
+    .string "hear! Here we come!$"
+
+CianwoodCity_Gym_Text_ChuckMastersDeclined::
+    .string "No? Then it's back under the\n"
+    .string "waterfall for me!$"
+
+CianwoodCity_Gym_Text_ChuckMastersDefeat::
+    .string "Wha? Huh? I lost again?$"
+
+CianwoodCity_Gym_Text_ChuckMastersAfter::
+    .string "WAHAHAH! What a battle! I feel ten\n"
+    .string "years younger!\p"
+    .string "A loss is a loss! Starting now,\n"
+    .string "it's 25 hours a day!$"
+
+CianwoodCity_Gym_Text_ChuckMastersAgain::
+    .string "WAHAHAH! There you are! My muscles\n"
+    .string "were getting bored!\p"
+    .string "Ready for another round?$"

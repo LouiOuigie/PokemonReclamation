@@ -128,3 +128,36 @@ AzaleaTown_Gym_Text_BugsyExplainTM::
 AzaleaTown_Gym_Text_BugsyNoRoom::
     .string "Oh, your BAG is full. Come back\n"
     .string "for this when you have room.$"
+
+@ Pokémon Reclamation, the Masters League: BUGSY's optional battle (the agent's words)
+AzaleaTown_Gym_Text_BugsyMastersChallenge::
+    .string "{PLAYER}! Perfect timing! I've\n"
+    .string "filled nine notebooks since we\l"
+    .string "battled.\p"
+    .string "I finally raised the team that my\n"
+    .string "research was pointing to.\p"
+    .string "But a theory needs a test. Will\n"
+    .string "you be my experiment?$"
+
+AzaleaTown_Gym_Text_BugsyMastersAccepted::
+    .string "Great! Notebook ten, page one!$"
+
+AzaleaTown_Gym_Text_BugsyMastersDeclined::
+    .string "That's okay. I still have notes to\n"
+    .string "copy out.$"
+
+AzaleaTown_Gym_Text_BugsyMastersDefeat::
+    .string "Amazing! That wasn't in any of my\n"
+    .string "notes!$"
+
+AzaleaTown_Gym_Text_BugsyMastersAfter::
+    .string "BUG POKéMON grow up fast, but you\n"
+    .string "grew faster!\p"
+    .string "I have so much to write down. Come\n"
+    .string "back and we'll test it again!$"
+
+AzaleaTown_Gym_Text_BugsyMastersAgain::
+    .string "{PLAYER}! I changed one thing in\n"
+    .string "my plan. Good research needs a\l"
+    .string "second trial!\p"
+    .string "Can we run it again?$"

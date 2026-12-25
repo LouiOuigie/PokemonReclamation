@@ -238,6 +238,8 @@ IndigoPlateau_PokemonCenter_1F_EventScript_CheckMastersLeaders::
 	goto_if_lt VAR_RESULT, 8, IndigoPlateau_PokemonCenter_1F_EventScript_KantoClosed
 	goto_if_ge VAR_MASTERS_LEAGUE, 5, IndigoPlateau_PokemonCenter_1F_EventScript_WelcomeMaster
 	goto_if_ge VAR_MASTERS_LEAGUE, 4, IndigoPlateau_PokemonCenter_1F_EventScript_AskWhichLeague
+	goto_if_set FLAG_HEARD_KANTO_LEAGUE_OPENS, IndigoPlateau_PokemonCenter_1F_EventScript_AskWhichLeague  @ news only once
+	setflag FLAG_HEARD_KANTO_LEAGUE_OPENS
 	msgbox IndigoPlateau_PokemonCenter_1F_Text_KantoOpens
 	goto IndigoPlateau_PokemonCenter_1F_EventScript_AskWhichLeague
 

@@ -1222,7 +1222,16 @@
 #define TRAINER_ELITE_FOUR_GLACIA_MASTERS        1155
 #define TRAINER_ELITE_FOUR_DRAKE_MASTERS         1156
 #define TRAINER_CHAMPION_STEVEN_MASTERS          1157
-#define NUM_TRAINERS                             1158
+// Johto's Leaders in their own GYMs from the summit on: battles the player may take or leave, as often as they like
+#define TRAINER_LEADER_FALKNER_MASTERS           1158
+#define TRAINER_LEADER_BUGSY_MASTERS             1159
+#define TRAINER_LEADER_WHITNEY_MASTERS           1160
+#define TRAINER_LEADER_MORTY_MASTERS             1161
+#define TRAINER_LEADER_CHUCK_MASTERS             1162
+#define TRAINER_LEADER_JASMINE_MASTERS           1163
+#define TRAINER_LEADER_PRYCE_MASTERS             1164
+#define TRAINER_LEADER_CLAIR_MASTERS             1165
+#define NUM_TRAINERS                             1166
 #define MAX_TRAINERS_COUNT                       768  // trainers that use the original event flags
 #define EXTRA_TRAINER_FLAG_BYTES                  64   // room for 512 more trainers: ids up to 1279
 #define TRAINERS_LIMIT                           1280 // MAX_TRAINERS_COUNT + EXTRA_TRAINER_FLAG_BYTES * 8; TRAINER_SECRET_BASE sits here

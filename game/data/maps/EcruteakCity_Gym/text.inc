@@ -122,3 +122,34 @@ EcruteakCity_Gym_Text_Statue::
 
 EcruteakCity_Gym_Text_Fell::
     .string "The floor gave way under your feet!$"
+
+@ Pokémon Reclamation, the Masters League: MORTY's optional battle (the agent's words)
+EcruteakCity_Gym_Text_MortyMastersChallenge::
+    .string "{PLAYER}. I foresaw that you would\n"
+    .string "stand here once more.\p"
+    .string "Since you left, I have trained with\n"
+    .string "those who live in the shadows.\p"
+    .string "How this battle ends, I could not\n"
+    .string "see. Shall we find out?$"
+
+EcruteakCity_Gym_Text_MortyMastersAccepted::
+    .string "Good. Let the candles burn low.$"
+
+EcruteakCity_Gym_Text_MortyMastersDeclined::
+    .string "So be it. The shadows are patient.$"
+
+EcruteakCity_Gym_Text_MortyMastersDefeat::
+    .string "So this is the part I could not\n"
+    .string "see…$"
+
+EcruteakCity_Gym_Text_MortyMastersAfter::
+    .string "You see farther than I do. I am\n"
+    .string "not ashamed to say so.\p"
+    .string "I'll keep up my training. Return\n"
+    .string "whenever you wish.$"
+
+EcruteakCity_Gym_Text_MortyMastersAgain::
+    .string "I saw you coming, {PLAYER}. This\n"
+    .string "time, truly.\p"
+    .string "Will you step into the dark with\n"
+    .string "us again?$"

@@ -69,6 +69,7 @@ BlackthornGym_1F_EventScript_Clair::
 	trainerbattle_single TRAINER_LEADER_CLAIR, BlackthornGym_1F_Text_Intro, BlackthornGym_1F_Text_Defeat, BlackthornGym_1F_EventScript_ClairDefeated, NO_MUSIC
 	goto_if_unset FLAG_JOHTO_BADGE08_GET, BlackthornGym_1F_EventScript_ClairTooMuch
 	goto_if_unset FLAG_GOT_TM02_FROM_CLAIR, BlackthornGym_1F_EventScript_ClairKeptWaiting
+	goto_if_ge VAR_MASTERS_LEAGUE, 2, BlackthornGym_1F_EventScript_ClairMasters
 	msgbox BlackthornGym_1F_Text_After
 	release
 	end
@@ -102,5 +103,29 @@ BlackthornGym_1F_EventScript_ClairGiveTM::
 
 BlackthornGym_1F_EventScript_ClairNoRoom::
 	msgbox BlackthornGym_1F_Text_NoRoom
+	release
+	end
+
+@ Pokémon Reclamation, the Masters League: CLAIR's full team (the project owner's, 2026-12-24), from the summit on.
+@ The player may take the battle or leave it, as often as they like.
+BlackthornGym_1F_EventScript_ClairMasters::
+	goto_if_defeated TRAINER_LEADER_CLAIR_MASTERS, BlackthornGym_1F_EventScript_ClairMastersAgain
+	msgbox BlackthornGym_1F_Text_ClairMastersChallenge, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, BlackthornGym_1F_EventScript_ClairMastersDeclined
+	goto BlackthornGym_1F_EventScript_ClairMastersBattle
+
+BlackthornGym_1F_EventScript_ClairMastersAgain::
+	msgbox BlackthornGym_1F_Text_ClairMastersAgain, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, BlackthornGym_1F_EventScript_ClairMastersDeclined
+BlackthornGym_1F_EventScript_ClairMastersBattle::
+	msgbox BlackthornGym_1F_Text_ClairMastersAccepted
+	trainerbattle_no_intro TRAINER_LEADER_CLAIR_MASTERS, BlackthornGym_1F_Text_ClairMastersDefeat
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox BlackthornGym_1F_Text_ClairMastersAfter
+	release
+	end
+
+BlackthornGym_1F_EventScript_ClairMastersDeclined::
+	msgbox BlackthornGym_1F_Text_ClairMastersDeclined
 	release
 	end

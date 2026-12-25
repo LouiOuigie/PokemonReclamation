@@ -5,6 +5,7 @@ EcruteakCity_Gym_MapScripts::
 EcruteakCity_Gym_EventScript_Morty::
 	trainerbattle_single TRAINER_LEADER_MORTY, EcruteakCity_Gym_Text_MortyIntro, EcruteakCity_Gym_Text_MortyWinLoss, EcruteakCity_Gym_EventScript_DefeatedMorty, NO_MUSIC
 	goto_if_unset FLAG_GOT_TM30_FROM_MORTY, EcruteakCity_Gym_EventScript_GiveShadowBall
+	goto_if_ge VAR_MASTERS_LEAGUE, 2, EcruteakCity_Gym_EventScript_MortyMasters
 	msgbox EcruteakCity_Gym_Text_MortyFightDone
 	release
 	end
@@ -106,3 +107,27 @@ EcruteakCity_Gym_EventScript_Statue::
 EcruteakCity_Gym_Movement_WalkDown::
 	walk_down
 	step_end
+
+@ Pokémon Reclamation, the Masters League: MORTY's full team (the project owner's, 2026-12-24), from the summit on.
+@ The player may take the battle or leave it, as often as they like.
+EcruteakCity_Gym_EventScript_MortyMasters::
+	goto_if_defeated TRAINER_LEADER_MORTY_MASTERS, EcruteakCity_Gym_EventScript_MortyMastersAgain
+	msgbox EcruteakCity_Gym_Text_MortyMastersChallenge, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, EcruteakCity_Gym_EventScript_MortyMastersDeclined
+	goto EcruteakCity_Gym_EventScript_MortyMastersBattle
+
+EcruteakCity_Gym_EventScript_MortyMastersAgain::
+	msgbox EcruteakCity_Gym_Text_MortyMastersAgain, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, EcruteakCity_Gym_EventScript_MortyMastersDeclined
+EcruteakCity_Gym_EventScript_MortyMastersBattle::
+	msgbox EcruteakCity_Gym_Text_MortyMastersAccepted
+	trainerbattle_no_intro TRAINER_LEADER_MORTY_MASTERS, EcruteakCity_Gym_Text_MortyMastersDefeat
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox EcruteakCity_Gym_Text_MortyMastersAfter
+	release
+	end
+
+EcruteakCity_Gym_EventScript_MortyMastersDeclined::
+	msgbox EcruteakCity_Gym_Text_MortyMastersDeclined
+	release
+	end

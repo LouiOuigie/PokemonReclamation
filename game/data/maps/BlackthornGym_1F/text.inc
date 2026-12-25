@@ -119,3 +119,33 @@ BlackthornGym_1F_Text_TooMuchToExpect::
 BlackthornGym_1F_Text_KeptMeWaiting::
     .string "You've kept me waiting!\p"
     .string "Here! Take this!$"
+
+@ Pokémon Reclamation, the Masters League: CLAIR's optional battle (the agent's words)
+BlackthornGym_1F_Text_ClairMastersChallenge::
+    .string "Hmph. {PLAYER}. I hear that even my\n"
+    .string "cousin LANCE speaks well of you.\p"
+    .string "Don't let it go to your head. You\n"
+    .string "have not seen dragons at their full\l"
+    .string "power. Not mine.\p"
+    .string "Well? Do you dare to take me on?$"
+
+BlackthornGym_1F_Text_ClairMastersAccepted::
+    .string "Then don't expect any mercy!$"
+
+BlackthornGym_1F_Text_ClairMastersDeclined::
+    .string "Hmph. A wise choice.$"
+
+BlackthornGym_1F_Text_ClairMastersDefeat::
+    .string "I lost again? No… This time I can\n"
+    .string "believe it.$"
+
+BlackthornGym_1F_Text_ClairMastersAfter::
+    .string "…You were better. There. I said\n"
+    .string "it, and I won't say it twice!\p"
+    .string "My dragons and I will be stronger\n"
+    .string "the next time. Count on it.$"
+
+BlackthornGym_1F_Text_ClairMastersAgain::
+    .string "You again, {PLAYER}? Good. I have\n"
+    .string "been waiting to pay you back.\p"
+    .string "Are you ready to face my dragons?$"

@@ -78,6 +78,7 @@ CianwoodCity_Gym_EventScript_ChuckGiveTM::
 
 CianwoodCity_Gym_EventScript_ChuckDone::
 	goto_if_unset FLAG_GOT_TM01_FROM_CHUCK, CianwoodCity_Gym_EventScript_ChuckGiveTM
+	goto_if_ge VAR_MASTERS_LEAGUE, 2, CianwoodCity_Gym_EventScript_ChuckMasters
 	msgbox CianwoodCity_Gym_Text_After
 	release
 	end
@@ -91,3 +92,27 @@ CianwoodCity_Gym_Movement_ChuckThrowsBoulder::
 	jump_in_place_up
 	jump_2_right
 	step_end
+
+@ Pokémon Reclamation, the Masters League: CHUCK's full team (the project owner's, 2026-12-24), from the summit on.
+@ The player may take the battle or leave it, as often as they like.
+CianwoodCity_Gym_EventScript_ChuckMasters::
+	goto_if_defeated TRAINER_LEADER_CHUCK_MASTERS, CianwoodCity_Gym_EventScript_ChuckMastersAgain
+	msgbox CianwoodCity_Gym_Text_ChuckMastersChallenge, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, CianwoodCity_Gym_EventScript_ChuckMastersDeclined
+	goto CianwoodCity_Gym_EventScript_ChuckMastersBattle
+
+CianwoodCity_Gym_EventScript_ChuckMastersAgain::
+	msgbox CianwoodCity_Gym_Text_ChuckMastersAgain, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, CianwoodCity_Gym_EventScript_ChuckMastersDeclined
+CianwoodCity_Gym_EventScript_ChuckMastersBattle::
+	msgbox CianwoodCity_Gym_Text_ChuckMastersAccepted
+	trainerbattle_no_intro TRAINER_LEADER_CHUCK_MASTERS, CianwoodCity_Gym_Text_ChuckMastersDefeat
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox CianwoodCity_Gym_Text_ChuckMastersAfter
+	release
+	end
+
+CianwoodCity_Gym_EventScript_ChuckMastersDeclined::
+	msgbox CianwoodCity_Gym_Text_ChuckMastersDeclined
+	release
+	end

@@ -652,16 +652,16 @@ static u8 GetTrainerBattleTransition(void)
         return B_TRANSITION_BLUE;
     if (gTrainers[gTrainerBattleOpponent_A].trainerClass == TRAINER_CLASS_ELITE_FOUR)
     {
-        if (gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_LORELEI || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_LORELEI_2
+        if (gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_LORELEI || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_LORELEI_2 || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_LORELEI_MASTERS
          || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_WILL || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_WILL_REMATCH) // Pokémon Reclamation: the Johto League, with its own portrait
             return B_TRANSITION_LORELEI;
-        if (gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_BRUNO || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_BRUNO_2
+        if (gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_BRUNO || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_BRUNO_2 || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_BRUNO_MASTERS
          || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_ANDREW || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_ANDREW_REMATCH) // Pokémon Reclamation: the Johto League, with its own portrait
             return B_TRANSITION_BRUNO;
-        if (gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_AGATHA || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_AGATHA_2
+        if (gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_AGATHA || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_AGATHA_2 || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_AGATHA_MASTERS
          || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_DORI || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_DORI_REMATCH) // Pokémon Reclamation: the Johto League, with its own portrait
             return B_TRANSITION_AGATHA;
-        if (gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_LANCE || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_LANCE_2
+        if (gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_LANCE || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_LANCE_2 || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_LANCE_MASTERS
          || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_KAREN || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_KAREN_REMATCH) // Pokémon Reclamation: the Johto League, with its own portrait
             return B_TRANSITION_LANCE;
         return B_TRANSITION_BLUE;

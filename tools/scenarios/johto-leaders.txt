@@ -1,0 +1,31 @@
+# Johto's Leaders in the Masters League: FALKNER offers his optional battle, and it starts; then CLAIR.
+# tools/reclamation.py build-playtest masters, then:
+# tools/reclamation.py emu run playtest --script tools/scenarios/johto-leaders.txt --no-save --sheet --video
+# All eight, with their teams: tools/tests/check_johto_leaders.py.
+frames 300
+setflag FLAG_CHEAT_REPEL
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+setvar VAR_MASTERS_LEAGUE 3
+warp VioletCity_Gym 5 4
+frames 60
+clip
+walk up 2
+press A 4 150
+shot
+mash A 8 130
+wait battle-menu 4000
+shot
+clip end
+win 60000
+mash B 40 30
+warp BlackthornGym_1F 5 5
+frames 60
+clip
+walk up 1
+press A 4 150
+shot
+mash A 8 130
+wait battle-menu 4000
+shot
+clip end

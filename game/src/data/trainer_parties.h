@@ -19475,3 +19475,363 @@ static const struct TrainerMonItemCustomMoves sParty_ProfOakLast[] = {
         .moves = {MOVE_PSYCHIC, MOVE_THUNDERBOLT, MOVE_THUNDER_WAVE, MOVE_SOFT_BOILED},
     },
 };
+
+static const struct TrainerMonItemCustomMoves sParty_LeaderFalknerMasters[] = {
+    {
+        .iv = 140,
+        .lvl = 65,
+        .species = SPECIES_MURKROW,
+        .heldItem = ITEM_SHARP_BEAK,
+        .moves = {MOVE_DRILL_PECK, MOVE_SHADOW_BALL, MOVE_FAINT_ATTACK, MOVE_CONFUSE_RAY},
+    },
+    {
+        .iv = 140,
+        .lvl = 66,
+        .species = SPECIES_DODRIO,
+        .heldItem = ITEM_SILK_SCARF,
+        .moves = {MOVE_DRILL_PECK, MOVE_BODY_SLAM, MOVE_STEEL_WING, MOVE_QUICK_ATTACK},
+    },
+    {
+        .iv = 140,
+        .lvl = 67,
+        .species = SPECIES_PIDGEOT,
+        .heldItem = ITEM_SHARP_BEAK,
+        .moves = {MOVE_AERIAL_ACE, MOVE_DOUBLE_EDGE, MOVE_STEEL_WING, MOVE_QUICK_ATTACK},
+    },
+    {
+        .iv = 140,
+        .lvl = 68,
+        .species = SPECIES_SKARMORY,
+        .heldItem = ITEM_METAL_COAT,
+        .moves = {MOVE_DRILL_PECK, MOVE_STEEL_WING, MOVE_ROCK_SLIDE, MOVE_SAND_ATTACK},
+    },
+    {
+        .iv = 140,
+        .lvl = 69,
+        .species = SPECIES_XATU,
+        .heldItem = ITEM_TWISTED_SPOON,
+        .moves = {MOVE_PSYCHIC, MOVE_CALM_MIND, MOVE_GIGA_DRAIN, MOVE_CONFUSE_RAY},
+    },
+    {
+        .iv = 140,
+        .lvl = 70,
+        .species = SPECIES_PELIPPER,
+        .heldItem = ITEM_MYSTIC_WATER,
+        .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_SHOCK_WAVE, MOVE_AERIAL_ACE},
+    },
+};
+
+static const struct TrainerMonItemCustomMoves sParty_LeaderBugsyMasters[] = {
+    {
+        .iv = 157,
+        .lvl = 66,
+        .species = SPECIES_BUTTERFREE,
+        .heldItem = ITEM_TWISTED_SPOON,
+        .moves = {MOVE_SLEEP_POWDER, MOVE_PSYCHIC, MOVE_GIGA_DRAIN, MOVE_SILVER_WIND},
+    },
+    {
+        .iv = 157,
+        .lvl = 67,
+        .species = SPECIES_FORRETRESS,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_SPIKES, MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE, MOVE_EXPLOSION},
+    },
+    {
+        .iv = 157,
+        .lvl = 68,
+        .species = SPECIES_MASQUERAIN,
+        .heldItem = ITEM_NEVER_MELT_ICE,
+        .moves = {MOVE_ICE_BEAM, MOVE_GIGA_DRAIN, MOVE_HYDRO_PUMP, MOVE_STUN_SPORE},
+    },
+    {
+        .iv = 157,
+        .lvl = 69,
+        .species = SPECIES_VENOMOTH,
+        .heldItem = ITEM_POISON_BARB,
+        .moves = {MOVE_SLUDGE_BOMB, MOVE_PSYCHIC, MOVE_GIGA_DRAIN, MOVE_SUPERSONIC},
+    },
+    {
+        .iv = 157,
+        .lvl = 70,
+        .species = SPECIES_PARASECT,
+        .heldItem = ITEM_MIRACLE_SEED,
+        .moves = {MOVE_SPORE, MOVE_GIGA_DRAIN, MOVE_SLUDGE_BOMB, MOVE_BODY_SLAM},
+    },
+    {
+        .iv = 157,
+        .lvl = 71,
+        .species = SPECIES_SCYTHER,
+        .heldItem = ITEM_SHARP_BEAK,
+        .moves = {MOVE_SWORDS_DANCE, MOVE_AERIAL_ACE, MOVE_SILVER_WIND, MOVE_STEEL_WING},
+    },
+};
+
+static const struct TrainerMonItemCustomMoves sParty_LeaderWhitneyMasters[] = {
+    {
+        .iv = 173,
+        .lvl = 67,
+        .species = SPECIES_CLEFABLE,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_CALM_MIND, MOVE_ICE_BEAM, MOVE_THUNDERBOLT, MOVE_MOONLIGHT},
+    },
+    {
+        .iv = 173,
+        .lvl = 68,
+        .species = SPECIES_PORYGON2,
+        .heldItem = ITEM_SILK_SCARF,
+        .moves = {MOVE_TRI_ATTACK, MOVE_THUNDERBOLT, MOVE_ICE_BEAM, MOVE_RECOVER},
+    },
+    {
+        .iv = 173,
+        .lvl = 69,
+        .species = SPECIES_SNORLAX,
+        .heldItem = ITEM_CHESTO_BERRY,
+        .moves = {MOVE_BODY_SLAM, MOVE_EARTHQUAKE, MOVE_SHADOW_BALL, MOVE_REST},
+    },
+    {
+        .iv = 173,
+        .lvl = 70,
+        .species = SPECIES_URSARING,
+        .heldItem = ITEM_SCOPE_LENS,
+        .moves = {MOVE_SWORDS_DANCE, MOVE_SLASH, MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE},
+    },
+    {
+        .iv = 173,
+        .lvl = 71,
+        .species = SPECIES_BLISSEY,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_SOFT_BOILED, MOVE_ICE_BEAM, MOVE_THUNDERBOLT, MOVE_TOXIC},
+    },
+    {
+        .iv = 173,
+        .lvl = 72,
+        .species = SPECIES_MILTANK,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_BODY_SLAM, MOVE_EARTHQUAKE, MOVE_ROLLOUT, MOVE_MILK_DRINK},
+    },
+};
+
+static const struct TrainerMonItemCustomMoves sParty_LeaderMortyMasters[] = {
+    {
+        .iv = 190,
+        .lvl = 68,
+        .species = SPECIES_GENGAR,
+        .heldItem = ITEM_POISON_BARB,
+        .moves = {MOVE_SLUDGE_BOMB, MOVE_PSYCHIC, MOVE_CONFUSE_RAY, MOVE_DESTINY_BOND},
+    },
+    {
+        .iv = 190,
+        .lvl = 69,
+        .species = SPECIES_BANETTE,
+        .heldItem = ITEM_SPELL_TAG,
+        .moves = {MOVE_SHADOW_BALL, MOVE_WILL_O_WISP, MOVE_CURSE, MOVE_DESTINY_BOND},
+    },
+    {
+        .iv = 190,
+        .lvl = 70,
+        .species = SPECIES_SHEDINJA,
+        .heldItem = ITEM_LUM_BERRY,
+        .moves = {MOVE_SHADOW_BALL, MOVE_SILVER_WIND, MOVE_TOXIC, MOVE_PROTECT},
+    },
+    {
+        .iv = 190,
+        .lvl = 71,
+        .species = SPECIES_MISDREAVUS,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_CALM_MIND, MOVE_PSYCHIC, MOVE_THUNDERBOLT, MOVE_CONFUSE_RAY},
+    },
+    {
+        .iv = 190,
+        .lvl = 72,
+        .species = SPECIES_STANTLER,
+        .heldItem = ITEM_SILK_SCARF,
+        .moves = {MOVE_HYPNOSIS, MOVE_BODY_SLAM, MOVE_EARTHQUAKE, MOVE_SHADOW_BALL},
+    },
+    {
+        .iv = 190,
+        .lvl = 73,
+        .species = SPECIES_GENGAR,
+        .heldItem = ITEM_SPELL_TAG,
+        .moves = {MOVE_HYPNOSIS, MOVE_DREAM_EATER, MOVE_SHADOW_BALL, MOVE_THUNDERBOLT},
+    },
+};
+
+static const struct TrainerMonItemCustomMoves sParty_LeaderChuckMasters[] = {
+    {
+        .iv = 206,
+        .lvl = 69,
+        .species = SPECIES_HITMONLEE,
+        .heldItem = ITEM_BLACK_BELT,
+        .moves = {MOVE_HI_JUMP_KICK, MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE, MOVE_BODY_SLAM},
+    },
+    {
+        .iv = 206,
+        .lvl = 70,
+        .species = SPECIES_HITMONCHAN,
+        .heldItem = ITEM_BLACK_BELT,
+        .moves = {MOVE_SKY_UPPERCUT, MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE, MOVE_MACH_PUNCH},
+    },
+    {
+        .iv = 206,
+        .lvl = 71,
+        .species = SPECIES_HARIYAMA,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_CROSS_CHOP, MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE, MOVE_FAKE_OUT},
+    },
+    {
+        .iv = 206,
+        .lvl = 72,
+        .species = SPECIES_HITMONTOP,
+        .heldItem = ITEM_SOFT_SAND,
+        .moves = {MOVE_BULK_UP, MOVE_BRICK_BREAK, MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE},
+    },
+    {
+        .iv = 206,
+        .lvl = 73,
+        .species = SPECIES_BRELOOM,
+        .heldItem = ITEM_BLACK_BELT,
+        .moves = {MOVE_SPORE, MOVE_FOCUS_PUNCH, MOVE_SKY_UPPERCUT, MOVE_SLUDGE_BOMB},
+    },
+    {
+        .iv = 206,
+        .lvl = 74,
+        .species = SPECIES_POLIWRATH,
+        .heldItem = ITEM_MYSTIC_WATER,
+        .moves = {MOVE_HYPNOSIS, MOVE_BRICK_BREAK, MOVE_SURF, MOVE_EARTHQUAKE},
+    },
+};
+
+static const struct TrainerMonItemCustomMoves sParty_LeaderJasmineMasters[] = {
+    {
+        .iv = 223,
+        .lvl = 70,
+        .species = SPECIES_MAGNETON,
+        .heldItem = ITEM_MAGNET,
+        .moves = {MOVE_THUNDERBOLT, MOVE_THUNDER_WAVE, MOVE_TRI_ATTACK, MOVE_REFLECT},
+    },
+    {
+        .iv = 223,
+        .lvl = 71,
+        .species = SPECIES_SCIZOR,
+        .heldItem = ITEM_METAL_COAT,
+        .moves = {MOVE_SWORDS_DANCE, MOVE_STEEL_WING, MOVE_SILVER_WIND, MOVE_AERIAL_ACE},
+    },
+    {
+        .iv = 223,
+        .lvl = 72,
+        .species = SPECIES_SKARMORY,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_SPIKES, MOVE_TOXIC, MOVE_DRILL_PECK, MOVE_STEEL_WING},
+    },
+    {
+        .iv = 223,
+        .lvl = 73,
+        .species = SPECIES_MAWILE,
+        .heldItem = ITEM_BLACK_BELT,
+        .moves = {MOVE_SWORDS_DANCE, MOVE_BRICK_BREAK, MOVE_BODY_SLAM, MOVE_ROCK_SLIDE},
+    },
+    {
+        .iv = 223,
+        .lvl = 74,
+        .species = SPECIES_STEELIX,
+        .heldItem = ITEM_SOFT_SAND,
+        .moves = {MOVE_IRON_TAIL, MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE, MOVE_EXPLOSION},
+    },
+    {
+        .iv = 223,
+        .lvl = 75,
+        .species = SPECIES_REGISTEEL,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_METAL_CLAW, MOVE_EARTHQUAKE, MOVE_THUNDERBOLT, MOVE_TOXIC},
+    },
+};
+
+static const struct TrainerMonItemCustomMoves sParty_LeaderPryceMasters[] = {
+    {
+        .iv = 239,
+        .lvl = 71,
+        .species = SPECIES_DEWGONG,
+        .heldItem = ITEM_CHESTO_BERRY,
+        .moves = {MOVE_ICE_BEAM, MOVE_SURF, MOVE_SIGNAL_BEAM, MOVE_REST},
+    },
+    {
+        .iv = 239,
+        .lvl = 72,
+        .species = SPECIES_GLALIE,
+        .heldItem = ITEM_NEVER_MELT_ICE,
+        .moves = {MOVE_ICE_BEAM, MOVE_CRUNCH, MOVE_EARTHQUAKE, MOVE_EXPLOSION},
+    },
+    {
+        .iv = 239,
+        .lvl = 73,
+        .species = SPECIES_DELIBIRD,
+        .heldItem = ITEM_FOCUS_BAND,
+        .moves = {MOVE_ICE_BEAM, MOVE_AERIAL_ACE, MOVE_BODY_SLAM, MOVE_QUICK_ATTACK},
+    },
+    {
+        .iv = 239,
+        .lvl = 74,
+        .species = SPECIES_CLOYSTER,
+        .heldItem = ITEM_MYSTIC_WATER,
+        .moves = {MOVE_SPIKES, MOVE_SURF, MOVE_ICE_BEAM, MOVE_EXPLOSION},
+    },
+    {
+        .iv = 239,
+        .lvl = 75,
+        .species = SPECIES_SNEASEL,
+        .heldItem = ITEM_SCOPE_LENS,
+        .moves = {MOVE_SWORDS_DANCE, MOVE_SHADOW_BALL, MOVE_BRICK_BREAK, MOVE_AERIAL_ACE},
+    },
+    {
+        .iv = 239,
+        .lvl = 76,
+        .species = SPECIES_PILOSWINE,
+        .heldItem = ITEM_SOFT_SAND,
+        .moves = {MOVE_EARTHQUAKE, MOVE_ICE_BEAM, MOVE_ROCK_SLIDE, MOVE_BODY_SLAM},
+    },
+};
+
+static const struct TrainerMonItemCustomMoves sParty_LeaderClairMasters[] = {
+    {
+        .iv = 255,
+        .lvl = 72,
+        .species = SPECIES_GYARADOS,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_DRAGON_DANCE, MOVE_EARTHQUAKE, MOVE_DOUBLE_EDGE, MOVE_HYDRO_PUMP},
+    },
+    {
+        .iv = 255,
+        .lvl = 73,
+        .species = SPECIES_ALTARIA,
+        .heldItem = ITEM_DRAGON_FANG,
+        .moves = {MOVE_DRAGON_CLAW, MOVE_ICE_BEAM, MOVE_FLAMETHROWER, MOVE_SING},
+    },
+    {
+        .iv = 255,
+        .lvl = 74,
+        .species = SPECIES_DRAGONITE,
+        .heldItem = ITEM_LUM_BERRY,
+        .moves = {MOVE_THUNDER_WAVE, MOVE_DRAGON_CLAW, MOVE_ICE_BEAM, MOVE_EARTHQUAKE},
+    },
+    {
+        .iv = 255,
+        .lvl = 75,
+        .species = SPECIES_MILOTIC,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_RECOVER, MOVE_TOXIC},
+    },
+    {
+        .iv = 255,
+        .lvl = 76,
+        .species = SPECIES_KINGDRA,
+        .heldItem = ITEM_MYSTIC_WATER,
+        .moves = {MOVE_DRAGON_DANCE, MOVE_BODY_SLAM, MOVE_SURF, MOVE_ICE_BEAM},
+    },
+    {
+        .iv = 255,
+        .lvl = 77,
+        .species = SPECIES_KINGDRA,
+        .heldItem = ITEM_DRAGON_FANG,
+        .moves = {MOVE_SURF, MOVE_DRAGON_BREATH, MOVE_ICE_BEAM, MOVE_SMOKESCREEN},
+    },
+};

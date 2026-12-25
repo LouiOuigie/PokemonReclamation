@@ -6,7 +6,7 @@ KANTO's door stays shut until all eight Leaders are beaten. The five have the pl
 No credits follow: the player is back in the lobby, and the League can be played again.
 """
 import re, sys
-from reclamation import ROOT, map_name, defines, emu_run_line, flag_address, open_target, read
+from reclamation import ROOT, decode_text, map_name, defines, emu_run_line, flag_address, open_target, read
 
 CONST = defines('include/constants/flags.h', 'include/constants/species.h', 'include/constants/opponents.h', 'include/constants/vars.h')
 NAME = {v: k[8:] for k, v in CONST.items() if k.startswith('SPECIES_')}
@@ -81,6 +81,16 @@ def league() -> None:
     check('VAR_MASTERS_LEAGUE says so', emu.var(CONST['VAR_MASTERS_LEAGUE']) == 4)
 
 
+def news_once() -> None:
+    """She tells that all eight Leaders are beaten once, not at every visit (the owner, 2026-12-24)."""
+    for visit, news in ((1, True), (2, False)):
+        run('warp IndigoPlateau_PokemonCenter_1F 4 5', 'frames 60', 'walk up 3', 'frames 200', 'shot')
+        heard = 'beaten all eight' in decode_text(emu.read(emu.addr('gStringVar4'), 200)).replace('?', ' ')
+        check(f'visit {visit}: the news is {"told" if news else "not told again"}', heard == news)
+        run('mash B 16 60', 'press A 4 60', 'mash B 8 60')
+        check('she remembers telling it', emu.flag(CONST['FLAG_HEARD_KANTO_LEAGUE_OPENS']))
+
+
 def kanto() -> None:
     """The attendant's question: B turns the pages but answers nothing. KANTO is the second answer."""
     run('mash B 16 60', 'frames 60', 'shot', 'press DOWN', 'press A 4 60', 'mash B 4 60')
@@ -91,7 +101,9 @@ with emu:
     run('frames 300', 'setflag FLAG_CHEAT_ONE_HIT_KO', 'setflag FLAG_CHEAT_NO_DAMAGE')
     run('clearflag TRAINER_LEADER_GIOVANNI_MASTERS', 'warp IndigoPlateau_PokemonCenter_1F 4 5', 'frames 60', 'walk up 3', 'mash B 14 60', 'walk up 1', 'frames 400')
     check('with one Leader left the door leads to JOHTO', where() == 'JohtoLeague_WillsRoom', where())
-    run('setflag TRAINER_LEADER_GIOVANNI_MASTERS', 'setvar VAR_MAP_SCENE_POKEMON_LEAGUE 0', 'warp IndigoPlateau_PokemonCenter_1F 4 5', 'frames 60', 'walk up 3', 'frames 60')
+    run('setflag TRAINER_LEADER_GIOVANNI_MASTERS', 'setvar VAR_MAP_SCENE_POKEMON_LEAGUE 0')
+    news_once()
+    run('warp IndigoPlateau_PokemonCenter_1F 4 5', 'frames 60', 'walk up 3', 'frames 60')
     kanto()
     league()
     run('warp CeruleanCity_PokemonCenter_1F 7 4', 'frames 60', 'press UP', 'press A 4 60', 'mash A 20 40', 'mash B 12 40')
