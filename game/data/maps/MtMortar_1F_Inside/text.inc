@@ -168,3 +168,18 @@ MtMortar_1F_Inside_Text_KiyoAfter::
 MtMortar_1F_Inside_Text_KiyoPartyFull::
     .string "You have no room in your party!\p"
     .string "Make some, then come back.$"
+
+MtMortar_1F_Inside_Text_HankAgain::
+    .string "You again! That boulder's no\n"
+    .string "challenge any more.\p"
+    .string "I need something tougher to push.\n"
+    .string "You'll do!$"
+
+MtMortar_1F_Inside_Text_HankAgainDefeat::
+    .string "Grr… You won't budge at all!$"
+
+MtMortar_1F_Inside_Text_KiyoAgain::
+    .string "Hey! You came back!\p"
+    .string "I said I'd keep training, too.\n"
+    .string "Come and see how hard!\p"
+    .string "Hwaaarggh!$"

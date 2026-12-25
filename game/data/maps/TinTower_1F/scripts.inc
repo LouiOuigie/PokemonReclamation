@@ -181,12 +181,20 @@ TinTower_1F_EventScript_Eusine::
 	msgbox TinTower_1F_Text_Eusine, MSGBOX_NPC
 	end
 
+@ The WISE TRIO, here since SUICUNE's test. After the Masters League's summit each wants another battle
+@ (TryBringBackJohtoTrainers); beaten, they talk as before.
 TinTower_1F_EventScript_Sage1::
+	goto_if_eq VAR_MASTERS_JOHTO, 0, TinTower_1F_EventScript_Sage1Talks
+	trainerbattle_single TRAINER_SAGE_GAKU, TinTower_1F_Text_GakuAgain, EcruteakCity_WiseTriosRoom_Text_SageGakuBeaten
+TinTower_1F_EventScript_Sage1Talks::
 	goto_if_set FLAG_RECEIVED_RAINBOW_WING, TinTower_1F_EventScript_Sage1Wing
 	msgbox TinTower_1F_Text_Sage1, MSGBOX_NPC
 	end
 
 TinTower_1F_EventScript_Sage2::
+	goto_if_eq VAR_MASTERS_JOHTO, 0, TinTower_1F_EventScript_Sage2Talks
+	trainerbattle_single TRAINER_SAGE_MASA, TinTower_1F_Text_MasaAgain, EcruteakCity_WiseTriosRoom_Text_SageMasaBeaten
+TinTower_1F_EventScript_Sage2Talks::
 	goto_if_set FLAG_RECEIVED_RAINBOW_WING, TinTower_1F_EventScript_Sage2Wing
 	msgbox TinTower_1F_Text_Sage2, MSGBOX_NPC
 	end
@@ -216,6 +224,9 @@ TinTower_1F_EventScript_Sage3Wing::
 	end
 
 TinTower_1F_EventScript_Sage3::
+	goto_if_eq VAR_MASTERS_JOHTO, 0, TinTower_1F_EventScript_Sage3Talks
+	trainerbattle_single TRAINER_SAGE_KOJI, TinTower_1F_Text_KojiAgain, EcruteakCity_WiseTriosRoom_Text_SageKojiBeaten
+TinTower_1F_EventScript_Sage3Talks::
 	goto_if_set FLAG_RECEIVED_RAINBOW_WING, TinTower_1F_EventScript_Sage3Wing
 	msgbox TinTower_1F_Text_Sage3, MSGBOX_NPC
 	end

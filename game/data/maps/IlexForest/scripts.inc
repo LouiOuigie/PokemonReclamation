@@ -371,6 +371,13 @@ IlexForest_EventScript_HeadbuttTaught::
 @ ---- Bug Catcher Wayne ----
 IlexForest_EventScript_Wayne::
 	trainerbattle_single TRAINER_BUG_CATCHER_WAYNE, IlexForest_Text_WayneIntro, IlexForest_Text_WayneDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, IlexForest_EventScript_WayneRematch
+	msgbox IlexForest_Text_WaynePostBattle, MSGBOX_AUTOCLOSE
+	end
+
+IlexForest_EventScript_WayneRematch::
+	trainerbattle_rematch TRAINER_BUG_CATCHER_WAYNE, IlexForest_Text_WayneIntro, IlexForest_Text_WayneDefeat
 	msgbox IlexForest_Text_WaynePostBattle, MSGBOX_AUTOCLOSE
 	end
 

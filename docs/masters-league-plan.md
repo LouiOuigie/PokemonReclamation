@@ -32,6 +32,16 @@ A loss is a normal whiteout; the opponent waits. Afterwards every Leader, the Le
 
 **Ordinary trainers:** a rule, not 263 hand-made teams: the same Pokémon, fully evolved. All count as unbeaten again when the League opens. Gym trainers included; not the Sevii Islands, Team Rocket, the S.S. Anne or wild Pokémon.
 
+**Johto's ordinary trainers** (the owner, 2026-12-25: "make all the NPCs in Johto available for rematches too, similar to how we did for Kanto"): all 207 count as unbeaten again too, once, Gym trainers, ELDER LI, the WISE TRIO, HANK and KIYO included. The agent's choices:
+
+- **Levels** (the owner, the same day: a range as Kanto's, not 65 for everyone): Kanto's rule, by how strong each was when first met: the strongest at 50 on ROUTE 30 to 66 on VICTORY ROAD (`gen masters_trainers`). All rise by 13 once Kanto's eight Leaders are beaten (63 to 79), 19 after GOLD (69 to 85) and 25 after BLUE (75 to 91). Their VS SEEKER teams have the same levels, so that the two agree. Teammates keep their distance from the strongest. Fully evolved, as in Kanto; since the summit their VS SEEKER teams are, too. Prize money follows the level. Before the summit the VS SEEKER's teams are at 65, as they were.
+- **VS SEEKER for the rest of the routes** (the owner, the same day): the 22 trainers of Routes 26, 27, 44, 45 and 46 that had no rematch, WAYNE in ILEX FOREST and NATHAN at the RUINS OF ALPH have one now, from the first VS SEEKER on, not only after the summit.
+- **Not included:** the story's battles (Team Rocket, SILVER, GOLD, MAX, EUSINE), the Leaders and the League (they have rematches of their own), and ROUTE 28 and MT. SILVER, first met after the summit.
+- **A save already past the summit** gets it too, the next time a map loads (`VAR_MASTERS_JOHTO`, `TryBringBackJohtoTrainers`).
+- **Lines:** the first one met says that Johto has been training, too. HANK, KIYO and the WISE TRIO (in TIN TOWER once SUICUNE has been met) have new words. Nobody gives their gift twice.
+
+Check: `tools/tests/check_johto_trainers.py`, which battles all 207.
+
 **Strength:** IVs by Leader 17, 19, 21, 23, 25, 27, 29, then 31 from GIOVANNI on; ordinary trainers about 10. EVs 85 in every stat for Leaders and above, none for ordinary trainers. Two FULL RESTOREs each.
 
 ## The Leaders' teams

@@ -1539,8 +1539,8 @@ static void SpriteCB_UnusedDebugSprite_Step(struct Sprite *sprite)
     }
 }
 
-// Pokémon Reclamation: a Johto trainer's VS Seeker rematch team is raised by GetJohtoRematchLevelBoost levels,
-// evolving where the new level allows, with the moves of its new level unless the team has its own.
+// Pokémon Reclamation: a Johto trainer's rematch team is raised by GetJohtoRematchLevelBoost levels, evolving
+// where the new level allows (since the Masters League's summit fully, as Kanto's do), with the moves of its new level unless the team has its own.
 static void StrengthenRematchParty(struct Pokemon *party, u16 trainerNum)
 {
     u32 i, j, exp;
@@ -1561,6 +1561,14 @@ static void StrengthenRematchParty(struct Pokemon *party, u16 trainerNum)
         CalculateMonStats(&party[i]);
         while ((species = GetEvolutionTargetSpecies(&party[i], EVO_MODE_NORMAL, ITEM_NONE)) != SPECIES_NONE)
         {
+            SetMonData(&party[i], MON_DATA_SPECIES, &species);
+            SetMonData(&party[i], MON_DATA_NICKNAME, gSpeciesNames[species]);
+            CalculateMonStats(&party[i]);
+        }
+        species = GetMonData(&party[i], MON_DATA_SPECIES);
+        if (IsGrownUpJohtoTrainer(trainerNum) && GetLastStage(species, GetMonData(&party[i], MON_DATA_PERSONALITY)) != species)
+        {
+            species = GetLastStage(species, GetMonData(&party[i], MON_DATA_PERSONALITY));
             SetMonData(&party[i], MON_DATA_SPECIES, &species);
             SetMonData(&party[i], MON_DATA_NICKNAME, gSpeciesNames[species]);
             CalculateMonStats(&party[i]);
@@ -1675,7 +1683,8 @@ static u8 CreateNPCTrainerParty(struct Pokemon *party, u16 trainerNum)
             }
         }
 
-        if (GetTrainerBattleMode() == TRAINER_BATTLE_REMATCH || GetTrainerBattleMode() == TRAINER_BATTLE_REMATCH_DOUBLE)
+        if (GetTrainerBattleMode() == TRAINER_BATTLE_REMATCH || GetTrainerBattleMode() == TRAINER_BATTLE_REMATCH_DOUBLE
+         || IsReturningJohtoTrainer(metTrainer))
             StrengthenRematchParty(party, metTrainer);
         StrengthenMastersLeagueParty(party, trainerNum, gTrainers[trainerNum].partySize);
         TrainOakParty(party, trainerNum);

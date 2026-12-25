@@ -109,7 +109,8 @@ Movement_RevealTrainer::
 
 EventScript_DoTrainerBattle::
 	specialvar VAR_RESULT, TrainerShouldExplainMastersLeague
-	call_if_eq VAR_RESULT, TRUE, EventScript_ExplainMastersLeague
+	call_if_eq VAR_RESULT, 1, EventScript_ExplainMastersLeague
+	call_if_eq VAR_RESULT, 2, EventScript_ExplainMastersLeagueJohto
 	special ShowTrainerIntroSpeech
 	waitmessage
 	waitbuttonpress
@@ -132,6 +133,22 @@ EventScript_ExplainMastersLeague::
 	waitbuttonpress
 	setvar VAR_MASTERS_LEAGUE, 3
 	return
+
+@ The first Johto trainer met after it.
+EventScript_ExplainMastersLeagueJohto::
+	message Text_JohtoHasBeenTraining
+	waitmessage
+	waitbuttonpress
+	setvar VAR_MASTERS_JOHTO, 2
+	return
+
+Text_JohtoHasBeenTraining::
+	.string "It's you! The CHAMPION!\p"
+	.string "Everybody's talking about the\n"
+	.string "LEADERS' big contest in KANTO.\p"
+	.string "You think JOHTO just watched?\n"
+	.string "We've all been training, too!\p"
+	.string "Battle me again!$"
 
 Text_KantoHasBeenTraining::
 	.string "It's you! The CHAMPION!\p"

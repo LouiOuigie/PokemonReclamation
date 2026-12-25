@@ -6,6 +6,7 @@
 #include "masters_league.h"
 #include "pokemon.h"
 #include "string_util.h"
+#include "vs_seeker.h"
 #include "constants/opponents.h"
 #include "constants/trainers.h"
 #include "data/masters_league_levels.h"
@@ -13,7 +14,8 @@
 extern const struct Evolution gEvolutionTable[][EVOS_PER_MON];
 
 // Pokémon Reclamation, the Masters League (docs/masters-league-plan.md): from the summit on, every ordinary
-// Kanto trainer fights with the team they always had, grown up, and every Leader's POKeMON is trained.
+// Kanto trainer fights with the team they always had, grown up, and every Leader's POKeMON is trained. Johto's
+// ordinary trainers want another battle too, at the levels their VS SEEKER rematches have (vs_seeker.c).
 
 #define KANTO_TRAINER_IV     10
 #define KANTO_LEVEL_SPREAD   3                       // the weakest of a team is at most this far below its strongest
@@ -104,8 +106,46 @@ bool8 IsPoweredUpKantoTrainer(u16 trainerId)
     return VarGet(VAR_MASTERS_LEAGUE) >= 2 && trainerId < MAX_TRAINERS_COUNT && sKantoTrainerLevels[trainerId] != 0;
 }
 
+// The strongest POKeMON's level right after the summit; 0 for anyone but JOHTO's ordinary trainers.
+u8 GetJohtoTrainerLevel(u16 trainerId)
+{
+    u32 i;
+
+    for (i = 0; i < ARRAY_COUNT(sJohtoTrainers); i++)
+    {
+        if (sJohtoTrainers[i].trainerId == trainerId)
+            return sJohtoTrainers[i].level;
+    }
+    return 0;
+}
+
+// One of those who want another battle since the summit, whether or not they have had it.
+bool8 IsReturningJohtoTrainer(u16 trainerId)
+{
+    return VarGet(VAR_MASTERS_JOHTO) != 0 && GetJohtoTrainerLevel(trainerId) != 0;
+}
+
+// The same, and their VS SEEKER teams.
+bool8 IsGrownUpJohtoTrainer(u16 trainerId)
+{
+    return IsReturningJohtoTrainer(trainerId) || (VarGet(VAR_MASTERS_JOHTO) != 0 && IsJohtoRematchTrainer(trainerId));
+}
+
+// When a map loads: JOHTO's trainers all want another battle, once, from the summit on. Not part of OpenMastersLeague,
+// so that a saved game whose summit was before this existed gets it too.
+void TryBringBackJohtoTrainers(void)
+{
+    u32 i;
+
+    if (VarGet(VAR_MASTERS_LEAGUE) < 2 || VarGet(VAR_MASTERS_JOHTO) != 0)
+        return;
+    for (i = 0; i < ARRAY_COUNT(sJohtoTrainers); i++)
+        ClearTrainerFlag(sJohtoTrainers[i].trainerId);
+    VarSet(VAR_MASTERS_JOHTO, 1);
+}
+
 // The last stage of a POKeMON, however it evolves. Of several ways to grow (EEVEE) each trainer's took one.
-static u16 GetLastStage(u16 species, u32 personality)
+u16 GetLastStage(u16 species, u32 personality)
 {
     u32 i, count;
 
@@ -187,10 +227,14 @@ void SetPlayerArrivalPos(void)
     gSaveBlock1Ptr->pos.y = gSpecialVar_0x8005;
 }
 
-// Special: whether the trainer about to battle is the first one met since the summit.
-bool8 TrainerShouldExplainMastersLeague(void)
+// Special: whether the trainer about to battle is the first one met since the summit: 1 in KANTO, 2 in JOHTO.
+u16 TrainerShouldExplainMastersLeague(void)
 {
-    return VarGet(VAR_MASTERS_LEAGUE) == 2 && IsPoweredUpKantoTrainer(gTrainerBattleOpponent_A);
+    if (VarGet(VAR_MASTERS_LEAGUE) == 2 && IsPoweredUpKantoTrainer(gTrainerBattleOpponent_A))
+        return 1;
+    if (VarGet(VAR_MASTERS_JOHTO) == 1 && IsReturningJohtoTrainer(gTrainerBattleOpponent_A))
+        return 2;
+    return 0;
 }
 
 // The eight Leaders. GIOVANNI comes last, once the other seven are beaten.

@@ -10,7 +10,13 @@ VioletCity_SproutTower_3F_EventScript_Elder::
 	end
 
 VioletCity_SproutTower_3F_EventScript_ElderDefeated::
+	goto_if_set FLAG_GOT_HM05_FROM_ELDER, VioletCity_SproutTower_3F_EventScript_ElderAgain    @ after the summit
 	goto VioletCity_SproutTower_3F_EventScript_GiveFlash
+	end
+
+VioletCity_SproutTower_3F_EventScript_ElderAgain::
+	msgbox VioletCity_SproutTower_3F_Text_ElderAfter
+	release
 	end
 
 VioletCity_SproutTower_3F_EventScript_GiveFlash::

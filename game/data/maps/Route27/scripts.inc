@@ -61,6 +61,13 @@ Route27_EventScript_Fisher::
 @ VS Seeker rematches here.
 Route27_EventScript_Gilbert::
 	trainerbattle_single TRAINER_PSYCHIC_GILBERT, Route27_Text_GilbertIntro, Route27_Text_GilbertDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route27_EventScript_GilbertRematch
+	msgbox Route27_Text_GilbertPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route27_EventScript_GilbertRematch::
+	trainerbattle_rematch TRAINER_PSYCHIC_GILBERT, Route27_Text_GilbertIntro, Route27_Text_GilbertDefeat
 	msgbox Route27_Text_GilbertPostBattle, MSGBOX_AUTOCLOSE
 	end
 
@@ -78,11 +85,25 @@ Route27_EventScript_JoseRematch::
 
 Route27_EventScript_Blake::
 	trainerbattle_single TRAINER_COOLTRAINER_BLAKE, Route27_Text_BlakeIntro, Route27_Text_BlakeDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route27_EventScript_BlakeRematch
+	msgbox Route27_Text_BlakePostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route27_EventScript_BlakeRematch::
+	trainerbattle_rematch TRAINER_COOLTRAINER_BLAKE, Route27_Text_BlakeIntro, Route27_Text_BlakeDefeat
 	msgbox Route27_Text_BlakePostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route27_EventScript_Brian::
 	trainerbattle_single TRAINER_COOLTRAINER_BRIAN, Route27_Text_BrianIntro, Route27_Text_BrianDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route27_EventScript_BrianRematch
+	msgbox Route27_Text_BrianPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route27_EventScript_BrianRematch::
+	trainerbattle_rematch TRAINER_COOLTRAINER_BRIAN, Route27_Text_BrianIntro, Route27_Text_BrianDefeat
 	msgbox Route27_Text_BrianPostBattle, MSGBOX_AUTOCLOSE
 	end
 
@@ -100,6 +121,13 @@ Route27_EventScript_ReenaRematch::
 
 Route27_EventScript_Megan::
 	trainerbattle_single TRAINER_COOLTRAINER_MEGAN, Route27_Text_MeganIntro, Route27_Text_MeganDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route27_EventScript_MeganRematch
+	msgbox Route27_Text_MeganPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route27_EventScript_MeganRematch::
+	trainerbattle_rematch TRAINER_COOLTRAINER_MEGAN, Route27_Text_MeganIntro, Route27_Text_MeganDefeat
 	msgbox Route27_Text_MeganPostBattle, MSGBOX_AUTOCLOSE
 	end
 

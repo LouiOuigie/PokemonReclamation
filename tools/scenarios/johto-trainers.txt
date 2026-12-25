@@ -1,0 +1,27 @@
+# Johto's trainers want another battle after the Masters League's summit.
+# Run: tools/reclamation.py build-playtest masters, then
+#   tools/reclamation.py emu run playtest --script tools/scenarios/johto-trainers.txt --no-save --video
+# Expected (2026-12-25): JOEY, beaten long ago, says that JOHTO has been training, too, then battles with a RATICATE at
+# level 50; beaten, he only talks. All 207 of them: tools/tests/check_johto_trainers.py.
+frames 300
+setflag FLAG_CHEAT_REPEL
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag TRAINER_YOUNGSTER_JOEY_ROUTE30
+setvar VAR_MASTERS_LEAGUE 3
+warp Route30 4 29
+frames 60
+clip
+press UP 2 20
+press A 4 90
+shot
+mash A 5 110
+shot
+wait battle-menu 2400
+shot
+frames 60
+win
+mash B 12 40
+press A 4 90
+shot
+clip end
+state

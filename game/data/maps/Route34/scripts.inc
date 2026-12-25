@@ -264,11 +264,17 @@ Route34_EventScript_KateRematch::
 Route34_EventScript_KateGiveSoftSand::
 	lock
 	faceplayer
+	goto_if_set FLAG_GOT_SOFT_SAND_FROM_KATE, Route34_EventScript_KateAgain    @ beaten again after the summit
 	msgbox Route34_Text_KateOfferSoftSand
 	checkitemspace ITEM_SOFT_SAND
 	goto_if_eq VAR_RESULT, FALSE, Route34_EventScript_KateNoRoom
 	giveitem_msg Route34_Text_ReceivedSoftSand, ITEM_SOFT_SAND
 	setflag FLAG_GOT_SOFT_SAND_FROM_KATE
+	msgbox Route34_Text_KatePostBattle
+	release
+	end
+
+Route34_EventScript_KateAgain::
 	msgbox Route34_Text_KatePostBattle
 	release
 	end

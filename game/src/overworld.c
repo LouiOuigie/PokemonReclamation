@@ -32,6 +32,7 @@
 #include "money.h"
 #include "new_game.h"
 #include "new_menu_helpers.h"
+#include "masters_league.h"
 #include "overworld.h"
 #include "region_map.h"
 #include "play_time.h"
@@ -786,6 +787,7 @@ void LoadMapFromCameraTransition(u8 mapGroup, u8 mapNum)
     Overworld_ClearSavedMusic();
     SetJohtoTownVisited();
     TryFinishKurtsCheck();
+    TryBringBackJohtoTrainers();
     RunOnTransitionMapScript();
     TryRegenerateRenewableHiddenItems();
     InitMap();
@@ -825,6 +827,7 @@ static void LoadMapFromWarp(bool32 unused)
     Overworld_ClearSavedMusic();
     SetJohtoTownVisited();
     TryFinishKurtsCheck();
+    TryBringBackJohtoTrainers();
     RunOnTransitionMapScript();
     TryRegenerateRenewableHiddenItems();
     UpdateLocationHistoryForRoamer();

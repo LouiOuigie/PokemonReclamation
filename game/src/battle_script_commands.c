@@ -5373,7 +5373,7 @@ static void Cmd_getmoneyreward(void)
                 }
                 break;
             }
-            if (IsPoweredUpKantoTrainer(gTrainerBattleOpponent_A)) // Pokémon Reclamation: the prize follows the new level
+            if (IsPoweredUpKantoTrainer(gTrainerBattleOpponent_A) || IsGrownUpJohtoTrainer(gTrainerBattleOpponent_A)) // Pokémon Reclamation: the prize follows the new level
                 lastMonLevel = GetMonData(&gEnemyParty[gTrainers[gTrainerBattleOpponent_A].partySize - 1], MON_DATA_LEVEL);
             for (; gTrainerMoneyTable[i].classId != 0xFF; i++)
             {

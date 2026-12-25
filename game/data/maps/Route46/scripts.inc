@@ -11,11 +11,25 @@ Route46_EventScript_FruitTree::
 
 Route46_EventScript_Bailey::
 	trainerbattle_single TRAINER_HIKER_BAILEY, Route46_Text_BaileyIntro, Route46_Text_BaileyDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route46_EventScript_BaileyRematch
+	msgbox Route46_Text_BaileyPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route46_EventScript_BaileyRematch::
+	trainerbattle_rematch TRAINER_HIKER_BAILEY, Route46_Text_BaileyIntro, Route46_Text_BaileyDefeat
 	msgbox Route46_Text_BaileyPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route46_EventScript_Ted::
 	trainerbattle_single TRAINER_CAMPER_TED, Route46_Text_TedIntro, Route46_Text_TedDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route46_EventScript_TedRematch
+	msgbox Route46_Text_TedPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route46_EventScript_TedRematch::
+	trainerbattle_rematch TRAINER_CAMPER_TED, Route46_Text_TedIntro, Route46_Text_TedDefeat
 	msgbox Route46_Text_TedPostBattle, MSGBOX_AUTOCLOSE
 	end
 

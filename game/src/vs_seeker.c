@@ -773,6 +773,55 @@ static const struct RematchData sRematches[] = {
       MAP(MAP_ROUTE26) },
    { {TRAINER_COOLTRAINER_BETH, TRAINER_COOLTRAINER_BETH},
       MAP(MAP_ROUTE26) },
+   // The rest of Routes 26, 27 and 44 to 46 (the project owner, 2026-12-25), WAYNE and NATHAN
+   { {TRAINER_COOLTRAINER_JAKE, TRAINER_COOLTRAINER_JAKE},
+      MAP(MAP_ROUTE26) },
+   { {TRAINER_COOLTRAINER_JOYCE, TRAINER_COOLTRAINER_JOYCE},
+      MAP(MAP_ROUTE26) },
+   { {TRAINER_FISHERMAN_SCOTT, TRAINER_FISHERMAN_SCOTT},
+      MAP(MAP_ROUTE26) },
+   { {TRAINER_PSYCHIC_RICHARD, TRAINER_PSYCHIC_RICHARD},
+      MAP(MAP_ROUTE26) },
+   { {TRAINER_COOLTRAINER_BLAKE, TRAINER_COOLTRAINER_BLAKE},
+      MAP(MAP_ROUTE27) },
+   { {TRAINER_COOLTRAINER_BRIAN, TRAINER_COOLTRAINER_BRIAN},
+      MAP(MAP_ROUTE27) },
+   { {TRAINER_COOLTRAINER_MEGAN, TRAINER_COOLTRAINER_MEGAN},
+      MAP(MAP_ROUTE27) },
+   { {TRAINER_PSYCHIC_GILBERT, TRAINER_PSYCHIC_GILBERT},
+      MAP(MAP_ROUTE27) },
+   { {TRAINER_COOLTRAINER_ALLEN, TRAINER_COOLTRAINER_ALLEN},
+      MAP(MAP_ROUTE44) },
+   { {TRAINER_COOLTRAINER_CYBIL, TRAINER_COOLTRAINER_CYBIL},
+      MAP(MAP_ROUTE44) },
+   { {TRAINER_FISHERMAN_EDGAR, TRAINER_FISHERMAN_EDGAR},
+      MAP(MAP_ROUTE44) },
+   { {TRAINER_POKEMANIAC_ZACH, TRAINER_POKEMANIAC_ZACH},
+      MAP(MAP_ROUTE44) },
+   { {TRAINER_PSYCHIC_PHIL, TRAINER_PSYCHIC_PHIL},
+      MAP(MAP_ROUTE44) },
+   { {TRAINER_BLACK_BELT_KENJI, TRAINER_BLACK_BELT_KENJI},
+      MAP(MAP_ROUTE45) },
+   { {TRAINER_CAMPER_QUENTIN, TRAINER_CAMPER_QUENTIN},
+      MAP(MAP_ROUTE45) },
+   { {TRAINER_COOLTRAINER_KELLY, TRAINER_COOLTRAINER_KELLY},
+      MAP(MAP_ROUTE45) },
+   { {TRAINER_COOLTRAINER_RYAN, TRAINER_COOLTRAINER_RYAN},
+      MAP(MAP_ROUTE45) },
+   { {TRAINER_HIKER_ERIK, TRAINER_HIKER_ERIK},
+      MAP(MAP_ROUTE45) },
+   { {TRAINER_HIKER_MICHAEL, TRAINER_HIKER_MICHAEL},
+      MAP(MAP_ROUTE45) },
+   { {TRAINER_HIKER_TIMOTHY, TRAINER_HIKER_TIMOTHY},
+      MAP(MAP_ROUTE45) },
+   { {TRAINER_CAMPER_TED, TRAINER_CAMPER_TED},
+      MAP(MAP_ROUTE46) },
+   { {TRAINER_BUG_CATCHER_WAYNE, TRAINER_BUG_CATCHER_WAYNE},
+      MAP(MAP_ILEX_FOREST) },
+   { {TRAINER_PSYCHIC_NATHAN, TRAINER_PSYCHIC_NATHAN},
+      MAP(MAP_RUINS_OF_ALPH_OUTSIDE) },
+   { {TRAINER_HIKER_BAILEY, TRAINER_HIKER_BAILEY},
+      MAP(MAP_ROUTE46) },
    { {TRAINER_POKEMANIAC_BRENT, TRAINER_POKEMANIAC_BRENT},
       MAP(MAP_ROUTE43) },
    { {TRAINER_POKEMANIAC_RON, TRAINER_POKEMANIAC_RON},
@@ -1343,20 +1392,30 @@ static bool8 IsRematchTierUnlocked(const struct RematchData *rematch, u8 rematch
     }
 }
 
+bool8 IsJohtoRematchTrainer(u16 trainerId)
+{
+    int idx = LookupVsSeekerOpponentInArray(sRematches, trainerId);
+
+    return idx != -1 && IsJohtoRematch(&sRematches[idx]);
+}
+
 // How many levels a Johto trainer's rematch team is raised, so that it is stronger than the first time
 // and keeps up with the player: its strongest POKeMON comes to four levels below the last Gym Leader's,
 // by the number of Johto badges (after the Johto League, below the Elite Four's). The fifth step: once
 // the Reclamation is won the Johto League fights nine levels higher, and so do these teams. They rise
 // again with the Masters League, so that Johto is a place to train for what comes next: for KANTO's
-// League once its eight Leaders are beaten, for MT. SILVER once GOLD is, and after BLUE.
-// A trainer who fields the first team again gets at least two levels.
+// League once its eight Leaders are beaten, for MT. SILVER once GOLD is, and after BLUE. From the League's
+// summit on each has a level of their own instead of 65, as KANTO's trainers do: 50 on ROUTE 30 to 66 on VICTORY ROAD.
+// A trainer who fields the first team again gets at least two levels. Those the VS SEEKER does not reach (Gyms
+// and some others) battle again once, after the summit (IsReturningJohtoTrainer), by the same rule.
 u8 GetJohtoRematchLevelBoost(u16 trainerId, u8 topLevel)
 {
     static const u8 sTopLevelByBadges[NUM_BADGES + 1] = {0, 10, 17, 20, 25, 36, 38, 41, 49};
     int i, target, boost, badges = 0;
     int idx = LookupVsSeekerOpponentInArray(sRematches, trainerId);
+    bool8 firstTeam = idx == -1 || sRematches[idx].trainerIdxs[0] == trainerId;
 
-    if (idx == -1 || !IsJohtoRematch(&sRematches[idx]))
+    if (idx == -1 ? !IsReturningJohtoTrainer(trainerId) : !IsJohtoRematch(&sRematches[idx]))
         return 0;
     for (i = 0; i < NUM_BADGES; i++)
         badges += FlagGet(FLAG_JOHTO_BADGE01_GET + i);
@@ -1372,7 +1431,11 @@ u8 GetJohtoRematchLevelBoost(u16 trainerId, u8 topLevel)
         target = 78;
     else
         target = 65;
-    boost = sRematches[idx].trainerIdxs[0] == trainerId ? 2 : 0;
+    if (idx != -1)
+        trainerId = sRematches[idx].trainerIdxs[0];         // the later teams fight at the first one's level
+    if (VarGet(VAR_MASTERS_JOHTO) != 0 && GetJohtoTrainerLevel(trainerId) != 0)
+        target += GetJohtoTrainerLevel(trainerId) - 65;
+    boost = firstTeam ? 2 : 0;
     if (target - topLevel > boost)
         boost = target - topLevel;
     return boost;

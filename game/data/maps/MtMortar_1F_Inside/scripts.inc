@@ -41,6 +41,17 @@ MtMortar_1F_Inside_EventScript_HankPush::
 	copyobjectxytoperm LOCALID_MT_MORTAR_BOULDER
 	setflag FLAG_MOVED_MT_MORTAR_BOULDER
 MtMortar_1F_Inside_EventScript_HankAfter::
+	goto_if_not_defeated TRAINER_BLACK_BELT_HANK, MtMortar_1F_Inside_EventScript_HankAgain
+	msgbox MtMortar_1F_Inside_Text_HankAfter
+	release
+	end
+
+@ Since the Masters League's summit he and KIYO want another battle, as all of JOHTO does.
+MtMortar_1F_Inside_EventScript_HankAgain::
+	msgbox MtMortar_1F_Inside_Text_HankAgain
+	trainerbattle_no_intro TRAINER_BLACK_BELT_HANK, MtMortar_1F_Inside_Text_HankAgainDefeat
+	lock
+	faceplayer
 	msgbox MtMortar_1F_Inside_Text_HankAfter
 	release
 	end
@@ -199,6 +210,16 @@ MtMortar_1F_Inside_EventScript_KiyoReward::
 	waitbuttonpress
 	textcolor NPC_TEXT_COLOR_MALE
 MtMortar_1F_Inside_EventScript_KiyoAfter::
+	goto_if_not_defeated TRAINER_KARATE_KING_KIYO, MtMortar_1F_Inside_EventScript_KiyoAgain
+	msgbox MtMortar_1F_Inside_Text_KiyoAfter
+	release
+	end
+
+MtMortar_1F_Inside_EventScript_KiyoAgain::
+	msgbox MtMortar_1F_Inside_Text_KiyoAgain
+	trainerbattle_no_intro TRAINER_KARATE_KING_KIYO, MtMortar_1F_Inside_Text_KiyoDefeat
+	lock
+	faceplayer
 	msgbox MtMortar_1F_Inside_Text_KiyoAfter
 	release
 	end

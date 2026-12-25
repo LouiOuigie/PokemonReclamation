@@ -49,3 +49,19 @@ TinTower_1F_Text_Sage3Wing::
 	.string "in the floor: they can be leapt\l"
 	.string "in one direction only.\p"
 	.string "Now, go.$"
+
+TinTower_1F_Text_GakuAgain::
+	.string "We tested you once, and SUICUNE\n"
+	.string "judged you worthy.\p"
+	.string "We have trained our souls since.\n"
+	.string "Test us in return!$"
+
+TinTower_1F_Text_MasaAgain::
+	.string "A truth is only a truth if it can\n"
+	.string "be tested twice.\p"
+	.string "Show me yours again.$"
+
+TinTower_1F_Text_KojiAgain::
+	.string "Too strong, I said. I have asked\n"
+	.string "myself why ever since.\p"
+	.string "Let me see your power once more!$"

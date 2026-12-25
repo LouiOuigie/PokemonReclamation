@@ -3,6 +3,13 @@ RuinsOfAlph_Outside_MapScripts::
 
 RuinsOfAlph_Outside_EventScript_Nathan::
 	trainerbattle_single TRAINER_PSYCHIC_NATHAN, RuinsOfAlph_Outside_Text_NathanIntro, RuinsOfAlph_Outside_Text_NathanDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, RuinsOfAlph_Outside_EventScript_NathanRematch
+	msgbox RuinsOfAlph_Outside_Text_NathanPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+RuinsOfAlph_Outside_EventScript_NathanRematch::
+	trainerbattle_rematch TRAINER_PSYCHIC_NATHAN, RuinsOfAlph_Outside_Text_NathanIntro, RuinsOfAlph_Outside_Text_NathanDefeat
 	msgbox RuinsOfAlph_Outside_Text_NathanPostBattle, MSGBOX_AUTOCLOSE
 	end
 
