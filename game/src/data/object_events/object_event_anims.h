@@ -1267,6 +1267,35 @@ static const union AnimCmd *const sAnimTable_RedGreenFish[] = {
     [ANIM_HOOKED_POKEMON_EAST] = sAnim_HookedPokemonEast,
 };
 
+// Pokémon Reclamation: src/castaway.c
+static const union AnimCmd sAnim_CastawayAshore[] = {
+    ANIMCMD_FRAME(0, 16),
+    ANIMCMD_JUMP(0),
+};
+
+static const union AnimCmd sAnim_CastawayAdrift[] = {
+    ANIMCMD_FRAME(1, 24),
+    ANIMCMD_FRAME(2, 24),
+    ANIMCMD_JUMP(0),
+};
+
+static const union AnimCmd sAnim_CastawayAsleep[] = {
+    ANIMCMD_FRAME(3, 16),
+    ANIMCMD_JUMP(0),
+};
+
+static const union AnimCmd sAnim_CastawayAwake[] = {
+    ANIMCMD_FRAME(4, 16),
+    ANIMCMD_JUMP(0),
+};
+
+static const union AnimCmd *const sAnimTable_Castaway[] = {
+    [CASTAWAY_ASHORE] = sAnim_CastawayAshore,
+    [CASTAWAY_ADRIFT] = sAnim_CastawayAdrift,
+    [CASTAWAY_ASLEEP] = sAnim_CastawayAsleep,
+    [CASTAWAY_AWAKE] = sAnim_CastawayAwake,
+};
+
 static const struct StepAnimTable sStepAnimTables[] = {
     {
         .anims = sAnimTable_QuintyPlump,

@@ -11,7 +11,7 @@ every flag and variable (but the temporary ones), and the place on the map.
                 Summons for the second until the ELITE FOUR rematch's Champion is beaten again; then the credits,
                 CONTINUE, and he gives it. Needs .reclamation/firered/pokefirered.gba and .sym: commit ce6406d8c built
                 as .github/workflows/release.yml does, with `nm` of its .elf. Left out when they are missing.
-  theft:        save before OAK's battle, reload, win, the Theft; save in ELM's lab, reload.
+  theft:        save before OAK's battle, reload, win, the Theft; save in GOLD's room, reload; GOLD is waiting downstairs.
   reclamation:  save before MAX's battle, reload, win, all is returned; save, reload; save and reload again.
 Opponents' HP is held at 1 and the player's team is kept healthy, as the normal ROM has no cheats. The two run
 side by side.
@@ -177,11 +177,15 @@ def theft() -> None:
     save_and_reload('before the Theft')
     run('warp VermilionCity 24 30', 'frames 40', 'press RIGHT 2 30')
     fight()
-    talk_out('NewBarkTown_ElmsLab')
+    talk_out('NewBarkTown_GoldsHouse_2F')
     save_and_reload('after the Theft')
     bag = pockets()
     seen = (emu.r8('gPlayerPartyCount'), bag[0], bag[2], bag[3], bag[4], bag[1] == kept, flagged('FLAG_LOCKOUT_ACTIVE'), emu.r8(emu.r32('gSaveBlock2Ptr') + 0xB20 + 661))
     check('after the Theft: still no team, Key Items only, the Lockout on and one BOX sealed', seen == (0, {}, {}, {}, {}, True, True, 1), seen)
+    run('warp NewBarkTown_GoldsHouse_1F 10 2', 'frames 60')
+    talk_out('NewBarkTown_GoldsHouse_1F')
+    scene = emu.r16(emu.r32('gSaveBlock1Ptr') + 0x1000 + 2 * (CONST['VAR_CASTAWAY_SCENE'] - 0x4000))
+    check('after the Theft: GOLD is met downstairs after the reload', scene == 4, scene)
 
 
 def reclamation() -> None:

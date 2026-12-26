@@ -96,6 +96,7 @@ SECTIONS {
         src/play_time.o(.text);
         src/new_game.o(.text);
         src/theft.o(.text);
+        src/castaway.o(.text);
         src/cheats.o(.text);
         src/kenya.o(.text);
         src/unown_puzzle.o(.text);

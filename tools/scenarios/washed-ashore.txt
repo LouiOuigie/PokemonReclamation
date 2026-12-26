@@ -1,0 +1,45 @@
+# After the Theft: the player drifts ashore at NEW BARK TOWN, wakes up in GOLD's bed, meets GOLD downstairs
+# and goes to PROF. ELM's lab. From the cabin, where the Theft starts by itself.
+# tools/reclamation.py emu run sendoff --script tools/scenarios/washed-ashore.txt --no-save --sheet --video
+# Expect: NewBarkTown_GoldsHouse_2F (3,6) after the bed; NewBarkTown_GoldsHouse_1F with GOLD beside the player at
+# (10,2); NewBarkTown_ElmsLab (6,4) in front of ELM; at the end the two scene variables 4 and 1.
+boot
+warp TheftShip_Cabin 2 4
+frames 60
+mash B 27 30
+clip
+frames 60
+mash B 11 110
+frames 320
+shot
+frames 60
+mash B 3 100
+frames 60
+shot
+state
+# to the stairs
+walk down 1
+walk right 7
+walk up 5
+press LEFT 16 20
+frames 100
+shot
+mash B 11 120
+shot
+state
+walk down 4
+walk left 6
+walk down 3
+frames 60
+shot
+walk left 8
+press UP 16 40
+frames 200
+shot
+mash B 14 110
+shot
+frames 60
+clip end
+state
+var VAR_CASTAWAY_SCENE
+var VAR_MAP_SCENE_NEW_BARK_TOWN_ELMS_LAB

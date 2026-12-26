@@ -1,24 +1,16 @@
-NewBarkTown_ElmsLab_Text_ComingTo::
-    .string "…………\n"
-    .string "……………………\p"
-    .string "{PLAYER} came to on a cot in an\n"
-    .string "unfamiliar laboratory.$"
-
-NewBarkTown_ElmsLab_Text_ElmFoundYou::
-    .string "ELM: Oh! You're awake! Easy, now.\p"
-    .string "A fisherman found you washed up\n"
-    .string "on the shore east of town.\p"
-    .string "I am PROF. ELM. This is NEW BARK\n"
-    .string "TOWN, in the JOHTO region.\p"
-    .string "PROF. OAK called ahead to say his\n"
-    .string "CHAMPION was on the way.\p"
+NewBarkTown_ElmsLab_Text_MeetElm::
+    .string "ELM: Oh! You're on your feet! Easy,\n"
+    .string "now.\p"
+    .string "I am PROF. ELM. PROF. OAK called\n"
+    .string "ahead to say his CHAMPION was on\l"
+    .string "the way.\p"
     .string "…TEAM ROCKET took the ship? And\n"
     .string "every one of your POKéMON?\p"
     .string "I thought they had recently\n"
     .string "disbanded…\p"
-    .string "Rest a moment. Then come and talk\n"
-    .string "to me. A TRAINER should not be\l"
-    .string "without a POKéMON.$"
+    .string "I'm glad you are safe. But a\n"
+    .string "TRAINER should not be without a\l"
+    .string "POKéMON.$"
 
 NewBarkTown_ElmsLab_Text_ElmChooseOne::
     .string "ELM: Those three POKéMON on the\n"
@@ -52,10 +44,10 @@ NewBarkTown_ElmsLab_Text_ElmTakeThese::
 NewBarkTown_ElmsLab_Text_GoldIntro::
     .string "GOLD: PROF. ELM! I'm here! Today's\n"
     .string "the day, right? My first POKéMON!\p"
-    .string "…Whoa. You're the one they found\n"
-    .string "on the beach!\p"
-    .string "ELM says you're the CHAMPION of\n"
-    .string "KANTO. For real?\p"
+    .string "{PLAYER}! You found the place!\p"
+    .string "Everybody's talking about you.\n"
+    .string "You're the CHAMPION of KANTO?\l"
+    .string "For real?\p"
     .string "And you're starting over with one\n"
     .string "of these? Then so am I!$"
 

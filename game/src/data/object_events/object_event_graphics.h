@@ -268,3 +268,5 @@ const u16 gFieldEffectObjectPic_Bubbles[] = INCBIN_U16("graphics/field_effects/p
 const u16 gFieldEffectObjectPic_SmallSparkle[] = INCBIN_U16("graphics/field_effects/pics/small_sparkle.4bpp");
 const u16 gFieldEffectPal_SmallSparkle[] = INCBIN_U16("graphics/field_effects/palettes/small_sparkle.gbapal");
 const u16 gFieldEffectObjectPic_Bird[] = INCBIN_U16("graphics/field_effects/pics/bird.4bpp");
+const u16 gObjectEventPic_RedCastaway[] = INCBIN_U16("graphics/object_events/pics/people/red_castaway.4bpp"); // tools/reclamation.py gen castaway_sprites
+const u16 gObjectEventPic_GreenCastaway[] = INCBIN_U16("graphics/object_events/pics/people/green_castaway.4bpp"); // tools/reclamation.py gen castaway_sprites

@@ -3,24 +3,24 @@ NewBarkTown_ElmsLab_MapScripts::
 	.byte 0
 
 NewBarkTown_ElmsLab_OnFrame::
-	map_script_2 VAR_MAP_SCENE_NEW_BARK_TOWN_ELMS_LAB, 0, NewBarkTown_ElmsLab_EventScript_WakeUp
+	map_script_2 VAR_MAP_SCENE_NEW_BARK_TOWN_ELMS_LAB, 0, NewBarkTown_ElmsLab_EventScript_MeetElm
 	map_script_2 VAR_MAP_SCENE_NEW_BARK_TOWN_ELMS_LAB, 4, NewBarkTown_ElmsLab_EventScript_AfterTheBreakIn
 	.2byte 0
 
-@ The start of the Johto campaign: the player comes to in Elm's lab after the Theft.
-NewBarkTown_ElmsLab_EventScript_WakeUp::
+@ The player's first visit, sent by GOLD. Runs as they come through the door at (6, 12).
+NewBarkTown_ElmsLab_EventScript_MeetElm::
 	lockall
-	turnobject LOCALID_PLAYER, DIR_NORTH
-	textcolor NPC_TEXT_COLOR_NEUTRAL
-	msgbox NewBarkTown_ElmsLab_Text_ComingTo
+	applymovement LOCALID_PLAYER, NewBarkTown_ElmsLab_Movement_PlayerToElm
+	waitmovement 0
 	textcolor NPC_TEXT_COLOR_MALE
-	msgbox NewBarkTown_ElmsLab_Text_ElmFoundYou
+	msgbox NewBarkTown_ElmsLab_Text_MeetElm
+	msgbox NewBarkTown_ElmsLab_Text_ElmChooseOne
 	setvar VAR_MAP_SCENE_NEW_BARK_TOWN_ELMS_LAB, 1
 	setrespawn HEAL_LOCATION_NEW_BARK_TOWN
 	releaseall
 	end
 
-@ Scene var: 0 = just arrived, 1 = awake and choosing, 2 = has a starter,
+@ Scene var: 0 = not been here yet, 1 = choosing, 2 = has a starter,
 @ 3 = sent to Mr. Pokemon, 4 = Silver has stolen the last starter,
 @ 5 = reported to the officer and handed over the Mystery Egg
 NewBarkTown_ElmsLab_EventScript_Elm::

@@ -1,5 +1,6 @@
 NewBarkTown_GoldsHouse_1F_Text_GoldSetOffOnJourney::
-    .string "Oh, hello! A visitor?\p"
+    .string "Oh, hello! It's good to see you up\n"
+    .string "and about.\p"
     .string "My son GOLD set off on his POKéMON\n"
     .string "journey not long ago.\p"
     .string "The house feels so quiet now…\p"
@@ -12,16 +13,31 @@ NewBarkTown_GoldsHouse_1F_Text_TV::
     .string "Today's dish is cinnabar-style stew.$"
 
 NewBarkTown_GoldsHouse_1F_Text_GoldGetsHisPokemonToday::
-    .string "Oh, hello! You must be the one\n"
-    .string "PROF. ELM took in. Poor thing.\p"
+    .string "Oh, you're up! Take it easy, now.\n"
+    .string "You gave us all a fright.\p"
     .string "My son GOLD gets his very first\n"
-    .string "POKéMON from the PROFESSOR today.\l"
+    .string "POKéMON from PROF. ELM today.\l"
     .string "He hasn't sat still all morning.$"
 
+NewBarkTown_GoldsHouse_1F_Text_MeetGold::
+    .string "Hey, you're awake! You had us\n"
+    .string "really worried!\p"
+    .string "You washed up on the shore, out\n"
+    .string "cold. We carried you here and put\l"
+    .string "you in my bed.\p"
+    .string "I'm GOLD! This is NEW BARK TOWN, in\n"
+    .string "the JOHTO region. What's your name?\p"
+    .string "…{PLAYER}? From KANTO?\p"
+    .string "Then PROF. ELM is expecting you!\n"
+    .string "You should go and see him.\p"
+    .string "His LAB is the big building next\n"
+    .string "door. He's giving me my very first\l"
+    .string "POKéMON today!\p"
+    .string "Go on ahead! I'll be right behind\n"
+    .string "you, as soon as Mom lets me go.$"
+
 NewBarkTown_GoldsHouse_1F_Text_GoldAtHome::
-    .string "GOLD: Hey, you're the one who\n"
-    .string "washed up on the beach!\p"
-    .string "I'm GOLD. PROF. ELM is giving me\n"
-    .string "my first POKéMON today!\p"
-    .string "He said to wait until you'd picked\n"
-    .string "yours. So… hurry up, okay?$"
+    .string "GOLD: PROF. ELM's LAB is the big\n"
+    .string "building next door. Go and see him!\p"
+    .string "I'll be right behind you, as soon\n"
+    .string "as Mom lets me go.$"

@@ -198,7 +198,11 @@
 #define OBJ_EVENT_GFX_SIDNEY 185
 #define OBJ_EVENT_GFX_STEVEN 186
 
-#define NUM_OBJ_EVENT_GFX     187
+// Pokémon Reclamation: the player washed ashore and in bed after the Theft (src/castaway.c)
+#define OBJ_EVENT_GFX_RED_CASTAWAY 187
+#define OBJ_EVENT_GFX_GREEN_CASTAWAY 188
+
+#define NUM_OBJ_EVENT_GFX     189
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

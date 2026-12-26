@@ -1,3 +1,9 @@
+NewBarkTown_GoldsHouse_2F_Text_ComingTo::
+    .string "…………\n"
+    .string "……………………\p"
+    .string "{PLAYER} woke up in an unfamiliar\n"
+    .string "bed.$"
+
 NewBarkTown_GoldsHouse_2F_Text_PC::
     .string "It's GOLD's PC.\n"
     .string "Better not touch it.$"
@@ -21,8 +27,7 @@ NewBarkTown_GoldsHouse_2F_Text_TV::
 
 NewBarkTown_GoldsHouse_2F_Text_GameConsole::
     .string "It's GOLD's game console.\n"
-    .string "A thin layer of dust has settled.$"
+    .string "There's a game still in the slot.$"
 
 NewBarkTown_GoldsHouse_2F_Text_Bed::
-    .string "It's GOLD's bed. His mom has kept\n"
-    .string "it neatly made.$"
+    .string "It's GOLD's bed. It's soft and warm.$"

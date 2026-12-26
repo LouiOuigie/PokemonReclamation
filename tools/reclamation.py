@@ -3470,6 +3470,7 @@ GENERATORS = {
     'blackthorn_gym_tiles': 'blackthorn',
     'blackthorn_gym': 'blackthorn',
     'clair_sprite': 'blackthorn',
+    'castaway_sprites': 'castaway',
     'dratini_sprite': 'blackthorn',
     'dragons_den': 'dragonsden',
     'ecruteak': 'ecruteak',

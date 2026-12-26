@@ -1,9 +1,9 @@
 # From Summons. Run with tools/reclamation.py emu run playtest --script tools/scenarios/cherrygrove-loss.txt --no-save --sheet
-# Wake in the lab to set the last heal location. Skip straight to Elm's errand.
+# Meet ELM in the lab to set the last heal location. Skip straight to Elm's errand.
 frames 300
 mash B 80 20
 setvar VAR_MAP_SCENE_NEW_BARK_TOWN_ELMS_LAB 0
-warp NewBarkTown_ElmsLab 6 4
+warp NewBarkTown_ElmsLab 6 12
 mash B 80 20
 setvar VAR_MAP_SCENE_NEW_BARK_TOWN_ELMS_LAB 3
 setvar VAR_JOHTO_STARTER 0

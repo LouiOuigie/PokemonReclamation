@@ -5,7 +5,7 @@ Run: tools/reclamation.py rebuild-all sendoff --no-release, then
 The start: VERMILION's pier, OAK waiting; six POKeMON; 5 POTIONs, 10 ULTRA BALLs, the BICYCLE and 50000 of
 money (src/new_game.c). The check adds 3 ORAN BERRYs, TM26 and the GOOD and SUPER RODs.
 1. The sailor says OAK holds the ticket, and not "The ship set sail."
-2. OAK is beaten, the Theft plays, and the player stands in ELM's lab with: no POKeMON; the Items, POKe BALLS,
+2. OAK is beaten, the Theft plays, and the player wakes up in GOLD's room with: no POKeMON; the Items, POKe BALLS,
    BERRIES and TM/HM pockets empty; every Key Item kept, the rods among them; 3000 of money; the Lockout on.
    The Stolen Party is the six from before.
 """
@@ -97,11 +97,11 @@ with emu:
     assert in_battle(emu), 'no battle with OAK'
     run('win 60000')
     for _ in range(400):
-        if here() == 'NewBarkTown_ElmsLab':
+        if here() == 'NewBarkTown_GoldsHouse_2F':
             break
         run('press B 4 30')
     run('frames 120')
-    check("the Theft is over and the player is in ELM's lab", here() == 'NewBarkTown_ElmsLab', here())
+    check("the Theft is over and the player is in GOLD's room", here() == 'NewBarkTown_GoldsHouse_2F', here())
     after = pockets()
     check('no POKeMON are left in the party', emu.r8('gPlayerPartyCount') == 0 and not [m for m in emu.party(count=6) if m['species']], emu.r8('gPlayerPartyCount'))
     for n in (0, 2, 3, 4):

@@ -2172,3 +2172,19 @@ static const struct SpriteFrameImage sPicTable_Dratini[] = {
     overworld_frame(gObjectEventPic_Dratini, 2, 2, 2),
     overworld_frame(gObjectEventPic_Dratini, 2, 2, 2),
 };
+
+static const struct SpriteFrameImage sPicTable_RedCastaway[] = {
+    overworld_frame(gObjectEventPic_RedCastaway, 4, 4, 0),
+    overworld_frame(gObjectEventPic_RedCastaway, 4, 4, 1),
+    overworld_frame(gObjectEventPic_RedCastaway, 4, 4, 2),
+    overworld_frame(gObjectEventPic_RedCastaway, 4, 4, 3),
+    overworld_frame(gObjectEventPic_RedCastaway, 4, 4, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_GreenCastaway[] = {
+    overworld_frame(gObjectEventPic_GreenCastaway, 4, 4, 0),
+    overworld_frame(gObjectEventPic_GreenCastaway, 4, 4, 1),
+    overworld_frame(gObjectEventPic_GreenCastaway, 4, 4, 2),
+    overworld_frame(gObjectEventPic_GreenCastaway, 4, 4, 3),
+    overworld_frame(gObjectEventPic_GreenCastaway, 4, 4, 4),
+};

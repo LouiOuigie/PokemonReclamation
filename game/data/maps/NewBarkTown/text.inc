@@ -29,8 +29,21 @@ NewBarkTown_Text_NoPokemonTurnBack::
     .string "Wild POKéMON live in the tall grass\n"
     .string "on ROUTE 29.\p"
     .string "Without a POKéMON of your own, it\n"
-    .string "is too dangerous. PROF. ELM's\l"
-    .string "offer is waiting at the LAB.$"
+    .string "is too dangerous. Better go and\l"
+    .string "see PROF. ELM at his LAB first.$"
+
+NewBarkTown_Text_FisherFindsPlayer::
+    .string "FISHERMAN: Hey! Somebody's washed\n"
+    .string "up on the shore!\p"
+    .string "Are you all right? Can you hear me?\p"
+    .string "…Out cold. Hold on, now!\p"
+    .string "GOLD! GOLD! Come quick, and give\n"
+    .string "me a hand!$"
+
+NewBarkTown_Text_FisherOnYourFeet::
+    .string "Hey, you're back on your feet!\p"
+    .string "You gave me a real scare, lying\n"
+    .string "there on the shore like that.$"
 
 NewBarkTown_Text_GoldsHouseSign::
     .string "GOLD's house$"

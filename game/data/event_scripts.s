@@ -41,6 +41,7 @@
 #include "constants/mystery_gift.h"
 #include "constants/unown_puzzle.h"
 #include "constants/bug_contest.h"
+#include "constants/castaway.h"
 	.include "asm/macros.inc"
 	.include "asm/macros/event.inc"
 	.set FALSE, 0

@@ -216,7 +216,7 @@
 #define VAR_MASTERS_RIVAL_PLACE    0x40A2 // Pokémon Reclamation: the city whose GYM door GOLD waits at (MASTERS_PLACE_*), 0 nobody
 #define VAR_MAP_SCENE_MT_SILVER    0x40A3 // Pokémon Reclamation: how far up MT. SILVER the player is: 1 BRENDAN beaten, 2 MAY, 3 SILVER, 4 BLUE
 #define VAR_MASTERS_JOHTO          0x40A4 // Pokémon Reclamation: 1 since the summit JOHTO's trainers want another battle, 2 one of them has explained why
-#define VAR_0x40A5                 0x40A5
+#define VAR_CASTAWAY_SCENE         0x40A5 // Pokémon Reclamation: from the Theft to PROF. ELM (CASTAWAY_SCENE_*)
 #define VAR_0x40A6                 0x40A6
 #define VAR_0x40A7                 0x40A7
 #define VAR_0x40A8                 0x40A8

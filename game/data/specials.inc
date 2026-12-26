@@ -473,6 +473,8 @@ gSpecials::
 	def_special CountBeatenMastersLeaders
 	def_special BufferMastersLeadersLeft
 	def_special TheftTakeEverything
+	def_special SetPlayerCastaway
+	def_special DriftAshore
 	def_special BufferStolenPartyLead
 	def_special TheftReturnEverything
 	def_special UnownPuzzle

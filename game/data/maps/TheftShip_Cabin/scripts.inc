@@ -45,11 +45,12 @@ TheftShip_Cabin_EventScript_Theft::
 	msgbox TheftShip_Cabin_Text_MaxLeaving
 	closemessage
 	fadescreen FADE_TO_BLACK
-	fadedefaultbgm
+	fadenewbgm MUS_DUMMY
 	setflag FLAG_HIDE_THEFT_SHIP_ROCKETS
 	setflag FLAG_HIDE_VERMILION_CITY_PROF_OAK
 	delay 60
-	warp MAP_NEW_BARK_TOWN_ELMS_LAB, 6, 4
+	setvar VAR_CASTAWAY_SCENE, CASTAWAY_SCENE_SHORE
+	warp MAP_NEW_BARK_TOWN, 19, 9
 	waitstate
 	releaseall
 	end
