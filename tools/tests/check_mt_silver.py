@@ -4,7 +4,9 @@ Run (the MT. SILVER scenario): tools/reclamation.py build-playtest mtsilver, the
   tools/reclamation.py py tools/tests/check_mt_silver.py
 The west door opens, every trainer has the plan's team, BRENDAN, MAY and SILVER stop the player on every way up
 and let them by afterwards, a loss to BLUE leaves him waiting, and the first win leads through the Hall of Fame
-and the credits to PALLET TOWN, with the AURORA TICKET. Then BLUE again, and the League again, without credits.
+and the credits to PALLET TOWN, with the AURORA TICKET. BRENDAN, MAY and SILVER battle again before BLUE is beaten
+and, five levels higher, afterwards. Then BLUE again, and the League again, without credits. The Johto League has
+no Champion once the way to MT. SILVER is open, and has SILVER before.
 """
 import re, sys
 from reclamation import ROOT, map_name, defines, emu_run_line, flag_address, open_target, read
@@ -65,9 +67,10 @@ def scene() -> int:
     return emu.var(CONST['VAR_MAP_SCENE_MT_SILVER'])
 
 
-def fight(who: str, starter: int, move: int = 1) -> None:
+def fight(who: str, starter: int, move: int = 1, higher: int = 0) -> None:
     run('mash A 30 60', 'wait battle-menu 6000', 'shot')
-    check(f"{who}'s team {starter}", foes() == plan(who, starter), (foes(), plan(who, starter)))
+    team = [(name, level + higher) for name, level in plan(who, starter)]
+    check(f"{who}'s team {starter}{f', {higher} levels higher' if higher else ''}", foes() == team, (foes(), team))
     run(f'win 60000 move {move}')
 
 
@@ -78,6 +81,34 @@ def meet(who: str, starter: int, state: int, place: str, walk: str) -> None:
     fight(who, starter)
     run('mash B 40 60', 'shot')
     check(f'{who} is beaten ({place}) and the player can walk', scene() == state + 1 and emu.in_overworld(), scene())
+
+
+def again(state: int, starter: int) -> None:
+    """BRENDAN, MAY and SILVER, beaten before: NO, then YES."""
+    for who, place, x, y in (('Brendan', 'MtSilver_1F', 14, 3), ('May', 'MtSilver_2F', 12, 6), ('Silver', 'MtSilver_3F', 9, 20)):
+        run('warp MtSilver_PokemonCenter_1F 7 4', 'frames 60', 'press UP', 'press A 4 60', 'mash A 20 40', 'mash B 12 40')     # PP
+        run(f'setvar VAR_MAP_SCENE_MT_SILVER {state}', f"setvar {'VAR_JOHTO_STARTER' if who == 'Silver' else 'VAR_STARTER_MON'} {starter}",
+            f'warp {place} {x} {y + 1}', 'frames 60', 'press UP', 'press A 4 90', 'shot', 'mash B 12 60')
+        check(f'{who} takes NO for an answer ({state})', emu.in_overworld() and at() == (place, x, y + 1), at())
+        run('press UP', 'press A 4 60')
+        fight(who, starter, 1, 5 if state == 4 else 0)
+        run('mash B 20 60', 'shot')
+        check(f'{who} stays for more ({state})', at() == (place, x, y + 1) and emu.in_overworld() and scene() == state, at())
+
+
+def johto_champion(masters: int, battle: bool) -> None:
+    """Into the Johto Champion's room, with or without SILVER's battle, and on to the Plateau's lobby."""
+    # LANCE may still be saying in the lobby where BLUE is
+    run('frames 300', 'mash B 60 60', f'setvar VAR_MASTERS_LEAGUE {masters}', 'warp JohtoLeague_ChampionsRoom 0', 'frames 400', 'shot')
+    if battle:
+        run('mash A 40 60', 'wait battle-menu 6000', 'shot', 'win 60000 move 1')
+    for i in range(120):                # without the battle: a battle would never end, A alone does not win it
+        run('mash A 4 60')
+        if i in (2, 5, 8):
+            run('shot')
+        if at()[0] == 'IndigoPlateau_PokemonCenter_1F':
+            break
+    check(f"the Johto League {'with' if battle else 'without'} SILVER ends in the lobby", at()[0] == 'IndigoPlateau_PokemonCenter_1F', at())
 
 
 emu, _ = open_target('playtest')
@@ -110,6 +141,7 @@ with emu:
         meet('Silver', i, 2, place, 'walk up 1')
         run('setvar VAR_REPEL_STEP_COUNT 200', 'walk right 1' if x == 9 else 'walk left 1', 'walk up 14')
         check('SILVER lets the player by', at()[2] <= 14, at())
+    again(3, 2)
     # KAZ and TORU: BLUE's first and rematch teams of FireRed, as they were against this player's starter
     for who, his, place, key in (('Kaz', 'ChampionFirst', 'MtSilver_1F 14 15', 'LEFT'), ('Toru', 'ChampionRematch', 'MtSilver_2F 7 9', 'RIGHT')):
         for starter, rival in enumerate(('Charmander', 'Bulbasaur', 'Squirtle')):
@@ -170,6 +202,7 @@ with emu:
         fight('Blue', starter, 3)                       # not FLAMETHROWER: FLAREON has FLASH FIRE
         run('mash B 20 60', 'shot')
         check('and BLUE stays for more', at() == ('MtSilver_3F', 9, 11) and emu.in_overworld(), at())
+    again(4, 1)
     run('warp PokemonLeague_HallOfFame 5 12')
     for i in range(60):
         run('mash A 4 60')
@@ -178,4 +211,6 @@ with emu:
         if at()[0] in ('IndigoPlateau_PokemonCenter_1F', 'IndigoPlateau_Exterior'):
             break
     check('the League again ends in the lobby', at()[0] == 'IndigoPlateau_PokemonCenter_1F' and emu.var(CONST['VAR_MASTERS_LEAGUE']) == 6, at())
+    johto_champion(3, True)     # until MT. SILVER is open he is the Champion
+    johto_champion(4, False)
 sys.exit(1 if bad else 0)

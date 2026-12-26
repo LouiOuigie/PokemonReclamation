@@ -50,14 +50,24 @@ JohtoLeague_KarensRoom_EventScript_Karen::
 	clearflag FLAG_TEMP_5
 	setflag FLAG_DEFEATED_LANCE
 	call PokemonLeague_EventScript_OpenDoor
-	msgbox JohtoLeague_KarensRoom_Text_PostBattle
+	call JohtoLeague_KarensRoom_EventScript_SaysGoOn
 	release
 	end
 
 JohtoLeague_KarensRoom_EventScript_PostBattle::
-	msgbox JohtoLeague_KarensRoom_Text_PostBattle
+	call JohtoLeague_KarensRoom_EventScript_SaysGoOn
 	release
 	end
+
+JohtoLeague_KarensRoom_EventScript_SaysGoOn::
+	goto_if_ge VAR_MASTERS_LEAGUE, 4, JohtoLeague_KarensRoom_EventScript_NoChampion
+	msgbox JohtoLeague_KarensRoom_Text_PostBattle
+	return
+
+@ SILVER is on MT. SILVER
+JohtoLeague_KarensRoom_EventScript_NoChampion::
+	msgbox JohtoLeague_KarensRoom_Text_NoChampion
+	return
 
 JohtoLeague_KarensRoom_EventScript_Battle::
 	trainerbattle_no_intro TRAINER_ELITE_FOUR_KAREN, JohtoLeague_KarensRoom_Text_Defeat

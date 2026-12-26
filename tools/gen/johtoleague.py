@@ -229,7 +229,7 @@ def gen_johto_league(argv: Sequence[str] = ()) -> None:
                    [obj(gfx, 6, 5, f'JohtoLeague_{NAMES[key]}_EventScript_{who}') | {"elevation": 3}],
                    [warp(6, 15 if own else 12, *back), warp(6, 2, on, 0)])
     league_map('champions_room', 'LAYOUT_POKEMON_LEAGUE_CHAMPIONS_ROOM', 'MUS_VICTORY_ROAD', 'MAP_BATTLE_SCENE_NORMAL',
-               [obj('SILVER', 6, 8, '0x0') | {"elevation": 3, "local_id": "LOCALID_JOHTO_CHAMPIONS_ROOM_SILVER"},
+               [obj('SILVER', 6, 8, '0x0', flag='FLAG_TEMP_6') | {"elevation": 3, "local_id": "LOCALID_JOHTO_CHAMPIONS_ROOM_SILVER"},
                 obj('PROF_OAK', 6, 15, '0x0', 'FACE_UP', flag='FLAG_HIDE_OAK_IN_CHAMP_ROOM')
                 | {"elevation": 0, "local_id": "LOCALID_JOHTO_CHAMPIONS_ROOM_PROF_OAK"}],
                [warp(6, 19, 'MAP_JOHTO_LEAGUE_KARENS_ROOM', 1) | {"elevation": 3},

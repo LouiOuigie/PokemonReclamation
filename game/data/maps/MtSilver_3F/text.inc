@@ -28,6 +28,27 @@ MtSilver_3F_Text_SilverLater::
     .string "SILVER: He's straight ahead. Go.\p"
     .string "And {PLAYER}? Don't you dare lose.$"
 
+MtSilver_3F_Text_SilverAgainFirst::
+    .string "SILVER: Still here? {RIVAL} won't\n"
+    .string "get any weaker.\p"
+    .string "…But neither will I. Battle me\n"
+    .string "again?$"
+
+MtSilver_3F_Text_SilverAgain::
+    .string "SILVER: …You didn't lose. Good.\p"
+    .string "Then the one to beat is still you.\n"
+    .string "Battle me again?$"
+
+MtSilver_3F_Text_SilverAgainYes::
+    .string "SILVER: Don't hold back. I'd know.$"
+
+MtSilver_3F_Text_SilverAgainAfter::
+    .string "SILVER: …Next time. I mean it.$"
+
+MtSilver_3F_Text_SilverNotNow::
+    .string "SILVER: Fine. I can wait. I've\n"
+    .string "learned how.$"
+
 MtSilver_3F_Text_BlueBack::
     .string "{RIVAL}: …You can see PALLET TOWN\n"
     .string "from up here. On a clear day.$"

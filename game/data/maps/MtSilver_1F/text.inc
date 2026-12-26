@@ -72,3 +72,27 @@ MtSilver_1F_Text_BrendanLater::
     .string "she'll say to you.\p"
     .string "Go on! Don't keep {RIVAL}\n"
     .string "waiting.$"
+
+MtSilver_1F_Text_BrendanAgainFirst::
+    .string "BRENDAN: {PLAYER}! Warming up for\n"
+    .string "{RIVAL}?\p"
+    .string "DEOXYS and I could use another\n"
+    .string "battle. How about it?$"
+
+MtSilver_1F_Text_BrendanAgain::
+    .string "BRENDAN: {PLAYER}! So {RIVAL} lost\n"
+    .string "after all?\p"
+    .string "DEOXYS keeps looking at you. I think\n"
+    .string "it wants another battle. Do you?$"
+
+MtSilver_1F_Text_BrendanAgainYes::
+    .string "BRENDAN: Great! We've been training\n"
+    .string "since you went by!$"
+
+MtSilver_1F_Text_BrendanAgainAfter::
+    .string "BRENDAN: Still not enough! We'll be\n"
+    .string "here if you want another.$"
+
+MtSilver_1F_Text_BrendanNotNow::
+    .string "BRENDAN: That's fine. We'll watch\n"
+    .string "the stars until you're ready.$"

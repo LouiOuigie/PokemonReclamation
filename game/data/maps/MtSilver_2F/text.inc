@@ -68,3 +68,27 @@ MtSilver_2F_Text_MayLater::
     .string "hasn't said a word all day.\p"
     .string "When you see {RIVAL}, win! Then tell\n"
     .string "me all about it!$"
+
+MtSilver_2F_Text_MayAgainFirst::
+    .string "MAY: {PLAYER}! I was just starting\n"
+    .string "to remember my speech!\p"
+    .string "Want to have another battle before\n"
+    .string "you see {RIVAL}?$"
+
+MtSilver_2F_Text_MayAgain::
+    .string "MAY: {PLAYER}! You beat {RIVAL}!\n"
+    .string "I heard the cheering from here!\p"
+    .string "Well, it was me cheering. Want to\n"
+    .string "have another battle?$"
+
+MtSilver_2F_Text_MayAgainYes::
+    .string "MAY: Yes! And this time I remember\n"
+    .string "my speech! …No, it's gone.$"
+
+MtSilver_2F_Text_MayAgainAfter::
+    .string "MAY: Aww! But it's fun every time.\n"
+    .string "Come back soon!$"
+
+MtSilver_2F_Text_MayNotNow::
+    .string "MAY: Okay! I'll work on my speech\n"
+    .string "until you come back.$"

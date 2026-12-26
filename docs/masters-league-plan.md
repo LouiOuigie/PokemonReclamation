@@ -13,7 +13,7 @@ Version 2 (README.md) worked out with the project owner over four rounds of ques
 7. **MT. SILVER:** after Crystal (ROUTE 28, a POKéMON CENTER at the foot, three cave rooms; the League gate gets its west door). Three trainers carry BLUE's older teams, about six more are strong trainers, then BRENDAN, MAY and SILVER. BLUE is at the top.
 8. **The end:** a second Hall of Fame entry, the credits, the title POKéMON MASTER, and the AURORA TICKET (the owner's choice) for DEOXYS on BIRTH ISLAND.
 
-A loss is a normal whiteout; the opponent waits. Afterwards every Leader, the League and BLUE can be fought again without limit, and the VS SEEKER brings ordinary trainers back at their new levels.
+A loss is a normal whiteout; the opponent waits. Afterwards every Leader, the League, BLUE, and BRENDAN, MAY and SILVER on MT. SILVER can be fought again without limit, and the VS SEEKER brings ordinary trainers back at their new levels.
 
 ## Levels (strongest Pokémon)
 
@@ -25,7 +25,7 @@ A loss is a normal whiteout; the opponent waits. Afterwards every Leader, the Le
 | Elite Four | 82 to 92 (strongest 86, 88, 90, 92) |
 | GOLD, Champion | 94 (above LANCE) |
 | Mt. Silver trainers (wild Pokémon 60 to 70) | 85 to 90 |
-| BRENDAN, MAY, SILVER there | 91 to 93 |
+| BRENDAN, MAY, SILVER there | 91 to 93; 96 to 98 once BLUE is beaten |
 | BLUE | 92 to 100 |
 
 **Three levels up** (the owner, 2026-12-26): the eight Leaders were at 70 to 77, but the Champion's rematch and OAK's Send-off already reach 75, so most Leaders were no higher than battles already won. GOLD, BRENDAN and MAY in Kanto (72, 74, 76) and Hoenn's Leaders in the Gyms (63 to 69) and LEAF (75, 82) rose with them.
@@ -579,7 +579,8 @@ Not shown: GIOVANNI (his arrival at the summit is the surprise), and KOGA and BR
 4. MT. SILVER, BLUE and the ending. **Built 2026-12-20.** The agent's choices:
    - The way there: LANCE is in the Plateau's lobby after the win over GOLD and says that BLUE was seen climbing MT. SILVER; the gate below JOHTO's VICTORY ROAD then opens its west door. The POKéMON CENTER at the mountain's foot is a FLY point on JOHTO's map.
    - The nine trainers (IV 24, no EVs, VS SEEKER rematches two levels higher): CORWIN and SABINE (85) on ROUTE 28, TORIN (86) outside, BRAM (86), KAZ (87) and GIDEON (87) in Room 1, GARY (88), YSOLDE (88) and TORU (90) in Room 2. KAZ, GARY and TORU (a rival who has one of these names shares it with the trainer: fine by the project owner, 2026-12-22) (three of the names FireRed offers for the rival; the owner, 2026-12-21; they were ANSEL, ODETTE and DORIAN, and GARY became a man) carry BLUE's teams of FireRed's first Champion battle, Yellow and the FireRed rematch, and say so. KAZ's and TORU's are the versions BLUE had against the player's own starter (the owner's, 2026-12-20).
-   - BRENDAN, MAY and SILVER each guard the way up (Rooms 1, 2 and 3), lost to BLUE before the player came, heal the player's team when beaten, and stay to talk. They battle once.
+   - BRENDAN, MAY and SILVER each guard the way up (Rooms 1, 2 and 3), lost to BLUE before the player came, heal the player's team when beaten, and stay. **They battle again** as often as asked, as soon as they are beaten once; when BLUE is beaten their teams are five levels higher (the owner, 2026-12-26; the five levels and the words are the agent's), just under BLUE's 100.
+   - **The Johto League has no Champion once MT. SILVER is open** (the owner, 2026-12-26): SILVER cannot be in both places with two teams. KAREN is the last battle, SILVER's room is empty, and OAK walks in, says why and leads the player to the Hall of Fame. Until GOLD is beaten SILVER is still Champion there.
    - The last win: BLUE names the player POKéMON MASTER, LANCE does so again in the Hall of Fame, the credits roll, and CONTINUE starts in PALLET TOWN. The League's attendant uses the title from then on.
    - The LEAGUE no longer gives the AURORA TICKET at the first Hall of Fame (FireRed 1.1 does); it still gives the MYSTIC TICKET. A game that already has the ticket hears another line from BLUE.
    - The celebrity on ROUTE 28 gives TM15 HYPER BEAM, which had no place yet, for Crystal's STEEL WING, which is given elsewhere.

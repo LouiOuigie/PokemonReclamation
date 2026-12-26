@@ -1,0 +1,31 @@
+# SILVER, beaten once, offers another battle: before BLUE is beaten (his ace 93) and after (98).
+# tools/reclamation.py build-playtest mtsilver, then: tools/reclamation.py emu run playtest --script THIS --no-save --sheet --video
+frames 300
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+setvar VAR_MAP_SCENE_MT_SILVER 3
+warp MtSilver_3F 9 21
+frames 60
+press UP
+clip
+press A 4 120
+shot
+press A 4 120
+shot
+mash A 10 60
+wait battle-menu 6000
+r8 gEnemyParty+0x248
+shot
+clip end
+win 60000 move 1
+mash B 20 60
+setvar VAR_MAP_SCENE_MT_SILVER 4
+press UP
+press A 4 120
+shot
+press A 4 120
+shot
+mash A 10 60
+wait battle-menu 6000
+r8 gEnemyParty+0x248
+shot

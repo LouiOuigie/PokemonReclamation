@@ -51,9 +51,42 @@ MtSilver_3F_EventScript_SilverBlaziken::
 	trainerbattle_no_intro TRAINER_SILVER_MT_SILVER_BLAZIKEN, MtSilver_3F_Text_SilverDefeat
 	return
 
+@ Beaten once, he battles again as often as asked: five levels higher once BLUE is beaten (StrengthenMastersLeagueParty).
 MtSilver_3F_EventScript_Silver::
-	msgbox MtSilver_3F_Text_SilverLater, MSGBOX_NPC
+	lock
+	faceplayer
+	call_if_lt VAR_MAP_SCENE_MT_SILVER, 4, MtSilver_3F_EventScript_SilverAsksFirst
+	call_if_ge VAR_MAP_SCENE_MT_SILVER, 4, MtSilver_3F_EventScript_SilverAsks
+	goto_if_eq VAR_RESULT, NO, MtSilver_3F_EventScript_SilverNotNow
+	msgbox MtSilver_3F_Text_SilverAgainYes
+	call_if_eq VAR_JOHTO_STARTER, 0, MtSilver_3F_EventScript_SilverSwampert
+	call_if_eq VAR_JOHTO_STARTER, 1, MtSilver_3F_EventScript_SilverSceptile
+	call_if_eq VAR_JOHTO_STARTER, 2, MtSilver_3F_EventScript_SilverBlaziken
+	msgbox MtSilver_3F_Text_SilverAgainAfter
+	release
 	end
+
+MtSilver_3F_EventScript_SilverAsksFirst::
+	msgbox MtSilver_3F_Text_SilverAgainFirst, MSGBOX_YESNO
+	return
+
+MtSilver_3F_EventScript_SilverAsks::
+	msgbox MtSilver_3F_Text_SilverAgain, MSGBOX_YESNO
+	return
+
+MtSilver_3F_EventScript_SilverNotNow::
+	call_if_lt VAR_MAP_SCENE_MT_SILVER, 4, MtSilver_3F_EventScript_SilverSaysGoOn
+	call_if_ge VAR_MAP_SCENE_MT_SILVER, 4, MtSilver_3F_EventScript_SilverSaysNotNow
+	release
+	end
+
+MtSilver_3F_EventScript_SilverSaysGoOn::
+	msgbox MtSilver_3F_Text_SilverLater
+	return
+
+MtSilver_3F_EventScript_SilverSaysNotNow::
+	msgbox MtSilver_3F_Text_SilverNotNow
+	return
 
 MtSilver_3F_Movement_SilverRightDown::
 	walk_right

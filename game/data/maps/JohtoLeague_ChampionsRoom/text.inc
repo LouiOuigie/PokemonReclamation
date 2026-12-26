@@ -57,6 +57,16 @@ JohtoLeague_ChampionsRoom_Text_SilverReply::
     .string "{PLAYER}. I'll keep training.\n"
     .string "Next time, this seat stays mine.$"
 
+JohtoLeague_ChampionsRoom_Text_OakEmptySeat::
+    .string "OAK: You won't find SILVER here.\n"
+    .string "He gave up his seat and went to\l"
+    .string "train on MT. SILVER.\p"
+    .string "A seat was no use to him, he said,\n"
+    .string "while there were stronger TRAINERS\l"
+    .string "to battle.\p"
+    .string "So KAREN was the last one, and you\n"
+    .string "are JOHTO's CHAMPION once more!$"
+
 JohtoLeague_ChampionsRoom_Text_OakComeWithMe::
     .string "OAK: {PLAYER}!\n"
     .string "Come with me!$"

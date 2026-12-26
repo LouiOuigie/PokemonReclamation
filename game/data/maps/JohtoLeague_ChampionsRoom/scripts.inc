@@ -1,10 +1,21 @@
 @ Pokémon Reclamation: the Johto League's Champion is SILVER (ADR 0009), in FireRed's Champion's room.
 @ The scene is FireRed's with its own people and words; its movements are FireRed's.
 JohtoLeague_ChampionsRoom_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, JohtoLeague_ChampionsRoom_OnTransition
 	map_script MAP_SCRIPT_ON_WARP_INTO_MAP_TABLE, JohtoLeague_ChampionsRoom_OnWarp
 	map_script MAP_SCRIPT_ON_RESUME, JohtoLeague_ChampionsRoom_OnResume
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, JohtoLeague_ChampionsRoom_OnFrame
 	.byte 0
+
+@ Once the way to MT. SILVER is open (VAR_MASTERS_LEAGUE 4), SILVER is there and nobody has this seat (the project
+@ owner, 2026-12-26): KAREN was the last battle, and OAK says so.
+JohtoLeague_ChampionsRoom_OnTransition::
+	call_if_ge VAR_MASTERS_LEAGUE, 4, JohtoLeague_ChampionsRoom_EventScript_HideSilver
+	end
+
+JohtoLeague_ChampionsRoom_EventScript_HideSilver::
+	setflag FLAG_TEMP_6
+	return
 
 JohtoLeague_ChampionsRoom_OnResume::
 	setvar VAR_0x8004, 4
@@ -36,6 +47,7 @@ JohtoLeague_ChampionsRoom_EventScript_EnterRoom::
 	applymovement LOCALID_PLAYER, PokemonLeague_ChampionsRoom_Movement_PlayerEnter
 	waitmovement 0
 	delay 20
+	goto_if_ge VAR_MASTERS_LEAGUE, 4, JohtoLeague_ChampionsRoom_EventScript_EmptySeat
 	msgbox JohtoLeague_ChampionsRoom_Text_Intro
 	setflag FLAG_TEMP_3
 	setflag FLAG_TEMP_5
@@ -64,6 +76,7 @@ JohtoLeague_ChampionsRoom_EventScript_EnterRoom::
 	msgbox JohtoLeague_ChampionsRoom_Text_OakToSilver
 	msgbox JohtoLeague_ChampionsRoom_Text_SilverReply
 	closemessage
+JohtoLeague_ChampionsRoom_EventScript_ToHallOfFame::
 	applymovement LOCALID_JOHTO_CHAMPIONS_ROOM_PROF_OAK, Common_Movement_WalkInPlaceFasterDown
 	waitmovement 0
 	delay 20
@@ -78,6 +91,23 @@ JohtoLeague_ChampionsRoom_EventScript_EnterRoom::
 	waitstate
 	releaseall
 	end
+
+JohtoLeague_ChampionsRoom_EventScript_EmptySeat::
+	delay 60
+	setflag FLAG_DEFEATED_CHAMP
+	playbgm MUS_SLOW_PALLET, 0
+	addobject LOCALID_JOHTO_CHAMPIONS_ROOM_PROF_OAK
+	msgbox JohtoLeague_ChampionsRoom_Text_OakPlayer
+	closemessage
+	applymovement LOCALID_PLAYER, PokemonLeague_ChampionsRoom_Movement_PlayerWatchOakEnter
+	applymovement LOCALID_JOHTO_CHAMPIONS_ROOM_PROF_OAK, PokemonLeague_ChampionsRoom_Movement_OakEnter
+	waitmovement 0
+	delay 25
+	applymovement LOCALID_JOHTO_CHAMPIONS_ROOM_PROF_OAK, Common_Movement_WalkInPlaceFasterRight
+	waitmovement 0
+	msgbox JohtoLeague_ChampionsRoom_Text_OakEmptySeat
+	closemessage
+	goto JohtoLeague_ChampionsRoom_EventScript_ToHallOfFame
 
 JohtoLeague_ChampionsRoom_EventScript_BattleSwampert::
 	goto_if_unset FLAG_LOCKOUT_ACTIVE, JohtoLeague_ChampionsRoom_EventScript_RematchSwampert

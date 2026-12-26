@@ -1,0 +1,40 @@
+# The Johto League once the way to MT. SILVER is open: SILVER's seat is empty, OAK walks in and explains.
+# tools/reclamation.py build-playtest mtsilver, then: tools/reclamation.py emu run playtest --script THIS --no-save --sheet --video
+frames 300
+setvar VAR_MASTERS_LEAGUE 4
+setflag FLAG_DEFEATED_LANCE
+warp JohtoLeague_KarensRoom 6 6
+frames 60
+press UP
+press A 4 120
+shot
+press A 4 120
+shot
+press A 4 120
+shot
+mash B 6 60
+clip
+warp JohtoLeague_ChampionsRoom 0
+frames 340
+shot
+frames 100
+shot
+press A 4 20
+frames 300
+shot
+press A 4 120
+shot
+press A 4 120
+shot
+press A 4 120
+shot
+press A 4 120
+shot
+press A 4 120
+shot
+press A 4 120
+shot
+clip end
+mash A 40 90
+state
+shot

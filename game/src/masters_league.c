@@ -74,6 +74,15 @@ static const u16 sFullEvTrainers[] = {
     TRAINER_BLUE_MT_SILVER_CHARMANDER,
 };
 
+// BRENDAN, MAY and SILVER on MT. SILVER battle as often as asked; once BLUE is beaten they have trained, to just under his level.
+#define MT_SILVER_REMATCH_BOOST 5
+
+static bool8 IsStrongerMtSilverRival(u16 trainerId)
+{
+    return trainerId >= TRAINER_BRENDAN_MT_SILVER_BULBASAUR && trainerId <= TRAINER_SILVER_MT_SILVER_BLAZIKEN
+        && VarGet(VAR_MAP_SCENE_MT_SILVER) >= 4;
+}
+
 static bool8 HasFullEvs(u16 trainerId)
 {
     u32 i;
@@ -178,7 +187,7 @@ static void MakeTrainerMonShiny(struct Pokemon *mon)
 
 void StrengthenMastersLeagueParty(struct Pokemon *party, u16 trainerId, u8 count)
 {
-    u32 i, j, personality;
+    u32 i, j, personality, exp;
     u8 ev = MASTERS_EV, top = 0, behind;
 
     if (HasFullEvs(trainerId))
@@ -187,6 +196,12 @@ void StrengthenMastersLeagueParty(struct Pokemon *party, u16 trainerId, u8 count
         {
             if (trainerId == TRAINER_ELITE_FOUR_LANCE_MASTERS && GetMonData(&party[i], MON_DATA_SPECIES) == SPECIES_RAYQUAZA)
                 MakeTrainerMonShiny(&party[i]);
+            if (IsStrongerMtSilverRival(trainerId))
+            {
+                exp = gExperienceTables[gSpeciesInfo[GetMonData(&party[i], MON_DATA_SPECIES)].growthRate]
+                                       [GetMonData(&party[i], MON_DATA_LEVEL) + MT_SILVER_REMATCH_BOOST];
+                SetMonData(&party[i], MON_DATA_EXP, &exp);  // CalculateMonStats, below, takes the level from it
+            }
             for (j = 0; j < NUM_STATS; j++)
                 SetMonData(&party[i], MON_DATA_HP_EV + j, &ev);
             CalculateMonStats(&party[i]);

@@ -74,9 +74,42 @@ MtSilver_2F_EventScript_MayCharmander::
 	trainerbattle_no_intro TRAINER_MAY_MT_SILVER_CHARMANDER, MtSilver_2F_Text_MayDefeat
 	return
 
+@ Beaten once, she battles again as often as asked: five levels higher once BLUE is beaten (StrengthenMastersLeagueParty).
 MtSilver_2F_EventScript_May::
-	msgbox MtSilver_2F_Text_MayLater, MSGBOX_NPC
+	lock
+	faceplayer
+	call_if_lt VAR_MAP_SCENE_MT_SILVER, 4, MtSilver_2F_EventScript_MayAsksFirst
+	call_if_ge VAR_MAP_SCENE_MT_SILVER, 4, MtSilver_2F_EventScript_MayAsks
+	goto_if_eq VAR_RESULT, NO, MtSilver_2F_EventScript_MayNotNow
+	msgbox MtSilver_2F_Text_MayAgainYes
+	call_if_eq VAR_STARTER_MON, 0, MtSilver_2F_EventScript_MayBulbasaur
+	call_if_eq VAR_STARTER_MON, 1, MtSilver_2F_EventScript_MaySquirtle
+	call_if_eq VAR_STARTER_MON, 2, MtSilver_2F_EventScript_MayCharmander
+	msgbox MtSilver_2F_Text_MayAgainAfter
+	release
 	end
+
+MtSilver_2F_EventScript_MayAsksFirst::
+	msgbox MtSilver_2F_Text_MayAgainFirst, MSGBOX_YESNO
+	return
+
+MtSilver_2F_EventScript_MayAsks::
+	msgbox MtSilver_2F_Text_MayAgain, MSGBOX_YESNO
+	return
+
+MtSilver_2F_EventScript_MayNotNow::
+	call_if_lt VAR_MAP_SCENE_MT_SILVER, 4, MtSilver_2F_EventScript_MaySaysGoOn
+	call_if_ge VAR_MAP_SCENE_MT_SILVER, 4, MtSilver_2F_EventScript_MaySaysNotNow
+	release
+	end
+
+MtSilver_2F_EventScript_MaySaysGoOn::
+	msgbox MtSilver_2F_Text_MayLater
+	return
+
+MtSilver_2F_EventScript_MaySaysNotNow::
+	msgbox MtSilver_2F_Text_MayNotNow
+	return
 
 MtSilver_2F_Movement_MayStepsLeft::
 	walk_left

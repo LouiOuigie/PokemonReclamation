@@ -16,6 +16,6 @@ JohtoLeague_AndrewsRoom_Text_PostBattle::
     .string "That was a plain, honest win.\n"
     .string "The best kind there is.\p"
     .string "One more stands before the\n"
-    .string "CHAMPION. Her room is dark.\p"
+    .string "CHAMPION's seat. Her room is dark.\p"
     .string "Mind your step.$"
 

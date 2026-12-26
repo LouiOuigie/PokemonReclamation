@@ -67,9 +67,42 @@ MtSilver_1F_EventScript_BrendanCharmander::
 	trainerbattle_no_intro TRAINER_BRENDAN_MT_SILVER_CHARMANDER, MtSilver_1F_Text_BrendanDefeat
 	return
 
+@ Beaten once, he battles again as often as asked: five levels higher once BLUE is beaten (StrengthenMastersLeagueParty).
 MtSilver_1F_EventScript_Brendan::
-	msgbox MtSilver_1F_Text_BrendanLater, MSGBOX_NPC
+	lock
+	faceplayer
+	call_if_lt VAR_MAP_SCENE_MT_SILVER, 4, MtSilver_1F_EventScript_BrendanAsksFirst
+	call_if_ge VAR_MAP_SCENE_MT_SILVER, 4, MtSilver_1F_EventScript_BrendanAsks
+	goto_if_eq VAR_RESULT, NO, MtSilver_1F_EventScript_BrendanNotNow
+	msgbox MtSilver_1F_Text_BrendanAgainYes
+	call_if_eq VAR_STARTER_MON, 0, MtSilver_1F_EventScript_BrendanBulbasaur
+	call_if_eq VAR_STARTER_MON, 1, MtSilver_1F_EventScript_BrendanSquirtle
+	call_if_eq VAR_STARTER_MON, 2, MtSilver_1F_EventScript_BrendanCharmander
+	msgbox MtSilver_1F_Text_BrendanAgainAfter
+	release
 	end
+
+MtSilver_1F_EventScript_BrendanAsksFirst::
+	msgbox MtSilver_1F_Text_BrendanAgainFirst, MSGBOX_YESNO
+	return
+
+MtSilver_1F_EventScript_BrendanAsks::
+	msgbox MtSilver_1F_Text_BrendanAgain, MSGBOX_YESNO
+	return
+
+MtSilver_1F_EventScript_BrendanNotNow::
+	call_if_lt VAR_MAP_SCENE_MT_SILVER, 4, MtSilver_1F_EventScript_BrendanSaysGoOn
+	call_if_ge VAR_MAP_SCENE_MT_SILVER, 4, MtSilver_1F_EventScript_BrendanSaysNotNow
+	release
+	end
+
+MtSilver_1F_EventScript_BrendanSaysGoOn::
+	msgbox MtSilver_1F_Text_BrendanLater
+	return
+
+MtSilver_1F_EventScript_BrendanSaysNotNow::
+	msgbox MtSilver_1F_Text_BrendanNotNow
+	return
 
 MtSilver_1F_Movement_BrendanDownLeft::
 	walk_down

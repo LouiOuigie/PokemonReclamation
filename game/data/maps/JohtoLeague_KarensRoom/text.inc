@@ -21,3 +21,8 @@ JohtoLeague_KarensRoom_Text_PostBattle::
     .string "You have done it with two teams.\n"
     .string "Go on. The CHAMPION is waiting.$"
 
+JohtoLeague_KarensRoom_Text_NoChampion::
+    .string "Our CHAMPION left for MT. SILVER.\n"
+    .string "He never did like sitting still.\p"
+    .string "So there's nobody after me. Go on.\n"
+    .string "The HALL OF FAME is yours.$"
