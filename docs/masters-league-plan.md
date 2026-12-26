@@ -265,7 +265,7 @@ The owner gave her Pokémon in no order; the agent made METAGROSS her ace.
 
 **Gold**
 
-In KANTO he has the team of his VICTORY ROAD battle, with the same items and moves, at level 67 to 72: UMBREON 67, PIDGEOT 68, SUDOWOODO 69, HERACROSS 70, POLITOED 71, his JOHTO starter 72 (the one he had there). The team below is for his second battle, as Champion, and must be a surprise: nothing he or anyone says before it may mention HO-OH (the owner, 2026-12-18).
+In KANTO he has the team of his VICTORY ROAD battle, with the same items and moves, at level 67 to 72: UMBREON 67, PIDGEOT 68, SUDOWOODO 69, HERACROSS 70, POLITOED 71, his JOHTO starter 72 (the one he had there). The team below is for his second battle, as Champion, and must be a surprise: nothing he or anyone says before it may mention HO-OH (the owner, 2026-12-18). GIOVANNI, beaten the first time, hints that somebody is ahead without naming him: "You are the second to get this far. The first was in a hurry." (the owner, 2026-12-26).
 
 | Pokémon | Champion | Item | Moves |
 |---|---|---|---|

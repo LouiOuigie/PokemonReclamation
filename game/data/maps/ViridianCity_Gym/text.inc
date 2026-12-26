@@ -202,8 +202,11 @@ ViridianCity_Gym_Text_GiovanniMastersAfter::
     .string "stopped before today.\p"
     .string "I thought strength was something\n"
     .string "to own. You always knew better.\p"
-    .string "That is all eight of us. LANCE will\n"
-    .string "be waiting at the INDIGO PLATEAU.\p"
+    .string "That is all eight of us. You are the\n"
+    .string "second to get this far. The first\l"
+    .string "was in a hurry.\p"
+    .string "LANCE will be waiting at the INDIGO\n"
+    .string "PLATEAU.\p"
     .string "Take this. It is the last thing I\n"
     .string "have to teach you.$"
 
