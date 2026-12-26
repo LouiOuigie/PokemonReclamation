@@ -20,13 +20,15 @@ A loss is a normal whiteout; the opponent waits. Afterwards every Leader, the Le
 | Stage | Level |
 |---|---|
 | Ordinary Kanto trainers | 50 near Pallet to the mid-60s on Victory Road |
-| Eight Leaders | 70 to 77 |
-| GOLD, BRENDAN, MAY in Kanto | 72, 74, 76 |
+| Eight Leaders | 73 to 80 |
+| GOLD, BRENDAN, MAY in Kanto | 75, 77, 79 |
 | Elite Four | 82 to 92 (strongest 86, 88, 90, 92) |
 | GOLD, Champion | 94 (above LANCE) |
 | Mt. Silver trainers (wild Pokémon 60 to 70) | 85 to 90 |
 | BRENDAN, MAY, SILVER there | 91 to 93 |
 | BLUE | 92 to 100 |
+
+**Three levels up** (the owner, 2026-12-26): the eight Leaders were at 70 to 77, but the Champion's rematch and OAK's Send-off already reach 75, so most Leaders were no higher than battles already won. GOLD, BRENDAN and MAY in Kanto (72, 74, 76) and Hoenn's Leaders in the Gyms (63 to 69) and LEAF (75, 82) rose with them.
 
 **EXP** is unchanged. Estimate (medium-fast growth, trainers fully evolved at level 57, a team of six sharing evenly): Kanto's 263 ordinary trainers (643 Pokémon) and the eight Leaders once take a team from 63 to about 79, or from 70 to about 84. From 90 to 100 is the slow stretch: about 13 runs of the League without Mt. Silver's trainers.
 
@@ -46,95 +48,95 @@ Check: `tools/tests/check_johto_trainers.py`, which battles all 207.
 
 ## The Leaders' teams
 
-The owner's spreadsheet, in its order, the ace last. Changes agreed: CRADILY has GIGA DRAIN and RECOVER for SUNNY DAY and SOLARBEAM (they would undo TYRANITAR's sandstorm, which is why it leads); SABRINA has SLOWBRO for STARMIE; TYPHLOSION keeps THUNDERPUNCH (legal in Emerald); LUGIA keeps AEROBLAST, two levels early. KOGA has no legendary.
+The owner's spreadsheet, in its order, the ace last. Changes agreed: CRADILY has GIGA DRAIN and RECOVER for SUNNY DAY and SOLARBEAM (they would undo TYRANITAR's sandstorm, which is why it leads); SABRINA has SLOWBRO for STARMIE; TYPHLOSION keeps THUNDERPUNCH (legal in Emerald); LUGIA keeps AEROBLAST. KOGA has no legendary.
 
 **Brock**
 
 | Pokémon | Level | Item | Moves |
 |---|---|---|---|
-| Tyranitar | 69 | Hard Stone | Crunch, Earthquake, Rock Slide, Dragon Dance |
-| Golem | 65 | Soft Sand | Flamethrower, Explosion, Rock Slide, Earthquake |
-| Cradily | 66 | Miracle Seed | Giga Drain, Rock Slide, Earthquake, Recover |
-| Aerodactyl | 67 | Hard Stone | Steel Wing, Ancientpower, Wing Attack, Earthquake |
-| Omastar | 68 | Hard Stone | Ice Beam, Spikes, Surf, Ancientpower |
-| Regirock | 70 | Hard Stone | Rock Slide, Curse, Earthquake, Ancientpower |
+| Tyranitar | 72 | Hard Stone | Crunch, Earthquake, Rock Slide, Dragon Dance |
+| Golem | 68 | Soft Sand | Flamethrower, Explosion, Rock Slide, Earthquake |
+| Cradily | 69 | Miracle Seed | Giga Drain, Rock Slide, Earthquake, Recover |
+| Aerodactyl | 70 | Hard Stone | Steel Wing, Ancientpower, Wing Attack, Earthquake |
+| Omastar | 71 | Hard Stone | Ice Beam, Spikes, Surf, Ancientpower |
+| Regirock | 73 | Hard Stone | Rock Slide, Curse, Earthquake, Ancientpower |
 
 **Misty**
 
 | Pokémon | Level | Item | Moves |
 |---|---|---|---|
-| Gyarados | 66 | Leftovers | Surf, Hyper Beam, Dragon Dance, Earthquake |
-| Poliwrath | 67 | Mystic Water | Bulk Up, Hypnosis, Brick Break, Waterfall |
-| Vaporeon | 68 | Mystic Water | Surf, Ice Beam, Bite, Toxic |
-| Lapras | 69 | Mystic Water | Thunderbolt, Body Slam, Ice Beam, Surf |
-| Starmie | 70 | Mystic Water | Surf, Psychic, Recover, Thunderbolt |
-| Kyogre | 71 | Mystic Water | Calm Mind, Ice Beam, Surf, Thunder |
+| Gyarados | 69 | Leftovers | Surf, Hyper Beam, Dragon Dance, Earthquake |
+| Poliwrath | 70 | Mystic Water | Bulk Up, Hypnosis, Brick Break, Waterfall |
+| Vaporeon | 71 | Mystic Water | Surf, Ice Beam, Bite, Toxic |
+| Lapras | 72 | Mystic Water | Thunderbolt, Body Slam, Ice Beam, Surf |
+| Starmie | 73 | Mystic Water | Surf, Psychic, Recover, Thunderbolt |
+| Kyogre | 74 | Mystic Water | Calm Mind, Ice Beam, Surf, Thunder |
 
 **Surge**
 
 | Pokémon | Level | Item | Moves |
 |---|---|---|---|
-| Magneton | 67 | Magnet | Metal Sound, Tri Attack, Thunderbolt, Thunder Wave |
-| Ampharos | 68 | Magnet | Thunder Wave, Strength, Thunderbolt, Iron Tail |
-| Lanturn | 69 | Magnet | Thunder Wave, Ice Beam, Surf, Thunderbolt |
-| Electabuzz | 70 | Magnet | Psychic, Thunderbolt, Light Screen, Brick Break |
-| Jolteon | 71 | Magnet | Thunderbolt, Thunder Wave, Shock Wave, Quick Attack |
-| Zapdos | 72 | Magnet | Thunder Wave, Drill Peck, Thunderbolt, Steel Wing |
+| Magneton | 70 | Magnet | Metal Sound, Tri Attack, Thunderbolt, Thunder Wave |
+| Ampharos | 71 | Magnet | Thunder Wave, Strength, Thunderbolt, Iron Tail |
+| Lanturn | 72 | Magnet | Thunder Wave, Ice Beam, Surf, Thunderbolt |
+| Electabuzz | 73 | Magnet | Psychic, Thunderbolt, Light Screen, Brick Break |
+| Jolteon | 74 | Magnet | Thunderbolt, Thunder Wave, Shock Wave, Quick Attack |
+| Zapdos | 75 | Magnet | Thunder Wave, Drill Peck, Thunderbolt, Steel Wing |
 
 **Erika**
 
 | Pokémon | Level | Item | Moves |
 |---|---|---|---|
-| Vileplume | 68 | Miracle Seed | Petal Dance, Mega Drain, Acid, Sleep Powder |
-| Tropius | 69 | Miracle Seed | Aerial Ace, Body Slam, Sunny Day, Solar Beam |
-| Breloom | 70 | Miracle Seed | Brick Break, Mega Drain, Leech Seed, Bulk Up |
-| Ludicolo | 71 | Leftovers | Ice Beam, Fury Swipes, Giga Drain, Surf |
-| Meganium | 72 | Miracle Seed | Body Slam, Toxic, Razor Leaf, Light Screen |
-| Celebi | 73 | Twistedspoon | Psychic, Calm Mind, Baton Pass, Giga Drain |
+| Vileplume | 71 | Miracle Seed | Petal Dance, Mega Drain, Acid, Sleep Powder |
+| Tropius | 72 | Miracle Seed | Aerial Ace, Body Slam, Sunny Day, Solar Beam |
+| Breloom | 73 | Miracle Seed | Brick Break, Mega Drain, Leech Seed, Bulk Up |
+| Ludicolo | 74 | Leftovers | Ice Beam, Fury Swipes, Giga Drain, Surf |
+| Meganium | 75 | Miracle Seed | Body Slam, Toxic, Razor Leaf, Light Screen |
+| Celebi | 76 | Twistedspoon | Psychic, Calm Mind, Baton Pass, Giga Drain |
 
 **Koga**
 
 | Pokémon | Level | Item | Moves |
 |---|---|---|---|
-| Muk | 69 | Focus Band | Toxic, Explosion, Minimize, Sludge Bomb |
-| Tentacruel | 70 | Mystic Water | Ice Beam, Supersonic, Surf, Sludge Bomb |
-| Nidoking | 71 | Soft Sand | Earthquake, Thunderbolt, Sludge Bomb, Toxic |
-| Venomoth | 72 | Twistedspoon | Toxic, Psychic, Leech Life, Supersonic |
-| Gengar | 73 | Leftovers | Sludge Bomb, Confuse Ray, Shadow Ball, Curse |
-| Crobat | 74 | Poison Barb | Poison Fang, Air Cutter, Confuse Ray, Bite |
+| Muk | 72 | Focus Band | Toxic, Explosion, Minimize, Sludge Bomb |
+| Tentacruel | 73 | Mystic Water | Ice Beam, Supersonic, Surf, Sludge Bomb |
+| Nidoking | 74 | Soft Sand | Earthquake, Thunderbolt, Sludge Bomb, Toxic |
+| Venomoth | 75 | Twistedspoon | Toxic, Psychic, Leech Life, Supersonic |
+| Gengar | 76 | Leftovers | Sludge Bomb, Confuse Ray, Shadow Ball, Curse |
+| Crobat | 77 | Poison Barb | Poison Fang, Air Cutter, Confuse Ray, Bite |
 
 **Sabrina**
 
 | Pokémon | Level | Item | Moves |
 |---|---|---|---|
-| Jynx | 70 | Twistedspoon | Calm Mind, Lovely Kiss, Ice Beam, Psychic |
-| Slowbro | 71 | Twistedspoon | Surf, Psychic, Ice Beam, Calm Mind |
-| Gardevoir | 72 | Twistedspoon | Calm Mind, Psychic, Double Team, Thunderbolt |
-| Alakazam | 73 | Twistedspoon | Calm Mind, Reflect, Shadow Ball, Psychic |
-| Metagross | 74 | Twistedspoon | Earthquake, Psychic, Meteor Mash, Rock Slide |
-| Lugia | 75 | Sharp Beak | Calm Mind, Psychic, Recover, Aeroblast |
+| Jynx | 73 | Twistedspoon | Calm Mind, Lovely Kiss, Ice Beam, Psychic |
+| Slowbro | 74 | Twistedspoon | Surf, Psychic, Ice Beam, Calm Mind |
+| Gardevoir | 75 | Twistedspoon | Calm Mind, Psychic, Double Team, Thunderbolt |
+| Alakazam | 76 | Twistedspoon | Calm Mind, Reflect, Shadow Ball, Psychic |
+| Metagross | 77 | Twistedspoon | Earthquake, Psychic, Meteor Mash, Rock Slide |
+| Lugia | 78 | Sharp Beak | Calm Mind, Psychic, Recover, Aeroblast |
 
 **Blaine**
 
 | Pokémon | Level | Item | Moves |
 |---|---|---|---|
-| Magmar | 71 | Charcoal | Thunderpunch, Flamethrower, Sunny Day, Psychic |
-| Typhlosion | 72 | Charcoal | Thrash, Flamethrower, Thunderpunch, Crush Claw |
-| Houndoom | 73 | Charcoal | Flamethrower, Faint Attack, Fire Blast, Crunch |
-| Blaziken | 74 | Charcoal | Brick Break, Bulk Up, Flamethrower, Aerial Ace |
-| Arcanine | 75 | Charcoal | Iron Tail, Body Slam, Flamethrower, Extremespeed |
-| Moltres | 76 | Charcoal | Flamethrower, Overheat, Steel Wing, Sunny Day |
+| Magmar | 74 | Charcoal | Thunderpunch, Flamethrower, Sunny Day, Psychic |
+| Typhlosion | 75 | Charcoal | Thrash, Flamethrower, Thunderpunch, Crush Claw |
+| Houndoom | 76 | Charcoal | Flamethrower, Faint Attack, Fire Blast, Crunch |
+| Blaziken | 77 | Charcoal | Brick Break, Bulk Up, Flamethrower, Aerial Ace |
+| Arcanine | 78 | Charcoal | Iron Tail, Body Slam, Flamethrower, Extremespeed |
+| Moltres | 79 | Charcoal | Flamethrower, Overheat, Steel Wing, Sunny Day |
 
 **Giovanni**
 
 | Pokémon | Level | Item | Moves |
 |---|---|---|---|
-| Donphan | 72 | Soft Sand | Body Slam, Earthquake, Defense Curl, Rollout |
-| Nidoqueen | 73 | Soft Sand | Crunch, Ice Beam, Earthquake, Flamethrower |
-| Nidoking | 74 | Soft Sand | Rock Slide, Thunderbolt, Ice Beam, Earthquake |
-| Flygon | 75 | Soft Sand | Dragon Claw, Crunch, Hyper Beam, Earthquake |
-| Swampert | 76 | Soft Sand | Ice Beam, Surf, Body Slam, Earthquake |
-| Groudon | 77 | Soft Sand | Slash, Bulk Up, Earthquake, Fire Blast |
+| Donphan | 75 | Soft Sand | Body Slam, Earthquake, Defense Curl, Rollout |
+| Nidoqueen | 76 | Soft Sand | Crunch, Ice Beam, Earthquake, Flamethrower |
+| Nidoking | 77 | Soft Sand | Rock Slide, Thunderbolt, Ice Beam, Earthquake |
+| Flygon | 78 | Soft Sand | Dragon Claw, Crunch, Hyper Beam, Earthquake |
+| Swampert | 79 | Soft Sand | Ice Beam, Surf, Body Slam, Earthquake |
+| Groudon | 80 | Soft Sand | Slash, Bulk Up, Earthquake, Fire Blast |
 
 Each Leader gives prize money and a strong TM of their type.
 
@@ -239,16 +241,16 @@ The Hoenn starter follows the KANTO starter the player chose, as BLUE's team doe
 
 **Brendan**
 
-In KANTO he has SLAKING at level 74 (Silk Scarf: Body Slam, Earthquake, Shadow Ball, Hyper Beam) in DEOXYS's place, the agent's pick of the owner's two, SHEDINJA being the other: HYPER BEAM's lost turn falls on the turn TRUANT costs it anyway. DEOXYS is for MT. SILVER, and nobody mentions it before. He walks in behind the player, who has taken two steps into CELADON GYM; he has beaten three GYMs and never had the chance to see what the player is all about (the owner, 2026-12-19). He comes every time until he is beaten, then heals the player's team (the agent's).
+In KANTO he has SLAKING at level 77 (Silk Scarf: Body Slam, Earthquake, Shadow Ball, Hyper Beam) in DEOXYS's place, the agent's pick of the owner's two, SHEDINJA being the other: HYPER BEAM's lost turn falls on the turn TRUANT costs it anyway. DEOXYS is for MT. SILVER, and nobody mentions it before. He walks in behind the player, who has taken two steps into CELADON GYM; he has beaten three GYMs and never had the chance to see what the player is all about (the owner, 2026-12-19). He comes every time until he is beaten, then heals the player's team (the agent's).
 
 | Pokémon | Kanto | Mt. Silver | Item | Moves |
 |---|---|---|---|---|
-| Manectric | 69 | 86 | Magnet | Thunderbolt, Iron Tail, Crunch, Thunder Wave |
-| Absol | 70 | 87 | Scope Lens | Swords Dance, Slash, Shadow Ball, Iron Tail |
-| Gardevoir | 71 | 88 | TwistedSpoon | Psychic, Calm Mind, Thunderbolt, Hypnosis |
-| Crobat | 72 | 89 | Sharp Beak | Aerial Ace, Sludge Bomb, Shadow Ball, Confuse Ray |
-| Hoenn starter | 73 | 90 | see below | see below |
-| Deoxys (Slaking in Kanto) | 74 | 91 | TwistedSpoon | Psycho Boost, Superpower, Shadow Ball, Recover |
+| Manectric | 72 | 86 | Magnet | Thunderbolt, Iron Tail, Crunch, Thunder Wave |
+| Absol | 73 | 87 | Scope Lens | Swords Dance, Slash, Shadow Ball, Iron Tail |
+| Gardevoir | 74 | 88 | TwistedSpoon | Psychic, Calm Mind, Thunderbolt, Hypnosis |
+| Crobat | 75 | 89 | Sharp Beak | Aerial Ace, Sludge Bomb, Shadow Ball, Confuse Ray |
+| Hoenn starter | 76 | 90 | see below | see below |
+| Deoxys (Slaking in Kanto) | 77 | 91 | TwistedSpoon | Psycho Boost, Superpower, Shadow Ball, Recover |
 
 **May**
 
@@ -256,16 +258,16 @@ The owner gave her Pokémon in no order; the agent made METAGROSS her ace.
 
 | Pokémon | Kanto | Mt. Silver | Item | Moves |
 |---|---|---|---|---|
-| Breloom | 71 | 87 | Black Belt | Spore, Sky Uppercut, Leech Seed, Mach Punch |
-| Magneton | 72 | 88 | Magnet | Thunderbolt, Thunder Wave, Tri Attack, Reflect |
-| Milotic | 73 | 89 | Leftovers | Surf, Ice Beam, Recover, Toxic |
-| Salamence | 74 | 90 | Dragon Fang | Dragon Claw, Flamethrower, Earthquake, Aerial Ace |
-| Hoenn starter | 75 | 91 | see below | see below |
-| Metagross | 76 | 92 | Metal Coat | Meteor Mash, Earthquake, Psychic, Agility |
+| Breloom | 74 | 87 | Black Belt | Spore, Sky Uppercut, Leech Seed, Mach Punch |
+| Magneton | 75 | 88 | Magnet | Thunderbolt, Thunder Wave, Tri Attack, Reflect |
+| Milotic | 76 | 89 | Leftovers | Surf, Ice Beam, Recover, Toxic |
+| Salamence | 77 | 90 | Dragon Fang | Dragon Claw, Flamethrower, Earthquake, Aerial Ace |
+| Hoenn starter | 78 | 91 | see below | see below |
+| Metagross | 79 | 92 | Metal Coat | Meteor Mash, Earthquake, Psychic, Agility |
 
 **Gold**
 
-In KANTO he has the team of his VICTORY ROAD battle, with the same items and moves, at level 67 to 72: UMBREON 67, PIDGEOT 68, SUDOWOODO 69, HERACROSS 70, POLITOED 71, his JOHTO starter 72 (the one he had there). The team below is for his second battle, as Champion, and must be a surprise: nothing he or anyone says before it may mention HO-OH (the owner, 2026-12-18). GIOVANNI, beaten the first time, hints that somebody is ahead without naming him: "You are the second to get this far. The first was in a hurry." (the owner, 2026-12-26).
+In KANTO he has the team of his VICTORY ROAD battle, with the same items and moves, at level 70 to 75: UMBREON 70, PIDGEOT 71, SUDOWOODO 72, HERACROSS 73, POLITOED 74, his JOHTO starter 75 (the one he had there). The team below is for his second battle, as Champion, and must be a surprise: nothing he or anyone says before it may mention HO-OH (the owner, 2026-12-18). GIOVANNI, beaten the first time, hints that somebody is ahead without naming him: "You are the second to get this far. The first was in a hurry." (the owner, 2026-12-26).
 
 | Pokémon | Champion | Item | Moves |
 |---|---|---|---|
@@ -302,14 +304,14 @@ The project owner's character (2026-12-22), in place of Crystal's rival battle i
 
 | Pokémon | MT. MOON | VICTORY ROAD | Item | Moves |
 |---|---|---|---|---|
-| Machamp | 70 | 77 | Black Belt | Rock Slide, Bulk Up, Cross Chop, Brick Break |
-| Dragonite | 71 | 78 | Leftovers | Thunderbolt, Aerial Ace, Flamethrower, Dragon Claw |
-| Metagross | 72 | 79 | Metal Coat | Psychic, Meteor Mash, Shadow Ball, Earthquake |
-| Lapras | 73 | 80 | NeverMeltIce | Body Slam, Thunderbolt, Ice Beam, Surf |
-| Gengar | 74 | 81 | Leftovers | Confuse Ray, Sludge Bomb, Shadow Ball, Psychic |
-| Tyranitar | 75 | 82 | BlackGlasses | Crunch, Rock Slide, Earthquake, Aerial Ace |
+| Machamp | 73 | 80 | Black Belt | Rock Slide, Bulk Up, Cross Chop, Brick Break |
+| Dragonite | 74 | 81 | Leftovers | Thunderbolt, Aerial Ace, Flamethrower, Dragon Claw |
+| Metagross | 75 | 82 | Metal Coat | Psychic, Meteor Mash, Shadow Ball, Earthquake |
+| Lapras | 76 | 83 | NeverMeltIce | Body Slam, Thunderbolt, Ice Beam, Surf |
+| Gengar | 77 | 84 | Leftovers | Confuse Ray, Sludge Bomb, Shadow Ball, Psychic |
+| Tyranitar | 78 | 85 | BlackGlasses | Crunch, Rock Slide, Earthquake, Aerial Ace |
 
-Levels: 75 sits among the three rivals met in KANTO (72, 74, 76); 82 is where the ELITE FOUR's teams begin (82 to 92), so the VICTORY ROAD battle is a rehearsal for the League.
+Levels: 78 sits among the three rivals met in KANTO (75, 77, 79); 85 is among LORELEI's (82 to 86), so the VICTORY ROAD battle is a rehearsal for the League. Three levels up with the Leaders (the owner, 2026-12-26; 75 and 82 before).
 
 Open: a girl player looks like LEAF (FireRed's girl is LEAF). Not checked in play: her battles won without the one-hit cheat.
 
@@ -321,11 +323,11 @@ The HOENN LEAGUE, which sent BRENDAN and MAY, also lends its Leaders to the Kant
 
 | Gym | Hoenn Leader | Type | Strongest |
 |---|---|---|---|
-| BROCK, PEWTER | ROXANNE | Rock | 63 |
-| MISTY, CERULEAN | WALLACE (the Leader of Ruby and Sapphire) | Water | 64 |
-| LT. SURGE, VERMILION | WATTSON | Electric | 65 |
-| SABRINA, SAFFRON | TATE & LIZA, a double battle | Psychic | 68 |
-| BLAINE, CINNABAR | FLANNERY | Fire | 69 |
+| BROCK, PEWTER | ROXANNE | Rock | 66 |
+| MISTY, CERULEAN | WALLACE (the Leader of Ruby and Sapphire) | Water | 67 |
+| LT. SURGE, VERMILION | WATTSON | Electric | 68 |
+| SABRINA, SAFFRON | TATE & LIZA, a double battle | Psychic | 71 |
+| BLAINE, CINNABAR | FLANNERY | Fire | 72 |
 
 ERIKA, KOGA and GIOVANNI have none: Hoenn has no Grass, Poison or Ground gym. Hoenn's Elite Four have places of their own (below).
 
@@ -335,12 +337,12 @@ ROXANNE is built (2026-12-18). Her team, the agent's draft: her last Emerald rem
 
 | Pokémon | Level | Item | Moves |
 |---|---|---|---|
-| Relicanth | 58 | Hard Stone | AncientPower, Surf, Earthquake, Yawn |
-| Rhydon | 59 | Soft Sand | Rock Slide, Earthquake, Megahorn, Protect |
-| Armaldo | 60 | Hard Stone | Rock Blast, Slash, Earthquake, Protect |
-| Kabutops | 61 | Sitrus Berry | Swords Dance, Ice Beam, Surf, Rock Slide |
-| Aggron | 62 | Metal Coat | Iron Tail, Earthquake, Rock Slide, Dragon Claw |
-| Nosepass | 63 | Sitrus Berry | Double Team, Explosion, Protect, Rock Slide |
+| Relicanth | 61 | Hard Stone | AncientPower, Surf, Earthquake, Yawn |
+| Rhydon | 62 | Soft Sand | Rock Slide, Earthquake, Megahorn, Protect |
+| Armaldo | 63 | Hard Stone | Rock Blast, Slash, Earthquake, Protect |
+| Kabutops | 64 | Sitrus Berry | Swords Dance, Ice Beam, Surf, Rock Slide |
+| Aggron | 65 | Metal Coat | Iron Tail, Earthquake, Rock Slide, Dragon Claw |
+| Nosepass | 66 | Sitrus Berry | Double Team, Explosion, Protect, Rock Slide |
 
 WALLACE and WATTSON are built (2026-12-18). The teams are the agent's drafts, for the owner's review.
 
@@ -348,23 +350,23 @@ WALLACE and WATTSON are built (2026-12-18). The teams are the agent's drafts, fo
 
 | Pokémon | Level | Item | Moves |
 |---|---|---|---|
-| Whiscash | 59 | Soft Sand | Earthquake, Surf, Amnesia, Hyper Beam |
-| Tentacruel | 60 | Poison Barb | Toxic, Hydro Pump, Sludge Bomb, Ice Beam |
-| Ludicolo | 61 | Miracle Seed | Giga Drain, Surf, Leech Seed, Double Team |
-| Kingdra | 62 | Dragon Fang | Rain Dance, Surf, Ice Beam, Dragonbreath |
-| Wailord | 63 | Mystic Water | Rain Dance, Water Spout, Double Edge, Blizzard |
-| Milotic | 64 | Sitrus Berry | Recover, Surf, Ice Beam, Toxic |
+| Whiscash | 62 | Soft Sand | Earthquake, Surf, Amnesia, Hyper Beam |
+| Tentacruel | 63 | Poison Barb | Toxic, Hydro Pump, Sludge Bomb, Ice Beam |
+| Ludicolo | 64 | Miracle Seed | Giga Drain, Surf, Leech Seed, Double Team |
+| Kingdra | 65 | Dragon Fang | Rain Dance, Surf, Ice Beam, Dragonbreath |
+| Wailord | 66 | Mystic Water | Rain Dance, Water Spout, Double Edge, Blizzard |
+| Milotic | 67 | Sitrus Berry | Recover, Surf, Ice Beam, Toxic |
 
 **Wattson**: his last Emerald rematch team, with PLUSLE and MINUN for the ELECTABUZZ and AMPHAROS that LT. SURGE has.
 
 | Pokémon | Level | Item | Moves |
 |---|---|---|---|
-| Plusle | 60 | Magnet | Thunderbolt, Thunder Wave, Iron Tail, Agility |
-| Minun | 61 | Magnet | Thunderbolt, Light Screen, Charm, Quick Attack |
-| Electrode | 62 | Magnet | Rain Dance, Thunder, Swift, Explosion |
-| Magneton | 63 | Metal Coat | Rain Dance, Thunder, Tri Attack, Supersonic |
-| Raichu | 64 | Magnet | Rain Dance, Thunder, Brick Break, Slam |
-| Manectric | 65 | Sitrus Berry | Thunder, Rain Dance, Crunch, Thunder Wave |
+| Plusle | 63 | Magnet | Thunderbolt, Thunder Wave, Iron Tail, Agility |
+| Minun | 64 | Magnet | Thunderbolt, Light Screen, Charm, Quick Attack |
+| Electrode | 65 | Magnet | Rain Dance, Thunder, Swift, Explosion |
+| Magneton | 66 | Metal Coat | Rain Dance, Thunder, Tri Attack, Supersonic |
+| Raichu | 67 | Magnet | Rain Dance, Thunder, Brick Break, Slam |
+| Manectric | 68 | Sitrus Berry | Thunder, Rain Dance, Crunch, Thunder Wave |
 
 TATE & LIZA and FLANNERY are built (2026-12-19). The teams are the agent's drafts, for the owner's review.
 
@@ -372,23 +374,23 @@ TATE & LIZA and FLANNERY are built (2026-12-19). The teams are the agent's draft
 
 | Pokémon | Level | Item | Moves |
 |---|---|---|---|
-| Hypno | 63 | TwistedSpoon | Hypnosis, Dream Eater, Psychic, Protect |
-| Slowking | 64 | TwistedSpoon | Yawn, Psychic, Surf, Protect |
-| Xatu | 65 | Sitrus Berry | Psychic, Confuse Ray, Reflect, Drill Peck |
-| Claydol | 66 | Soft Sand | Earthquake, Explosion, Psychic, Light Screen |
-| Lunatone | 67 | Sitrus Berry | Ice Beam, Psychic, Calm Mind, Hypnosis |
-| Solrock | 68 | Sitrus Berry | Sunny Day, Solar Beam, Psychic, Flamethrower |
+| Hypno | 66 | TwistedSpoon | Hypnosis, Dream Eater, Psychic, Protect |
+| Slowking | 67 | TwistedSpoon | Yawn, Psychic, Surf, Protect |
+| Xatu | 68 | Sitrus Berry | Psychic, Confuse Ray, Reflect, Drill Peck |
+| Claydol | 69 | Soft Sand | Earthquake, Explosion, Psychic, Light Screen |
+| Lunatone | 70 | Sitrus Berry | Ice Beam, Psychic, Calm Mind, Hypnosis |
+| Solrock | 71 | Sitrus Berry | Sunny Day, Solar Beam, Psychic, Flamethrower |
 
 **Flannery**: her last Emerald rematch team, with FLAREON and NINETALES for the ARCANINE and HOUNDOOM that BLAINE has.
 
 | Pokémon | Level | Item | Moves |
 |---|---|---|---|
-| Flareon | 64 | Charcoal | Flamethrower, Shadow Ball, Quick Attack, Bite |
-| Ninetales | 65 | Charcoal | Confuse Ray, Will-O-Wisp, Flamethrower, Sunny Day |
-| Rapidash | 66 | Charcoal | Flamethrower, Solar Beam, Bounce, Agility |
-| Magcargo | 67 | White Herb | Overheat, Rock Slide, Light Screen, Earthquake |
-| Camerupt | 68 | White Herb | Overheat, Sunny Day, Earthquake, Rock Slide |
-| Torkoal | 69 | White Herb | Overheat, Sunny Day, Explosion, Body Slam |
+| Flareon | 67 | Charcoal | Flamethrower, Shadow Ball, Quick Attack, Bite |
+| Ninetales | 68 | Charcoal | Confuse Ray, Will-O-Wisp, Flamethrower, Sunny Day |
+| Rapidash | 69 | Charcoal | Flamethrower, Solar Beam, Bounce, Agility |
+| Magcargo | 70 | White Herb | Overheat, Rock Slide, Light Screen, Earthquake |
+| Camerupt | 71 | White Herb | Overheat, Sunny Day, Earthquake, Rock Slide |
+| Torkoal | 72 | White Herb | Overheat, Sunny Day, Explosion, Body Slam |
 
 ## Hoenn's Elite Four and STEVEN
 
@@ -398,7 +400,7 @@ The project owner's (2026-12-24): battles the player may take or leave, from the
 - **Order:** the four in any order; each, beaten, says where the next unbeaten one is. STEVEN comes once all four are beaten. ROXANNE, beaten, says where SIDNEY is; LANCE, at the Indigo Plateau, says where each of the four still to beat is (#130).
 - They ask first (NO costs nothing), stay, and battle again without limit. Nothing depends on them.
 - **Prizes** (the owner's choice, 2026-12-25), once each, at level 30: SIDNEY gives ABSOL, PHOEBE DUSKULL, GLACIA SPHEAL, DRAKE TRAPINCH, and STEVEN the player's choice of LILEEP or ANORITH. Nothing else in the game gives these six. The level and the words are the agent's: 30 is what the DRAGON SHRINE's DRATINI has, and below every one's evolution. They come right after the battle, or at the next talk for somebody beaten before the prizes existed. A full party sends them to a box; with the boxes full too, the prize waits.
-- IV 31, EV 85 in every stat, two FULL RESTOREs. Levels 73 to 84 bridge GIOVANNI (77) and LORELEI (82 to 86).
+- IV 31, EV 85 in every stat, two FULL RESTOREs. Levels 73 to 84 run from BROCK (73) to the League (LORELEI, 82 to 86).
 - Walking sprites: pokeemerald's, on FireRed's shared palettes.
 - Music: STEVEN has Emerald's Champion theme with its own instruments (`MUS_VS_HOENN_CHAMPION`; the owner's choice over the rival theme Emerald plays for his METEOR FALLS battle). The other four have FireRed's Gym Leader theme.
 - Checks: `tools/tests/check_hoenn_guests.py`, `check_hoenn_hints.py`, `check_hoenn_prizes.py`; scenarios `hoenn-guests.txt`, `hoenn-hints.txt`, `hoenn-prizes.txt`.

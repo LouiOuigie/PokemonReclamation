@@ -79,14 +79,14 @@ with emu:
     check('BROCK sends the player to ROXANNE first', emu.in_overworld() and not beaten('LEADER_BROCK_MASTERS'))
     run('warp PewterCity_Gym 5 6', 'frames 60', 'walk right 1', 'frames 200', 'mash A 14 60', 'wait battle-menu 3000')
     team = foes(6)
-    check("ROXANNE spots the player and has her team", team == [('RELICANTH', 58), ('RHYDON', 59), ('ARMALDO', 60), ('KABUTOPS', 61), ('AGGRON', 62), ('NOSEPASS', 63)], team)
+    check("ROXANNE spots the player and has her team", team == [('RELICANTH', 61), ('RHYDON', 62), ('ARMALDO', 63), ('KABUTOPS', 64), ('AGGRON', 65), ('NOSEPASS', 66)], team)
     song('ROXANNE', 'mus_vs_gym_leader')
     run('shot', 'win 60000 move 2', 'mash B 30 40')  # EARTHQUAKE: FLAMETHROWER's PP is for BROCK
     check('ROXANNE is beaten', beaten('LEADER_ROXANNE_MASTERS'))
     run('setflag FLAG_GOT_HELIX_FOSSIL')
     talk('PewterCity_Gym 6 6', 'UP', 14)
     team = foes(6)
-    check("BROCK's team", team == [('TYRANITAR', 69), ('GOLEM', 65), ('CRADILY', 66), ('AERODACTYL', 67), ('OMASTAR', 68), ('REGIROCK', 70)], team)
+    check("BROCK's team", team == [('TYRANITAR', 72), ('GOLEM', 68), ('CRADILY', 69), ('AERODACTYL', 70), ('OMASTAR', 71), ('REGIROCK', 73)], team)
     song('BROCK', 'mus_vs_kanto_gym_leader')
     run('shot')
     print('      BROCK, as the game stores him:', emu.party('gEnemyParty', 6)[0])
@@ -95,7 +95,7 @@ with emu:
     heal = ('warp CeruleanCity_PokemonCenter_1F 7 4', 'frames 60', 'press UP', 'press A 4 60', 'mash A 20 40', 'mash B 12 40')
     run(*heal)
     talk('PewterCity_Gym 6 6', 'UP', 8)
-    check('BROCK battles again', foes(1) == [('TYRANITAR', 69)], foes(1))
+    check('BROCK battles again', foes(1) == [('TYRANITAR', 72)], foes(1))
 
     run('win 60000', 'mash B 30 40')
     # Part 2, the first batch: GYM by GYM. MISTY is the second to fall, so GOLD is at her door.
@@ -119,8 +119,8 @@ with emu:
 
     check('nobody waits after the first Leader', emu.var(CONST['VAR_MASTERS_RIVAL_PLACE']) == 0)
     gym('WALLACE', 'MISTY',
-        [('WHISCASH', 59), ('TENTACRUEL', 60), ('LUDICOLO', 61), ('KINGDRA', 62), ('WAILORD', 63), ('MILOTIC', 64)],
-        [('GYARADOS', 66), ('POLIWRATH', 67), ('VAPOREON', 68), ('LAPRAS', 69), ('STARMIE', 70), ('KYOGRE', 71)],
+        [('WHISCASH', 62), ('TENTACRUEL', 63), ('LUDICOLO', 64), ('KINGDRA', 65), ('WAILORD', 66), ('MILOTIC', 67)],
+        [('GYARADOS', 69), ('POLIWRATH', 70), ('VAPOREON', 71), ('LAPRAS', 72), ('STARMIE', 73), ('KYOGRE', 74)],
         ('CeruleanCity_Gym 9 7', 'left'), ('CeruleanCity_Gym 8 7', 'UP'), 'FLAG_GOT_TM13_FROM_MISTY',
         side=('CeruleanCity_Gym 9 6', 'LEFT'))  # before her, WALLACE would see the player
     check('GOLD waits in CERULEAN', emu.var(CONST['VAR_MASTERS_RIVAL_PLACE']) == 2)
@@ -129,21 +129,21 @@ with emu:
         starter = ('TOTODILE', 'CHIKORITA', 'CYNDAQUIL')[i]
         run(*heal, f'setvar VAR_JOHTO_STARTER {i}', 'setvar VAR_MASTERS_RIVAL_PLACE 2')
         run('warp CeruleanCity_Gym 8 17', 'frames 60', 'walk down 2', 'frames 400', 'mash A 30 60', 'wait battle-menu 4000', 'shot')
-        team = [('UMBREON', 67), ('PIDGEOT', 68), ('SUDOWOODO', 69), ('HERACROSS', 70), ('POLITOED', 71), (last, 72)]
+        team = [('UMBREON', 70), ('PIDGEOT', 71), ('SUDOWOODO', 72), ('HERACROSS', 73), ('POLITOED', 74), (last, 75)]
         check(f"GOLD's team at the GYM's door, {starter}", foes(6) == team, foes(6))
         run('win 60000', 'mash B 60 40')
         check('GOLD is beaten and gone', beaten(f'GOLD_MASTERS_{starter}') and emu.var(CONST['VAR_MASTERS_RIVAL_PLACE']) == 0)
     run('setflag FLAG_FOUND_BOTH_VERMILION_GYM_SWITCHES')
     gym('WATTSON', 'LT_SURGE',
-        [('PLUSLE', 60), ('MINUN', 61), ('ELECTRODE', 62), ('MAGNETON', 63), ('RAICHU', 64), ('MANECTRIC', 65)],
-        [('MAGNETON', 67), ('AMPHAROS', 68), ('LANTURN', 69), ('ELECTABUZZ', 70), ('JOLTEON', 71), ('ZAPDOS', 72)],
+        [('PLUSLE', 63), ('MINUN', 64), ('ELECTRODE', 65), ('MAGNETON', 66), ('RAICHU', 67), ('MANECTRIC', 68)],
+        [('MAGNETON', 70), ('AMPHAROS', 71), ('LANTURN', 72), ('ELECTABUZZ', 73), ('JOLTEON', 74), ('ZAPDOS', 75)],
         ('VermilionCity_Gym 5 9', 'up'), ('VermilionCity_Gym 5 3', 'UP'), 'FLAG_GOT_TM24_FROM_SURGE')
     check('GOLD does not come back for the third', emu.var(CONST['VAR_MASTERS_RIVAL_PLACE']) == 0)
 
     # ERIKA and KOGA, who have nobody before them; BRENDAN follows the player into CELADON GYM.
     for i, (starter, hoenn) in enumerate((('BULBASAUR', 'SCEPTILE'), ('SQUIRTLE', 'SWAMPERT'), ('CHARMANDER', 'BLAZIKEN'))):
         run(*heal, f'setvar VAR_STARTER_MON {i}', 'warp CeladonCity 11 31', 'frames 60', 'walk up 2', 'frames 400', 'mash A 30 60', 'wait battle-menu 4000', 'shot')
-        team = [('MANECTRIC', 69), ('ABSOL', 70), ('GARDEVOIR', 71), ('CROBAT', 72), (hoenn, 73), ('SLAKING', 74)]
+        team = [('MANECTRIC', 72), ('ABSOL', 73), ('GARDEVOIR', 74), ('CROBAT', 75), (hoenn, 76), ('SLAKING', 77)]
         check(f"BRENDAN follows the player in, {starter}", foes(6) == team, foes(6))
         run('win 60000', 'mash B 60 40', 'shot')
         check('BRENDAN is beaten, and the player can go on', beaten(f'BRENDAN_MASTERS_{starter}') and emu.in_overworld())
@@ -153,9 +153,9 @@ with emu:
     check('he does not come back', emu.in_overworld())
     for leader, spot, flag, team in (
             ('ERIKA', 'CeladonCity_Gym 6 5', 'FLAG_GOT_MASTERS_TM19_FROM_ERIKA',
-             [('VILEPLUME', 68), ('TROPIUS', 69), ('BRELOOM', 70), ('LUDICOLO', 71), ('MEGANIUM', 72), ('CELEBI', 73)]),
+             [('VILEPLUME', 71), ('TROPIUS', 72), ('BRELOOM', 73), ('LUDICOLO', 74), ('MEGANIUM', 75), ('CELEBI', 76)]),
             ('KOGA', 'FuchsiaCity_Gym 7 14', 'FLAG_GOT_TM36_FROM_KOGA',
-             [('MUK', 69), ('TENTACRUEL', 70), ('NIDOKING', 71), ('VENOMOTH', 72), ('GENGAR', 73), ('CROBAT', 74)])):
+             [('MUK', 72), ('TENTACRUEL', 73), ('NIDOKING', 74), ('VENOMOTH', 75), ('GENGAR', 76), ('CROBAT', 77)])):
         run(*heal)
         talk(spot, 'UP', 16)
         check(f"{leader}'s team", foes(6) == team, foes(6))
@@ -168,7 +168,7 @@ with emu:
     for i, (starter, hoenn, walk) in enumerate((('BULBASAUR', 'SWAMPERT', ('SaffronCity 45 16', 'up')), ('SQUIRTLE', 'BLAZIKEN', ('SaffronCity 43 13', 'right')),
                                                ('CHARMANDER', 'SCEPTILE', ('SaffronCity 47 16', 'up')))):
         run(*heal, f'setvar VAR_STARTER_MON {i}', f'warp {walk[0]}', 'frames 60', f'walk {walk[1]} 1', 'frames 200', 'mash A 30 60', 'shot', 'wait battle-menu 4000')
-        team = [('BRELOOM', 71), ('MAGNETON', 72), ('MILOTIC', 73), ('SALAMENCE', 74), (hoenn, 75), ('METAGROSS', 76)]
+        team = [('BRELOOM', 74), ('MAGNETON', 75), ('MILOTIC', 76), ('SALAMENCE', 77), (hoenn, 78), ('METAGROSS', 79)]
         check(f'MAY comes out of the GYM, {starter}', foes(6) == team, foes(6))
         run('win 60000', 'mash B 60 40')
         check('MAY is beaten, and the player can go on', beaten(f'MAY_MASTERS_{starter}') and emu.in_overworld())
@@ -177,29 +177,29 @@ with emu:
     run('warp SaffronCity 46 16', 'frames 60', 'walk up 2')
     check('she does not come back', emu.in_overworld())
     gym('TATE_LIZA', 'SABRINA',
-        [('HYPNO', 63), ('SLOWKING', 64), ('XATU', 65), ('CLAYDOL', 66), ('LUNATONE', 67), ('SOLROCK', 68)],
-        [('JYNX', 70), ('SLOWBRO', 71), ('GARDEVOIR', 72), ('ALAKAZAM', 73), ('METAGROSS', 74), ('LUGIA', 75)],
+        [('HYPNO', 66), ('SLOWKING', 67), ('XATU', 68), ('CLAYDOL', 69), ('LUNATONE', 70), ('SOLROCK', 71)],
+        [('JYNX', 73), ('SLOWBRO', 74), ('GARDEVOIR', 75), ('ALAKAZAM', 76), ('METAGROSS', 77), ('LUGIA', 78)],
         ('SaffronCity_Gym 16 14', 'left'), ('SaffronCity_Gym 14 12', 'UP'), 'FLAG_GOT_TM29_FROM_SABRINA')
     run('warp ViridianCity_Gym 2 4', 'frames 60', 'walk up 1', 'press A 4 60')
     check('GIOVANNI is not back with one Leader left', emu.in_overworld())
     run('setvar VAR_MASTERS_RIVAL_PLACE 6', 'clearflag TRAINER_GOLD_MASTERS_TOTODILE', 'warp SaffronCity_Gym 14 22', 'frames 60', 'walk down 2', 'frames 400', 'mash A 30 60', 'wait battle-menu 4000', 'shot')
-    check('GOLD can wait in SAFFRON', foes(1) == [('UMBREON', 67)], foes(1))
+    check('GOLD can wait in SAFFRON', foes(1) == [('UMBREON', 70)], foes(1))
     run('win 60000', 'mash B 60 40')
     gym('FLANNERY', 'BLAINE',
-        [('FLAREON', 64), ('NINETALES', 65), ('RAPIDASH', 66), ('MAGCARGO', 67), ('CAMERUPT', 68), ('TORKOAL', 69)],
-        [('MAGMAR', 71), ('TYPHLOSION', 72), ('HOUNDOOM', 73), ('BLAZIKEN', 74), ('ARCANINE', 75), ('MOLTRES', 76)],
+        [('FLAREON', 67), ('NINETALES', 68), ('RAPIDASH', 69), ('MAGCARGO', 70), ('CAMERUPT', 71), ('TORKOAL', 72)],
+        [('MAGMAR', 74), ('TYPHLOSION', 75), ('HOUNDOOM', 76), ('BLAZIKEN', 77), ('ARCANINE', 78), ('MOLTRES', 79)],
         ('CinnabarIsland_Gym 5 7', 'up'), ('CinnabarIsland_Gym 5 5', 'UP'), 'FLAG_GOT_TM35_FROM_BLAINE', win=3)
     run('setvar VAR_MASTERS_RIVAL_PLACE 7', 'clearflag TRAINER_GOLD_MASTERS_TOTODILE', *heal, 'warp CinnabarIsland_Gym 25 22', 'frames 60', 'walk down 2', 'frames 400', 'mash A 30 60', 'wait battle-menu 4000', 'shot')
-    check('GOLD can wait on CINNABAR', foes(1) == [('UMBREON', 67)], foes(1))
+    check('GOLD can wait on CINNABAR', foes(1) == [('UMBREON', 70)], foes(1))
     run('win 60000', 'mash B 60 40', *heal)
     talk('ViridianCity_Gym 2 3', 'UP', 18)
-    check("GIOVANNI is back, with his team", foes(6) == [('DONPHAN', 72), ('NIDOQUEEN', 73), ('NIDOKING', 74), ('FLYGON', 75), ('SWAMPERT', 76), ('GROUDON', 77)], foes(6))
+    check("GIOVANNI is back, with his team", foes(6) == [('DONPHAN', 75), ('NIDOQUEEN', 76), ('NIDOKING', 77), ('FLYGON', 78), ('SWAMPERT', 79), ('GROUDON', 80)], foes(6))
     song('GIOVANNI', 'mus_vs_kanto_gym_leader')
     print('      GIOVANNI as the game stores the first:', emu.party('gEnemyParty', 6)[0])
     run('shot', 'win 60000 move 3', 'mash B 60 40')
     check('GIOVANNI is beaten and gave the TM', beaten('LEADER_GIOVANNI_MASTERS') and bool(emu.flag(CONST['FLAG_GOT_MASTERS_TM26_FROM_GIOVANNI'])))
     run('warp ViridianCity_Gym 2 3', 'frames 60', *heal)
     talk('ViridianCity_Gym 2 3', 'UP', 8)
-    check('GIOVANNI stays, and battles again', foes(1) == [('DONPHAN', 72)], foes(1))
+    check('GIOVANNI stays, and battles again', foes(1) == [('DONPHAN', 75)], foes(1))
     run('win 60000 move 3', 'mash B 30 40')
 sys.exit(1 if bad else 0)

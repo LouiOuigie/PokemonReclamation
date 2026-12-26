@@ -151,8 +151,8 @@ with emu:
             break
         run('press B 4 30')
     check('refusing her costs nothing', not in_battle(emu) and not flagged('TRAINER_LEAF_MT_MOON'))
-    leaf_battle('warp MtMoon_1F 7 6', 'TRAINER_LEAF_MT_MOON', 75, 'ITEM_MOON_STONE', 'mt-moon')
+    leaf_battle('warp MtMoon_1F 7 6', 'TRAINER_LEAF_MT_MOON', 78, 'ITEM_MOON_STONE', 'mt-moon')
     run('warp VictoryRoad_2F 46 10', 'frames 40', f'shot {SHOTS}/victory-road.png')
-    leaf_battle('warp VictoryRoad_2F 46 10', 'TRAINER_LEAF_VICTORY_ROAD', 82, 'ITEM_NUGGET', 'victory-road')
+    leaf_battle('warp VictoryRoad_2F 46 10', 'TRAINER_LEAF_VICTORY_ROAD', 85, 'ITEM_NUGGET', 'victory-road')
 print(f'{bad} failed')
 raise SystemExit(bool(bad))
