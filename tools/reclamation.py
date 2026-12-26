@@ -2836,8 +2836,11 @@ LEVEL_BONUS = {
 LEVEL_RANGE = {m: (60, 70) for m in LEVEL_BONUS if m == "MAP_ROUTE28" or m.startswith("MAP_MT_SILVER_")}
 
 
-# Wild Pokemon evolved where the bonus takes them far past the level they evolve at.
-EVOLVED_WILD = {f"MAP_TIN_TOWER_{n}F": {"RATTATA": "RATICATE", "GASTLY": "HAUNTER"} for n in range(2, 10)}
+# Wild Pokemon in another's place: the Tin Tower's, evolved because the bonus takes them far past the level they
+# evolve at; and BELDUM for LARVITAR in Mt. Silver's first two rooms (the project owner, 2026-12-26).
+TIN_TOWER = {f"MAP_TIN_TOWER_{n}F" for n in range(2, 10)}
+SWAPPED_WILD = {m: {"RATTATA": "RATICATE", "GASTLY": "HAUNTER"} for m in TIN_TOWER} | \
+    {m: {"LARVITAR": "BELDUM"} for m in ("MAP_MT_SILVER_1F", "MAP_MT_SILVER_2F")}
 
 # Highest fishing level on these maps: Crystal's Super Rod levels plus the bonus run far above the
 # map's other wild Pokémon (the project owner's choice, 2026-12-07). Since 2026-12-14 the whole
@@ -2859,7 +2862,7 @@ CRYSTAL_DAY_ONLY = {"MAP_ILEX_FOREST"}
 
 
 # Maps with no water: Crystal gives every map a fishing group, used or not.
-NO_FISHING = {"MAP_BURNED_TOWER_1F", "MAP_ROUTE37", "MAP_ROUTE38", "MAP_ROUTE39"} | set(EVOLVED_WILD)
+NO_FISHING = {"MAP_BURNED_TOWER_1F", "MAP_ROUTE37", "MAP_ROUTE38", "MAP_ROUTE39"} | TIN_TOWER
 
 # Wild Pokemon that are not there in Gold, Silver or Crystal (the project owner's notes, 2026-12-14):
 # HOUNDOUR and MURKROW, Kanto-only in Crystal, and LARVITAR, only on Mt. Silver. Each takes one slot
@@ -2927,9 +2930,9 @@ def cmd_encounters(argv: Sequence[str] = ()) -> None:
         levels = {sp: tuple(min(max(v, low - bonus), high - bonus) for v in lv) for sp, lv in levels.items()}
         for m in (water["mons"] if water else []) + (fishing["mons"] if fishing else []):
             m["min_level"], m["max_level"] = (min(max(v, low), high) for v in (m["min_level"], m["max_level"]))
-    evolved = EVOLVED_WILD.get(fr_map, {})
-    target = {evolved.get(sp, sp): rate for sp, rate in target.items()}
-    levels = {evolved.get(sp, sp): (lo + bonus, hi + bonus) for sp, (lo, hi) in levels.items()}
+    swapped = SWAPPED_WILD.get(fr_map, {})
+    target = {swapped.get(sp, sp): rate for sp, rate in target.items()}
+    levels = {swapped.get(sp, sp): (lo + bonus, hi + bonus) for sp, (lo, hi) in levels.items()}
     dropped = []
     while len(target) > len(FR_LAND_RATES):  # more species than slots: drop the rarest
         sp = min(target, key=lambda x: (target[x], x))

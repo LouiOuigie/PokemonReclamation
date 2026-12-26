@@ -5,7 +5,8 @@
 
 The Cianwood Seer gives TM29 once; the photographer takes a TENTACOOL for his CHINCHOU once and refuses
 anything else; the Goldenrod Game Corner sells LARVITAR for 2,800 coins; the 4F and 5F clerks show their
-new stock; HOUNDOUR, MURKROW and LARVITAR turn up where tools/reclamation.py's EXTRA_WILD puts them. Screenshots
+new stock; HOUNDOUR, MURKROW and LARVITAR turn up where tools/reclamation.py's EXTRA_WILD puts them, and
+BELDUM in MT. SILVER's first two rooms. Screenshots
 go to .reclamation/shots/notes-*.png. Exits 1 on a failure."""
 import struct, sys
 
@@ -138,6 +139,8 @@ def main():
     run('clearflag FLAG_CHEAT_REPEL', 'savestate .reclamation/shots/notes-base.ss')
     for map_const, (_, want, _, _) in reclamation.EXTRA_WILD.items():
         wild(emu, run, map_const, species(want), want)
+    for map_const in ('MAP_MT_SILVER_1F', 'MAP_MT_SILVER_2F'):
+        wild(emu, run, map_const, species('BELDUM'), 'BELDUM')
     emu.close()
     return 1 if failed else 0
 
@@ -155,7 +158,7 @@ def wild_spot(rec):
 
 def wild(emu, run, map_const, want, name):
     rec = next(r for r in map(reclamation.find_map, ('Route37', 'Route38', 'Route39', 'Route45', 'BurnedTower_1F',
-                                             'MtMortar_1F_Inside')) if r.json['id'] == map_const)
+                                             'MtMortar_1F_Inside', 'MtSilver_1F', 'MtSilver_2F')) if r.json['id'] == map_const)
     map_name, spot = rec.name, wild_spot(rec)
     run('loadstate .reclamation/shots/notes-base.ss', f'warp {map_name} {spot[0]} {spot[1]}', 'frames 90', 'savestate .reclamation/shots/notes-wild.ss')
     met = {}
