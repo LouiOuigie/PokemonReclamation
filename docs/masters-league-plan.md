@@ -183,7 +183,7 @@ Medicham: Shadow Ball for Calm Mind. It is physical here, so its doubled Attack 
 
 **Lance**
 
-Kingdra: Rain Dance for Dragon Dance (Swift Swim doubles its Speed in rain, which also powers Surf). Salamence: Earthquake for Flamethrower. Rayquaza: ExtremeSpeed and Earthquake for Fly and Crunch, so Dragon Dance powers two moves.
+Kingdra: Rain Dance for Dragon Dance (Swift Swim doubles its Speed in rain, which also powers Surf). Salamence: Earthquake for Flamethrower. Rayquaza: ExtremeSpeed and Earthquake for Fly and Crunch. On 2026-12-27 the project owner, having beaten LANCE, had Rayquaza's Dragon Dance changed to Flamethrower: three of LANCE's POKéMON often opened by raising their stats, which gave Ice types a free turn.
 
 | Pokémon | Level | Item | Moves |
 |---|---|---|---|
@@ -192,7 +192,7 @@ Kingdra: Rain Dance for Dragon Dance (Swift Swim doubles its Speed in rain, whic
 | Dragonite | 89 | Dragon Fang | Thunderbolt, Wing Attack, Hyper Beam, Dragon Claw |
 | Salamence | 89 | Dragon Fang | Earthquake, Aerial Ace, Dragon Dance, Dragon Claw |
 | Latios | 90 | TwistedSpoon | Dragon Claw, Calm Mind, Recover, Psychic |
-| Rayquaza (shiny) | 92 | Dragon Fang | Dragon Dance, ExtremeSpeed, Earthquake, Dragon Claw |
+| Rayquaza (shiny) | 92 | Dragon Fang | Flamethrower, ExtremeSpeed, Earthquake, Dragon Claw |
 
 **Blue**
 

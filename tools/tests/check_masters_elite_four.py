@@ -52,6 +52,8 @@ def fight(who: str, move: int) -> None:
         mon = emu.read(emu.addr('gEnemyParty') + 500, 8)
         half = [int.from_bytes(mon[i:i + 2], 'little') for i in range(0, 8, 2)]
         check("LANCE's RAYQUAZA is shiny", half[0] ^ half[1] ^ half[2] ^ half[3] < 8, half)
+        mine = [MOVES['MOVE_' + m] for m in ('FLAMETHROWER', 'EXTREME_SPEED', 'EARTHQUAKE', 'DRAGON_CLAW')]
+        check("LANCE's RAYQUAZA has FLAMETHROWER, not DRAGON DANCE", emu.party('gEnemyParty', 6)[5]['moves'] == mine, emu.party('gEnemyParty', 6)[5])
     if who == 'Gold':
         mine = [MOVES['MOVE_' + m] for m in ('SACRED_FIRE', 'CALM_MIND', 'RECOVER', 'THUNDERBOLT')]
         check("GOLD's HO-OH has THUNDERBOLT, not EARTHQUAKE", emu.party('gEnemyParty', 6)[5]['moves'] == mine, emu.party('gEnemyParty', 6)[5])

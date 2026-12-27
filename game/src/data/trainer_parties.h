@@ -18362,7 +18362,7 @@ static const struct TrainerMonItemCustomMoves sParty_LanceEliteFourMasters[] = {
         .lvl = 92,
         .species = SPECIES_RAYQUAZA,
         .heldItem = ITEM_DRAGON_FANG,
-        .moves = {MOVE_DRAGON_DANCE, MOVE_EXTREME_SPEED, MOVE_EARTHQUAKE, MOVE_DRAGON_CLAW},
+        .moves = {MOVE_FLAMETHROWER, MOVE_EXTREME_SPEED, MOVE_EARTHQUAKE, MOVE_DRAGON_CLAW},
     },
 };
 static const struct TrainerMonItemCustomMoves sParty_GoldChampion[] = {
