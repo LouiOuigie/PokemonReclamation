@@ -276,7 +276,7 @@ In KANTO he has the team of his VICTORY ROAD battle, with the same items and mov
 | Feraligatr | 91 | Mystic Water | Surf, Ice Beam, Earthquake, Crunch |
 | Typhlosion | 92 | Charcoal | Flamethrower, Overheat, Earthquake, Brick Break |
 | Snorlax | 93 | Leftovers | Body Slam, Curse, Earthquake, Rest |
-| Ho-Oh | 94 | Charcoal | Sacred Fire, Calm Mind, Recover, Earthquake |
+| Ho-Oh | 94 | Charcoal | Sacred Fire, Calm Mind, Recover, Thunderbolt |
 
 **Hoenn starters** (the same set for BRENDAN and MAY)
 
@@ -286,7 +286,7 @@ In KANTO he has the team of his VICTORY ROAD battle, with the same items and mov
 | Swampert | Mystic Water | Earthquake, Surf, Ice Beam, Rock Slide |
 | Sceptile | Miracle Seed | Leaf Blade, Dragon Claw, Earthquake, Leech Seed |
 
-Notes: GOLD's TYPHLOSION gets EARTHQUAKE and BRICK BREAK rather than THUNDERPUNCH, which FireRed cannot teach it. DEOXYS is FireRed's normal form. BRENDAN's DEOXYS and GOLD's HO-OH are the same Pokémon the player can catch (DEOXYS as the last prize); kept: in this story a legendary is extremely rare, not one of a kind (the owner, 2026-12-18).
+Notes: GOLD's TYPHLOSION gets EARTHQUAKE and BRICK BREAK rather than THUNDERPUNCH, which FireRed cannot teach it. DEOXYS is FireRed's normal form. BRENDAN's DEOXYS and GOLD's HO-OH are the same Pokémon the player can catch (DEOXYS as the last prize); kept: in this story a legendary is extremely rare, not one of a kind (the owner, 2026-12-18). GOLD's HO-OH has THUNDERBOLT in EARTHQUAKE's place since 2026-12-27 (the owner): CALM MIND raises it, SACRED FIRE has only 5 PP, and TYPHLOSION already has EARTHQUAKE.
 
 SILVER keeps the Pokémon, moves and items of his Johto League rematch, raised to 88 to 93 on Mt. Silver only. Legendaries nobody uses yet: MEW, REGISTEEL.
 
@@ -298,8 +298,8 @@ The project owner's character (2026-12-22), in place of Crystal's rival battle i
 
 - **The summit:** LANCE names her after SILVER has spoken; she has kept the player's seat warm and spent a little of the prize money. After his rules: the seat belongs to nobody now, so finders keepers. She stands beside SILVER and leaves with everyone else when the screen fades.
 - **MT. MOON, 1F, beside the northwest ladder** (7,5), the one that leads on through the cave (the owner moved her there from the ROUTE 4 mouth, 2026-12-24; the tile is the agent's), from the summit on: she is picking up MOON STONES to sell. She asks; NO costs nothing and she stays. Beaten, she hands over a MOON STONE she "found" and leaves for VICTORY ROAD.
-- **VICTORY ROAD, 2F, by the way out to the INDIGO PLATEAU** (46,9), once she is beaten in MT. MOON: she has trained instead of collecting, no tricks. Beaten, she gives the NUGGET she came for, wants to earn the next seat, and stands up for the player. Then she is gone. (The owner moved her here from the DARK CAVE, 2026-12-24; the spot is the agent's.)
-- Both battles are optional and fought once; a loss is a normal whiteout and she waits. Nothing depends on them.
+- **VICTORY ROAD, 2F, by the way out to the INDIGO PLATEAU** (46,9), once she is beaten in MT. MOON: she has trained instead of collecting, no tricks. Beaten, she gives the NUGGET she came for, wants to earn the next seat, and stands up for the player. She stays, and battles again as often as asked with the same team (the owner, 2026-12-27); the NUGGET comes once. (The owner moved her here from the DARK CAVE, 2026-12-24; the spot is the agent's.)
+- Both battles are optional, the first fought once; a loss is a normal whiteout and she waits. Nothing depends on them.
 - IV 31, EV 85 in every stat, two FULL RESTOREs, as the other rivals. Each Pokémon a level below the next, in the spreadsheet's order.
 
 | Pokémon | MT. MOON | VICTORY ROAD | Item | Moves |

@@ -18406,7 +18406,7 @@ static const struct TrainerMonItemCustomMoves sParty_GoldChampion[] = {
         .lvl = 94,
         .species = SPECIES_HO_OH,
         .heldItem = ITEM_CHARCOAL,
-        .moves = {MOVE_SACRED_FIRE, MOVE_CALM_MIND, MOVE_RECOVER, MOVE_EARTHQUAKE},
+        .moves = {MOVE_SACRED_FIRE, MOVE_CALM_MIND, MOVE_RECOVER, MOVE_THUNDERBOLT},
     },
 };
 

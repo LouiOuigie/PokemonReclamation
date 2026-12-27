@@ -4,7 +4,8 @@ Run: tools/reclamation.py build-playtest masters, then
   tools/reclamation.py py tools/tests/check_gym_ways.py [ROM]
 Before the League ERIKA's two trees stand, as in FireRed. After the summit the player walks, pressing real keys, from
 CELADON's POKeMON CENTER to ERIKA, and from the other cities' to their GYM's door, cutting nothing and on dry land.
-VERMILION's is the exception: its tree stands, and SURF goes around it.
+VERMILION's is the exception: its tree stands, and SURF goes around it. In JOHTO, CHUCK's three boulders bar the way
+until the summit and are gone afterwards, so nobody needs STRENGTH for his other battle (2026-12-27).
 """
 import sys
 from collections import deque
@@ -105,6 +106,21 @@ with emu:
     for city in CITIES:
         go(city, center(city))
         check(f'{city}: to the GYM without CUT', walk(city, door(city), trees(city)), emu.player())
+    beaten = [f'setflag TRAINER_BLACK_BELT_{t}' for t in ('YOSHI', 'LAO', 'NOB', 'LUNG')] + [
+        'setflag FLAG_JOHTO_BADGE05_GET', 'setflag FLAG_HIDE_CIANWOOD_GYM_BOULDER', 'setflag FLAG_GOT_TM01_FROM_CHUCK']
+    for league in (0, 2):               # CHUCK is beaten in both, as in a save from before
+        run(*beaten, f'setvar VAR_MASTERS_LEAGUE {league}')
+        go('CianwoodCity_Gym', (4, 8))
+        people = [emu.addr('gObjectEvents') + 0x24 * i for i in range(16)]
+        spots = {(emu.r16(p + 0x10) - 7, emu.r16(p + 0x12) - 7) for p in people if emu.r8(p) & 1}
+        run(f'shot .reclamation/shots/chuck-boulders-{league}.png')
+        there = [rock in spots for rock in ((3, 7), (4, 7), (5, 7))]
+        check(f"CHUCK's boulders are {'gone after' if league else 'there before'} the summit", there == [not league] * 3, there)
+    go('CianwoodCity_Gym', (4, 16))
+    check('through the GYM to CHUCK without STRENGTH', walk('CianwoodCity_Gym', (4, 2), set()), emu.player())
+    run('press UP 4 20', 'press A 4 90', 'shot .reclamation/shots/chuck-rematch.png')
+    check('and he speaks', bool(emu.r8('sLockFieldControls')))
+    run('mash B 20 40')
     grid = Grid.of(find_map('VermilionCity'))
     ways = [door('VermilionCity') in grid.reach([center('VermilionCity')], avoid)
             for avoid in (trees('VermilionCity') | water(grid), water(grid), trees('VermilionCity'))]

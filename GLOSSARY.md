@@ -36,7 +36,7 @@ The battle against Professor Oak at Vermilion harbour that the player must win b
 _Avoid_: Oak fight, gate battle, test
 
 **LEAF**:
-A trainer who took the seat of KANTO's Champion while the player was away in JOHTO. A trickster who grows protective. She attends the summit and offers two optional battles.
+A trainer who took the seat of KANTO's Champion while the player was away in JOHTO. A trickster who grows protective. She attends the summit and offers two optional battles, the second as often as asked.
 
 ### The Rocket plot
 

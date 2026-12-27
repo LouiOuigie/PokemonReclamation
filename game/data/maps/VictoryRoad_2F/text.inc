@@ -88,4 +88,15 @@ VictoryRoad_2F_Text_LeafGoodbye::
     .string "Whoever beat me had better be the\n"
     .string "best there is! And if anyone gives\l"
     .string "you trouble, they answer to me.\p"
-    .string "See you at the top!$"
+    .string "I'll be right here, training. Come\n"
+    .string "and battle me whenever you like!$"
+
+VictoryRoad_2F_Text_LeafAgain::
+    .string "LEAF: {PLAYER}! Nobody else makes\n"
+    .string "me work this hard.\p"
+    .string "Up for another battle?$"
+
+VictoryRoad_2F_Text_LeafAgainAfter::
+    .string "LEAF: Still can't get past you!\p"
+    .string "I'm staying right here until I do.\n"
+    .string "Come back whenever you like.$"

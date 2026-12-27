@@ -123,6 +123,8 @@ with emu:
     run('frames 260', 'shot', 'mash B 45 60', 'shot')
     check('LANCE tells the player where BLUE is', flagged('FLAG_LANCE_TOLD_OF_MT_SILVER') and emu.in_overworld() and emu.var(CONST['VAR_MASTERS_LEAGUE']) == 4, at())
     run('warp IndigoPlateau_PokemonCenter_1F 4 6', 'frames 60', 'shot')
+    run('clearflag FLAG_SYS_FLASH_ACTIVE', 'warp MtSilver_1F 9 32', 'frames 90', 'shot')
+    check('Room 1 is lit without FLASH', emu.r8(emu.r32('gSaveBlock1Ptr') + 0x30) == 0)
     # the gate's west door, before and after
     run('setvar VAR_MASTERS_LEAGUE 3', 'warp VictoryRoadGate 3 5', 'frames 60', 'walk left 1', 'frames 60', 'shot', 'mash B 6 40', 'walk left 4', 'mash B 6 40')
     check('the west door is shut before GOLD is beaten', at()[0] == 'VictoryRoadGate', at())

@@ -9,6 +9,7 @@ import re, sys
 from reclamation import ROOT, decode_text, map_name, defines, emu_run_line, flag_address, open_target, read
 
 CONST = defines('include/constants/flags.h', 'include/constants/species.h', 'include/constants/opponents.h', 'include/constants/vars.h')
+MOVES = defines('include/constants/moves.h')
 NAME = {v: k[8:] for k, v in CONST.items() if k.startswith('SPECIES_')}
 PLAN = read(f'{ROOT}/docs/masters-league-plan.md')
 bad = 0
@@ -51,6 +52,9 @@ def fight(who: str, move: int) -> None:
         mon = emu.read(emu.addr('gEnemyParty') + 500, 8)
         half = [int.from_bytes(mon[i:i + 2], 'little') for i in range(0, 8, 2)]
         check("LANCE's RAYQUAZA is shiny", half[0] ^ half[1] ^ half[2] ^ half[3] < 8, half)
+    if who == 'Gold':
+        mine = [MOVES['MOVE_' + m] for m in ('SACRED_FIRE', 'CALM_MIND', 'RECOVER', 'THUNDERBOLT')]
+        check("GOLD's HO-OH has THUNDERBOLT, not EARTHQUAKE", emu.party('gEnemyParty', 6)[5]['moves'] == mine, emu.party('gEnemyParty', 6)[5])
     print('     ', who, 'as the game stores the last:', emu.party('gEnemyParty', 6)[5])
     run(f'win 60000 move {move}')
 

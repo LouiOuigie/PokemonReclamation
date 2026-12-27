@@ -6,7 +6,8 @@ Run: tools/reclamation.py build-playtest route27, then
 2. The aide in AZALEA's POKeMON CENTER gives the EXP. SHARE, once.
 3. LEAF is at the summit, which still runs to its end.
 4. LEAF in MT. MOON: not there before the summit; refusing is free; her team, levels and items; the MOON
-   STONE; then she is gone. She faces the player while she talks after the battle. In VICTORY ROAD: only after MT. MOON; her stronger team; the NUGGET.
+   STONE; then she is gone. She faces the player while she talks after the battle. In VICTORY ROAD: only after MT. MOON; her
+   stronger team; the NUGGET, once. She stays there: refused or battled again, as often as asked (the project owner, 2026-12-27).
 Pictures: .reclamation/shots/leaf/.
 """
 import os
@@ -88,9 +89,28 @@ def leaf_battle(where: str, trainer: str, top: int, gift: str, name: str) -> Non
     check(f'{name}: she keeps facing the player, below her, while talking after the battle', faces == {1}, faces)
     talk_out()
     check(f'{name}: beaten, and she gives the {gift[5:]}', flagged(trainer) and bag(gift) == had + 1, (flagged(trainer), had, bag(gift)))
-    run(where, 'frames 40', 'press UP 2 30', 'press A 4 90')
-    check(f'{name}: she has gone', not in_battle(emu) and not emu.r8('sLockFieldControls'))
-    talk_out()
+    if name == 'mt-moon':
+        run(where, 'frames 40', 'press UP 2 30', 'press A 4 90')
+        check(f'{name}: she has gone', not in_battle(emu) and not emu.r8('sLockFieldControls'))
+        talk_out()
+        return
+    # The map loaded again with her beaten: the state of a save from before she stayed
+    for i in (2, 3):
+        run(where, 'frames 40', 'press UP 2 30', 'press A 4 90', f'shot {SHOTS}/{name}-again-{i}.png')
+        check(f'{name}: beaten, she is there and speaks', bool(emu.r8('sLockFieldControls')))
+        talk_out()
+        check(f'{name}: she takes NO for an answer', not in_battle(emu))
+        run('press A 4 60')
+        for _ in range(80):
+            if in_battle(emu):
+                break
+            run('press A 4 30')
+        run('frames 200')
+        foes = [(SPECIES[m['species']], m['level'], ITEM[m['item']]) for m in emu.party('gEnemyParty', count=6)] if in_battle(emu) else []
+        check(f'{name}: battle {i}, the same team', foes == [(s, top - 5 + j, it) for j, (s, it) in enumerate(TEAM)], foes)
+        run('win 60000', 'frames 60')
+        talk_out()
+        check(f'{name}: no second {gift[5:]}, and the player can walk on', bag(gift) == had + 1 and emu.in_overworld(), bag(gift))
 
 
 os.makedirs(SHOTS, exist_ok=True)

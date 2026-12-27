@@ -1,5 +1,16 @@
 CianwoodCity_Gym_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, CianwoodCity_Gym_OnTransition
 	.byte 0
+
+@ From the summit on, when CHUCK battles again, his three boulders are gone: no STRENGTH needed (the project owner,
+@ 2026-12-27).
+CianwoodCity_Gym_OnTransition::
+	call_if_ge VAR_MASTERS_LEAGUE, 2, CianwoodCity_Gym_EventScript_ClearBoulders
+	end
+
+CianwoodCity_Gym_EventScript_ClearBoulders::
+	setflag FLAG_TEMP_12
+	return
 
 CianwoodCity_Gym_EventScript_Statue::
 	goto_if_set FLAG_JOHTO_BADGE05_GET, CianwoodCity_Gym_EventScript_StatueWon

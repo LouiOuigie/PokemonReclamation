@@ -77,10 +77,9 @@ VictoryRoad_2F_EventScript_Vincent::
 	msgbox VictoryRoad_2F_Text_VincentPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-@ LEAF is here once she has been beaten in MT. MOON, until she is beaten here.
+@ LEAF is here once she has been beaten in MT. MOON, and stays.
 VictoryRoad_2F_OnTransition::
 	call_if_not_defeated TRAINER_LEAF_MT_MOON, VictoryRoad_2F_EventScript_HideLeaf
-	call_if_defeated TRAINER_LEAF_VICTORY_ROAD, VictoryRoad_2F_EventScript_HideLeaf
 	end
 
 VictoryRoad_2F_EventScript_HideLeaf::
@@ -88,11 +87,12 @@ VictoryRoad_2F_EventScript_HideLeaf::
 	return
 
 @ Pokémon Reclamation: LEAF's second battle, by the way out to the INDIGO PLATEAU (the project owner, 2026-12-24; it was
-@ in the DARK CAVE), stronger, as freely taken or left.
+@ in the DARK CAVE), stronger, as freely taken or left. Beaten once, she battles again as often as asked (the project owner, 2026-12-27).
 VictoryRoad_2F_EventScript_Leaf::
 	lock
 	faceplayer
 	textcolor NPC_TEXT_COLOR_FEMALE
+	goto_if_defeated TRAINER_LEAF_VICTORY_ROAD, VictoryRoad_2F_EventScript_LeafAgain
 	msgbox VictoryRoad_2F_Text_LeafChallenge, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, VictoryRoad_2F_EventScript_LeafDeclined
 	msgbox VictoryRoad_2F_Text_LeafAccepted
@@ -105,10 +105,18 @@ VictoryRoad_2F_EventScript_Leaf::
 	call_if_eq VAR_RESULT, TRUE, VictoryRoad_2F_EventScript_LeafGift
 	textcolor NPC_TEXT_COLOR_FEMALE
 	msgbox VictoryRoad_2F_Text_LeafGoodbye
-	closemessage
-	fadescreen FADE_TO_BLACK
-	removeobject LOCALID_VICTORY_ROAD_2F_LEAF
-	fadescreen FADE_FROM_BLACK
+	release
+	end
+
+VictoryRoad_2F_EventScript_LeafAgain::
+	msgbox VictoryRoad_2F_Text_LeafAgain, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, VictoryRoad_2F_EventScript_LeafDeclined
+	msgbox VictoryRoad_2F_Text_LeafAccepted
+	trainerbattle_no_intro TRAINER_LEAF_VICTORY_ROAD, VictoryRoad_2F_Text_LeafDefeat
+	lock
+	faceplayer
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox VictoryRoad_2F_Text_LeafAgainAfter
 	release
 	end
 

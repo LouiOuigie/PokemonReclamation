@@ -112,14 +112,14 @@ WARPS = {       # in Crystal's order
 
 
 def write_map_json(name: str, ground: set[tuple[int, int]], connections: list[dict] | None = None) -> None:
-    """The map's map.json. Outside as the Plateau (Crystal plays its music here too); Room 1 is dark, as Crystal's."""
+    """The map's map.json. Outside as the Plateau (Crystal plays its music here too); the caves are lit (Crystal's Room 1 is dark; the project owner, 2026-12-27)."""
     cave = name.startswith('MtSilver_') and name != OUT
     for o in OBJECTS[name]:
         assert (o['x'], o['y']) in ground, ('off the ground', name, o['x'], o['y'], o['script'])
     for b in BGS.get(name, []):             # read from the cell beside it (two of Crystal's hidden items are in rocks)
         assert any((b['x'] + dx, b['y'] + dy) in ground for dx, dy in ((0, 0), (0, 1), (0, -1), (1, 0), (-1, 0))), ('out of reach', name, b)
     m = {"id": MAP_ID[name], "name": name, "layout": 'LAYOUT_' + MAP_ID[name][4:], "music": "MUS_LIGHTHOUSE" if cave else "MUS_VICTORY_ROAD",
-         "region_map_section": "MAPSEC_ROUTE_28" if name == R28 else "MAPSEC_SILVER_CAVE", "requires_flash": name == 'MtSilver_1F',
+         "region_map_section": "MAPSEC_ROUTE_28" if name == R28 else "MAPSEC_SILVER_CAVE", "requires_flash": False,
          "weather": "WEATHER_NONE" if cave else "WEATHER_SUNNY",
          "map_type": "MAP_TYPE_UNDERGROUND" if cave else "MAP_TYPE_ROUTE" if name == R28 else "MAP_TYPE_TOWN",
          "allow_cycling": True, "allow_escaping": cave, "allow_running": True, "show_map_name": True, "floor_number": 0,
