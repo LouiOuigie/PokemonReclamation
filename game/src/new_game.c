@@ -209,6 +209,9 @@ static void DebugSetUpKantoChampion(void)
     FlagSet(FLAG_HIDE_TOWER_ROCKET_2);
     FlagSet(FLAG_HIDE_TOWER_ROCKET_3);
 
+    // The S.S. ANNE has sailed, as in every finished KANTO: nobody at VERMILION's pier speaks of her as in port
+    VarSet(VAR_MAP_SCENE_VERMILION_CITY, 3);
+
     // Pallet Town and Oak's lab as they are after the National Dex scene
     VarSet(VAR_MAP_SCENE_PALLET_TOWN_OAK, 3);
     VarSet(VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 9);

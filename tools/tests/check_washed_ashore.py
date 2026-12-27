@@ -3,7 +3,7 @@
 Run: tools/reclamation.py rebuild-all sendoff --no-release, then
   tools/reclamation.py py tools/tests/check_washed_ashore.py
 From the ship's cabin, where the Theft starts by itself:
-1. The player drifts to NEW BARK TOWN's shore, lying down; the FISHERMAN finds them.
+1. The player drifts to NEW BARK TOWN's shore, face down; the FISHERMAN finds them.
 2. They wake up in GOLD's bed and get up beside it, on their feet and in their usual clothes.
 3. Down the stairs GOLD introduces himself and sends them to PROF. ELM.
 4. ROUTE 29 is closed until there is a POKeMON; the FISHERMAN is glad they are up.

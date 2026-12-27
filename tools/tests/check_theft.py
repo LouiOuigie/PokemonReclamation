@@ -12,7 +12,7 @@ money (src/new_game.c). The check adds 3 ORAN BERRYs, TM26 and the GOOD and SUPE
 import struct
 from reclamation import debug_rom, decode_text, defines, emu_run_line, flag_address, in_battle, map_name, open_target
 
-CONST = defines('include/constants/items.h', 'include/constants/flags.h')
+CONST = defines('include/constants/items.h', 'include/constants/flags.h', 'include/constants/songs.h')
 ITEM = {v: k[5:] for k, v in CONST.items() if k.startswith('ITEM_') and v is not None}
 POCKETS = ['Items', 'Key Items', 'Poke Balls', 'TM/HM', 'Berries']
 bad = 0
@@ -85,7 +85,7 @@ with emu:
         if not emu.r8('sLockFieldControls'):
             break
         run('press B 4 30')
-        assert 'set sail' not in said(), said()
+        assert 'set sail' not in said() and 'S.S. ANNE' not in said(), said()
     check('and nothing more: control is back, still on the pier', not emu.r8('sLockFieldControls') and here() == 'VermilionCity', here())
 
     # 2. OAK at (25,30), the battle, the Theft
@@ -96,10 +96,14 @@ with emu:
         run('press A 4 30')
     assert in_battle(emu), 'no battle with OAK'
     run('win 60000')
+    music = []                                                 # in the cabin
     for _ in range(400):
         if here() == 'NewBarkTown_GoldsHouse_2F':
             break
+        if here() == 'TheftShip_Cabin' and emu.in_overworld():
+            music.append(emu.r16('sCurrentMapMusic'))
         run('press B 4 30')
+    check('the cabin is silent until TEAM ROCKET comes in', music[0] in (0, 0xFFFF) and CONST['MUS_ENCOUNTER_ROCKET'] in music, music)
     run('frames 120')
     check("the Theft is over and the player is in GOLD's room", here() == 'NewBarkTown_GoldsHouse_2F', here())
     after = pockets()

@@ -7,8 +7,8 @@ from reclamation import GAME
 # ---------------------------------------------------------------------------------------------
 # gen_castaway_sprites
 #
-# Five 32x32 frames for each player, made from their own standing sprite with its eyes shut:
-#   0 lying on the shore (turned a quarter, as FireRed's OLD MAN in VIRIDIAN is), head to the west
+# Five 32x32 frames for each player, made from their own standing sprites:
+#   0 face down on the shore: the standing sprite seen from behind, turned a quarter, head to the west
 #   1, 2 adrift: the same, the lower side under water behind a line of foam
 #   3, 4 in bed: only the head; the bed's own blanket is the body. Asleep, then awake.
 
@@ -29,7 +29,7 @@ def gen_castaway_sprites(argv: Sequence[str] = ()) -> None:
         out = Image.new('P', (32 * 5, 32))
         out.putpalette(sheet.getpalette())
 
-        lying = asleep.crop((0, 12, 16, 32)).transpose(Image.Transpose.ROTATE_90)     # 20 wide, 16 high
+        lying = sheet.crop((16, 12, 32, 32)).transpose(Image.Transpose.ROTATE_90)     # 20 wide, 16 high
         out.paste(lying, (6, 16))
         for frame in (1, 2):
             out.paste(lying, (32 * frame + 6, 16))
