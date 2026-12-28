@@ -1,8 +1,3 @@
-<!--
-DRAFT for the v1.0.0 GitHub Release (#105).
-Before publishing: fill in every TODO, check the links, and delete these comments.
-Links are full addresses because relative links don't work reliably in a Release.
--->
 # Pokémon Reclamation v1.0.0
 
 **The first public release.** December 29, 2026.
@@ -31,10 +26,9 @@ New to this? Follow the [getting started guide](https://github.com/LouiOuigie/Po
 
 - **Day and night** change the colors outdoors and whether Eevee becomes Espeon or Umbreon. Wild Pokémon and people are the same at every hour.
 - **Pokédex:** by our count, all of the first 251 can be obtained in one save. We haven't yet done it in one play-through.
-- **Post-game:** its battles and dialogue haven't been tuned from a full play-through by a person.
+- **Post-game:** only one person has beaten its required battles so far, so its difficulty is less tested than the story's.
 - **Portraits:** most Johto Trainers use FireRed's portraits. This is on purpose.
 - **PKHeX** may call Pokémon caught in Johto illegal, because it doesn't know where they were met.
-- **TODO:** add anything found in the last play-throughs (#102, #103).
 
 ## Saves
 
@@ -48,10 +42,11 @@ Back up your save before you patch or update. Use the game's own SAVE, not emula
 | FireRed (USA) 1.0 save, after the Elite Four rematch | Works, but beat the rematch once more so that Oak comes to you. |
 | LeafGreen, FireRed 1.1 or another language | Not tested |
 
-| Emulator | Version | Result |
-|---|---|---|
-| mGBA (computer) | **TODO (#106)** | **TODO** |
-| Delta (iPhone) | **TODO (#106)** | **TODO** |
+| Emulator | Result |
+|---|---|
+| mGBA (computer) | Works. Saving, closing and continuing work. |
+| Delta (iPhone) | Works. Saving, closing and continuing work. Last tested on December 25, on a build from shortly before the release. |
+| Others | Not tested |
 
 ### Updating your save
 

@@ -41,6 +41,10 @@ Open the [Releases page](../../../../releases). For normal play, download the **
 
 Keep an untouched copy of your FireRed ROM. You will need it again for updates.
 
+### The easiest way: our website
+
+[The Pokémon Reclamation website](https://louiouigie.github.io/PokemonReclamation/) already has the patch, so you can skip step 2. Choose your FireRed there, then save the new game. Your ROM stays on your device. If that worked, go on to step 4. The other ways below give the same game.
+
 ### In your browser (any computer or phone)
 
 1. Open [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/).
@@ -55,8 +59,6 @@ Keep an untouched copy of your FireRed ROM. You will need it again for updates.
 2. Choose **Apply Patch**.
 3. Choose the `.bps` file, then your FireRed ROM.
 4. Choose a name for the new file, such as `Pokemon Reclamation.gba`.
-
-<!-- TODO (#104): do both routes from scratch with the release download, and correct the button names above if they differ. -->
 
 ### If the patcher refuses
 
@@ -83,8 +85,7 @@ Open the **new** file in an emulator, not your original FireRed.
 - **Windows, Mac and Linux:** [mGBA](https://mgba.io/downloads.html). Choose **File → Load ROM**.
 - **iPhone and iPad:** [Delta](https://deltaemulator.com). Tap **+** and choose the file.
 
-<!-- TODO (#106): neither has been checked with the release patch yet. Add tested versions here, and correct the menu names if needed. -->
-> **TODO before release:** list the emulator versions we tested.
+These are the two we tested. The game starts, and saving, closing and continuing work in both. Other emulators may work, but we haven't tried them.
 
 The title screen should say **POKéMON RECLAMATION**. If it says FireRed, you opened the original file.
 
@@ -106,8 +107,6 @@ Yes, if it comes from **FireRed (USA) 1.0**. No conversion is needed. Your team,
 **Already beaten the Elite Four rematch in FireRed?** Beat it once more here. FireRed doesn't record that win, so Professor Oak won't call for you until you do.
 
 Don't go back to FireRed with a save you have played here.
-
-<!-- TODO (#102, #106): tested with saves made by FireRed 1.0 in our own emulator tool, not yet with a long-played save or in mGBA and Delta. -->
 
 ## Back up your save
 
