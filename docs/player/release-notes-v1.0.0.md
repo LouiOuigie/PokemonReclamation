@@ -64,6 +64,8 @@ This covers in-game saves only, not emulator save states. The guide explains [ho
 
 **Pokémon Reclamation** is made by [Louie](https://github.com/LouiOuigie) and [Max](https://github.com/vegerot).
 
+We used AI tools, including Claude and Codex, to write code and documents and to make some of the art, with Louie and Max directing the work.
+
 It is built on the work of others:
 
 - **[pret/pokefirered](https://github.com/pret/pokefirered)** and its contributors, whose reconstruction of FireRed's source code is the base of this game.
