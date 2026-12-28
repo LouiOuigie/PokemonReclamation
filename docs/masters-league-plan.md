@@ -10,7 +10,7 @@ Version 2 (README.md) worked out with the project owner over four rounds of ques
 4. **The eight Leaders.** Seven in any order, GIOVANNI (back in VIRIDIAN GYM, TEAM ROCKET still finished) last. LANCE, at the Plateau, says who is left.
 5. **Three rivals on the way:** GOLD as the second Leader falls, BRENDAN when the player first enters CELADON GYM (the owner, 2026-12-19), MAY as the player first walks up to SAFFRON GYM, the sixth (the owner, 2026-12-19).
 6. **The League:** LORELEI, BRUNO, AGATHA, LANCE, then GOLD (above LANCE), who got there just ahead and is Champion. Winning enters the Hall of Fame and opens the road to MT. SILVER.
-7. **MT. SILVER:** after Crystal (ROUTE 28, a POKéMON CENTER at the foot, three cave rooms; the League gate gets its west door). Three trainers carry BLUE's older teams, about six more are strong trainers, then BRENDAN, MAY and SILVER. BLUE is at the top.
+7. **MT. SILVER:** after Crystal (ROUTE 28, a POKéMON CENTER at the foot, two cave rooms and the summit; the League gate gets its west door). Three trainers carry BLUE's older teams, about six more are strong trainers, then BRENDAN, MAY and SILVER. BLUE is at the top.
 8. **The end:** a second Hall of Fame entry, the credits, the title POKéMON MASTER, and the AURORA TICKET (the owner's choice) for DEOXYS on BIRTH ISLAND.
 
 A loss is a normal whiteout; the opponent waits. Afterwards every Leader, the League, BLUE, and BRENDAN, MAY and SILVER on MT. SILVER can be fought again without limit, and the VS SEEKER brings ordinary trainers back at their new levels.

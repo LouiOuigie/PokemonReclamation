@@ -768,3 +768,13 @@ const struct Tileset gTileset_HallOfFame =
     .callback = NULL,
 };
 
+const struct Tileset gTileset_MtSilverSummit =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_NavelRock,
+    .palettes = gTilesetPalettes_MtSilverSummit,
+    .metatiles = gMetatiles_NavelRock,
+    .metatileAttributes = gMetatileAttributes_NavelRock,
+    .callback = NULL,
+};

@@ -8,16 +8,16 @@ from gen.olivine import SeaMap, house4
 from gen.route27 import add_to_group, trigger, warp, write_house
 from gen.route45 import cave_door, item, obj, rock_walls, sign
 from gen.unioncave import ROCK_TOP as CAVE_ROCK, cave_floor
-from reclamation import GAME
+from reclamation import GAME, game, read
 
 # ---------------------------------------------------------------------------------------------
 # gen_route28, gen_mt_silver
 
 # The Masters League's last road (docs/masters-league-plan.md, part 4): out of the League gate's west
 # door, along Route 28 (40x18) to the foot of Mt. Silver (40x36; Route 28's y 0 is its y 18), and up
-# through three cave rooms to BLUE, where Crystal has RED. The mountain is General's rock plateau, as
+# through two cave rooms to the summit and BLUE, where Crystal has a third room and RED. The mountain is General's rock plateau, as
 # Routes 45 and 46. The gate on this side is Crystal's small building (house4).
-R28, OUT = 'Route28', 'MtSilver_Exterior'
+R28, OUT, SUMMIT = 'Route28', 'MtSilver_Exterior', 'MtSilver_3F'
 MAP_ID = {'Route28': 'MAP_ROUTE28', 'MtSilver_Exterior': 'MAP_MT_SILVER_EXTERIOR', 'MtSilver_1F': 'MAP_MT_SILVER_1F', 'MtSilver_2F': 'MAP_MT_SILVER_2F', 'MtSilver_3F': 'MAP_MT_SILVER_3F', 'MtSilver_ItemRooms': 'MAP_MT_SILVER_ITEM_ROOMS'}
 R28_AT_OUT = 18
 R28_GATE, R28_HOUSE = (32, 2), (6, 0)               # house4: doors (33,5) (7,3)
@@ -120,7 +120,7 @@ def write_map_json(name: str, ground: set[tuple[int, int]], connections: list[di
         assert any((b['x'] + dx, b['y'] + dy) in ground for dx, dy in ((0, 0), (0, 1), (0, -1), (1, 0), (-1, 0))), ('out of reach', name, b)
     m = {"id": MAP_ID[name], "name": name, "layout": 'LAYOUT_' + MAP_ID[name][4:], "music": "MUS_LIGHTHOUSE" if cave else "MUS_VICTORY_ROAD",
          "region_map_section": "MAPSEC_ROUTE_28" if name == R28 else "MAPSEC_SILVER_CAVE", "requires_flash": False,
-         "weather": "WEATHER_NONE" if cave else "WEATHER_SUNNY",
+         "weather": "WEATHER_SNOW" if name == SUMMIT else "WEATHER_NONE" if cave else "WEATHER_SUNNY",
          "map_type": "MAP_TYPE_UNDERGROUND" if cave else "MAP_TYPE_ROUTE" if name == R28 else "MAP_TYPE_TOWN",
          "allow_cycling": True, "allow_escaping": cave, "allow_running": True, "show_map_name": True, "floor_number": 0,
          "battle_scene": "MAP_BATTLE_SCENE_NORMAL", "connections": connections, "object_events": OBJECTS[name],
@@ -169,9 +169,78 @@ def gen_mt_silver(argv: Sequence[str] = ()) -> None:
     write_map_json(OUT, surf_reach(mp.m, (23, 20)) | surf_reach(mp.m, (39, 21)) | set(OUT_CUT), [{"map": 'MAP_ROUTE28', "offset": R28_AT_OUT, "direction": "right"}])
 
 
-ROOMS = {'MtSilver_1F': 'SilverCaveRoom1', 'MtSilver_2F': 'SilverCaveRoom2', 'MtSilver_3F': 'SilverCaveRoom3', 'MtSilver_ItemRooms': 'SilverCaveItemRooms'}
+ROOMS = {'MtSilver_1F': 'SilverCaveRoom1', 'MtSilver_2F': 'SilverCaveRoom2', 'MtSilver_ItemRooms': 'SilverCaveItemRooms'}
 # Crystal's Room 1 draws the dark ground outside the cave as floor: rock here.
 VOID = {'MtSilver_1F': [(x, y) for x in range(20) for y in range(36) if x in (0, 19) or y in (0, 34, 35)]}
+
+
+# The summit, where BLUE looks out: a peak under the open sky, snowing (the project owner, 2026-12-27; Crystal's
+# is one more cave room). NAVEL ROCK's tiles. The peak itself, its stairs and the court below are NAVEL ROCK's own;
+# under them a ridge two cells wide, where SILVER waits, comes up from the hole that leads down to Room 2.
+SKY, STEPS, HOLE = 0x2B7, 0x284, 0x2AF
+SUMMIT_W, SUMMIT_H = 19, 40
+PEAK = [(8, (0x30E, 0x307, 0x30F)), (7, (0x30E, 0x2C6, 0x306, 0x2C7, 0x30F)), (6, (0x30E, 0x2C6, 0x2C6, 0x306, 0x2C7, 0x2C7, 0x30F)),
+        (6, (0x313, 0x2C6, 0x2C3, STEPS, 0x2C5, 0x2C7, 0x315)), (6, (0x313, 0x2C3, 0x299, STEPS, 0x299, 0x2C5, 0x315)),
+        (6, (0x313, 0x2D0, 0x2D3, 0x2D9, 0x2D4, 0x2D2, 0x315))]     # from y 10
+SUMMIT_GROUND = {0x307, 0x306, STEPS, 0x2D0, 0x2D1, 0x2D2, 0x2D3, 0x2D4, 0x2D8, 0x2D9, 0x2DA, 0x2E0, 0x2E1, 0x2E2, HOLE}
+
+
+# NAVEL ROCK's green stone and the light sides of its rocks, as snow
+SNOW = {(0xc5, 0xd5, 0xcd): (0xee, 0xf6, 0xff), (0xb4, 0xc5, 0xbd): (0xd5, 0xde, 0xf6), (0xa4, 0xac, 0xac): (0xbd, 0xcd, 0xe6),
+        (0xf6, 0xf6, 0xee): (0xf6, 0xf6, 0xff), (0xde, 0xde, 0xd5): (0xd5, 0xde, 0xee), (0xbd, 0xbd, 0xb4): (0xa4, 0xac, 0xbd), (0x9c, 0x9c, 0x8b): (0x83, 0x8b, 0x9c)}
+
+
+def summit_palettes() -> None:
+    """NAVEL ROCK's palettes with SNOW's colors; the summit's tileset shares everything else with it."""
+    src, out = (game('data/tilesets/secondary', d, 'palettes') for d in ('navel_rock', 'mt_silver_summit'))
+    os.makedirs(out, exist_ok=True)
+    for i in range(16):
+        lines = read(f'{src}/{i:02}.pal').splitlines()
+        rgb = [SNOW.get(c, c) for c in (tuple(map(int, l.split())) for l in lines[3:19])]
+        with open(f'{out}/{i:02}.pal', 'w', newline='') as fh:
+            fh.write('\r\n'.join(lines[:3] + ['%d %d %d' % c for c in rgb]) + '\r\n')
+
+
+def summit_rows() -> list[list[int]]:
+    m = [[SKY] * SUMMIT_W for _ in range(SUMMIT_H)]
+    # the mountain below: its outline goes out one cell a row, then rock to the edges
+    for y in range(17, SUMMIT_H):
+        left = max(-1, 21 - y)
+        for x in range(10):
+            for at, tiles in ((x, (0x310, 0x33A, 0x314, 0x316, 0x31A)), (SUMMIT_W - 1 - x, (0x312, 0x339, 0x314, 0x316, 0x31B))):
+                if x == left:
+                    m[y][at] = tiles[0]
+                elif x > left:
+                    m[y][at] = tiles[1] if x == left + 1 and y > 17 else tiles[4] if (x * 5 + y * 3) % 11 == 0 else tiles[2 + (x + y) % 2]
+    def floor(x0: int, x1: int, y0: int, y1: int) -> None:
+        """A terrace with its rim: the slopes beside it and the cliff below."""
+        for y in range(y0, y1 + 1):
+            for x in range(x0, x1 + 1):
+                col = 0 if x == x0 else 2 if x == x1 else 1
+                m[y][x] = ((0x2D0, 0x2D1, 0x2D2) if y == y0 else (0x2E0, 0x2E1, 0x2E2) if y == y1 else (0x2D8, 0x2D9, 0x2DA))[col]
+            sky = y < 18
+            m[y][x0 - 1], m[y][x1 + 1] = (0x313, 0x315) if sky else (0x31C, 0x31D)
+        for y, (l, c, r) in ((y1 + 1, (0x2E3, 0x2E4, 0x2E5)), (y1 + 2, (0x308, 0x309, 0x30A)), (y1 + 3, (0x30B, 0x30C, 0x30D))):
+            for x in range(x0 - 1, x1 + 2):
+                m[y][x] = l if x == x0 - 1 else r if x == x1 + 1 else c
+    floor(7, 11, 15, 18)                                # the court
+    floor(9, 10, 21, 29)                                # the ridge
+    floor(7, 11, 32, 34)                                # where the hole comes up
+    for i, (x0, tiles) in enumerate(PEAK):
+        m[10 + i][x0:x0 + len(tiles)] = tiles
+    for y in (19, 20, 30, 31):
+        m[y][9] = m[y][10] = STEPS
+    m[33][9] = HOLE
+    return [[t | (WALK if t in SUMMIT_GROUND else SOLID) for t in row] for row in m]
+
+
+def gen_mt_silver_summit(argv: Sequence[str] = ()) -> None:
+    rows = summit_rows()
+    ground = {(x, y) for y, row in enumerate(rows) for x, b in enumerate(row) if b & 0x3FF in SUMMIT_GROUND}
+    summit_palettes()
+    write_layout_bins(SUMMIT, rows, [SKY | SOLID] * 4)
+    layouts_json_upsert([layout_entry(SUMMIT, 'LAYOUT_MT_SILVER_3F', rows, 'gTileset_General', 'gTileset_MtSilverSummit')])
+    write_map_json(SUMMIT, ground)
 
 
 def gen_mt_silver_caves(argv: Sequence[str] = ()) -> None:

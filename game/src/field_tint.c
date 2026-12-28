@@ -5,6 +5,7 @@
 #include "fieldmap.h"
 #include "overworld.h"
 #include "quest_log.h"
+#include "constants/layouts.h"
 
 // Pokémon Reclamation (the project owner, 2026-12-23, #56): evening and night colors outdoors.
 // The colors are changed only on their way to the screen, after fades, weather and everything else that reads or
@@ -50,7 +51,8 @@ void UpdateFieldTint(void)
     u32 minutes, passed, length;
 
     // the quest log's scenes have their own gray tint
-    sTintOn = IsMapTypeOutdoors(gMapHeader.mapType) && gGlobalFieldTintMode == QL_TINT_NONE;
+    // MT. SILVER's summit is under the sky, though its map type is a cave's (so that ESCAPE ROPE leads to the foot)
+    sTintOn = (IsMapTypeOutdoors(gMapHeader.mapType) || gMapHeader.mapLayoutId == LAYOUT_MT_SILVER_3F) && gGlobalFieldTintMode == QL_TINT_NONE;
     if (!sTintOn)
         return;
     minutes = GetClockMinutes();

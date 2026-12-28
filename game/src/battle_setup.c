@@ -34,6 +34,7 @@
 #include "constants/songs.h"
 #include "constants/pokemon.h"
 #include "constants/trainers.h"
+#include "constants/layouts.h"
 
 enum {
     TRANSITION_TYPE_NORMAL,
@@ -496,6 +497,8 @@ u8 BattleSetup_GetTerrainId(void)
         return BATTLE_TERRAIN_LONG_GRASS;
     if (MetatileBehavior_IsSandOrShallowFlowingWater(tileBehavior))
         return BATTLE_TERRAIN_SAND;
+    if (gMapHeader.mapLayoutId == LAYOUT_MT_SILVER_3F) // the summit
+        return BATTLE_TERRAIN_MOUNTAIN;
     switch (gMapHeader.mapType)
     {
     case MAP_TYPE_TOWN:

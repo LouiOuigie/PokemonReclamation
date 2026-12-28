@@ -1453,3 +1453,24 @@ const u16 gTilesetPalettes_HallOfFame[][16] =
 	INCBIN_U16("data/tilesets/secondary/hall_of_fame/palettes/14.gbapal"),
 	INCBIN_U16("data/tilesets/secondary/hall_of_fame/palettes/15.gbapal"),
 };
+
+// Pokémon Reclamation: tools/reclamation.py gen mt_silver_summit. NAVEL ROCK's tiles under snow.
+const u16 gTilesetPalettes_MtSilverSummit[][16] =
+{
+	INCBIN_U16("data/tilesets/secondary/mt_silver_summit/palettes/00.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/mt_silver_summit/palettes/01.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/mt_silver_summit/palettes/02.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/mt_silver_summit/palettes/03.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/mt_silver_summit/palettes/04.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/mt_silver_summit/palettes/05.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/mt_silver_summit/palettes/06.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/mt_silver_summit/palettes/07.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/mt_silver_summit/palettes/08.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/mt_silver_summit/palettes/09.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/mt_silver_summit/palettes/10.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/mt_silver_summit/palettes/11.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/mt_silver_summit/palettes/12.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/mt_silver_summit/palettes/13.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/mt_silver_summit/palettes/14.gbapal"),
+	INCBIN_U16("data/tilesets/secondary/mt_silver_summit/palettes/15.gbapal"),
+};

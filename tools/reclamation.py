@@ -3468,6 +3468,7 @@ GENERATORS = {
     'route28': 'mtsilver',
     'mt_silver': 'mtsilver',
     'mt_silver_caves': 'mtsilver',
+    'mt_silver_summit': 'mtsilver',
     'johto_league': 'johtoleague',
     'blackthorn': 'blackthorn',
     'blackthorn_gym_tiles': 'blackthorn',

@@ -1,0 +1,28 @@
+# The climb to the summit: out of the hole, up the ridge past SILVER, across the court and up to BLUE, in falling snow.
+# tools/reclamation.py build-playtest mtsilver, then: tools/reclamation.py emu run playtest --script THIS --no-save --sheet --video
+frames 300
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+setflag FLAG_CHEAT_REPEL
+setvar VAR_MASTERS_LEAGUE 4
+setvar VAR_MAP_SCENE_MT_SILVER 3
+warp MtSilver_3F 9 33
+frames 600
+shot
+clip
+frames 60
+walk right 1
+walk up 11
+shot
+walk up 6
+walk left 1
+shot
+walk up 5
+frames 60
+shot
+press A 4 100
+mash A 34 110
+wait battle-menu 6000
+shot
+frames 90
+clip end

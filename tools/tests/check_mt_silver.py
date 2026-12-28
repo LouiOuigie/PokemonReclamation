@@ -142,8 +142,18 @@ with emu:
     for i, (place, x) in enumerate((('MtSilver_3F 9 27', 9), ('MtSilver_3F 10 27', 10), ('MtSilver_3F 9 27', 9))):
         meet('Silver', i, 2, place, 'walk up 1')
         run('setvar VAR_REPEL_STEP_COUNT 200', 'walk right 1' if x == 9 else 'walk left 1', 'walk up 14')
-        check('SILVER lets the player by', at()[2] <= 14, at())
+        check('SILVER lets the player by', at()[2] == (15 if x == 9 else 12), at())     # the court, or the peak's stairs and top
     again(3, 2)
+    # the summit: under the sky, with snow that keeps falling, and the hole down to Room 2
+    run('warp MtSilver_3F 9 32', 'frames 1500', 'shot')
+    sprites = [emu.r32(emu.r32('gWeatherPtr') + 4 * (24 + i)) for i in range(16)]        # after MAX_RAIN_SPRITES
+    check('sixteen snowflakes still fall after a while', len(set(sprites)) == 16 and sum(not emu.r8(s + 0x3E) & 4 for s in sprites) >= 10, [hex(s) for s in sprites])
+    run('walk down 1', 'frames 200')
+    check('the hole leads down to Room 2', at() == ('MtSilver_2F', 11, 6), at())
+    trainers = read(f'{ROOT}/game/src/data/trainers.h')
+    for who, count in (('CORWIN', 1), ('SABINE', 1), ('KAZ', 2), ('GARY', 2), ('TORU', 2)):     # the project owner, 2026-12-27
+        items = re.findall(rf'\[TRAINER_COOLTRAINER_{who}(?:_\w+)?\] = \{{.*?\.items = \{{(.*?)\}}', trainers, re.S)
+        check(f'{who} has {count} FULL RESTORE', all(i == ', '.join(['ITEM_FULL_RESTORE'] * count) for i in items), items)
     # KAZ and TORU: BLUE's first and rematch teams of FireRed, as they were against this player's starter
     for who, his, place, key in (('Kaz', 'ChampionFirst', 'MtSilver_1F 14 15', 'LEFT'), ('Toru', 'ChampionRematch', 'MtSilver_2F 7 9', 'RIGHT')):
         for starter, rival in enumerate(('Charmander', 'Bulbasaur', 'Squirtle')):
@@ -160,6 +170,7 @@ with emu:
         run(f'w16 gPlayerParty+{100 * m + 0x56} {int(m == 0)}')
     run('press UP', 'press A 4 60', 'mash A 60 60', 'wait battle-menu 6000', 'shot')
     check("BLUE's battle plays Red and Blue's last-battle theme, on Game Boy voices", emu.r32('gMPlayInfo_BGM') == emu.addr('mus_vs_blue_last'))
+    terrain = emu.r8('gBattleTerrain')
     run('press A 4 60', 'press DOWN', 'press RIGHT')
     for _ in range(40):
         run('mash A 5 60')
@@ -167,6 +178,7 @@ with emu:
             break
     run('mash B 20 60', 'shot')
     check('a loss to BLUE ends in the POKeMON CENTER at the foot', at()[0] == 'MtSilver_PokemonCenter_1F', at())
+    check("BLUE's battle is on the mountain", terrain == 6, terrain)
     check('and he still waits', scene() == 3 and emu.var(CONST['VAR_MASTERS_LEAGUE']) == 4)
     run('mash B 20 60', 'setflag FLAG_CHEAT_ONE_HIT_KO', 'setflag FLAG_CHEAT_NO_DAMAGE')
     # the first win: the ticket, the title, the credits, home
