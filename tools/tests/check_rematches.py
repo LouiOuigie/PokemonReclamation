@@ -17,8 +17,8 @@ ARGS = [a for a in sys.argv[1:] if a != '--story']
 ROM = ARGS[0] if ARGS else 'playtest'
 REMATCHES = 0x63A                               # SaveBlock1.trainerRematches, by the person's local id
 DIRS = {'UP': (0, 1), 'DOWN': (0, -1), 'LEFT': (1, 0), 'RIGHT': (-1, 0)}   # facing it from that side
-STORY_TOP = {9: 56, 10: 65, 11: 65, 12: 78, 13: 84, 14: 90}   # the team's strongest after the Johto League (9), the Reclamation (10),
-                                                # the Masters League's summit (11), KANTO's eight Leaders (12), Champion GOLD (13), BLUE (14)
+STORY_TOP = {9: 56, 10: 65, 11: 65, 12: 65, 13: 65, 14: 65}   # the team's strongest after the Johto League (9), the Reclamation (10),
+                                                # the Masters League's summit (11), KANTO's eight Leaders (12), Champion GOLD (13), BLUE (14): no rise after the summit
 LEVELS = {m[1]: int(m[2]) for m in re.finditer(r'\{(TRAINER_\w+), (\d+)\}', reclamation.read(reclamation.game('src/data/masters_league_levels.h')))}
 
 

@@ -1403,9 +1403,8 @@ bool8 IsJohtoRematchTrainer(u16 trainerId)
 // and keeps up with the player: its strongest POKeMON comes to four levels below the last Gym Leader's,
 // by the number of Johto badges (after the Johto League, below the Elite Four's). The fifth step: once
 // the Reclamation is won the Johto League fights nine levels higher, and so do these teams. They rise
-// again with the Masters League, so that Johto is a place to train for what comes next: for KANTO's
-// League once its eight Leaders are beaten, for MT. SILVER once GOLD is, and after BLUE. From the League's
-// summit on each has a level of their own instead of 65, as KANTO's trainers do: 50 on ROUTE 30 to 66 on VICTORY ROAD.
+// no further: from the Masters League's summit on each has a level of their own instead, as KANTO's trainers
+// do: 50 on ROUTE 30 to 66 on VICTORY ROAD, so that a Gym's trainers stay below their Leader (70 to 77).
 // A trainer who fields the first team again gets at least two levels. Those the VS SEEKER does not reach (Gyms
 // and some others) battle again once, after the summit (IsReturningJohtoTrainer), by the same rule.
 u8 GetJohtoRematchLevelBoost(u16 trainerId, u8 topLevel)
@@ -1423,12 +1422,6 @@ u8 GetJohtoRematchLevelBoost(u16 trainerId, u8 topLevel)
         target = sTopLevelByBadges[badges];
     else if (FlagGet(FLAG_LOCKOUT_ACTIVE))
         target = 56;
-    else if (VarGet(VAR_MASTERS_LEAGUE) >= 6)           // POKeMON MASTER: towards level 100
-        target = 90;
-    else if (VarGet(VAR_MASTERS_LEAGUE) >= 4)           // Champion GOLD beaten: MT. SILVER is next
-        target = 84;
-    else if (CountBeatenMastersLeaders() == NUM_BADGES) // KANTO's League is next
-        target = 78;
     else
         target = 65;
     if (idx != -1)
