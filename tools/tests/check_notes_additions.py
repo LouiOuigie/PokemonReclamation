@@ -6,7 +6,7 @@
 The Cianwood Seer gives TM29 once; the photographer takes a TENTACOOL for his CHINCHOU once and refuses
 anything else; the Goldenrod Game Corner sells LARVITAR for 2,800 coins; the 4F and 5F clerks show their
 new stock; HOUNDOUR, MURKROW and LARVITAR turn up where tools/reclamation.py's EXTRA_WILD puts them, and
-BELDUM in MT. SILVER's first two rooms. Screenshots
+BELDUM (level 19) in MT. SILVER's first two rooms, LARVITAR (29) in its item rooms. Screenshots
 go to .reclamation/shots/notes-*.png. Exits 1 on a failure."""
 import struct, sys
 
@@ -137,10 +137,11 @@ def main():
 
     # Wild: step left and back on the same spot with a new random seed each time until one turns up
     run('clearflag FLAG_CHEAT_REPEL', 'savestate .reclamation/shots/notes-base.ss')
-    for map_const, (_, want, _, _) in reclamation.EXTRA_WILD.items():
-        wild(emu, run, map_const, species(want), want)
+    for map_const, (_, want, low, high) in reclamation.EXTRA_WILD.items():
+        wild(emu, run, map_const, species(want), want, low, high)
     for map_const in ('MAP_MT_SILVER_1F', 'MAP_MT_SILVER_2F'):
-        wild(emu, run, map_const, species('BELDUM'), 'BELDUM')
+        wild(emu, run, map_const, species('BELDUM'), 'BELDUM', 19, 19)
+    wild(emu, run, 'MAP_MT_SILVER_ITEM_ROOMS', species('LARVITAR'), 'LARVITAR', 29, 29)
     emu.close()
     return 1 if failed else 0
 
@@ -156,9 +157,9 @@ def wild_spot(rec):
                key=lambda at: min(abs(at[0] - x) + abs(at[1] - y) for x, y in people))
 
 
-def wild(emu, run, map_const, want, name):
+def wild(emu, run, map_const, want, name, low, high):
     rec = next(r for r in map(reclamation.find_map, ('Route37', 'Route38', 'Route39', 'Route45', 'BurnedTower_1F',
-                                             'MtMortar_1F_Inside', 'MtSilver_1F', 'MtSilver_2F')) if r.json['id'] == map_const)
+                                             'MtMortar_1F_Inside', 'MtSilver_1F', 'MtSilver_2F', 'MtSilver_ItemRooms')) if r.json['id'] == map_const)
     map_name, spot = rec.name, wild_spot(rec)
     run('loadstate .reclamation/shots/notes-base.ss', f'warp {map_name} {spot[0]} {spot[1]}', 'frames 90', 'savestate .reclamation/shots/notes-wild.ss')
     met = {}
@@ -177,8 +178,9 @@ def wild(emu, run, map_const, want, name):
             run('frames 400')
             run(f'shot .reclamation/shots/notes-wild-{map_name}.png')
             break
-    check(f"{name} on {map_name}, level {emu.r8(emu.addr('gEnemyParty') + reclamation.MON_LEVEL)}, after {sum(met.values())} "
-          f'encounters', met.get(want, 0) > 0)
+    level = emu.r8(emu.addr('gEnemyParty') + reclamation.MON_LEVEL)
+    check(f"{name} on {map_name}, level {level}, after {sum(met.values())} "
+          f'encounters', met.get(want, 0) > 0 and low <= level <= high)
 
 
 sys.exit(main())

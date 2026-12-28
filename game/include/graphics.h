@@ -2608,6 +2608,7 @@ extern const u32 gTrainerFrontPic_ExecutiveMax[];
 extern const u32 gTrainerFrontPic_Louie[];
 extern const u32 gTrainerFrontPic_EliteFourDori[];
 extern const u32 gTrainerFrontPic_EliteFourAndrew[];
+extern const u32 gTrainerFrontPic_Ash[];
 
 extern const u32 gTrainerPalette_AquaLeaderArchie[];
 extern const u32 gTrainerPalette_AquaGruntM[];
@@ -2778,6 +2779,7 @@ extern const u32 gTrainerPalette_ExecutiveMax[];
 extern const u32 gTrainerPalette_Louie[];
 extern const u32 gTrainerPalette_EliteFourDori[];
 extern const u32 gTrainerPalette_EliteFourAndrew[];
+extern const u32 gTrainerPalette_Ash[];
 
 extern const u8 gMenuInfoElements_Gfx[];
 extern const u16 gMenuInfoElements1_Pal[];

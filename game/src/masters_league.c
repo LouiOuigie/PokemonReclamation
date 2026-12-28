@@ -72,6 +72,7 @@ static const u16 sFullEvTrainers[] = {
     TRAINER_BLUE_MT_SILVER_BULBASAUR,
     TRAINER_BLUE_MT_SILVER_SQUIRTLE,
     TRAINER_BLUE_MT_SILVER_CHARMANDER,
+    TRAINER_ASH_MT_SILVER,
 };
 
 // BRENDAN, MAY and SILVER on MT. SILVER battle as often as asked; once BLUE is beaten they have trained, to just under his level.

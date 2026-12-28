@@ -165,6 +165,7 @@ const struct MonCoords gTrainerFrontPicCoords[] =
     {.size = 8, .y_offset = 1}, // ELITE_FOUR_DORI
     {.size = 8, .y_offset = 1}, // ELITE_FOUR_ANDREW
     {.size = 8, .y_offset = 1}, // LOUIE
+    {.size = 8, .y_offset = 1}, // ASH
 };
 
 const struct CompressedSpriteSheet gTrainerFrontPicTable[] =
@@ -334,6 +335,7 @@ const struct CompressedSpriteSheet gTrainerFrontPicTable[] =
     TRAINER_SPRITE(LOUIE, gTrainerFrontPic_Louie, 0x800),
     TRAINER_SPRITE(ELITE_FOUR_DORI, gTrainerFrontPic_EliteFourDori, 0x800),
     TRAINER_SPRITE(ELITE_FOUR_ANDREW, gTrainerFrontPic_EliteFourAndrew, 0x800),
+    TRAINER_SPRITE(ASH, gTrainerFrontPic_Ash, 0x800),
 };
 
 const struct CompressedSpritePalette gTrainerFrontPicPaletteTable[] =
@@ -503,6 +505,7 @@ const struct CompressedSpritePalette gTrainerFrontPicPaletteTable[] =
     TRAINER_PAL(LOUIE, gTrainerPalette_Louie),
     TRAINER_PAL(ELITE_FOUR_DORI, gTrainerPalette_EliteFourDori),
     TRAINER_PAL(ELITE_FOUR_ANDREW, gTrainerPalette_EliteFourAndrew),
+    TRAINER_PAL(ASH, gTrainerPalette_Ash),
 };
 
 // Pokémon Reclamation: a portrait without an entry in gTrainerFrontPicCoords is drawn off the top of the battle screen

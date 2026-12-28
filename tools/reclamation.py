@@ -2834,6 +2834,9 @@ LEVEL_BONUS = {
 }
 # Mt. Silver belongs to the Masters League: nothing wild below 60 or above 70 (docs/masters-league-plan.md)
 LEVEL_RANGE = {m: (60, 70) for m in LEVEL_BONUS if m == "MAP_ROUTE28" or m.startswith("MAP_MT_SILVER_")}
+# But these two there are one level short of evolving, so that they learn their later forms' moves on the way up:
+# BELDUM at 60 became a METAGROSS without PSYCHIC or METEOR MASH (the project owner, 2026-12-27).
+BABIES = {"BELDUM": 19, "LARVITAR": 29}
 
 
 # Wild Pokemon in another's place: the Tin Tower's, evolved because the bonus takes them far past the level they
@@ -2933,6 +2936,8 @@ def cmd_encounters(argv: Sequence[str] = ()) -> None:
     swapped = SWAPPED_WILD.get(fr_map, {})
     target = {swapped.get(sp, sp): rate for sp, rate in target.items()}
     levels = {swapped.get(sp, sp): (lo + bonus, hi + bonus) for sp, (lo, hi) in levels.items()}
+    if fr_map in LEVEL_RANGE:
+        levels |= {sp: (lv, lv) for sp, lv in BABIES.items() if sp in levels}
     dropped = []
     while len(target) > len(FR_LAND_RATES):  # more species than slots: drop the rarest
         sp = min(target, key=lambda x: (target[x], x))
@@ -3499,6 +3504,8 @@ GENERATORS = {
     'trainer_pics': 'trainer_pics',
     'max_pic': 'max_sprites',
     'max_sprite': 'max_sprites',
+    'ash_pic': 'ash',
+    'ash_sprite': 'ash',
     'route38': 'olivine',
     'route39': 'olivine',
     'olivine': 'olivine',

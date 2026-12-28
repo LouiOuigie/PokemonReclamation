@@ -317,6 +317,28 @@ Open: a girl player looks like LEAF (FireRed's girl is LEAF). Not checked in pla
 
 Checks: `tools/tests/check_leaf.py` (18), `tools/scenarios/leaf-summit.txt`, `leaf-mt-moon.txt`.
 
+## ASH
+
+ASH KETCHUM is in MT. SILVER's side room, up the second WATERFALL of Room 2 (the owner's idea, 2026-12-27; the place is the agent's). He stands at the far end of the room, past the FULL RESTORE, and speaks only when spoken to.
+
+- **Optional**: nothing depends on him. He asks; NO costs nothing. He can be met before BLUE or after, and battles again as often as asked, always with the same team.
+- **His team** is the one he had at the end of the HOENN LEAGUE (the owner's choice over RED's of Crystal, 2026-12-27; items, moves and levels are the agent's, 90 to 100 with PIKACHU leading at 100, as the owner asked).
+- IV 31, EV 85 in every stat, two FULL RESTOREs, as BLUE. FireRed's Champion music. He battles as a PKMN TRAINER.
+- His portrait and sprite are StreakOfSprites' (`tools/gen/ash.py`; the credits are there and in the release notes).
+
+**Ash**
+
+| Pokémon | Level | Item | Moves |
+|---|---|---|---|
+| Pikachu | 100 | Light Ball | Volt Tackle, Thunderbolt, Iron Tail, Quick Attack |
+| Swellow | 92 | Sharp Beak | Aerial Ace, Double-Edge, Steel Wing, Quick Attack |
+| Glalie | 92 | NeverMeltIce | Ice Beam, Crunch, Earthquake, Explosion |
+| Heracross | 94 | SilverPowder | Megahorn, Brick Break, Earthquake, Rock Slide |
+| Snorlax | 96 | Leftovers | Body Slam, Shadow Ball, Earthquake, Rest |
+| Charizard | 98 | White Herb | Overheat, Aerial Ace, Dragon Claw, Earthquake |
+
+Checks: `tools/tests/check_mt_silver.py`; `tools/scenarios/mt-silver-ash.txt`.
+
 ## Hoenn's Leaders in Kanto's gyms
 
 The HOENN LEAGUE, which sent BRENDAN and MAY, also lends its Leaders to the Kanto gyms of their own type (the owner's idea, 2026-12-18). They are there only after the summit. Each takes the place of the trainer standing nearest the Leader; BROCK's gym has only one trainer, so ROXANNE stands as a second one. They must be beaten before the Leader, can be fought again without limit, and have the IVs of their Kanto Leader, no EVs and two FULL RESTOREs. Their strongest Pokémon is two levels below the Kanto Leader's weakest. Teams: their last rematch team in Emerald, grown to these levels (drafted by the agent when built, for the owner's review).

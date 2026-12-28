@@ -1,0 +1,35 @@
+# ASH, in the room above MT. SILVER's second WATERFALL: he asks, and sends out PIKACHU.
+# tools/reclamation.py build-playtest mtsilver, then: tools/reclamation.py emu run playtest --script THIS --no-save --sheet --video
+frames 300
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+setflag FLAG_CHEAT_REPEL
+setvar VAR_MASTERS_LEAGUE 4
+warp MtSilver_2F 23 5
+frames 90
+walk up 2
+frames 200
+shot
+clip
+walk up 5
+walk right 9
+shot
+press A 4 100
+shot
+mash A 9 100
+shot
+mash A 5 90
+frames 260
+shot
+wait battle-menu 6000
+shot
+press A 4 40
+press RIGHT
+press A 4 60
+frames 400
+shot
+clip end
+win 60000 move 3
+shot
+mash B 20 60
+shot

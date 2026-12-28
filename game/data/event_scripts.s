@@ -1025,6 +1025,7 @@ gStdScriptsEnd::
 	.include "data/maps/MtSilver_1F/text.inc"
 	.include "data/maps/MtSilver_2F/text.inc"
 	.include "data/maps/MtSilver_3F/text.inc"
+	.include "data/maps/MtSilver_ItemRooms/text.inc"
 	.include "data/maps/DragonsDen_1F/text.inc"
 	.include "data/maps/DragonsDen_B1F/text.inc"
 	.include "data/maps/DragonShrine/text.inc"

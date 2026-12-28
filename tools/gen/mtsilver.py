@@ -87,7 +87,8 @@ OBJECTS = {
                     item('MtSilver', 4, 20, 'PP_UP')],
     'MtSilver_3F': [person('SILVER', 9, 20, 'MtSilver_3F_EventScript_Silver', 'FACE_DOWN', 'LOCALID_MT_SILVER_SILVER'),
                     person('BLUE', 9, 10, 'MtSilver_3F_EventScript_Blue', 'FACE_UP', 'LOCALID_MT_SILVER_BLUE')],
-    'MtSilver_ItemRooms': [item('MtSilver', 6, 3, 'MAX_REVIVE'), item('MtSilver', 15, 11, 'FULL_RESTORE')],
+    'MtSilver_ItemRooms': [item('MtSilver', 6, 3, 'MAX_REVIVE'), item('MtSilver', 15, 11, 'FULL_RESTORE'),
+                           obj('ASH', 17, 10, 'MtSilver_ItemRooms_EventScript_Ash', 'FACE_LEFT')],
 }
 TRIGGERS = {
     'MtSilver_1F': [trigger(14, 4, SCENE, 0, 'MtSilver_1F_EventScript_BrendanLeft'), trigger(15, 4, SCENE, 0, 'MtSilver_1F_EventScript_BrendanRight')],

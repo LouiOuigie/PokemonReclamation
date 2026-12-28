@@ -78,6 +78,7 @@ It is built on the work of others:
 - **[pret/pokeemerald](https://github.com/pret/pokeemerald)**, the source for some character sprites and one battle theme.
 - **[pret/agbcc](https://github.com/pret/agbcc)**, the compiler.
 - **[Bulbagarden Archives](https://archives.bulbagarden.net/)**, where we found the HeartGold and SoulSilver portraits used for some Johto characters.
+- **[StreakOfSprites' Ash Ketchum Sprite Set](https://www.deviantart.com/streakofsprites/art/Ash-Ketchum-Sprite-Set-435950341)**, Ash's battle portrait and walking sprite, with thanks to **akuma-tsubasa** (the portrait's base) and **Metapod23** (the walking sprite's base).
 - **[mGBA](https://mgba.io/)**, used for testing, and **[Floating IPS](https://github.com/Sir-Walrus/Flips)**, used to make the patch.
 
 Pokémon belongs to Nintendo, Creatures Inc. and GAME FREAK inc. This is a free fan project. It is not affiliated with or endorsed by them. Please don't sell it.

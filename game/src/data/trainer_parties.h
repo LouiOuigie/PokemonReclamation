@@ -19835,3 +19835,48 @@ static const struct TrainerMonItemCustomMoves sParty_LeaderClairMasters[] = {
         .moves = {MOVE_SURF, MOVE_DRAGON_BREATH, MOVE_ICE_BEAM, MOVE_SMOKESCREEN},
     },
 };
+// ASH on MT. SILVER: his team in the HOENN LEAGUE (the project owner, 2026-12-27)
+static const struct TrainerMonItemCustomMoves sParty_AshMtSilver[] = {
+    {
+        .iv = 255,
+        .lvl = 100,
+        .species = SPECIES_PIKACHU,
+        .heldItem = ITEM_LIGHT_BALL,
+        .moves = {MOVE_VOLT_TACKLE, MOVE_THUNDERBOLT, MOVE_IRON_TAIL, MOVE_QUICK_ATTACK},
+    },
+    {
+        .iv = 255,
+        .lvl = 92,
+        .species = SPECIES_SWELLOW,
+        .heldItem = ITEM_SHARP_BEAK,
+        .moves = {MOVE_AERIAL_ACE, MOVE_DOUBLE_EDGE, MOVE_STEEL_WING, MOVE_QUICK_ATTACK},
+    },
+    {
+        .iv = 255,
+        .lvl = 92,
+        .species = SPECIES_GLALIE,
+        .heldItem = ITEM_NEVER_MELT_ICE,
+        .moves = {MOVE_ICE_BEAM, MOVE_CRUNCH, MOVE_EARTHQUAKE, MOVE_EXPLOSION},
+    },
+    {
+        .iv = 255,
+        .lvl = 94,
+        .species = SPECIES_HERACROSS,
+        .heldItem = ITEM_SILVER_POWDER,
+        .moves = {MOVE_MEGAHORN, MOVE_BRICK_BREAK, MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE},
+    },
+    {
+        .iv = 255,
+        .lvl = 96,
+        .species = SPECIES_SNORLAX,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_BODY_SLAM, MOVE_SHADOW_BALL, MOVE_EARTHQUAKE, MOVE_REST},
+    },
+    {
+        .iv = 255,
+        .lvl = 98,
+        .species = SPECIES_CHARIZARD,
+        .heldItem = ITEM_WHITE_HERB,
+        .moves = {MOVE_OVERHEAT, MOVE_AERIAL_ACE, MOVE_DRAGON_CLAW, MOVE_EARTHQUAKE},
+    },
+};

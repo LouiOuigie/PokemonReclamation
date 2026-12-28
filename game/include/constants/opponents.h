@@ -1231,7 +1231,9 @@
 #define TRAINER_LEADER_JASMINE_MASTERS           1163
 #define TRAINER_LEADER_PRYCE_MASTERS             1164
 #define TRAINER_LEADER_CLAIR_MASTERS             1165
-#define NUM_TRAINERS                             1166
+// ASH, in MT. SILVER's side room: a battle the player may take or leave, as often as they like
+#define TRAINER_ASH_MT_SILVER                    1166
+#define NUM_TRAINERS                             1167
 #define MAX_TRAINERS_COUNT                       768  // trainers that use the original event flags
 #define EXTRA_TRAINER_FLAG_BYTES                  64   // room for 512 more trainers: ids up to 1279
 #define TRAINERS_LIMIT                           1280 // MAX_TRAINERS_COUNT + EXTRA_TRAINER_FLAG_BYTES * 8; TRAINER_SECRET_BASE sits here

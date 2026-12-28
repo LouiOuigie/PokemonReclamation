@@ -184,6 +184,7 @@
 #define TRAINER_PIC_ELITE_FOUR_DORI          162
 #define TRAINER_PIC_ELITE_FOUR_ANDREW        163
 #define TRAINER_PIC_LOUIE                    164
+#define TRAINER_PIC_ASH                      165 // tools/reclamation.py gen ash_pic
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_RED                    0

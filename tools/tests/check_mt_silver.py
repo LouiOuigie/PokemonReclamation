@@ -4,7 +4,8 @@ Run (the MT. SILVER scenario): tools/reclamation.py build-playtest mtsilver, the
   tools/reclamation.py py tools/tests/check_mt_silver.py
 The west door opens, every trainer has the plan's team, BRENDAN, MAY and SILVER stop the player on every way up
 and let them by afterwards, a loss to BLUE leaves him waiting, and the first win leads through the Hall of Fame
-and the credits to PALLET TOWN, with the AURORA TICKET. BRENDAN, MAY and SILVER battle again before BLUE is beaten
+and the credits to PALLET TOWN, with the AURORA TICKET. ASH, in the room above the WATERFALL, takes NO, battles with
+the plan's team, items and moves, and battles again. BRENDAN, MAY and SILVER battle again before BLUE is beaten
 and, five levels higher, afterwards. Then BLUE again, and the League again, without credits. The Johto League has
 no Champion once the way to MT. SILVER is open, and has SILVER before.
 """
@@ -96,6 +97,25 @@ def again(state: int, starter: int) -> None:
         check(f'{who} stays for more ({state})', at() == (place, x, y + 1) and emu.in_overworld() and scene() == state, at())
 
 
+def ash() -> None:
+    """ASH: up the WATERFALL to his room, NO, a win, and another battle; his team, items and moves are the plan's."""
+    moves, items = ({v: k[len(p):].replace('_', '') for k, v in defines(f'include/constants/{f}.h').items() if k.startswith(p)} for f, p in (('moves', 'MOVE_'), ('items', 'ITEM_')))
+    plain = lambda s: re.sub(r'[^A-Z]', '', s.upper())
+    rows = tables('Ash')[0]
+    team = [(plain(r[0]), int(r[1]), plain(r[2]), [plain(m) for m in r[3].split(',')]) for r in rows]
+    run('warp MtSilver_2F 23 4', 'frames 60', 'walk up 1', 'frames 200')
+    check("the door above the second WATERFALL leads to ASH's room", at() == ('MtSilver_ItemRooms', 7, 15), at())
+    run('warp MtSilver_ItemRooms 16 10', 'frames 60', 'press RIGHT', 'press A 4 90', 'shot', 'mash A 7 60', 'mash B 12 60')
+    check('ASH takes NO for an answer', emu.in_overworld() and at() == ('MtSilver_ItemRooms', 16, 10), at())
+    for again in (False, True):
+        run('press RIGHT', 'press A 4 60', 'mash A 30 60', 'wait battle-menu 6000', 'shot')
+        seen = [(plain(NAME[m['species']]), m['level'], items[m['item']], [moves[v] for v in m['moves']]) for m in emu.party('gEnemyParty', 6) if m['species']]
+        check(f"ASH has the plan's team{' again' if again else ''}", seen == team, (seen, team))
+        check("ASH's battle plays FireRed's Champion music", emu.r32('gMPlayInfo_BGM') == emu.addr('mus_vs_champion'))
+        run('win 60000 move 3', 'mash B 20 60', 'shot')
+        check('and he stays for more', emu.in_overworld() and at() == ('MtSilver_ItemRooms', 16, 10), at())
+
+
 def johto_champion(masters: int, battle: bool) -> None:
     """Into the Johto Champion's room, with or without SILVER's battle, and on to the Plateau's lobby."""
     # LANCE may still be saying in the lobby where BLUE is
@@ -144,6 +164,7 @@ with emu:
         run('setvar VAR_REPEL_STEP_COUNT 200', 'walk right 1' if x == 9 else 'walk left 1', 'walk up 14')
         check('SILVER lets the player by', at()[2] == (15 if x == 9 else 12), at())     # the court, or the peak's stairs and top
     again(3, 2)
+    ash()
     # the summit: under the sky, with snow that keeps falling, and the hole down to Room 2
     run('warp MtSilver_3F 9 32', 'frames 1500', 'shot')
     sprites = [emu.r32(emu.r32('gWeatherPtr') + 4 * (24 + i)) for i in range(16)]        # after MAX_RAIN_SPRITES

@@ -202,7 +202,9 @@
 #define OBJ_EVENT_GFX_RED_CASTAWAY 187
 #define OBJ_EVENT_GFX_GREEN_CASTAWAY 188
 
-#define NUM_OBJ_EVENT_GFX     189
+#define OBJ_EVENT_GFX_ASH 189 // Pokémon Reclamation: in MT. SILVER's side room
+
+#define NUM_OBJ_EVENT_GFX     190
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.
