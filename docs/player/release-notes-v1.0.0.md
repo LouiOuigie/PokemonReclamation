@@ -10,7 +10,7 @@ Download **`PokemonReclamation-v1.0.0.bps`** below. It is a patch, not a game. Y
 
 - SHA-1 of the FireRed you need: `41cb23d8dccc8ebd7c649cd8fbb58eeace6e2fdc`
 - FireRed 1.1 will not work.
-- SHA-1 after patching: `{{PATCHED_SHA1}}`
+- SHA-1 after patching: `898ccf47819c2d0c73a5b203bf8ab4cbd9b6e5c1`
 
 New to this? Follow the [getting started guide](https://github.com/LouiOuigie/PokemonReclamation/blob/main/docs/player/getting-started.md). For questions, see the [FAQ](https://github.com/LouiOuigie/PokemonReclamation/blob/main/docs/player/faq.md).
 

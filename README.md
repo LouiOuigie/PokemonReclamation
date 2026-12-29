@@ -12,12 +12,12 @@ It is made for players who have already beaten FireRed. There are no tutorials i
 
 ## Play
 
-The first public release is planned for **December 29, 2026**.
+**[Download v1.0.0](../../releases/latest)**, the first public release (December 29, 2026).
 
-- **[Numbered releases](../../releases)** · [Rolling playtest](../../releases/tag/playtest) for testers
+- **[All releases](../../releases)** · [Rolling playtest](../../releases/tag/playtest) for testers
 - **[Getting started](docs/player/getting-started.md)**: from your own copy of FireRed to the title screen, step by step
 - **[FAQ](docs/player/faq.md)**: hints first, spoilers only if you ask
-- **[Release notes](docs/player/release-notes-v1.0.0.md)** (draft)
+- **[Release notes](docs/player/release-notes-v1.0.0.md)**
 - **[Report a bug](../../issues/new/choose)**
 
 You need your own copy of Pokémon FireRed (USA) 1.0. We only share the patch, never the game. You can [bring your FireRed save](docs/player/getting-started.md#can-i-use-my-old-firered-save).
