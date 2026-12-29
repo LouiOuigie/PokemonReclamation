@@ -1,7 +1,7 @@
 // Motion (clips and moving water) and the clock.
 
 const motionButton = document.querySelector('#motion');
-const clips = [...document.querySelectorAll('video')];
+const clips = [...document.querySelectorAll('video[muted]')];
 const onScreen = new Set();
 let moving = !matchMedia('(prefers-reduced-motion: reduce)').matches;
 

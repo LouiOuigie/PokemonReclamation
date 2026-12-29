@@ -283,6 +283,14 @@ canvas {
 		color: var(--gold);
 	}
 
+	.button + a {
+		justify-self: start;
+		padding-block: 0.5rem;
+
+		font-weight: 700;
+		text-shadow: 0.0625rem 0.0625rem 0 oklch(24% 0.09 265);
+	}
+
 	.hook {
 		font-size: clamp(1.625rem, min(0.9rem + 3.6vw, 8vh), 3.375rem);
 		text-shadow: 0.0625em 0.0625em 0 oklch(24% 0.09 265);
@@ -386,6 +394,20 @@ nav {
 
 	> .screen {
 		order: -1;
+	}
+
+	/* As wide as the column, unless that would make it taller than the window */
+	> .trailer {
+		grid-column: 1 / -1;
+		order: -2;
+		justify-self: center;
+		inline-size: min(100%, (100svh - 6rem) * 16 / 9);
+		aspect-ratio: 16 / 9;
+
+		background: black;
+		border: 0.25rem solid black;
+		border-radius: 0.5rem;
+		image-rendering: auto;
 	}
 
 	.posters,
